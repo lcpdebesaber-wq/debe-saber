@@ -8,7 +8,11 @@
 {%- set s = slide -%}
 {%- set L = s.layout -%}
 {%- set tema = {'portada':'oscuro','punto':'claro','dato':'lima','lista':'claro','mito':'oscuro','calendario':'claro','cierre':'oscuro'}[L] -%}
+{%- if L == 'portada' -%}
+<div class="pt s-{{ portada.clase }}">
+{%- else -%}
 <div class="slide {{ tema }} {% if L == 'punto' %}punto-slide{% else %}{{ L }}{% endif %}">
+{%- endif %}
   <div class="cuenta-t"></div>
   <div class="top">
     <div class="logo"><span class="l">debe</span><span class="r">saber</span></div>
@@ -16,12 +20,15 @@
   </div>
 
 {% if L == 'portada' %}
-  <div class="pildora"><span class="punto"></span>{{ s.etiqueta }}</div>
-  {% if s.fecha %}<div class="fecha">{{ s.fecha }}</div>{% endif %}
+  <div class="serie"><div class="tag">{{ portada.tag }}{% if portada.num %}<em>{{ portada.num }}</em>{% endif %}</div></div>
+  {% if s.cifra %}
+  <div class="cifra-pt{% if (s.cifra|string|length) > 2 %} med{% endif %}">{{ s.cifra }}</div>
+  {% if s.unidad %}<div class="unidad-pt">{{ s.unidad }}</div>{% endif %}
+  {% endif %}
   {%- set largo = (s.titulo|striptags|length) -%}
-  <h1 class="{% if largo > 70 %}muy-largo{% elif largo > 48 %}largo{% endif %}">{{ s.titulo|resaltar }}</h1>
+  <h1 class="{% if largo > 44 %}largo{% endif %}">{{ s.titulo|resaltar }}</h1>
   {% if s.subtitulo %}<div class="sub">{{ s.subtitulo|resaltar }}</div>{% endif %}
-  <div class="desliza"><span class="flecha">&rarr;</span>Desliza</div>
+  <div class="pie"><span class="hash">{{ portada.hashtag }}</span><span class="flecha">&rarr;</span></div>
 
 {% elif L == 'punto' %}
   <div class="num">{{ s.numero or ('%02d' % (n-1)) }}</div>
@@ -68,7 +75,7 @@
   <div class="aviso">Resumen informativo elaborado a partir de fuentes oficiales. No es asesoría fiscal ni sustituye la lectura del documento original.</div>
 {% endif %}
 
-  <div class="progreso"><i style="width: {{ (n / total * 100)|round(1) }}%"></i></div>
+  {% if L != 'portada' %}<div class="progreso"><i style="width: {{ (n / total * 100)|round(1) }}%"></i></div>{% endif %}
 </div>
 </body>
 </html>

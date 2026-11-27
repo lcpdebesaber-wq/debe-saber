@@ -124,3 +124,33 @@ p { font-size: 40px; line-height: 1.38; }
 .cierre .acc { flex: 1; border: 3px solid rgba(163,178,168,.45); border-radius: 26px; padding: 22px 10px; text-align: center; font-weight: 700; font-size: 28px; }
 .cierre .acc i { display: block; font-style: normal; font-size: 44px; margin-bottom: 6px; }
 .cierre .aviso { margin-top: 30px; font-size: 22px; line-height: 1.4; color: var(--salvia-c); opacity: .85; }
+
+/* ---------- PORTADA POR SECCIÓN (color + serie + dato) ---------- */
+/* Portadas por sección */
+.pt { position:relative; width:1080px; height:1350px; padding:96px 88px 110px; display:flex; flex-direction:column; overflow:hidden; }
+.pt .top { margin-bottom:0; }
+.s-novedad   { background:var(--tinta);  color:#fff; --acento:var(--lima);  --tag-bg:var(--lima);  --tag-tx:var(--tinta); --sub:var(--salvia-c); }
+.s-encorto   { background:#fff;          color:var(--tinta); --acento:var(--lima-p); --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:var(--salvia); }
+.s-calendario{ background:var(--salvia); color:#fff; --acento:var(--lima);  --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#DCE4DF; }
+.s-mito      { background:var(--lima);   color:var(--tinta); --acento:var(--tinta); --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#2f3a12; }
+.s-caso      { background:var(--salvia-c); color:var(--tinta); --acento:var(--tinta); --tag-bg:#fff; --tag-tx:var(--tinta); --sub:#2f3d35; }
+.s-semana    { background:var(--lima-p); color:#fff; --acento:var(--lima); --tag-bg:#fff; --tag-tx:var(--lima-p); --sub:#E9F3D2; }
+.pt .logo .l, .pt .logo .r { border-color: currentColor; }
+.s-novedad .logo .l, .s-novedad .logo .r { border-color: var(--lima); }
+.serie { display:flex; align-items:center; gap:22px; margin-top:64px; }
+.serie .tag { font-family:"Bricolage"; font-weight:800; font-size:44px; letter-spacing:1px; text-transform:uppercase; background:var(--tag-bg); color:var(--tag-tx); padding:12px 30px 16px; border-radius:18px; }
+.serie .tag em { font-style:normal; opacity:.65; margin-left:12px; }
+.pt h1 { font-size:104px; margin-top:auto; letter-spacing:-2.5px; }
+.pt h1.largo { font-size:88px; }
+.pt h1 mark { background:none; color:var(--acento); padding:0; }
+.s-encorto h1 mark, .s-caso h1 mark { background:var(--lima); color:var(--tinta); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.s-mito h1 mark { background:var(--tinta); color:var(--lima); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.pt .sub { font-size:36px; line-height:1.35; color:var(--sub); margin-top:30px; max-width:880px; font-weight:500; }
+.cifra-pt { margin-top:auto; font-family:"Bricolage"; font-weight:800; line-height:.85; letter-spacing:-14px; font-size:380px; color:var(--acento); }
+.cifra-pt.med { font-size:260px; letter-spacing:-9px; }
+.unidad-pt { font-family:"Bricolage"; font-weight:700; font-size:58px; margin-top:10px; letter-spacing:-1px; }
+.cifra-pt + .unidad-pt + h1 { margin-top:48px; font-size:72px; }
+.pie { margin-top:56px; display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:28px; }
+.pie .hash { opacity:.75; letter-spacing:.5px; }
+.pie .flecha { width:64px; height:64px; border-radius:50%; background:var(--tag-bg); color:var(--tag-tx); display:grid; place-items:center; font-size:34px; }
+.pt .cuenta-t { color:currentColor; opacity:.08; }
