@@ -238,6 +238,10 @@ def _atender_una(a: dict) -> None:
                     return
                 media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
                 estado.registrar_publicado(pub, media_id, enlace)
+                try:
+                    instagram.desactivar_comentarios(media_id)
+                except Exception as e:
+                    telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios en Instagram: {e}")
                 estado.actualizar_pendiente(a["id"], estado="publicado")
                 linea_fb = _publicar_facebook(urls, pub)
                 telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}")
@@ -379,6 +383,23 @@ def facebook_anteriores() -> None:
         print(f"[Facebook] {pid} → {enlace}")
 
 
+def sin_comentarios() -> None:
+    """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
+    from . import instagram, telegram
+    ids = instagram.publicaciones()
+    fallos = []
+    for mid in ids:
+        try:
+            instagram.desactivar_comentarios(mid)
+        except Exception as e:
+            fallos.append(f"{mid}: {e}")
+    print(f"[Instagram] comentarios apagados en {len(ids) - len(fallos)} de {len(ids)}")
+    for f in fallos:
+        print(f)
+    telegram.aviso(f"💬 Comentarios apagados en Instagram: {len(ids) - len(fallos)} de {len(ids)} publicaciones."
+                   + (f"\nFallos: {fallos[0]}" if fallos else ""))
+
+
 def ciclo() -> None:
     """Un turno del bot: genera los borradores del día (una vez, desde las 7:30) y luego escucha Telegram."""
     from . import telegram
@@ -425,7 +446,7 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)

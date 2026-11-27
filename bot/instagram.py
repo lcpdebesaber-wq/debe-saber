@@ -67,3 +67,22 @@ def refrescar_token() -> str:
     if "access_token" not in r:
         raise RuntimeError(f"No se pudo renovar el token: {r}")
     return r["access_token"]
+
+
+def desactivar_comentarios(media_id: str) -> None:
+    """Apaga los comentarios de una publicación (requiere el permiso instagram_manage_comments)."""
+    _post(media_id, {"comment_enabled": "false"})
+
+
+def publicaciones() -> list[str]:
+    """IDs de todas las publicaciones de la cuenta."""
+    ids, params = [], {"fields": "id", "limit": 100}
+    ruta = f"{config.IG_USER_ID}/media"
+    while ruta:
+        res = _get(ruta, params)
+        ids += [m["id"] for m in res.get("data", [])]
+        siguiente = res.get("paging", {}).get("next")
+        if not siguiente:
+            break
+        ruta, params = siguiente.split(config.IG_API + "/", 1)[1], {}
+    return ids
