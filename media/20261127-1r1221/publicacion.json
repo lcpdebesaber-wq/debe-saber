@@ -1,0 +1,103 @@
+{
+  "titulo_interno": "DOF 27/11/2026 – Presupuesto de Egresos de la Federación 2027 (versión básica, sin texto de la fuente)",
+  "tema": "presupuesto de egresos 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "etiqueta": "Nuevo · DOF",
+      "fecha": "27 nov 2026",
+      "titulo": "Ya salió el **Presupuesto** de Egresos 2027",
+      "subtitulo": "El DOF publicó el plan de gasto federal del año. Aquí lo básico."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El DOF publicó el **Presupuesto de Egresos** de la Federación para 2027. Es el documento que define en qué se gastará el dinero público durante ese año.\nAquí no damos montos ni rubros: están en el texto oficial.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Egreso es dinero que sale. El presupuesto de egresos es el plan de gasto público del año."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "El título habla del gasto de la **Federación**: es un tema del ámbito federal.",
+        "Quiénes reciben o ejercen recursos se detalla en el decreto, no en su título.",
+        "Este resumen no precisa destinatarios concretos: confírmalo en la fuente."
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Año al que corresponde",
+      "cifra": "2027",
+      "unidad": "ejercicio fiscal",
+      "texto": "Así lo indica el título oficial. La **fecha exacta** de aplicación se confirma en el propio decreto."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué conviene saber?",
+      "texto": "Un presupuesto no es una sola cifra: reúne **reglas y asignaciones** de gasto. Esos detalles están en el texto oficial del DOF.\nSi necesitas aplicarlo a un caso concreto, consulta a un profesional.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Ejercicio fiscal: el periodo, normalmente de un año, al que corresponde el presupuesto."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Se publicó en el DOF el **Presupuesto de Egresos 2027**: el plan de gasto federal del año. Los detalles, en la fuente.",
+      "fuente": "DOF · Presidencia de la República, 27/11/2026 — Presupuesto de Egresos de la Federación 2027"
+    }
+  ],
+  "caption": "Ya se publicó el Presupuesto de Egresos de la Federación 2027.\n\nEl DOF lo publicó el 27 de noviembre de 2026.\nEs el documento que define en qué se gastará el dinero público del año.\nCorresponde al ejercicio fiscal 2027, según su título.\nMontos, rubros y fecha exacta de aplicación: revísalos en el texto oficial.\n\n📌 Fuente: DOF · Presidencia de la República, 27/11/2026 — «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027». https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#PresupuestoDeEgresos",
+    "#FinanzasPúblicas",
+    "#Contabilidad",
+    "#Derecho",
+    "#Administración",
+    "#GastoPúblico",
+    "#Fiscal",
+    "#México",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El DOF publicó el Presupuesto de Egresos de la Federación para 2027 el 27 de noviembre de 2026.",
+      "respaldo": "Título oficial y fecha de publicación indicados en la solicitud: «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027», 27/11/2026 (no se pudo leer el texto del DOF)."
+    },
+    {
+      "afirmacion": "Corresponde al ejercicio fiscal 2027.",
+      "respaldo": "Se deduce del título oficial: «…para el Ejercicio Fiscal 2027»."
+    },
+    {
+      "afirmacion": "Es el documento que define en qué se gastará el dinero público del año (explicación del concepto).",
+      "respaldo": "Interpretación general del término «Presupuesto de Egresos» a partir del título. No está respaldada con texto de la fuente: verificar."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No pude leer el texto de la fuente: web_fetch devolvió 'url_not_allowed' para la URL del DOF y el texto no venía en la solicitud. Por eso el carrusel se basa solo en el título oficial, el origen y la fecha, y no incluye montos, rubros, sujetos, fecha de entrada en vigor ni plazos. Para atender tu indicación, la hoja 2 ahora explica en términos generales qué es un presupuesto de egresos. Esa explicación sale del significado del término, no del decreto, así que conviene confirmarla. También conviene confirmar: (1) si el decreto trae fecha de inicio de aplicación o disposiciones relevantes que valga la pena añadir, (2) los destinatarios del decreto (la hoja 3 es deliberadamente genérica), (3) la frase de la hoja 5, 'reúne reglas y asignaciones de gasto', y la definición de 'ejercicio fiscal'. Si me compartes el texto del DOF, puedo hacer una versión con más datos.",
+  "tipo": "cambio",
+  "caption_final": "Ya se publicó el Presupuesto de Egresos de la Federación 2027.\n\nEl DOF lo publicó el 27 de noviembre de 2026.\nEs el documento que define en qué se gastará el dinero público del año.\nCorresponde al ejercicio fiscal 2027, según su título.\nMontos, rubros y fecha exacta de aplicación: revísalos en el texto oficial.\n\n📌 Fuente: DOF · Presidencia de la República, 27/11/2026 — «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027». https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#PresupuestoDeEgresos #FinanzasPúblicas #Contabilidad #Derecho #Administración #GastoPúblico #Fiscal #México #DebeSaber",
+  "id": "20261127-1r1221",
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "textos_alt": [
+    "Nuevo · DOF · 27 nov 2026 · Ya salió el Presupuesto de Egresos 2027 · El DOF publicó el plan de gasto federal del año. Aquí lo básico.",
+    "01 · ¿Qué cambió? · El DOF publicó el Presupuesto de Egresos de la Federación para 2027. Es el documento que define en qué se gastará el dinero público durante ese año.\nAquí no damos montos ni rubros: están en el texto oficial. · Tradúcelo · Egreso es dinero que sale. El presupuesto de egresos es el plan de gasto público del año.",
+    "¿A quién le aplica? · El título habla del gasto de la Federación: es un tema del ámbito federal. · Quiénes reciben o ejercen recursos se detalla en el decreto, no en su título. · Este resumen no precisa destinatarios concretos: confírmalo en la fuente.",
+    "Año al que corresponde · 2027 · ejercicio fiscal · Así lo indica el título oficial. La fecha exacta de aplicación se confirma en el propio decreto.",
+    "02 · ¿Qué conviene saber? · Un presupuesto no es una sola cifra: reúne reglas y asignaciones de gasto. Esos detalles están en el texto oficial del DOF.\nSi necesitas aplicarlo a un caso concreto, consulta a un profesional. · Tradúcelo · Ejercicio fiscal: el periodo, normalmente de un año, al que corresponde el presupuesto.",
+    "Se publicó en el DOF el Presupuesto de Egresos 2027: el plan de gasto federal del año. Los detalles, en la fuente. · DOF · Presidencia de la República, 27/11/2026 — Presupuesto de Egresos de la Federación 2027"
+  ]
+}
