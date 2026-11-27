@@ -49,3 +49,23 @@ def publicar(urls_imagenes: list[str], texto: str) -> tuple[str, str]:
             datos[f"attached_media[{i}]"] = '{"media_fbid":"%s"}' % f
         post_id = _post(f"{pid}/feed", datos)["id"]
     return post_id, f"https://www.facebook.com/{post_id}"
+
+
+def ocultar_comentarios(dias: int = 30) -> int:
+    """Oculta los comentarios de terceros en las publicaciones recientes de la Página. Devuelve cuántos ocultó."""
+    import time as _t
+    pid = config.FB_PAGE_ID
+    desde = int(_t.time()) - dias * 86400
+    res = requests.get(f"{config.IG_API}/{pid}/feed", params={
+        "fields": "id,comments.limit(100){id,is_hidden,from}", "since": desde, "limit": 50,
+        "access_token": _token()}, timeout=60).json()
+    if "error" in res:
+        raise RuntimeError(f"Facebook feed: {res['error'].get('message')}")
+    ocultos = 0
+    for post in res.get("data", []):
+        for c in (post.get("comments") or {}).get("data", []):
+            if c.get("is_hidden") or (c.get("from") or {}).get("id") == pid:
+                continue
+            _post(c["id"], {"is_hidden": "true"})
+            ocultos += 1
+    return ocultos

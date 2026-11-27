@@ -107,6 +107,25 @@ def _publicar_facebook(urls: list[str], pub: dict) -> str:
         return f"\n⚠️ Facebook no se publicó: {e}"
 
 
+_aviso_moderacion = False
+
+
+def _moderar_facebook() -> None:
+    """Oculta comentarios nuevos en la Página. Si falta el permiso, avisa una sola vez por turno."""
+    global _aviso_moderacion
+    from . import facebook, telegram
+    if not facebook.activo():
+        return
+    try:
+        n = facebook.ocultar_comentarios()
+        if n:
+            print(f"[Facebook] {n} comentario(s) ocultado(s)")
+    except Exception as e:
+        if not _aviso_moderacion:
+            _aviso_moderacion = True
+            print(f"[Facebook] no pude moderar comentarios: {e}")
+
+
 def _esperando_hoy() -> int:
     hoy = estado.ahora().date().isoformat()
     return sum(1 for d in estado.pendientes().values() if d["estado"] == "esperando" and d["creado"].startswith(hoy))
@@ -173,10 +192,14 @@ def revisar() -> None:
                       "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
+    proxima_moderacion = 0.0
     while True:
         restante = int(fin - time.time())
         if restante <= 5:
             break
+        if time.time() >= proxima_moderacion:
+            proxima_moderacion = time.time() + 5 * 60
+            _moderar_facebook()
         try:
             acciones = telegram.leer_acciones(espera=min(30, restante))
         except Exception as e:  # un corte de red no debe tumbar el turno ni perder el estado
