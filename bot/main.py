@@ -56,6 +56,10 @@ def _esperando_hoy() -> int:
 def generar() -> None:
     from . import editor, fuentes, telegram
 
+    control = estado.cargar("control", {})
+    control["generado"] = estado.ahora().date().isoformat()
+    estado.guardar("control", control)
+
     for pid in estado.limpiar_pendientes():
         telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
 
@@ -181,6 +185,20 @@ def _atender_una(a: dict) -> None:
                 telegram.aviso(f"⚠️ No pude rehacer {a['id']}: {e}. El borrador anterior sigue disponible.")
 
 
+def ciclo() -> None:
+    """Un turno del bot: genera los borradores del día (una vez, desde las 7:30) y luego escucha Telegram."""
+    from . import telegram
+    ahora = estado.ahora()
+    control = estado.cargar("control", {})
+    if (ahora.hour, ahora.minute) >= (7, 30) and control.get("generado") != ahora.date().isoformat():
+        try:
+            generar()
+        except Exception as e:
+            telegram.aviso(f"❌ Falló la generación de borradores de hoy: {e}")
+        _guardar_en_repo()
+    revisar()
+
+
 def _guardar_en_repo() -> None:
     """En GitHub Actions, sube de inmediato imágenes y estado para que Instagram pueda leerlos."""
     import os
@@ -221,7 +239,7 @@ def demo() -> None:
 
 
 if __name__ == "__main__":
-    comandos = {"generar": generar, "revisar": revisar, "refrescar_token": refrescar_token,
+    comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
