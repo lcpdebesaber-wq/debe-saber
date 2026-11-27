@@ -121,6 +121,16 @@ def _json(texto: str):
     return json.loads(texto[inicio:fin + 1])
 
 
+def _llamar_json(sistema: str, pedido: str, herramientas=None, max_tokens=8000):
+    """Pide el JSON y, si la respuesta llega sin él o cortada, lo vuelve a pedir una vez."""
+    try:
+        return _json(_llamar(sistema, pedido, herramientas, max_tokens=max_tokens))
+    except (ValueError, json.JSONDecodeError):
+        pedido2 = (pedido + "\n\nIMPORTANTE: tu respuesta anterior no traía el objeto JSON completo. "
+                   "Ya tienes la información; responde ahora SOLO con el JSON completo, sin texto adicional.")
+        return _json(_llamar(sistema, pedido2, herramientas, max_tokens=max_tokens + 4000))
+
+
 def _fecha_larga(d: date | None = None) -> str:
     meses = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
     d = d or estado.ahora().date()
@@ -198,7 +208,7 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
     herr = None if texto_fuente else _herramientas(busqueda=False, usos=3)
-    pub = _json(_llamar(VOZ, pedido, herr, max_tokens=6000))
+    pub = _llamar_json(VOZ, pedido, herr)
     if not texto_fuente and pub.get("confianza") != "alta":
         # Sin el texto oficial no se arma carrusel: mejor avisar que publicar algo incompleto
         raise ValueError("no pude leer el texto oficial, así que no preparé carrusel para no publicar algo incompleto")
@@ -227,7 +237,8 @@ def redactar_respaldo(tipo: str | None = None, indicaciones: str = "") -> dict:
     """Contenido para días sin novedades: siempre con respaldo en fuente oficial verificable."""
     hoy = estado.ahora().date()
     tipo = tipo or TIPOS_RESPALDO[hoy.weekday()]
-    usados = set(estado.historial()["temas_usados"])
+    usados = set(estado.historial()["temas_usados"]) | {
+        d["publicacion"].get("tema") for d in estado.pendientes().values() if d.get("publicacion")}
     temas = _cargar_yaml("temas.yaml")
     extra = ""
 
@@ -274,7 +285,7 @@ calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad»
 semana→«La semana». Fecha de portada: «{_fecha_larga()}».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
-    pub = _json(_llamar(VOZ, pedido, _herramientas(usos=6), max_tokens=6000))
+    pub = _llamar_json(VOZ, pedido, _herramientas(usos=6))
     pub["tipo"] = tipo
     pub["tema"] = tema
     return validar(pub)
