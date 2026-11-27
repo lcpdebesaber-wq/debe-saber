@@ -1,7 +1,6 @@
-name: Generar borradores del día
+name: Generar borradores ahora (manual)
+# La generación diaria la hace el bot en escucha a las 7:30 a. m.; este flujo sirve para forzar una corrida.
 on:
-  schedule:
-    - cron: "30 13 * * *"     # 7:30 a. m. hora del centro de México (UTC-6)
   workflow_dispatch: {}
 concurrency: { group: debe-saber, cancel-in-progress: false }
 permissions: { contents: write }
