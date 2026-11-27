@@ -1,0 +1,11 @@
+{
+  "id": "muestra-cambio",
+  "tipo": "cambio",
+  "slides": [
+    {"layout": "portada", "etiqueta": "Nuevo · DOF", "fecha": "Ejemplo ilustrativo", "titulo": "¿Vendes por internet? **Esto cambia** para ti", "subtitulo": "Lo que debes saber de la nueva regla, en 1 minuto."},
+    {"layout": "punto", "numero": "01", "pregunta": "¿Qué **cambió**?", "texto": "Se publicó una modificación a la regla que establece cómo deben retener las plataformas digitales.\nAhora la retención se calcula sobre el ingreso cobrado, sin incluir el IVA.", "recuadro_titulo": "Tradúcelo", "recuadro": "Retener = la plataforma se queda con una parte de tu pago y la entrega al SAT por ti."},
+    {"layout": "dato", "etiqueta": "Entra en vigor", "cifra": "1°", "unidad": "de enero", "texto": "A partir de esa fecha aplica la nueva forma de cálculo."},
+    {"layout": "lista", "titulo": "¿A quién le **aplica**?", "items": ["Personas que venden bienes en plataformas.", "Quienes ofrecen **hospedaje** por apps.", "Repartidores y conductores de apps."]},
+    {"layout": "cierre", "en_corto": "Si cobras por una app, revisa tus comprobantes de retención a partir de enero.", "fuente": "Ejemplo ilustrativo para mostrar el diseño. En las publicaciones reales aquí va: DOF, fecha, título exacto del documento y su liga."}
+  ]
+}

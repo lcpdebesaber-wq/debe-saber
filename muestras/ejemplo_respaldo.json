@@ -1,0 +1,14 @@
+{
+  "id": "muestra-respaldo",
+  "tipo": "mito",
+  "slides": [
+    {"layout": "portada", "etiqueta": "Mito o realidad", "fecha": "Edición de los miércoles", "titulo": "«Si no facturo, el SAT **no se entera**»", "subtitulo": "Spoiler: se entera. Te explicamos por qué."},
+    {"layout": "mito", "afirmacion": "Si no emito facturas, no tengo que declarar.", "veredicto": "MITO", "texto": "Tus ingresos se declaran aunque no emitas CFDI. Además, el SAT recibe información de bancos y plataformas."},
+    {"layout": "calendario", "titulo": "Fechas que **no se olvidan**", "filas": [
+      {"dia": "17", "mes": "cada mes", "que": "Pagos provisionales de ISR e IVA", "quien": "Personas físicas y morales obligadas"},
+      {"dia": "17", "mes": "cada mes", "que": "Cuotas obrero-patronales al IMSS", "quien": "Patrones"},
+      {"dia": "30", "mes": "abril", "que": "Declaración anual", "quien": "Personas físicas"}
+    ]},
+    {"layout": "cierre", "en_corto": "No facturar no te exime de declarar: el SAT cruza información de muchas fuentes.", "fuente": "Código Fiscal de la Federación y Ley del ISR (texto vigente en diputados.gob.mx)."}
+  ]
+}

@@ -1,0 +1,5 @@
+{"id":"muestra-encorto","tipo":"en_corto","slides":[
+ {"layout":"portada","etiqueta":"En corto","fecha":"Edición de los martes","titulo":"¿Qué es la **UMA** y por qué no es el salario mínimo?","subtitulo":"La unidad con la que se calculan multas, topes y prestaciones."},
+ {"layout":"punto","numero":"01","pregunta":"¿Qué **es**?","texto":"La Unidad de Medida y Actualización es una referencia en pesos que usan las leyes para fijar montos.\nSe actualiza cada año con la inflación.","recuadro_titulo":"Tradúcelo","recuadro":"Es una «regla» para medir montos, no un sueldo."},
+ {"layout":"lista","titulo":"¿Dónde la **ves**?","items":["Multas y sanciones.","Topes de exención en prestaciones.","Límites de cotización al IMSS."]},
+ {"layout":"cierre","en_corto":"Salario mínimo = lo menos que te pueden pagar. UMA = unidad para calcular montos en las leyes.","fuente":"Ley para Determinar el Valor de la Unidad de Medida y Actualización (diputados.gob.mx)."}]}
