@@ -701,5 +701,134 @@
       "relevancia": "—",
       "razon": "documento enviado por ti"
     }
+  },
+  "20261127-7": {
+    "creado": "2026-11-27T13:25-06:00",
+    "estado": "esperando",
+    "mensaje_id": 91,
+    "publicacion": {
+      "titulo_interno": "Resuelve en 30 s: vendo ropa por redes sociales, ¿tengo que facturar?",
+      "tema": "vendo ropa por Instagram: ¿tengo que facturar?",
+      "slides": [
+        {
+          "layout": "portada",
+          "etiqueta": "Resuelve en 30 s",
+          "fecha": "27 nov 2026",
+          "titulo": "Vendo ropa por Instagram: ¿tengo que **facturar**?",
+          "subtitulo": "Caso: Ana compra ropa para revenderla y cierra ventas por mensaje directo."
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Esto cuenta como negocio?",
+          "texto": "Comprar ropa para revenderla y ganar con la diferencia es un acto de **comercio**. Para el Código Fiscal, las actividades comerciales son actividades empresariales.\nAsí que Ana entra en esa categoría.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Especulación comercial: comprar para revender y obtener ganancia."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Lo que el SAT lista para un empresario",
+          "items": [
+            "Inscribirse en el **RFC**",
+            "Expedir facturas electrónicas",
+            "Llevar contabilidad",
+            "Presentar declaraciones y pagos"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Y si la clienta no pide factura?",
+          "texto": "El Código dice que quien compra debe **solicitar** su comprobante. Sin el RFC de la clienta, se usa una clave genérica y la venta se trata como de público en general.\nPor regla del SAT, esas ventas pueden reunirse en una factura diaria, semanal o mensual.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Público en general: clientes que no dan su RFC para que se les facture."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Revender ropa para ganar es actividad comercial, y quien la realiza tiene entre sus obligaciones expedir **facturas**.",
+          "fuente": "CFF arts. 16, 27, 29 y 29-A; Código de Comercio art. 75; SAT, RMF 2026, regla 2.7.1.21 y Orientación de obligaciones."
+        }
+      ],
+      "caption": "Vendes ropa por redes: ¿tienes que facturar? Resuélvelo en 30 segundos.\nCaso: Ana compra prendas para revenderlas y cierra las ventas por mensaje directo.\nRevender con ánimo de ganar es un acto de comercio, y el Código Fiscal llama actividad empresarial a la actividad comercial.\nEl SAT lista entre las obligaciones de ese perfil: inscribirse en el RFC y expedir facturas electrónicas.\nQuien compra debe solicitar su comprobante; si no da su RFC, se usa una clave genérica de público en general.\nUna regla del SAT permite juntar esas ventas en una factura diaria, semanal o mensual.\nCada caso se revisa con un contador o directamente con el SAT.\n📌 Fuente: Código Fiscal de la Federación, arts. 16, 27, 29 y 29-A (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf); Código de Comercio, art. 75 (http://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_de_Comercio.pdf); SAT, Resolución Miscelánea Fiscal 2026, regla 2.7.1.21 (https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Primera_Modificacion_a_la-Resolucion_Miscelanea_Fiscal_para_2026.pdf); SAT, Orientación de obligaciones (https://wwwmat.sat.gob.mx/consulta/30167/conoce-cuales-son-las-obligaciones-fiscales-del-regimen-de-actividades-empresariales)\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#Contabilidad",
+        "#SAT",
+        "#Facturacion",
+        "#CFDI",
+        "#Emprendedores",
+        "#EducacionFiscal",
+        "#ImpuestosMexico",
+        "#VentasEnLinea",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 16, 27 (apartado A, fracción I), 29 y 29-A — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Código de Comercio, art. 75, fracción I — Cámara de Diputados",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_de_Comercio.pdf"
+        },
+        {
+          "nombre": "SAT — Conoce cuáles son las obligaciones fiscales del Régimen de Actividades Empresariales",
+          "url": "https://wwwmat.sat.gob.mx/consulta/30167/conoce-cuales-son-las-obligaciones-fiscales-del-regimen-de-actividades-empresariales"
+        },
+        {
+          "nombre": "SAT — Resolución Miscelánea Fiscal para 2026 (compilado), regla 2.7.1.21 «Expedición de comprobantes en operaciones con el público en general»",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Primera_Modificacion_a_la-Resolucion_Miscelanea_Fiscal_para_2026.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Comprar para revender con ganancia es un acto de comercio",
+          "respaldo": "Código de Comercio, art. 75, fr. I: la ley reputa actos de comercio las adquisiciones y enajenaciones «con propósito de especulación comercial» de mercaderías."
+        },
+        {
+          "afirmacion": "Las actividades comerciales son actividades empresariales para el Código Fiscal",
+          "respaldo": "CFF, art. 16: «Se entenderá por actividades empresariales las siguientes: I. Las comerciales…»"
+        },
+        {
+          "afirmacion": "Entre las obligaciones del empresario persona física están inscribirse en el RFC, expedir facturas electrónicas, llevar contabilidad y presentar declaraciones",
+          "respaldo": "SAT, Orientación del Régimen de Actividades Empresariales: inscribirte en el RFC, expedir tus facturas electrónicas, llevar tu contabilidad, presentar declaraciones."
+        },
+        {
+          "afirmacion": "Quien está obligado a expedir CFDI debe cumplir con la inscripción en el RFC",
+          "respaldo": "CFF, art. 27, apartado A, fr. I, inciso b): personas «obligadas a expedir comprobantes fiscales digitales por Internet» deben cumplir las fracciones I a IV del apartado B."
+        },
+        {
+          "afirmacion": "Quien compra debe solicitar el comprobante",
+          "respaldo": "CFF, art. 29: quienes adquieran bienes «deberán solicitar el comprobante fiscal digital por Internet respectivo»."
+        },
+        {
+          "afirmacion": "Sin RFC del cliente se usa una clave genérica y la operación se considera con público en general",
+          "respaldo": "CFF, art. 29-A, fr. IV: cuando no se cuente con el RFC, se señalará la clave genérica y la operación se considera celebrada «con el público en general»."
+        },
+        {
+          "afirmacion": "Por regla del SAT, las ventas al público en general pueden reunirse en un CFDI diario, semanal o mensual",
+          "respaldo": "RMF 2026, regla 2.7.1.21: los contribuyentes «podrán elaborar un CFDI diario, semanal o mensual» con los importes de operaciones con el público en general."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) La portada conserva «Instagram» porque es la pregunta del tema solicitado; si se prefiere evitar nombres de terceros (regla 5), cambiar a «redes sociales». 2) El caso es genérico: no se verificó cómo aplica la obligación según el régimen concreto (RESICO, actividad empresarial, etc.) ni los umbrales para no facturar; por eso los slides no afirman excepciones. 3) La frase «Revender ropa… es actividad comercial» se apoya en CFF art. 16 y Código de Comercio art. 75 fr. I; el requisito es el propósito de ganancia, por lo que la venta ocasional de prendas personales no queda cubierta por este contenido. 4) La regla 2.7.1.21 se tomó del compilado RMF 2026 (primera modificación, publicado por el SAT); confirmar que no exista una modificación posterior antes de publicar. 5) El PDF de Diputados del CFF se leyó en su versión vigente (con reformas DOF 07-11-2025); el CFF contiene un texto que no distingue el medio por el que se pacta la venta, pero conviene que un revisor confirme esa lectura. 6) La página de obligaciones del SAT no lleva fecha visible. Los «Tradúcelo» son glosas didácticas propias, no citas.",
+      "tipo": "caso",
+      "caption_final": "Vendes ropa por redes: ¿tienes que facturar? Resuélvelo en 30 segundos.\nCaso: Ana compra prendas para revenderlas y cierra las ventas por mensaje directo.\nRevender con ánimo de ganar es un acto de comercio, y el Código Fiscal llama actividad empresarial a la actividad comercial.\nEl SAT lista entre las obligaciones de ese perfil: inscribirse en el RFC y expedir facturas electrónicas.\nQuien compra debe solicitar su comprobante; si no da su RFC, se usa una clave genérica de público en general.\nUna regla del SAT permite juntar esas ventas en una factura diaria, semanal o mensual.\nCada caso se revisa con un contador o directamente con el SAT.\n📌 Fuente: Código Fiscal de la Federación, arts. 16, 27, 29 y 29-A (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf); Código de Comercio, art. 75 (http://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_de_Comercio.pdf); SAT, Resolución Miscelánea Fiscal 2026, regla 2.7.1.21 (https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Primera_Modificacion_a_la-Resolucion_Miscelanea_Fiscal_para_2026.pdf); SAT, Orientación de obligaciones (https://wwwmat.sat.gob.mx/consulta/30167/conoce-cuales-son-las-obligaciones-fiscales-del-regimen-de-actividades-empresariales)\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #SAT #Facturacion #CFDI #Emprendedores #EducacionFiscal #ImpuestosMexico #VentasEnLinea #DebeSaber",
+      "id": "20261127-7",
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "textos_alt": [
+        "Resuelve en 30 s · 27 nov 2026 · Vendo ropa por Instagram: ¿tengo que facturar? · Caso: Ana compra ropa para revenderla y cierra ventas por mensaje directo.",
+        "01 · ¿Esto cuenta como negocio? · Comprar ropa para revenderla y ganar con la diferencia es un acto de comercio. Para el Código Fiscal, las actividades comerciales son actividades empresariales.\nAsí que Ana entra en esa categoría. · Tradúcelo · Especulación comercial: comprar para revender y obtener ganancia.",
+        "Lo que el SAT lista para un empresario · Inscribirse en el RFC · Expedir facturas electrónicas · Llevar contabilidad · Presentar declaraciones y pagos",
+        "02 · ¿Y si la clienta no pide factura? · El Código dice que quien compra debe solicitar su comprobante. Sin el RFC de la clienta, se usa una clave genérica y la venta se trata como de público en general.\nPor regla del SAT, esas ventas pueden reunirse en una factura diaria, semanal o mensual. · Tradúcelo · Público en general: clientes que no dan su RFC para que se les facture.",
+        "Revender ropa para ganar es actividad comercial, y quien la realiza tiene entre sus obligaciones expedir facturas. · CFF arts. 16, 27, 29 y 29-A; Código de Comercio art. 75; SAT, RMF 2026, regla 2.7.1.21 y Orientación de obligaciones."
+      ]
+    },
+    "candidato": null
   }
 }
