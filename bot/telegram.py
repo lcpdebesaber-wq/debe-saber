@@ -47,6 +47,14 @@ def enviar_borrador(pub: dict, imagenes: list[Path], candidato: dict | None) -> 
         archivos[clave] = (ruta.name, ruta.read_bytes(), "image/jpeg")
         medios.append({"type": "photo", "media": f"attach://{clave}"})
     _api("sendMediaGroup", {"chat_id": config.TELEGRAM_CHAT_ID, "media": json.dumps(medios)}, archivos)
+    reel = imagenes[0].parent / "reel.mp4" if imagenes else None
+    if reel and reel.exists():
+        try:
+            _api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "caption": "🎬 Reel de esta publicación",
+                               "supports_streaming": "true", "width": 1080, "height": 1920},
+                 {"video": ("reel.mp4", reel.read_bytes(), "video/mp4")})
+        except Exception as e:
+            print(f"[Telegram] no se pudo mandar el Reel: {e}")
 
     verif = "\n".join(f"• {v.get('afirmacion')}\n   ↳ «{v.get('respaldo')}»" for v in pub.get("verificacion", [])[:6])
     fuentes = "\n".join(f"• {f.get('nombre')}\n  {f.get('url')}" for f in pub.get("fuentes", []))

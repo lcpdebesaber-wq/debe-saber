@@ -85,6 +85,13 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     carpeta = config.DIR_MEDIA / pub["id"]
     imagenes = render.renderizar(pub, carpeta)
     pub["imagenes"] = [p.name for p in imagenes]
+    if config.REELS:
+        try:
+            from . import reel
+            reel.renderizar(pub, imagenes, carpeta / "reel.mp4")
+            pub["reel"] = "reel.mp4"
+        except Exception as e:
+            print(f"[Reel] no se pudo generar: {e}")
     pub["textos_alt"] = [_texto_alt(s) for s in pub["slides"]]
     (carpeta / "publicacion.json").write_text(json.dumps(pub, ensure_ascii=False, indent=2), encoding="utf-8")
     mensaje_id = telegram.enviar_borrador(pub, imagenes, candidato)
@@ -105,6 +112,31 @@ def _publicar_facebook(urls: list[str], pub: dict) -> str:
         return f"\nFacebook: {enlace}"
     except Exception as e:
         return f"\n⚠️ Facebook no se publicó: {e}"
+
+
+def _publicar_reels(pub: dict) -> str:
+    """Publica el Reel del borrador en Instagram y Facebook. Un fallo aquí no afecta al carrusel."""
+    from . import facebook, instagram
+    ruta = config.DIR_MEDIA / pub["id"] / (pub.get("reel") or "reel.mp4")
+    if not config.REELS or not ruta.exists():
+        return ""
+    lineas = []
+    try:
+        rid, enlace = instagram.publicar_reel(ruta, pub["caption_final"], config.REEL_EN_FEED)
+        try:
+            instagram.desactivar_comentarios(rid)
+        except Exception:
+            pass
+        lineas.append(f"\n🎬 Reel Instagram: {enlace or 'publicado'}")
+    except Exception as e:
+        lineas.append(f"\n⚠️ Reel Instagram no se publicó: {e}")
+    if facebook.activo():
+        try:
+            _, enlace = facebook.publicar_reel(ruta, pub["caption_final"])
+            lineas.append(f"\n🎬 Reel Facebook: {enlace}")
+        except Exception as e:
+            lineas.append(f"\n⚠️ Reel Facebook no se publicó: {e}")
+    return "".join(lineas)
 
 
 _aviso_moderacion = False
@@ -267,7 +299,8 @@ def _atender_una(a: dict) -> None:
                     telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios en Instagram: {e}")
                 estado.actualizar_pendiente(a["id"], estado="publicado")
                 linea_fb = _publicar_facebook(urls, pub)
-                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}")
+                linea_reel = _publicar_reels(pub)
+                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}{linea_reel}")
             except Exception as e:
                 telegram.aviso(f"❌ Instagram rechazó la publicación {a['id']}: {e}")
 

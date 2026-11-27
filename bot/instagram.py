@@ -32,7 +32,7 @@ def _esperar(contenedor: str, intentos: int = 20) -> None:
             return
         if estado in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Contenedor {contenedor} terminó en {estado}")
-        time.sleep(4)
+        time.sleep(4 if intentos <= 20 else 8)
     raise RuntimeError("Instagram tardó demasiado en procesar las imágenes")
 
 
@@ -86,3 +86,22 @@ def publicaciones() -> list[str]:
             break
         ruta, params = siguiente.split(config.IG_API + "/", 1)[1], {}
     return ids
+
+
+def publicar_reel(ruta_video, caption: str, en_feed: bool = False) -> tuple[str, str | None]:
+    """Sube un Reel desde un archivo local (subida reanudable) y lo publica."""
+    from pathlib import Path
+    datos = Path(ruta_video).read_bytes()
+    cont = _post(f"{config.IG_USER_ID}/media", {"media_type": "REELS", "upload_type": "resumable",
+                                               "caption": caption, "share_to_feed": "true" if en_feed else "false"})
+    r = requests.post(cont["uri"], data=datos, timeout=300, headers={
+        "Authorization": f"OAuth {config.IG_ACCESS_TOKEN}", "offset": "0", "file_size": str(len(datos))})
+    if r.status_code >= 300:
+        raise RuntimeError(f"Instagram: no se pudo subir el video ({r.status_code} {r.text[:200]})")
+    _esperar(cont["id"], intentos=60)
+    media_id = _post(f"{config.IG_USER_ID}/media_publish", {"creation_id": cont["id"]})["id"]
+    try:
+        permalink = _get(media_id, {"fields": "permalink"}).get("permalink")
+    except Exception:
+        permalink = None
+    return media_id, permalink

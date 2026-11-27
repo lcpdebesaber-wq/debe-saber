@@ -69,3 +69,18 @@ def ocultar_comentarios(dias: int = 30) -> int:
             _post(c["id"], {"is_hidden": "true"})
             ocultos += 1
     return ocultos
+
+
+def publicar_reel(ruta_video, descripcion: str) -> tuple[str, str]:
+    """Sube un Reel a la Página desde un archivo local y lo publica."""
+    from pathlib import Path
+    datos = Path(ruta_video).read_bytes()
+    pid = config.FB_PAGE_ID
+    ini = _post(f"{pid}/video_reels", {"upload_phase": "start"})
+    r = requests.post(ini["upload_url"], data=datos, timeout=300, headers={
+        "Authorization": f"OAuth {_token()}", "offset": "0", "file_size": str(len(datos))})
+    if r.status_code >= 300:
+        raise RuntimeError(f"Facebook: no se pudo subir el video ({r.status_code} {r.text[:200]})")
+    _post(f"{pid}/video_reels", {"upload_phase": "finish", "video_id": ini["video_id"],
+                                  "video_state": "PUBLISHED", "description": descripcion})
+    return ini["video_id"], f"https://www.facebook.com/reel/{ini['video_id']}"
