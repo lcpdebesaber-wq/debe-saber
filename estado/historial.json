@@ -1,5 +1,21 @@
 {
-  "publicados": [],
+  "publicados": [
+    {
+      "id": "20261127-6",
+      "fecha": "2026-11-27T13:10-06:00",
+      "tipo": "cambio",
+      "tema": "pagos digitales",
+      "titulo": "Acuerdo 177/2026 SHCP: gasolina y diésel y cobro de peajes como sectores donde el pago digital podrá ser la única forma de pago",
+      "fuentes": [
+        {
+          "nombre": "DOF, 27/11/2026 — ACUERDO de la Secretaría de Hacienda y Crédito Público por el que se determinan los sectores estratégicos y actividades relevantes, en términos del artículo 13 de la Ley de Economía Digital para Pagos Digitales y Electrónicos",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805525&fecha=27/11/2026"
+        }
+      ],
+      "ig_media_id": "18027185138947327",
+      "permalink": "https://www.instagram.com/p/DgQZeyYDRRJ/"
+    }
+  ],
   "fuentes_vistas": [
     "dof-5805363",
     "dof-5805364",
@@ -32,5 +48,7 @@
     "dof-5805539",
     "dof-5805540"
   ],
-  "temas_usados": []
+  "temas_usados": [
+    "pagos digitales"
+  ]
 }
