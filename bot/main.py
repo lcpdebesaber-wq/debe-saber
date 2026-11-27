@@ -36,9 +36,52 @@ def _nuevo_id(sufijo: str = "") -> str:
     return f"{base}{sufijo}"
 
 
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+SECCIONES = {  # tipo → (clase de color, etiqueta, hashtag)
+    "cambio": ("novedad", None, None),
+    "en_corto": ("encorto", "En corto", "#DebeSaberEnCorto"),
+    "mito": ("mito", "Mito", "#DebeSaberMito"),
+    "caso": ("caso", "Caso", "#DebeSaberCaso"),
+    "calendario": ("calendario", "Calendario", "#DebeSaberCalendario"),
+    "semana": ("semana", "Semana", "#DebeSaberSemana"),
+}
+
+
+def _portada(pub: dict) -> dict:
+    """Color, etiqueta y número de serie de la portada según la sección."""
+    tipo = pub.get("tipo") or "cambio"
+    clase, tag, hashtag = SECCIONES.get(tipo, SECCIONES["cambio"])
+    hoy = estado.ahora()
+    if tipo == "cambio":
+        conocidos = {"DOF": "DOF", "SAT": "SAT", "IMSS": "IMSS", "INFONAVIT": "Infonavit", "SCJN": "SCJN",
+                     "PRODECON": "Prodecon", "INEGI": "INEGI", "SHCP": "SHCP", "CINIF": "CINIF", "STPS": "STPS"}
+        clave = re.sub(r"[^A-Za-z]", "", pub.get("origen") or "DOF").upper()
+        tag = conocidos.get(clave, "Oficial")
+        hashtag = f"#DebeSaber{tag}"
+        try:
+            d, m, _ = (pub.get("fecha_fuente") or "").split("/")
+            num = f"{int(d)} {MESES[int(m) - 1]}"
+        except Exception:
+            num = f"{hoy.day} {MESES[hoy.month - 1]}"
+    elif tipo == "semana":
+        num = str(hoy.isocalendar()[1])
+    elif tipo == "calendario":
+        num = MESES[hoy.month % 12] if hoy.day > 20 else MESES[hoy.month - 1]
+    else:
+        hechos = sum(1 for p in estado.historial()["publicados"] if p.get("tipo") == tipo)
+        en_espera = sum(1 for d in estado.pendientes().values()
+                        if d["estado"] in ("esperando", "caducado") and (d.get("publicacion") or {}).get("tipo") == tipo)
+        num = f"#{hechos + en_espera + 1:02d}"
+    return {"clase": clase, "tag": tag, "num": num, "hashtag": hashtag}
+
+
 def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     from . import render, telegram
     pub["id"] = pid or _nuevo_id()
+    pub["portada"] = _portada(pub)
+    tags = [t for t in pub.get("hashtags", []) if t.lower() != pub["portada"]["hashtag"].lower()]
+    pub["hashtags"] = [pub["portada"]["hashtag"]] + tags[:8]
+    pub["caption_final"] = f"{pub.get('caption', '').strip()}\n\n{' '.join(pub['hashtags'])}"[:2200]
     carpeta = config.DIR_MEDIA / pub["id"]
     imagenes = render.renderizar(pub, carpeta)
     pub["imagenes"] = [p.name for p in imagenes]

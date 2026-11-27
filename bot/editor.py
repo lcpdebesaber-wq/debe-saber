@@ -65,7 +65,10 @@ Devuelve SOLO un objeto JSON válido (sin texto antes ni después) con esta form
 }
 
 LAYOUTS DE SLIDE disponibles (usa el campo "layout"):
-- {"layout":"portada","etiqueta":"Nuevo · DOF","fecha":"27 nov 2026","titulo":"gancho de máx. 60 caracteres","subtitulo":"máx. 90 caracteres"}
+- {"layout":"portada","titulo":"gancho de máx. 60 caracteres","subtitulo":"máx. 90 caracteres","cifra":"opcional","unidad":"opcional"}
+   ← en la portada usa "cifra" (máx. 6 caracteres, p. ej. "17", "30%", "$500") y "unidad" (máx. 24, p. ej. "de diciembre")
+     SOLO si hay un dato fuerte y verificado en la fuente (fecha límite, monto, porcentaje, número de cambios);
+     si no, omítelos y la portada lleva solo el titular. La sección y el número de serie los pone el sistema.
 - {"layout":"punto","numero":"01","pregunta":"¿Qué cambió?","texto":"máx. 260 caracteres; puedes usar \\n para separar en 2 párrafos","recuadro_titulo":"Tradúcelo","recuadro":"máx. 140 caracteres (opcional)"}
 - {"layout":"dato","etiqueta":"Entra en vigor","cifra":"1°","unidad":"de enero","texto":"máx. 150 caracteres"}   ← la cifra debe ser corta (máx. 7 caracteres)
 - {"layout":"lista","titulo":"¿A quién le aplica?","items":["máx. 4 elementos de hasta 90 caracteres"]}
@@ -243,6 +246,8 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
         # Sin el texto oficial no se arma carrusel: mejor avisar que publicar algo incompleto
         raise ValueError("no pude leer el texto oficial, así que no preparé carrusel para no publicar algo incompleto")
     pub["tipo"] = "cambio"
+    pub["origen"] = candidato.get("origen") or "DOF"
+    pub["fecha_fuente"] = candidato.get("fecha", "")
     pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
     return validar(pub)
 
@@ -324,6 +329,7 @@ semana→«La semana». Fecha de portada: «{_fecha_larga()}».
 # ------------------------------------------------------------------ 4. control de calidad
 LIMITES = {"titulo": 80, "subtitulo": 110, "pregunta": 60, "texto": 300, "recuadro": 160,
            "afirmacion": 110, "en_corto": 170, "fuente": 190, "cifra": 8, "unidad": 30}
+LIMITES_PORTADA = {"cifra": 6, "unidad": 26}
 
 
 def validar(pub: dict) -> dict:
@@ -340,6 +346,10 @@ def validar(pub: dict) -> dict:
         for campo, maximo in LIMITES.items():
             if isinstance(s.get(campo), str) and len(s[campo]) > maximo:
                 s[campo] = s[campo][: maximo - 1].rsplit(" ", 1)[0] + "…"
+        if s["layout"] == "portada":
+            for campo, maximo in LIMITES_PORTADA.items():
+                if s.get(campo) and len(str(s[campo])) > maximo:
+                    s.pop(campo)  # una cifra recortada no se entiende: mejor portada solo con titular
         if s["layout"] == "lista":
             s["items"] = (s.get("items") or [])[:4]
         if s["layout"] == "calendario":

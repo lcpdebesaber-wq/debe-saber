@@ -25,11 +25,14 @@ _env = Environment(loader=FileSystemLoader(PLANTILLAS), autoescape=True)
 _env.filters["resaltar"] = _resaltar
 
 
-def html_de_slide(slide: dict, n: int, total: int) -> str:
+PORTADA_POR_DEFECTO = {"clase": "novedad", "tag": "Debe saber", "num": "", "hashtag": "#DebeSaber"}
+
+
+def html_de_slide(slide: dict, n: int, total: int, portada: dict | None = None) -> str:
     if slide.get("layout") not in LAYOUTS:
         raise ValueError(f"Layout desconocido: {slide.get('layout')}")
     return _env.get_template("slide.html.j2").render(
-        slide=slide, n=n, total=total, usuario=config.USUARIO_IG
+        slide=slide, n=n, total=total, usuario=config.USUARIO_IG, portada=portada or PORTADA_POR_DEFECTO
     )
 
 
@@ -49,7 +52,7 @@ def renderizar(publicacion: dict, carpeta_salida: Path) -> list[Path]:
         pagina = navegador.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         for i, slide in enumerate(slides, start=1):
             tmp = PLANTILLAS / f"_tmp_{os.getpid()}.html"
-            tmp.write_text(html_de_slide(slide, i, len(slides)), encoding="utf-8")
+            tmp.write_text(html_de_slide(slide, i, len(slides), publicacion.get("portada")), encoding="utf-8")
             pagina.goto(tmp.resolve().as_uri())
             pagina.evaluate("document.fonts.ready")
             pagina.wait_for_timeout(150)
