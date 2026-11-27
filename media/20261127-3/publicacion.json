@@ -1,0 +1,114 @@
+{
+  "titulo_interno": "Banxico: tipo de cambio 19.7040 para obligaciones en moneda extranjera (DOF 26/11/2026)",
+  "tema": "tipo de cambio banxico",
+  "slides": [
+    {
+      "layout": "portada",
+      "etiqueta": "Nuevo · DOF",
+      "fecha": "26 nov 2026",
+      "titulo": "Banxico publicó el tipo de cambio: **19.7040** por dólar",
+      "subtitulo": "Tipo de cambio para solventar obligaciones en moneda extranjera pagaderas en México"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El Banco de México informó que el tipo de cambio obtenido fue de **$19.7040** pesos por un dólar de EE.UU.\nEl documento está fechado el 25 de noviembre de 2026 y se publicó en el DOF el 26 de noviembre.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Tipo de cambio: cuántos pesos hacen falta para igualar el valor de un dólar."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "A obligaciones **denominadas en moneda extranjera** que se pagan en la República Mexicana.",
+        "La publicación no precisa tipos de contribuyentes ni sectores en particular.",
+        "Para otras monedas, se usa su cotización frente al dólar el día del pago."
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Tipo de cambio informado",
+      "cifra": "19.7040",
+      "unidad": "pesos por dólar",
+      "texto": "Cifra del documento fechado el 25 nov 2026. La publicación **no precisa** un periodo de vigencia."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Y las otras monedas?",
+      "texto": "La equivalencia del peso con otras monedas extranjeras se calcula con su cotización frente al dólar en los mercados internacionales **el día del pago**.\nLas instituciones de crédito del país dan esas cotizaciones a quien las solicite.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Cotización: el precio de una moneda expresado en otra."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Banxico informó un tipo de cambio de **19.7040** pesos por dólar. Para otras monedas se usa su cotización frente al dólar el día del pago.",
+      "fuente": "DOF (Banco de México), 26 nov 2026. Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana"
+    }
+  ],
+  "caption": "¿Cuántos pesos fue un dólar según Banxico? Aquí el dato oficial.\n\nEl Banco de México informó un tipo de cambio de $19.7040 pesos por un dólar de EE.UU.\nEl documento está fechado el 25 de noviembre de 2026 y salió en el DOF el 26 de noviembre.\nSe refiere a obligaciones en moneda extranjera pagaderas en la República Mexicana.\nPara otras monedas, se usa su cotización frente al dólar el día del pago.\nLa publicación no precisa un periodo de vigencia.\n\n📌 Fuente: DOF, 26/11/2026 — Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana. https://www.dof.gob.mx/nota_detalle.php?codigo=5805378&fecha=26/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#TipoDeCambio",
+    "#DOF",
+    "#Contabilidad",
+    "#Finanzas",
+    "#MonedaExtranjera",
+    "#Economia",
+    "#Mexico",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 26/11/2026 — Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805378&fecha=26/11/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El tipo de cambio informado es de 19.7040 pesos por dólar de EE.UU.",
+      "respaldo": "«el tipo de cambio obtenido el día de hoy fue de $19.7040 M.N.… por un dólar de los EE.UU.A.»"
+    },
+    {
+      "afirmacion": "El documento está fechado el 25 de noviembre de 2026 y se publicó en el DOF el 26/11/2026.",
+      "respaldo": "«Ciudad de México, a 25 de noviembre de 2026»; fecha de publicación DOF: 26/11/2026."
+    },
+    {
+      "afirmacion": "Se refiere a obligaciones en moneda extranjera pagaderas en la República Mexicana.",
+      "respaldo": "Título oficial: «Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana»."
+    },
+    {
+      "afirmacion": "Para otras monedas se usa su cotización frente al dólar en mercados internacionales el día del pago.",
+      "respaldo": "«se calculará atendiendo a la cotización que rija para estas últimas contra el dólar… el día en que se haga el pago»"
+    },
+    {
+      "afirmacion": "Las instituciones de crédito dan a conocer esas cotizaciones a solicitud de los interesados.",
+      "respaldo": "«Estas cotizaciones serán dadas a conocer, a solicitud de los interesados, por las instituciones de crédito del país.»"
+    },
+    {
+      "afirmacion": "La publicación no precisa un periodo de vigencia ni sujetos específicos.",
+      "respaldo": "El texto no menciona vigencia, plazo ni tipos de contribuyentes o sectores."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) La estructura sugería «27 nov 2026» para la portada, pero la fecha de publicación en el DOF es 26/11/2026; usé esa fecha en portada, cierre, caption y fuentes. Confirmar si se prefiere la fecha de publicación en Instagram. 2) El texto está firmado el 25 de nov de 2026 y dice «el día de hoy», así que la cifra corresponde a esa fecha; los slides lo expresan como «documento fechado el 25 nov». 3) La fuente no indica vigencia ni sujetos específicos; los slides lo dicen expresamente y no se agregó ningún uso fiscal o contable de la cifra. 4) No se usó el logotipo de Banxico.",
+  "tipo": "cambio",
+  "caption_final": "¿Cuántos pesos fue un dólar según Banxico? Aquí el dato oficial.\n\nEl Banco de México informó un tipo de cambio de $19.7040 pesos por un dólar de EE.UU.\nEl documento está fechado el 25 de noviembre de 2026 y salió en el DOF el 26 de noviembre.\nSe refiere a obligaciones en moneda extranjera pagaderas en la República Mexicana.\nPara otras monedas, se usa su cotización frente al dólar el día del pago.\nLa publicación no precisa un periodo de vigencia.\n\n📌 Fuente: DOF, 26/11/2026 — Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana. https://www.dof.gob.mx/nota_detalle.php?codigo=5805378&fecha=26/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#TipoDeCambio #DOF #Contabilidad #Finanzas #MonedaExtranjera #Economia #Mexico #DebeSaber",
+  "id": "20261127-3",
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "textos_alt": [
+    "Nuevo · DOF · 26 nov 2026 · Banxico publicó el tipo de cambio: 19.7040 por dólar · Tipo de cambio para solventar obligaciones en moneda extranjera pagaderas en México",
+    "01 · ¿Qué cambió? · El Banco de México informó que el tipo de cambio obtenido fue de $19.7040 pesos por un dólar de EE.UU.\nEl documento está fechado el 25 de noviembre de 2026 y se publicó en el DOF el 26 de noviembre. · Tradúcelo · Tipo de cambio: cuántos pesos hacen falta para igualar el valor de un dólar.",
+    "¿A quién le aplica? · A obligaciones denominadas en moneda extranjera que se pagan en la República Mexicana. · La publicación no precisa tipos de contribuyentes ni sectores en particular. · Para otras monedas, se usa su cotización frente al dólar el día del pago.",
+    "Tipo de cambio informado · 19.7040 · pesos por dólar · Cifra del documento fechado el 25 nov 2026. La publicación no precisa un periodo de vigencia.",
+    "02 · ¿Y las otras monedas? · La equivalencia del peso con otras monedas extranjeras se calcula con su cotización frente al dólar en los mercados internacionales el día del pago.\nLas instituciones de crédito del país dan esas cotizaciones a quien las solicite. · Tradúcelo · Cotización: el precio de una moneda expresado en otra.",
+    "Banxico informó un tipo de cambio de 19.7040 pesos por dólar. Para otras monedas se usa su cotización frente al dólar el día del pago. · DOF (Banco de México), 26 nov 2026. Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana"
+  ]
+}

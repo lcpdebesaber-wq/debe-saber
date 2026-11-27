@@ -1,0 +1,78 @@
+{
+  "titulo_interno": "Presupuesto de Egresos de la Federación 2027 – publicación en el DOF (27/11/2026) – BORRADOR MÍNIMO, texto sin leer",
+  "tema": "presupuesto de egresos 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "etiqueta": "Nuevo · DOF",
+      "fecha": "27 nov 2026",
+      "titulo": "Se publicó el **Presupuesto** de Egresos 2027",
+      "subtitulo": "Aparece en el Diario Oficial de la Federación"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué se publicó?",
+      "texto": "El DOF publicó, con fecha 27 de noviembre de 2026, el documento titulado «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027».\nVino de la **Presidencia de la República**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "DOF: el diario donde el gobierno federal publica de forma oficial sus leyes y decretos."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué falta por revisar?",
+      "texto": "Este resumen se limita a los datos de identificación de la publicación. **No detalla** montos, rubros, sujetos ni fechas de aplicación: para eso hay que leer el texto completo en el DOF.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Ejercicio fiscal: el periodo anual al que corresponde el documento; aquí, el 2027."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El DOF publicó el Presupuesto de Egresos de la Federación 2027. Lee el texto oficial para conocer su contenido.",
+      "fuente": "DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027"
+    }
+  ],
+  "caption": "Ya se publicó el Presupuesto de Egresos de la Federación 2027 en el DOF.\n\nEl documento salió el 27 de noviembre de 2026.\nProviene de la Presidencia de la República.\nAquí solo te avisamos que existe y dónde leerlo.\nLos montos, rubros y fechas de aplicación están en el texto oficial.\n\n📌 Fuente: DOF, 27/11/2026 — «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027». https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#Contabilidad",
+    "#DOF",
+    "#PresupuestoDeEgresos",
+    "#FinanzasPublicas",
+    "#Derecho",
+    "#Administración",
+    "#Fiscal",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El DOF publicó el documento el 27 de noviembre de 2026",
+      "respaldo": "Metadatos de la solicitud: Origen DOF; fecha de publicación 27/11/2026. No se contrastó con el texto de la nota."
+    },
+    {
+      "afirmacion": "El documento se titula «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027» y proviene de la Presidencia de la República",
+      "respaldo": "Metadatos de la solicitud: Título oficial y sección «PRESIDENCIA DE LA REPUBLICA». No se contrastó con el texto de la nota."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "NO APROBAR TAL CUAL. No pude leer el texto de la fuente: web_fetch devolvió «url_not_allowed» en dos intentos y el campo de texto de la solicitud estaba vacío. Por eso el carrusel solo usa título, origen y fecha de los metadatos. No incluye cambios, montos, sujetos, vigencia ni plazos, porque no puedo verificarlos y no los voy a inventar. Antes de publicar: (1) abre la URL oficial y confirma que el título, la fecha y la dependencia coinciden; (2) si se quiere un carrusel completo, vuelve a generarlo con el texto pegado o con acceso a la URL; (3) tras la lectura, agrega los slides «¿Qué cambió?», «¿A quién le aplica?» y «¿Desde cuándo?» con datos de la fuente. Los slides 02 y 03 son aclaraciones genéricas de alcance, no contenido de la publicación.",
+  "tipo": "cambio",
+  "caption_final": "Ya se publicó el Presupuesto de Egresos de la Federación 2027 en el DOF.\n\nEl documento salió el 27 de noviembre de 2026.\nProviene de la Presidencia de la República.\nAquí solo te avisamos que existe y dónde leerlo.\nLos montos, rubros y fechas de aplicación están en el texto oficial.\n\n📌 Fuente: DOF, 27/11/2026 — «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027». https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #DOF #PresupuestoDeEgresos #FinanzasPublicas #Derecho #Administración #Fiscal #DebeSaber",
+  "id": "20261127-1",
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alt": [
+    "Nuevo · DOF · 27 nov 2026 · Se publicó el Presupuesto de Egresos 2027 · Aparece en el Diario Oficial de la Federación",
+    "01 · ¿Qué se publicó? · El DOF publicó, con fecha 27 de noviembre de 2026, el documento titulado «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027».\nVino de la Presidencia de la República. · Tradúcelo · DOF: el diario donde el gobierno federal publica de forma oficial sus leyes y decretos.",
+    "02 · ¿Qué falta por revisar? · Este resumen se limita a los datos de identificación de la publicación. No detalla montos, rubros, sujetos ni fechas de aplicación: para eso hay que leer el texto completo en el DOF. · Tradúcelo · Ejercicio fiscal: el periodo anual al que corresponde el documento; aquí, el 2027.",
+    "El DOF publicó el Presupuesto de Egresos de la Federación 2027. Lee el texto oficial para conocer su contenido. · DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027"
+  ]
+}
