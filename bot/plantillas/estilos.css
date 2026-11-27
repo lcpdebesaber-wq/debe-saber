@@ -1,0 +1,126 @@
+/* Debe Saber — sistema visual de publicaciones (1080 x 1350, formato 4:5) */
+@font-face { font-family: "Bricolage"; font-weight: 500; src: url("fuentes/bricolage-grotesque-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage"; font-weight: 700; src: url("fuentes/bricolage-grotesque-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage"; font-weight: 800; src: url("fuentes/bricolage-grotesque-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; src: url("fuentes/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("fuentes/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: url("fuentes/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("fuentes/inter-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --tinta: #15191E;
+  --tinta-2: #222830;
+  --lima: #B8E62E;
+  --lima-p: #6E9E12;
+  --salvia: #5F7A6A;
+  --salvia-c: #A3B2A8;
+  --blanco: #FFFFFF;
+  --hueso: #F3F5F2;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
+
+.slide { position: relative; width: 1080px; height: 1350px; padding: 96px 88px 120px; display: flex; flex-direction: column; overflow: hidden; }
+.oscuro { background: var(--tinta); color: var(--blanco); }
+.claro  { background: var(--blanco); color: var(--tinta); }
+.lima   { background: var(--lima); color: var(--tinta); }
+
+/* ---------- Encabezado y pie comunes ---------- */
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 72px; }
+.logo { font-family: "Bricolage"; font-weight: 800; font-size: 34px; letter-spacing: -0.5px; display: flex; align-items: stretch; }
+.logo .l, .logo .r { padding: 4px 16px 10px; }
+.logo .l { border-right: 5px solid currentColor; border-bottom: 5px solid currentColor; }
+.logo .r { border-bottom: 5px solid currentColor; }
+.oscuro .logo .l, .oscuro .logo .r { border-color: var(--lima); }
+.claro .logo .l, .claro .logo .r { border-color: var(--tinta); }
+.contador { font-family: "Inter"; font-weight: 600; font-size: 26px; letter-spacing: 2px; opacity: .7; }
+.progreso { position: absolute; left: 88px; right: 88px; bottom: 64px; height: 8px; border-radius: 8px; background: rgba(127,127,127,.22); }
+.progreso i { display: block; height: 100%; border-radius: 8px; background: var(--lima); }
+.lima .progreso i { background: var(--tinta); }
+.claro .progreso i { background: var(--lima-p); }
+
+/* Motivo de cuenta T en la esquina */
+.cuenta-t { position: absolute; z-index: 0; right: -150px; top: 330px; width: 360px; height: 360px; opacity: .07; }
+.slide > *:not(.cuenta-t):not(.progreso) { position: relative; z-index: 1; }
+.cuenta-t::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26px; background: currentColor; border-radius: 13px; }
+.cuenta-t::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 26px; margin-left: -13px; background: currentColor; border-radius: 13px; }
+.oscuro .cuenta-t { color: var(--lima); opacity: .14; }
+
+/* ---------- Tipografía ---------- */
+h1, h2, h3 { font-family: "Bricolage"; font-weight: 800; letter-spacing: -2px; line-height: 1.02; }
+mark { background: none; color: var(--lima); }
+.claro mark, .lima mark { background: var(--lima); color: var(--tinta); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.lima mark { background: var(--tinta); color: var(--lima); }
+p { font-size: 40px; line-height: 1.38; }
+.claro p { color: #2B3138; }
+
+/* Etiqueta tipo píldora */
+.pildora { display: inline-flex; align-items: center; gap: 14px; align-self: flex-start; font-family: "Inter"; font-weight: 700; font-size: 26px; letter-spacing: 2.5px; text-transform: uppercase; padding: 14px 26px; border-radius: 100px; }
+.oscuro .pildora { background: var(--lima); color: var(--tinta); }
+.claro .pildora { background: var(--tinta); color: var(--lima); }
+.lima .pildora { background: var(--tinta); color: var(--lima); }
+.pildora .punto { width: 14px; height: 14px; border-radius: 50%; background: currentColor; }
+
+/* ---------- PORTADA ---------- */
+.portada .fecha { font-size: 28px; font-weight: 500; color: var(--salvia-c); margin-top: 28px; letter-spacing: 1px; }
+.portada h1 { font-size: 108px; margin-top: auto; }
+.portada h1.largo { font-size: 92px; }
+.portada h1.muy-largo { font-size: 78px; }
+.portada .sub { font-size: 38px; line-height: 1.35; color: var(--salvia-c); margin-top: 36px; max-width: 860px; }
+.portada .desliza { margin-top: 64px; display: flex; align-items: center; gap: 18px; font-weight: 700; font-size: 30px; color: var(--lima); letter-spacing: 1px; }
+.portada .desliza .flecha { width: 64px; height: 64px; border-radius: 50%; background: var(--lima); color: var(--tinta); display: grid; place-items: center; font-size: 34px; }
+.portada .emoji { position: absolute; right: 88px; top: 230px; font-size: 150px; }
+
+/* ---------- PUNTO ---------- */
+.punto-slide .num { font-family: "Bricolage"; font-weight: 800; font-size: 200px; line-height: .8; color: var(--hueso); -webkit-text-stroke: 4px var(--salvia-c); }
+.punto-slide h2 { font-size: 76px; margin: 36px 0 44px; }
+.punto-slide p + p { margin-top: 28px; }
+.punto-slide .caja { margin-top: auto; background: var(--hueso); border-left: 12px solid var(--lima); border-radius: 0 28px 28px 0; padding: 36px 40px; font-size: 36px; line-height: 1.38; font-weight: 600; color: var(--tinta); }
+.punto-slide .caja b { display: block; font-size: 24px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--salvia); margin-bottom: 10px; }
+
+/* ---------- DATO (fondo lima) ---------- */
+.dato .etq { font-weight: 700; font-size: 30px; letter-spacing: 2.5px; text-transform: uppercase; }
+.dato .cifra { font-family: "Bricolage"; font-weight: 800; font-size: 330px; line-height: .9; letter-spacing: -12px; margin-top: auto; }
+.dato .cifra.mediana { font-size: 230px; letter-spacing: -8px; }
+.dato .cifra.chica { font-size: 160px; letter-spacing: -5px; }
+.dato .unidad { font-family: "Bricolage"; font-weight: 700; font-size: 60px; letter-spacing: -1px; margin-top: 14px; }
+.dato p { margin-top: 44px; font-size: 40px; font-weight: 500; max-width: 880px; }
+
+/* ---------- LISTA ---------- */
+.lista h2 { font-size: 76px; margin-bottom: 56px; }
+.lista ul { list-style: none; display: flex; flex-direction: column; gap: 34px; }
+.lista li { display: flex; gap: 30px; align-items: flex-start; font-size: 38px; line-height: 1.34; color: #2B3138; }
+.lista li .ck { flex: 0 0 58px; height: 58px; border-radius: 50%; background: var(--lima); color: var(--tinta); display: grid; place-items: center; font-weight: 800; font-size: 30px; margin-top: -2px; font-family: "Bricolage"; }
+.lista li b { color: var(--tinta); }
+
+/* ---------- MITO / REALIDAD ---------- */
+.mito .comillas { font-family: "Bricolage"; font-weight: 800; font-size: 220px; line-height: .6; color: var(--lima); margin-top: 40px; }
+.mito h2 { font-size: 80px; margin-top: 10px; }
+.mito .sello { align-self: flex-start; margin-top: 60px; font-family: "Bricolage"; font-weight: 800; font-size: 78px; letter-spacing: 2px; padding: 12px 44px; border: 8px solid; border-radius: 22px; transform: rotate(-5deg); }
+.mito .sello.MITO { color: #FF8A7A; border-color: #FF8A7A; }
+.mito .sello.REALIDAD { color: var(--lima); border-color: var(--lima); }
+.mito .sello.DEPENDE { color: var(--salvia-c); border-color: var(--salvia-c); }
+.mito p { margin-top: auto; color: #DDE3DF; font-size: 38px; }
+
+/* ---------- CALENDARIO ---------- */
+.calendario h2 { font-size: 76px; margin: 0 0 48px; }
+.calendario .filas { display: flex; flex-direction: column; gap: 22px; }
+.calendario .fila { display: flex; align-items: center; gap: 34px; background: var(--hueso); border-radius: 28px; padding: 24px 30px; }
+.calendario .dia { flex: 0 0 132px; height: 132px; border-radius: 24px; background: var(--tinta); color: var(--blanco); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.calendario .dia b { font-family: "Bricolage"; font-weight: 800; font-size: 62px; line-height: 1; color: var(--lima); }
+.calendario .dia span { font-size: 19px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 6px; text-align: center; line-height: 1.15; padding: 0 8px; }
+.calendario .que { font-size: 34px; line-height: 1.3; font-weight: 600; }
+.calendario .que small { display: block; font-size: 26px; font-weight: 500; color: var(--salvia); margin-top: 6px; }
+
+/* ---------- CIERRE ---------- */
+.cierre .ec-t { font-family: "Bricolage"; font-weight: 800; font-size: 64px; letter-spacing: -1.5px; }
+.cierre .encorto { margin-top: 34px; background: var(--lima); color: var(--tinta); border-radius: 36px; padding: 48px 52px; font-size: 42px; line-height: 1.34; font-weight: 600; }
+.cierre .fuente { margin-top: 48px; border-top: 2px solid rgba(163,178,168,.35); padding-top: 34px; }
+.cierre .fuente b { display: block; font-size: 24px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--lima); margin-bottom: 12px; }
+.cierre .fuente span { font-size: 30px; line-height: 1.4; color: var(--salvia-c); }
+.cierre .acciones { margin-top: auto; display: flex; gap: 20px; }
+.cierre .acc { flex: 1; border: 3px solid rgba(163,178,168,.45); border-radius: 26px; padding: 22px 10px; text-align: center; font-weight: 700; font-size: 28px; }
+.cierre .acc i { display: block; font-style: normal; font-size: 44px; margin-bottom: 6px; }
+.cierre .aviso { margin-top: 30px; font-size: 22px; line-height: 1.4; color: var(--salvia-c); opacity: .85; }

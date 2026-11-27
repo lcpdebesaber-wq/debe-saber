@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+{%- set s = slide -%}
+{%- set L = s.layout -%}
+{%- set tema = {'portada':'oscuro','punto':'claro','dato':'lima','lista':'claro','mito':'oscuro','calendario':'claro','cierre':'oscuro'}[L] -%}
+<div class="slide {{ tema }} {% if L == 'punto' %}punto-slide{% else %}{{ L }}{% endif %}">
+  <div class="cuenta-t"></div>
+  <div class="top">
+    <div class="logo"><span class="l">debe</span><span class="r">saber</span></div>
+    <div class="contador">{{ '%02d' % n }}/{{ '%02d' % total }}</div>
+  </div>
+
+{% if L == 'portada' %}
+  <div class="pildora"><span class="punto"></span>{{ s.etiqueta }}</div>
+  {% if s.fecha %}<div class="fecha">{{ s.fecha }}</div>{% endif %}
+  {%- set largo = (s.titulo|striptags|length) -%}
+  <h1 class="{% if largo > 70 %}muy-largo{% elif largo > 48 %}largo{% endif %}">{{ s.titulo|resaltar }}</h1>
+  {% if s.subtitulo %}<div class="sub">{{ s.subtitulo|resaltar }}</div>{% endif %}
+  <div class="desliza"><span class="flecha">&rarr;</span>Desliza</div>
+
+{% elif L == 'punto' %}
+  <div class="num">{{ s.numero or ('%02d' % (n-1)) }}</div>
+  <h2>{{ s.pregunta|resaltar }}</h2>
+  {% for parrafo in (s.texto or '').split('\n') if parrafo.strip() %}<p>{{ parrafo|resaltar }}</p>{% endfor %}
+  {% if s.recuadro %}<div class="caja"><b>{{ s.recuadro_titulo or 'Ojo' }}</b>{{ s.recuadro|resaltar }}</div>{% endif %}
+
+{% elif L == 'dato' %}
+  <div class="pildora">{{ s.etiqueta or 'El dato' }}</div>
+  {%- set lc = (s.cifra|string|length) -%}
+  <div class="cifra {% if lc > 6 %}chica{% elif lc > 3 %}mediana{% endif %}">{{ s.cifra }}</div>
+  {% if s.unidad %}<div class="unidad">{{ s.unidad }}</div>{% endif %}
+  {% if s.texto %}<p>{{ s.texto|resaltar }}</p>{% endif %}
+
+{% elif L == 'lista' %}
+  <h2>{{ s.titulo|resaltar }}</h2>
+  <ul>
+  {% for it in s['items'] %}<li><span class="ck">{{ loop.index }}</span><span>{{ it|resaltar }}</span></li>{% endfor %}
+  </ul>
+
+{% elif L == 'mito' %}
+  <div class="pildora">¿Mito o realidad?</div>
+  <div class="comillas">&ldquo;</div>
+  <h2>{{ s.afirmacion|resaltar }}</h2>
+  <div class="sello {{ s.veredicto }}">{{ s.veredicto }}</div>
+  <p>{{ s.texto|resaltar }}</p>
+
+{% elif L == 'calendario' %}
+  <div class="pildora" style="margin-bottom:36px">Calendario</div>
+  <h2>{{ s.titulo|resaltar }}</h2>
+  <div class="filas">
+  {% for f in s.filas %}<div class="fila"><div class="dia"><b>{{ f.dia }}</b><span>{{ f.mes }}</span></div><div class="que">{{ f.que|resaltar }}{% if f.quien %}<small>{{ f.quien }}</small>{% endif %}</div></div>{% endfor %}
+  </div>
+
+{% elif L == 'cierre' %}
+  <div class="ec-t">En corto</div>
+  <div class="encorto">{{ s.en_corto|resaltar }}</div>
+  <div class="fuente"><b>Fuente oficial</b><span>{{ s.fuente }}</span></div>
+  <div class="acciones">
+    <div class="acc"><i><svg width="40" height="44" viewBox="0 0 24 26" fill="none" stroke="#B8E62E" stroke-width="2.4" stroke-linejoin="round"><path d="M5 2h14v22l-7-5-7 5z"/></svg></i>Guárdalo</div>
+    <div class="acc"><i><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#B8E62E" stroke-width="2.4" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></i>Compártelo</div>
+    <div class="acc"><i><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#B8E62E" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></i>{{ usuario }}</div>
+  </div>
+  <div class="aviso">Resumen informativo elaborado a partir de fuentes oficiales. No es asesoría fiscal ni sustituye la lectura del documento original.</div>
+{% endif %}
+
+  <div class="progreso"><i style="width: {{ (n / total * 100)|round(1) }}%"></i></div>
+</div>
+</body>
+</html>
