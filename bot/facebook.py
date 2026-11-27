@@ -13,16 +13,18 @@ def activo() -> bool:
 
 
 def _token() -> str:
-    """Token de la Página: el secreto FB_PAGE_TOKEN o el que entrega Meta a partir del token del sistema."""
+    """Token de la Página. Si el secreto guardado es un token de usuario, Meta entrega a partir de él el de la Página."""
     global _token_pagina
-    if config.FB_PAGE_TOKEN:
-        return config.FB_PAGE_TOKEN
     if not _token_pagina:
+        base = config.FB_PAGE_TOKEN or config.IG_ACCESS_TOKEN
         res = requests.get(f"{config.IG_API}/{config.FB_PAGE_ID}",
-                           params={"fields": "access_token", "access_token": config.IG_ACCESS_TOKEN}, timeout=60).json()
-        if "access_token" not in res:
+                           params={"fields": "access_token", "access_token": base}, timeout=60).json()
+        if res.get("access_token"):
+            _token_pagina = res["access_token"]
+        elif config.FB_PAGE_TOKEN:
+            _token_pagina = config.FB_PAGE_TOKEN  # ya era el token de la Página
+        else:
             raise RuntimeError(f"Facebook: no obtuve el token de la Página ({res.get('error', {}).get('message', res)})")
-        _token_pagina = res["access_token"]
     return _token_pagina
 
 
