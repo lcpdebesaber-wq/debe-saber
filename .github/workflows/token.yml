@@ -1,0 +1,29 @@
+name: Renovar token de Instagram (solo manual)
+# El token de usuario del sistema de Meta no caduca, por eso este flujo ya no corre solo.
+# Úsalo únicamente si cambias a un token de inicio de sesión de Instagram (60 días).
+on:
+  workflow_dispatch: {}
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GH_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Renovar y guardar
+        run: |
+          NUEVO=$(python -m bot.main refrescar_token)
+          echo "::add-mask::$NUEVO"
+          gh secret set IG_ACCESS_TOKEN --body "$NUEVO" --repo "$GITHUB_REPOSITORY"
+      - name: Avisar si falló
+        if: failure()
+        run: |
+          curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ No se pudo renovar el token de Instagram. Revisa GitHub Actions."
