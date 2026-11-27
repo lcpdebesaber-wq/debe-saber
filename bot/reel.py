@@ -12,19 +12,8 @@ from .render import PLANTILLAS
 ANCHO, ALTO = 1080, 1920
 TRANSICION = 0.45
 
-FONDO_HTML = """<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="estilos.css">
-<style>
-html,body{{width:1080px;height:1920px;margin:0;background:#15191E;overflow:hidden}}
-.arriba{{position:absolute;top:0;left:0;right:0;height:285px;display:flex;align-items:center;justify-content:center}}
-.abajo{{position:absolute;bottom:0;left:0;right:0;height:285px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;font-family:Inter}}
-.abajo b{{font-family:Bricolage;font-weight:800;font-size:44px;letter-spacing:-1px}}
-.abajo b em{{font-style:normal;color:#B8E62E}}
-.abajo span{{font-size:26px;color:#A3B2A8;font-weight:600;letter-spacing:1px}}
-.logo{{color:#fff;font-size:46px}} .logo .l,.logo .r{{border-color:#B8E62E!important}}
-</style></head><body>
-<div class="arriba"><span style="font-family:Inter;font-weight:700;font-size:28px;letter-spacing:3px;color:#A3B2A8">LO FISCAL Y CONTABLE, EN CORTO</span></div>
-<div class="abajo"><b>Síguenos: <em>{usuario}</em></b><span>Siempre con fuente oficial · Guárdalo para después</span></div>
-</body></html>"""
+FONDOS_SECCION = {"novedad": "oscuro", "encorto": "claro", "mito": "lima", "caso": "salviac",
+                  "calendario": "salvia", "semana": "verde"}
 
 
 def _texto(slide: dict) -> str:
@@ -51,50 +40,75 @@ def duraciones(slides: list[dict]) -> list[float]:
     return ds
 
 
-def _fondo(destino: Path) -> None:
+def _fondo_de(slide: dict, i: int, clase_portada: str) -> str:
+    """Portada con el color de la sección; el resto alterna oscuro y claro; el cierre en lima."""
+    if slide.get("layout") == "portada":
+        return FONDOS_SECCION.get(clase_portada, "oscuro")
+    if slide.get("layout") == "cierre":
+        return "lima"
+    return "oscuro" if i % 2 else "claro"
+
+
+def _cuadros(pub: dict, td: Path) -> list[tuple[Path, int, int]]:
+    """Renderiza cada lámina en dos fases (titular / titular + explicación). Devuelve (png, lámina, fase)."""
     from playwright.sync_api import sync_playwright
+    from .render import _env
+    portada = pub.get("portada") or {"clase": "novedad", "tag": "Debe saber", "num": "", "hashtag": "#DebeSaber"}
+    slides = pub["slides"]
     opciones = {"executable_path": os.environ["CHROME_PATH"]} if os.environ.get("CHROME_PATH") else {}
-    tmp = PLANTILLAS / f"_fondo_{os.getpid()}.html"
-    tmp.write_text(FONDO_HTML.format(usuario=config.USUARIO_IG), encoding="utf-8")
-    try:
-        with sync_playwright() as p:
-            nav = p.chromium.launch(**opciones)
-            pag = nav.new_page(viewport={"width": ANCHO, "height": ALTO})
-            pag.goto(tmp.resolve().as_uri())
-            pag.evaluate("document.fonts.ready")
-            pag.wait_for_timeout(150)
-            pag.screenshot(path=str(destino))
-            nav.close()
-    finally:
-        tmp.unlink(missing_ok=True)
+    salida = []
+    with sync_playwright() as p:
+        nav = p.chromium.launch(**opciones)
+        pag = nav.new_page(viewport={"width": ANCHO, "height": ALTO})
+        for i, s in enumerate(slides):
+            fases = (1,) if s.get("layout") == "cierre" else (1, 2)
+            for fase in fases:
+                html = _env.get_template("reel.html.j2").render(
+                    slide=s, n=i + 1, total=len(slides), fase=fase, portada=portada,
+                    fondo=_fondo_de(s, i, portada.get("clase", "novedad")), usuario=config.USUARIO_IG)
+                tmp = PLANTILLAS / f"_reel_{os.getpid()}.html"
+                tmp.write_text(html, encoding="utf-8")
+                pag.goto(tmp.resolve().as_uri())
+                pag.evaluate("document.fonts.ready")
+                pag.wait_for_timeout(120)
+                png = td / f"c{i:02d}_{fase}.png"
+                pag.screenshot(path=str(png))
+                tmp.unlink(missing_ok=True)
+                salida.append((png, i, fase))
+        nav.close()
+    return salida
 
 
-def renderizar(pub: dict, imagenes: list[Path], destino: Path) -> Path:
-    from PIL import Image
+def renderizar(pub: dict, imagenes, destino: Path) -> Path:
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
-        _fondo(td / "fondo.png")
-        fondo = Image.open(td / "fondo.png").convert("RGB")
-        cuadros = []
-        for i, ruta in enumerate(imagenes):
-            lienzo = fondo.copy()
-            lamina = Image.open(ruta).convert("RGB").resize((1080, 1350))
-            lienzo.paste(lamina, (0, (ALTO - 1350) // 2))
-            c = td / f"c{i:02d}.png"
-            lienzo.save(c)
-            cuadros.append(c)
-        ds = duraciones(pub["slides"][: len(cuadros)])
-        ds = ds + [4.0] * (len(cuadros) - len(ds))
+        cuadros = _cuadros(pub, td)
+        ds_lamina = duraciones(pub["slides"])
+        # duración de cada cuadro: la fase 1 (solo titular) dura ~30 % de la lámina, mínimo 1.2 s
+        ds, transiciones = [], []
+        for k, (_, i, fase) in enumerate(cuadros):
+            d = ds_lamina[i]
+            tiene_f2 = any(c[1] == i and c[2] == 2 for c in cuadros)
+            if not tiene_f2:
+                ds.append(d)
+            elif fase == 1:
+                ds.append(max(1.2, d * 0.3))
+            else:
+                ds.append(d - max(1.2, d * 0.3))
+            if k > 0:
+                misma = cuadros[k - 1][1] == i
+                transiciones.append(("fade", 0.25) if misma else ("slideup", TRANSICION))
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-        for c, d in zip(cuadros, ds):
-            cmd += ["-loop", "1", "-t", f"{d + TRANSICION:.2f}", "-i", str(c)]
-        cmd += ["-f", "lavfi", "-t", f"{sum(ds) + TRANSICION:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        for (png, _, _), d in zip(cuadros, ds):
+            cmd += ["-loop", "1", "-t", f"{d + TRANSICION:.2f}", "-i", str(png)]
+        total = sum(ds)
+        cmd += ["-f", "lavfi", "-t", f"{total + TRANSICION:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
         filtros, previo, desplaz = [], "[0:v]", 0.0
-        for i in range(1, len(cuadros)):
-            desplaz += ds[i - 1]
-            salida = f"[v{i}]"
-            filtros.append(f"{previo}[{i}:v]xfade=transition=slideleft:duration={TRANSICION}:offset={desplaz:.2f}{salida}")
-            previo = salida
+        for k in range(1, len(cuadros)):
+            tipo, dur = transiciones[k - 1]
+            desplaz += ds[k - 1]
+            filtros.append(f"{previo}[{k}:v]xfade=transition={tipo}:duration={dur}:offset={desplaz - dur / 2:.2f}[v{k}]")
+            previo = f"[v{k}]"
         filtros.append(f"{previo}fps=30,format=yuv420p[v]")
         cmd += ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", f"{len(cuadros)}:a",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-profile:v", "high",
