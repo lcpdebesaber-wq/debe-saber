@@ -104,7 +104,8 @@ def actualizar_pendiente(pid: str, **cambios) -> None:
 
 
 def limpiar_pendientes() -> list[str]:
-    """Caduca borradores viejos y borra del registro los ya resueltos hace más de 7 días."""
+    """Marca como «caducado» lo que lleva más de HORAS_VIGENCIA_BORRADOR sin aprobarse (se puede
+    seguir publicando a mano) y borra del registro todo lo que tenga más de 7 días."""
     p = pendientes()
     caducados = []
     for pid, d in list(p.items()):

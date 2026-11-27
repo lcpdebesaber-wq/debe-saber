@@ -61,7 +61,8 @@ def generar() -> None:
     estado.guardar("control", control)
 
     for pid in estado.limpiar_pendientes():
-        telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
+        telegram.aviso(f"⌛ El borrador {pid} lleva {config.HORAS_VIGENCIA_BORRADOR} h sin aprobarse y no se publicó. "
+                      "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
 
     vistos = set(estado.historial()["fuentes_vistas"])
     dof = fuentes.notas_dof_recientes()
@@ -108,7 +109,8 @@ def revisar() -> None:
     from . import telegram
 
     for pid in estado.limpiar_pendientes():
-        telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
+        telegram.aviso(f"⌛ El borrador {pid} lleva {config.HORAS_VIGENCIA_BORRADOR} h sin aprobarse y no se publicó. "
+                      "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
     while True:
@@ -146,7 +148,7 @@ def _atender_una(a: dict) -> None:
         if not pend:
             telegram.aviso(f"No encontré el borrador {a['id']} (quizá ya caducó).")
             return
-        if pend["estado"] != "esperando":
+        if pend["estado"] not in ("esperando", "caducado"):
             telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")
             return
         pub, mid = pend["publicacion"], pend["mensaje_id"]
