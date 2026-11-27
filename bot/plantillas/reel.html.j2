@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="estilos.css">
+<style>
+html,body{width:1080px;height:1920px;margin:0;overflow:hidden}
+.r{position:relative;width:1080px;height:1920px;padding:150px 90px 170px;display:flex;flex-direction:column;box-sizing:border-box;font-family:Inter}
+.oscuro{background:#15191E;color:#fff;--ac:#B8E62E;--sub:#A3B2A8}
+.claro{background:#F3F5F2;color:#15191E;--ac:#6E9E12;--sub:#5F7A6A}
+.lima{background:#B8E62E;color:#15191E;--ac:#15191E;--sub:#2f3a12}
+.salvia{background:#5F7A6A;color:#fff;--ac:#B8E62E;--sub:#DCE4DF}
+.verde{background:#6E9E12;color:#fff;--ac:#B8E62E;--sub:#E9F3D2}
+.salviac{background:#A3B2A8;color:#15191E;--ac:#15191E;--sub:#2f3d35}
+.barras{position:absolute;top:70px;left:90px;right:90px;display:flex;gap:10px}
+.barras i{flex:1;height:8px;border-radius:8px;background:currentColor;opacity:.22}
+.barras i.on{opacity:1;background:var(--ac)}
+.marca{position:absolute;top:100px;left:90px;font-family:Bricolage;font-weight:800;font-size:34px;letter-spacing:-.5px;opacity:.9}
+.marca em{font-style:normal;color:var(--ac)}
+.chip{align-self:flex-start;font-family:Bricolage;font-weight:800;font-size:46px;text-transform:uppercase;padding:12px 30px 16px;border-radius:18px;background:var(--ac);color:inherit;margin-top:60px}
+.oscuro .chip,.salvia .chip,.verde .chip{color:#15191E}
+.lima .chip,.salviac .chip{color:#B8E62E}
+.chip em{font-style:normal;opacity:.6;margin-left:12px}
+h1,h2{font-family:Bricolage;font-weight:800;letter-spacing:-3px;line-height:1.0;margin:0}
+h1{font-size:132px;margin-top:auto}
+h1.largo{font-size:108px}
+h2{font-size:100px}
+h2.largo{font-size:84px}
+mark{background:none;color:var(--ac)}
+.lima mark,.salviac mark{background:#15191E;color:#B8E62E;padding:0 12px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.claro mark{background:#B8E62E;color:#15191E;padding:0 12px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sub{font-size:46px;line-height:1.3;color:var(--sub);margin-top:40px;font-weight:500}
+.num{font-family:Bricolage;font-weight:800;font-size:220px;line-height:.8;color:transparent;-webkit-text-stroke:5px var(--ac);margin-top:40px}
+.cuerpo{margin-top:56px;font-size:52px;line-height:1.36;font-weight:500}
+.cuerpo p{margin:0 0 30px}
+.caja{margin-top:auto;border-left:14px solid var(--ac);padding:30px 0 30px 40px;font-size:44px;line-height:1.35;font-weight:600}
+.caja b{display:block;font-size:28px;letter-spacing:3px;text-transform:uppercase;color:var(--sub);margin-bottom:12px}
+.cifra{font-family:Bricolage;font-weight:800;font-size:420px;line-height:.85;letter-spacing:-16px;margin-top:auto;color:var(--ac)}
+.cifra.med{font-size:280px;letter-spacing:-10px}.cifra.chica{font-size:190px;letter-spacing:-6px}
+.unidad{font-family:Bricolage;font-weight:700;font-size:76px;margin-top:16px}
+.items{margin-top:60px;display:flex;flex-direction:column;gap:38px}
+.items div{display:flex;gap:30px;font-size:48px;line-height:1.3;font-weight:500}
+.items span{flex:0 0 72px;height:72px;border-radius:50%;background:var(--ac);color:#15191E;display:grid;place-items:center;font-family:Bricolage;font-weight:800;font-size:38px}
+.sello{align-self:flex-start;margin-top:70px;font-family:Bricolage;font-weight:800;font-size:110px;padding:14px 50px;border:10px solid;border-radius:26px;transform:rotate(-5deg)}
+.sello.MITO{color:#FF8A7A}.sello.REALIDAD{color:var(--ac)}.sello.DEPENDE{color:var(--sub)}
+.filas{margin-top:60px;display:flex;flex-direction:column;gap:26px}
+.fila{display:flex;gap:34px;align-items:center}
+.dia{flex:0 0 150px;height:150px;border-radius:28px;background:var(--ac);color:#15191E;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dia b{font-family:Bricolage;font-size:72px;line-height:1}.dia span{font-size:22px;font-weight:700;text-transform:uppercase}
+.que{font-size:42px;line-height:1.3;font-weight:600}.que small{display:block;font-size:30px;color:var(--sub);font-weight:500}
+.ec{font-family:Bricolage;font-weight:800;font-size:72px;margin-top:80px}
+.encorto{margin-top:30px;background:#15191E;color:#fff;border-radius:40px;padding:56px;font-size:54px;line-height:1.3;font-weight:600}
+.cta{margin-top:auto;font-family:Bricolage;font-weight:800;font-size:76px;line-height:1.05}
+.cta em{font-style:normal;display:block;font-size:56px;margin-top:14px}
+.fuente{margin-top:36px;font-size:28px;line-height:1.4;opacity:.75}
+.oculto{visibility:hidden}
+</style></head>
+<body>
+{%- set s = slide -%}{%- set L = s.layout -%}
+<div class="r {{ fondo }}">
+  <div class="barras">{% for i in range(total) %}<i class="{% if i == n - 1 %}on{% endif %}"></i>{% endfor %}</div>
+  <div class="marca">debe<em>|</em>saber</div>
+  {% set f2 = '' if fase == 2 else 'oculto' %}
+
+{% if L == 'portada' %}
+  <div class="chip">{{ portada.tag }}{% if portada.num %}<em>{{ portada.num }}</em>{% endif %}</div>
+  {% if s.cifra %}<div class="cifra {% if (s.cifra|string|length) > 4 %}chica{% elif (s.cifra|string|length) > 2 %}med{% endif %}">{{ s.cifra }}</div>{% if s.unidad %}<div class="unidad">{{ s.unidad }}</div>{% endif %}{% endif %}
+  {%- set largo = (s.titulo|striptags|length) -%}
+  <h1 class="{% if largo > 40 %}largo{% endif %}" {% if s.cifra %}style="margin-top:50px;font-size:84px"{% endif %}>{{ s.titulo|resaltar }}</h1>
+  {% if s.subtitulo %}<div class="sub {{ f2 }}">{{ s.subtitulo|resaltar }}</div>{% endif %}
+
+{% elif L == 'punto' %}
+  <div class="num">{{ s.numero or ('%02d' % (n-1)) }}</div>
+  {%- set largo = (s.pregunta|striptags|length) -%}
+  <h2 class="{% if largo > 32 %}largo{% endif %}" style="margin-top:40px">{{ s.pregunta|resaltar }}</h2>
+  <div class="cuerpo {{ f2 }}">{% for p in (s.texto or '').split('\n') if p.strip() %}<p>{{ p|resaltar }}</p>{% endfor %}</div>
+  {% if s.recuadro %}<div class="caja {{ f2 }}"><b>{{ s.recuadro_titulo or 'Ojo' }}</b>{{ s.recuadro|resaltar }}</div>{% endif %}
+
+{% elif L == 'dato' %}
+  <div class="chip">{{ s.etiqueta or 'El dato' }}</div>
+  {%- set lc = (s.cifra|string|length) -%}
+  <div class="cifra {% if lc > 6 %}chica{% elif lc > 3 %}med{% endif %}">{{ s.cifra }}</div>
+  {% if s.unidad %}<div class="unidad">{{ s.unidad }}</div>{% endif %}
+  {% if s.texto %}<div class="cuerpo {{ f2 }}" style="margin-top:50px">{{ s.texto|resaltar }}</div>{% endif %}
+
+{% elif L == 'lista' %}
+  <h2 style="margin-top:80px">{{ s.titulo|resaltar }}</h2>
+  <div class="items {{ f2 }}">{% for it in s['items'] %}<div><span>{{ loop.index }}</span><p style="margin:0">{{ it|resaltar }}</p></div>{% endfor %}</div>
+
+{% elif L == 'mito' %}
+  <div class="chip">¿Mito o realidad?</div>
+  <h2 style="margin-top:auto">«{{ s.afirmacion|resaltar }}»</h2>
+  <div class="sello {{ s.veredicto }} {{ f2 }}">{{ s.veredicto }}</div>
+  <div class="cuerpo {{ f2 }}">{{ s.texto|resaltar }}</div>
+
+{% elif L == 'calendario' %}
+  <h2 style="margin-top:80px">{{ s.titulo|resaltar }}</h2>
+  <div class="filas {{ f2 }}">{% for f in s.filas %}<div class="fila"><div class="dia"><b>{{ f.dia }}</b><span>{{ f.mes }}</span></div><div class="que">{{ f.que|resaltar }}{% if f.quien %}<small>{{ f.quien }}</small>{% endif %}</div></div>{% endfor %}</div>
+
+{% elif L == 'cierre' %}
+  <div class="ec">En corto</div>
+  <div class="encorto">{{ s.en_corto|resaltar }}</div>
+  <div class="cta">Guárdalo y compártelo<em>Síguenos: {{ usuario }}</em></div>
+  <div class="fuente">Fuente: {{ s.fuente }} · Informativo, no es asesoría.</div>
+{% endif %}
+</div>
+</body></html>
