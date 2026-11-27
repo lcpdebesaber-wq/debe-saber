@@ -29,9 +29,11 @@ def _texto_alt(slide: dict) -> str:
 
 
 def _nuevo_id(sufijo: str = "") -> str:
-    base = estado.ahora().strftime("%Y%m%d")
-    existentes = [k for k in estado.pendientes() if k.startswith(base)]
-    return f"{base}-{len(existentes) + 1}{sufijo}"
+    # Hora incluida: un ID nunca se repite aunque un turno anterior haya perdido su estado.
+    base = estado.ahora().strftime("%Y%m%d-%H%M%S")
+    while base + sufijo in estado.pendientes():
+        base += "b"
+    return f"{base}{sufijo}"
 
 
 def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
@@ -117,7 +119,12 @@ def revisar() -> None:
         restante = int(fin - time.time())
         if restante <= 5:
             break
-        acciones = telegram.leer_acciones(espera=min(30, restante))
+        try:
+            acciones = telegram.leer_acciones(espera=min(30, restante))
+        except Exception as e:  # un corte de red no debe tumbar el turno ni perder el estado
+            print(f"[Telegram] fallo al leer, reintento: {e}")
+            time.sleep(5)
+            continue
         if acciones:
             _atender(acciones)
 
@@ -153,7 +160,8 @@ def _atender_una(a: dict) -> None:
 
         pend = estado.pendientes().get(a["id"])
         if not pend:
-            telegram.aviso(f"No encontré el borrador {a['id']} (quizá ya caducó).")
+            telegram.aviso(f"No encontré el borrador {a['id']}: caducó hace más de 7 días o se perdió en un fallo del bot. "
+                           "Escribe «respaldo» o reenvía el PDF para generarlo de nuevo.")
             return
         if pend["estado"] not in ("esperando", "caducado"):
             telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")

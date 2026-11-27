@@ -12,7 +12,20 @@ API = "https://api.telegram.org/bot{token}/{metodo}"
 
 
 def _api(metodo: str, datos=None, archivos=None):
-    r = requests.post(API.format(token=config.TELEGRAM_TOKEN, metodo=metodo), data=datos, files=archivos, timeout=90)
+    import time
+    for intento in range(4):
+        try:
+            if archivos:
+                for f in archivos.values():
+                    if hasattr(f, "seek"):
+                        f.seek(0)
+            r = requests.post(API.format(token=config.TELEGRAM_TOKEN, metodo=metodo), data=datos, files=archivos, timeout=90)
+            break
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if intento == 3:
+                raise
+            print(f"[Telegram] {metodo}: {e}; reintento {intento + 1}")
+            time.sleep(3 * (intento + 1))
     res = r.json()
     if not res.get("ok"):
         raise RuntimeError(f"Telegram {metodo}: {res}")
