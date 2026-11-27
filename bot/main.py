@@ -406,6 +406,23 @@ def facebook_anteriores() -> None:
         print(f"[Facebook] {pid} → {enlace}")
 
 
+def probar_facebook() -> None:
+    """Comprueba el token de la Página y oculta los comentarios pendientes."""
+    import requests
+    from . import facebook, telegram
+    yo = requests.get(f"{config.IG_API}/me", params={"fields": "id,name", "access_token": config.FB_PAGE_TOKEN}, timeout=60).json()
+    es_pagina = yo.get("id") == config.FB_PAGE_ID
+    try:
+        n = facebook.ocultar_comentarios()
+        res = f"puedo leer y ocultar comentarios (ocultados ahora: {n})"
+    except Exception as e:
+        res = f"NO puedo moderar comentarios: {e}"
+    msg = (f"🔎 Prueba de Facebook\nToken guardado: {'de la Página ✅ (no caduca)' if es_pagina else 'de usuario ⚠️ (caduca)'}"
+           f"\nModeración: {res}")
+    print(msg)
+    telegram.aviso(msg)
+
+
 def sin_comentarios() -> None:
     """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
     from . import instagram, telegram
@@ -469,7 +486,7 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)
