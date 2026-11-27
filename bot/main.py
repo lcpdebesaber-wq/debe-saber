@@ -164,29 +164,27 @@ def _esperando_hoy() -> int:
 
 
 # ------------------------------------------------------------------ comandos
-def generar() -> None:
+def generar(incluir_web: bool = True) -> int:
+    """Busca novedades oficiales nuevas y prepara sus borradores. Devuelve cuántos preparó.
+
+    El DOF se consulta en el servicio oficial de datos abiertos (sin costo de IA); solo las notas nuevas
+    se mandan a evaluar. La búsqueda en otros sitios oficiales (SAT, IMSS…) sí usa IA y va aparte."""
     from . import editor, fuentes, telegram
-
-    control = estado.cargar("control", {})
-    control["generado"] = estado.ahora().date().isoformat()
-    estado.guardar("control", control)
-
-    for pid in estado.limpiar_pendientes():
-        telegram.aviso(f"⌛ El borrador {pid} lleva {config.HORAS_VIGENCIA_BORRADOR} h sin aprobarse y no se publicó. "
-                      "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
 
     vistos = set(estado.historial()["fuentes_vistas"])
     dof = fuentes.notas_dof_recientes()
     rutinarias = [c for c in dof if c.get("rutinaria")]
     estado.guardar_rutinarias(rutinarias)  # van al resumen del sábado
-    candidatos = [c for c in [c for c in dof if not c.get("rutinaria")] + editor.buscar_novedades_oficiales()
+    web = editor.buscar_novedades_oficiales() if incluir_web else []
+    candidatos = [c for c in [c for c in dof if not c.get("rutinaria")] + web
                   if c.get("id") and c.get("url") and c["id"] not in vistos]
-    print(f"{len(rutinarias)} rutinarias guardadas para el resumen semanal")
-    print(f"{len(candidatos)} candidatos nuevos")
+    print(f"{len(candidatos)} candidatos nuevos (web: {'sí' if incluir_web else 'no'})")
+    if not candidatos:
+        return 0
     try:
         relevantes = editor.evaluar_relevancia(candidatos)
     except Exception as e:
-        telegram.aviso(f"⚠️ No pude evaluar las novedades de hoy (revisa la llave de Anthropic): {e}")
+        telegram.aviso(f"⚠️ No pude evaluar novedades nuevas (revisa la llave de Anthropic): {e}")
         raise
     estado.marcar_fuentes_vistas([c["id"] for c in candidatos])
 
@@ -199,29 +197,54 @@ def generar() -> None:
             hechos += 1
         except Exception as e:
             telegram.aviso(f"⚠️ Novedad sin carrusel: «{c['titulo'][:150]}» — {e}.\nConsúltala aquí: {c['url']}")
+    if len(relevantes) > max(cupo, 0):
+        extra = relevantes[max(cupo, 0):]
+        telegram.aviso("📌 Hay más novedades relevantes hoy, pero ya se llegó al límite diario:\n"
+                       + "\n".join(f"• {c['titulo'][:120]}\n  {c['url']}" for c in extra[:5]))
+    if hechos:
+        control = estado.cargar("control", {})
+        hoy = estado.ahora().date().isoformat()
+        control["novedades"] = {"fecha": hoy, "n": (control.get("novedades", {}).get("n", 0)
+                                                    if control.get("novedades", {}).get("fecha") == hoy else 0) + hechos}
+        estado.guardar("control", control)
+    return hechos
 
-    es_sabado = estado.ahora().weekday() == 5
-    if es_sabado and hechos > 0 and hechos < max(cupo, 0):
-        # Los sábados siempre sale el resumen semanal, aunque haya novedades
-        try:
-            preparar(editor.redactar_respaldo("semana"), None)
-        except Exception as e:
-            telegram.aviso(f"⚠️ Falló el resumen semanal: {e}")
-    if hechos == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
-        try:
-            preparar(editor.redactar_respaldo(), None)
-        except Exception as e:
-            telegram.aviso(f"⚠️ Hoy no hubo novedades y falló el contenido de respaldo: {e}")
+
+def _novedades_hoy(control: dict) -> int:
+    n = control.get("novedades", {})
+    return n.get("n", 0) if n.get("fecha") == estado.ahora().date().isoformat() else 0
+
+
+def respaldo_si_toca() -> None:
+    """Contenido educativo: el sábado, resumen semanal a las 10:00; los demás días, a las 12:00 si no hubo novedades."""
+    from . import editor, telegram
+    ahora = estado.ahora()
+    hoy = ahora.date().isoformat()
+    control = estado.cargar("control", {})
+    if control.get("respaldo") == hoy:
+        return
+    es_sabado = ahora.weekday() == 5
+    hora_limite = (10, 0) if es_sabado else (12, 0)
+    if (ahora.hour, ahora.minute) < hora_limite:
+        return
+    control["respaldo"] = hoy
+    estado.guardar("control", control)
+    if es_sabado:
+        tipo = "semana"
+    elif _novedades_hoy(control) == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
+        tipo = None
+    else:
+        return
+    try:
+        preparar(editor.redactar_respaldo(tipo), None)
+    except Exception as e:
+        telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {e}")
 
 
 def revisar() -> None:
     """Escucha Telegram durante unos minutos y atiende cada clic o respuesta en cuanto llega."""
     import time
     from . import telegram
-
-    for pid in estado.limpiar_pendientes():
-        telegram.aviso(f"⌛ El borrador {pid} lleva {config.HORAS_VIGENCIA_BORRADOR} h sin aprobarse y no se publicó. "
-                      "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
     proxima_moderacion = 0.0
@@ -474,15 +497,37 @@ def sin_comentarios() -> None:
 
 
 def ciclo() -> None:
-    """Un turno del bot: genera los borradores del día (una vez, desde las 7:30) y luego escucha Telegram."""
+    """Un turno del bot (cada ~15 min). Entre 6:30 y 22:30 vigila el DOF cada 20 min y los demás sitios
+    oficiales cada 3 h; prepara el respaldo si toca; luego escucha Telegram."""
+    from datetime import datetime
     from . import telegram
     ahora = estado.ahora()
     control = estado.cargar("control", {})
-    if (ahora.hour, ahora.minute) >= (7, 30) and control.get("generado") != ahora.date().isoformat():
+
+    for pid in estado.limpiar_pendientes():
+        telegram.aviso(f"⌛ El borrador {pid} lleva {config.HORAS_VIGENCIA_BORRADOR} h sin aprobarse y no se publicó. "
+                      "Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días.")
+
+    def minutos_desde(clave: str) -> float:
         try:
-            generar()
+            return (ahora - datetime.fromisoformat(control[clave])).total_seconds() / 60
+        except Exception:
+            return 1e9
+
+    en_horario = (6, 30) <= (ahora.hour, ahora.minute) <= (22, 30)
+    if en_horario and minutos_desde("dof_revisado") >= config.MINUTOS_DOF:
+        web = minutos_desde("web_revisado") >= config.HORAS_WEB * 60
+        control["dof_revisado"] = ahora.isoformat(timespec="minutes")
+        if web:
+            control["web_revisado"] = ahora.isoformat(timespec="minutes")
+        estado.guardar("control", control)
+        try:
+            if generar(incluir_web=web):
+                _guardar_en_repo()
         except Exception as e:
-            telegram.aviso(f"❌ Falló la generación de borradores de hoy: {e}")
+            telegram.aviso(f"❌ Falló la revisión de novedades: {e}")
+    if en_horario:
+        respaldo_si_toca()
         _guardar_en_repo()
     revisar()
 

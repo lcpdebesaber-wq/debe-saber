@@ -90,6 +90,9 @@ IG_API = os.environ.get("IG_API") or "https://graph.facebook.com/v26.0"
 # Página de Facebook (opcional): si FB_PAGE_ID está vacío, solo se publica en Instagram
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
+# Vigilancia de novedades: DOF cada N minutos (sin costo de IA); otros sitios oficiales cada N horas (usa IA)
+MINUTOS_DOF = int(os.environ.get("MINUTOS_DOF") or 20)
+HORAS_WEB = float(os.environ.get("HORAS_WEB") or 3)
 # Reels: se generan con cada borrador y se publican junto con el carrusel
 REELS = (os.environ.get("REELS") or "si").lower() not in ("no", "0", "false")
 REEL_EN_FEED = (os.environ.get("REEL_EN_FEED") or "no").lower() in ("si", "sí", "1", "true")
