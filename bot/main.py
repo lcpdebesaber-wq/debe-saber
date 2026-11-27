@@ -117,24 +117,34 @@ def revisar() -> None:
 
 
 def _atender(acciones: list[dict]) -> None:
+    from . import telegram
+    for a in acciones:
+        try:
+            _atender_una(a)
+        except Exception as e:
+            telegram.aviso(f"❌ Algo falló al atender tu solicitud ({a.get('accion')} {a.get('id','')}): {e}")
+
+
+def _atender_una(a: dict) -> None:
     from . import editor, fuentes, instagram, telegram
 
-    for a in acciones:
+    if True:
         if a["accion"] == "estado":
             p = [f"{k}: {v['estado']}" for k, v in estado.pendientes().items()]
             telegram.aviso("📊 Publicados hoy: %d\n%s" % (estado.publicados_hoy(), "\n".join(p) or "Sin borradores"))
-            continue
+            return
         if a["accion"] == "respaldo":
             preparar(editor.redactar_respaldo(), None)
-            continue
+            _guardar_en_repo()
+            return
 
         pend = estado.pendientes().get(a["id"])
         if not pend:
             telegram.aviso(f"No encontré el borrador {a['id']} (quizá ya caducó).")
-            continue
+            return
         if pend["estado"] != "esperando":
             telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")
-            continue
+            return
         pub, mid = pend["publicacion"], pend["mensaje_id"]
 
         if a["accion"] == "des":
@@ -146,7 +156,7 @@ def _atender(acciones: list[dict]) -> None:
             try:
                 if requests.head(urls[0], timeout=30).status_code != 200:
                     telegram.aviso("⏳ Las imágenes aún no están en línea; vuelve a tocar «Publicar» en unos minutos.")
-                    continue
+                    return
                 media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
                 estado.registrar_publicado(pub, media_id, enlace)
                 estado.actualizar_pendiente(a["id"], estado="publicado")
@@ -156,7 +166,7 @@ def _atender(acciones: list[dict]) -> None:
 
         elif a["accion"] == "reh":
             estado.actualizar_pendiente(a["id"], estado="rehecho")
-            telegram.cerrar_ficha(mid, "🔁 Rehaciendo con tus indicaciones…" if a.get("indicaciones") else "🔁 Rehaciendo…")
+            telegram.quitar_botones(mid)
             cand = pend.get("candidato")
             try:
                 if cand:
@@ -165,8 +175,30 @@ def _atender(acciones: list[dict]) -> None:
                 else:
                     nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""))
                 preparar(nueva, cand, pid=f"{a['id'].split('r')[0]}r{estado.ahora().strftime('%H%M')}")
+                _guardar_en_repo()  # así puedes publicar la nueva versión sin esperar
             except Exception as e:
-                telegram.aviso(f"⚠️ No pude rehacer {a['id']}: {e}")
+                estado.actualizar_pendiente(a["id"], estado="esperando")
+                telegram.aviso(f"⚠️ No pude rehacer {a['id']}: {e}. El borrador anterior sigue disponible.")
+
+
+def _guardar_en_repo() -> None:
+    """En GitHub Actions, sube de inmediato imágenes y estado para que Instagram pueda leerlos."""
+    import os
+    import subprocess
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    cmds = [
+        ["git", "add", "estado", "media"],
+        ["git", "-c", "user.name=debe-saber-bot", "-c", "user.email=bot@users.noreply.github.com",
+         "commit", "-m", f"Borrador {estado.ahora().strftime('%F %H%M')}"],
+        ["git", "pull", "--rebase"],
+        ["git", "push"],
+    ]
+    for c in cmds:
+        r = subprocess.run(c, cwd=config.RAIZ, capture_output=True, text=True)
+        if r.returncode != 0 and c[1] != "commit":
+            print(f"[git] {' '.join(c)}: {r.stderr.strip()}")
+            return
 
 
 def refrescar_token() -> None:

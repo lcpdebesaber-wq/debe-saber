@@ -64,6 +64,14 @@ def enviar_borrador(pub: dict, imagenes: list[Path], candidato: dict | None) -> 
     return msg["message_id"]
 
 
+def quitar_botones(mensaje_id: int) -> None:
+    try:
+        _api("editMessageReplyMarkup", {"chat_id": config.TELEGRAM_CHAT_ID, "message_id": mensaje_id,
+                                        "reply_markup": json.dumps({"inline_keyboard": []})})
+    except Exception as e:
+        print(f"[Telegram] {e}")
+
+
 def cerrar_ficha(mensaje_id: int, nota: str) -> None:
     try:
         _api("editMessageReplyMarkup", {"chat_id": config.TELEGRAM_CHAT_ID, "message_id": mensaje_id,
@@ -74,36 +82,90 @@ def cerrar_ficha(mensaje_id: int, nota: str) -> None:
         print(f"[Telegram] {e}")
 
 
+def _responder(texto: str, a_mensaje: int | None = None) -> None:
+    datos = {"chat_id": config.TELEGRAM_CHAT_ID, "text": texto, "disable_web_page_preview": True}
+    if a_mensaje:
+        datos["reply_to_message_id"] = a_mensaje
+        datos["allow_sending_without_reply"] = True
+    try:
+        _api("sendMessage", datos)
+    except Exception as e:
+        print(f"[Telegram] {e}")
+
+
+def escribiendo() -> None:
+    """Muestra «escribiendo…» en el chat mientras el bot trabaja."""
+    try:
+        _api("sendChatAction", {"chat_id": config.TELEGRAM_CHAT_ID, "action": "typing"})
+    except Exception:
+        pass
+
+
+AYUDA = ("ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde.\n"
+         "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
+         "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra).")
+
+
+def _ficha_de(respuesta_a: int | None, pendientes: dict) -> str | None:
+    """Encuentra el borrador al que respondiste, aunque hayas respondido a una de sus imágenes."""
+    if not respuesta_a:
+        return None
+    mejor = None
+    for pid, d in pendientes.items():
+        mid = d.get("mensaje_id")
+        if mid is None:
+            continue
+        if mid == respuesta_a:
+            return pid
+        if 0 < mid - respuesta_a <= 10 and (mejor is None or mid < pendientes[mejor]["mensaje_id"]):
+            mejor = pid  # respondiste a una imagen del álbum que va justo antes de la ficha
+    return mejor
+
+
 def leer_acciones(espera: int = 0) -> list[dict]:
-    """Lee clics y respuestas nuevas (esperando hasta `espera` segundos). Solo acepta las de TU chat."""
+    """Lee clics y respuestas nuevas (esperando hasta `espera` segundos). Solo acepta las de TU chat.
+    Confirma de inmediato cada mensaje recibido para que sepas que el bot está trabajando."""
     tg = estado.cargar("telegram", {"offset": 0})
     updates = _api("getUpdates", {"offset": tg["offset"], "timeout": espera,
                                   "allowed_updates": json.dumps(["callback_query", "message"])})
     acciones = []
-    mapa_mensajes = {d.get("mensaje_id"): pid for pid, d in estado.pendientes().items()}
+    pend = estado.pendientes()
+    avisos = {"pub": "🚀 Publicando en Instagram… te confirmo en un momento.",
+              "reh": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos.",
+              "des": "🗑 Descartando…"}
     for u in updates:
         tg["offset"] = u["update_id"] + 1
         if "callback_query" in u:
             cq = u["callback_query"]
             if str(cq["message"]["chat"]["id"]) != str(config.TELEGRAM_CHAT_ID):
                 continue
+            accion, pid = cq["data"].split("|", 1)
             try:
-                _api("answerCallbackQuery", {"callback_query_id": cq["id"], "text": "Recibido, en un momento…"})
+                _api("answerCallbackQuery", {"callback_query_id": cq["id"], "text": "✅ Recibido"})
             except Exception:
                 pass
-            accion, pid = cq["data"].split("|", 1)
+            _responder(avisos.get(accion, "✅ Recibido"), cq["message"].get("message_id"))
             acciones.append({"accion": accion, "id": pid})
         elif "message" in u:
             m = u["message"]
             if str(m["chat"]["id"]) != str(config.TELEGRAM_CHAT_ID):
                 continue
             texto = (m.get("text") or "").strip()
-            resp = m.get("reply_to_message", {}).get("message_id")
-            if resp in mapa_mensajes and texto:
-                acciones.append({"accion": "reh", "id": mapa_mensajes[resp], "indicaciones": texto})
+            pid = _ficha_de(m.get("reply_to_message", {}).get("message_id"), pend)
+            if pid and texto:
+                _responder("✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; "
+                           "la nueva versión llega en 1 a 3 minutos.", m.get("message_id"))
+                acciones.append({"accion": "reh", "id": pid, "indicaciones": texto})
             elif texto.lower() in ("/estado", "estado"):
                 acciones.append({"accion": "estado"})
             elif texto.lower() in ("/respaldo", "respaldo"):
+                _responder("✅ Recibido. Preparo un post educativo; llega en 1 a 3 minutos.", m.get("message_id"))
                 acciones.append({"accion": "respaldo"})
+            elif texto.lower() in ("/start", "start"):
+                continue
+            else:
+                _responder(AYUDA, m.get("message_id"))
     estado.guardar("telegram", tg)
+    if acciones:
+        escribiendo()
     return acciones
