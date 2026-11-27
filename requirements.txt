@@ -1,0 +1,5 @@
+anthropic>=0.70
+requests>=2.32
+Jinja2>=3.1
+PyYAML>=6.0
+playwright>=1.50
