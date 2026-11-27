@@ -87,6 +87,9 @@ TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
 IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 IG_API = os.environ.get("IG_API") or "https://graph.facebook.com/v26.0"
+# Página de Facebook (opcional): si FB_PAGE_ID está vacío, solo se publica en Instagram
+FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
+FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
 
 # --- Imágenes públicas: Instagram descarga las fotos desde una URL pública ---
 # Por defecto, los JPG se guardan en el propio repositorio (público) y se sirven desde GitHub.

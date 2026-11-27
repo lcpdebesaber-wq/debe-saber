@@ -92,6 +92,21 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     print(f"Borrador {pub['id']} enviado a Telegram")
 
 
+def _publicar_facebook(urls: list[str], pub: dict) -> str:
+    """Copia la publicación a la Página de Facebook. Un fallo aquí nunca frena Instagram."""
+    from . import facebook
+    if not facebook.activo():
+        return ""
+    try:
+        fid, enlace = facebook.publicar(urls, pub["caption_final"])
+        hechos = estado.cargar("facebook", {})
+        hechos[pub["id"]] = {"id": fid, "enlace": enlace}
+        estado.guardar("facebook", hechos)
+        return f"\nFacebook: {enlace}"
+    except Exception as e:
+        return f"\n⚠️ Facebook no se publicó: {e}"
+
+
 def _esperando_hoy() -> int:
     hoy = estado.ahora().date().isoformat()
     return sum(1 for d in estado.pendientes().values() if d["estado"] == "esperando" and d["creado"].startswith(hoy))
@@ -224,7 +239,8 @@ def _atender_una(a: dict) -> None:
                 media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
                 estado.registrar_publicado(pub, media_id, enlace)
                 estado.actualizar_pendiente(a["id"], estado="publicado")
-                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado! {enlace or ''}")
+                linea_fb = _publicar_facebook(urls, pub)
+                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}")
             except Exception as e:
                 telegram.aviso(f"❌ Instagram rechazó la publicación {a['id']}: {e}")
 
@@ -336,6 +352,33 @@ def _pdf_generar(did: str) -> None:
     _guardar_en_repo()
 
 
+def facebook_anteriores() -> None:
+    """Sube a la Página de Facebook la bienvenida y lo ya publicado en Instagram que aún no está ahí."""
+    from . import facebook, telegram
+    if not facebook.activo():
+        raise SystemExit("Falta configurar FB_PAGE_ID y FB_PAGE_TOKEN")
+    hechos = estado.cargar("facebook", {})
+    ids = ["bienvenida"] + [p["id"] for p in estado.historial()["publicados"]]
+    for pid in ids:
+        if pid in hechos:
+            continue
+        ruta = config.DIR_MEDIA / pid / "publicacion.json"
+        if not ruta.exists():
+            print(f"[Facebook] sin imágenes guardadas para {pid}, lo salto")
+            continue
+        pub = json.loads(ruta.read_text(encoding="utf-8"))
+        urls = [f"{config.URL_MEDIA}/{pid}/{n}" for n in pub["imagenes"]]
+        try:
+            fid, enlace = facebook.publicar(urls, pub["caption_final"])
+        except Exception as e:
+            telegram.aviso(f"⚠️ No pude subir {pid} a Facebook: {e}")
+            continue
+        hechos[pid] = {"id": fid, "enlace": enlace}
+        estado.guardar("facebook", hechos)
+        telegram.aviso(f"📘 Subido a Facebook: {pub.get('titulo_interno') or pid}\n{enlace}")
+        print(f"[Facebook] {pid} → {enlace}")
+
+
 def ciclo() -> None:
     """Un turno del bot: genera los borradores del día (una vez, desde las 7:30) y luego escucha Telegram."""
     from . import telegram
@@ -382,7 +425,7 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)
