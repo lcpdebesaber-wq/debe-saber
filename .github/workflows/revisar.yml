@@ -33,11 +33,7 @@ jobs:
       - run: python -m bot.main ciclo
       - name: Guardar estado e imágenes
         if: always()
-        run: |
-          git config user.name "debe-saber-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add estado media
-          git diff --cached --quiet || (git commit -m "Turno $(date +%F_%H%M)" && git pull --rebase && git push)
+        run: bash bot/guardar.sh "Turno $(date +%F_%H%M)"
       - name: Lanzar el siguiente turno
         if: always()
         env:
