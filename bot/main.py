@@ -207,18 +207,9 @@ def _guardar_en_repo() -> None:
     import subprocess
     if not os.environ.get("GITHUB_ACTIONS"):
         return
-    cmds = [
-        ["git", "add", "estado", "media"],
-        ["git", "-c", "user.name=debe-saber-bot", "-c", "user.email=bot@users.noreply.github.com",
-         "commit", "-m", f"Borrador {estado.ahora().strftime('%F %H%M')}"],
-        ["git", "pull", "--rebase"],
-        ["git", "push"],
-    ]
-    for c in cmds:
-        r = subprocess.run(c, cwd=config.RAIZ, capture_output=True, text=True)
-        if r.returncode != 0 and c[1] != "commit":
-            print(f"[git] {' '.join(c)}: {r.stderr.strip()}")
-            return
+    r = subprocess.run(["bash", "bot/guardar.sh", f"Borrador {estado.ahora().strftime('%F %H%M')}"],
+                       cwd=config.RAIZ, capture_output=True, text=True)
+    print(f"[git] {r.stdout.strip()} {r.stderr.strip()}")
 
 
 def refrescar_token() -> None:
