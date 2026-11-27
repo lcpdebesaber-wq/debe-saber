@@ -162,11 +162,8 @@ Agrupa duplicados (misma noticia en dos fuentes): deja solo el de la fuente prim
 {lista}
 
 Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx. 12 palabras"}}]"""
-    try:
-        calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000))}
-    except Exception as e:
-        print(f"[Relevancia] Error: {e}")
-        return []
+    # Si esto falla, se propaga el error: así los candidatos NO se marcan como vistos
+    calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000))}
     for c in candidatos:
         c["relevancia"] = calif.get(c["id"], {}).get("relevancia", 0)
         c["razon"] = calif.get(c["id"], {}).get("razon", "")

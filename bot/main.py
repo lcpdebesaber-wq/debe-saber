@@ -63,7 +63,11 @@ def generar() -> None:
     candidatos = [c for c in fuentes.notas_dof_recientes() + editor.buscar_novedades_oficiales()
                   if c.get("id") and c.get("url") and c["id"] not in vistos]
     print(f"{len(candidatos)} candidatos nuevos")
-    relevantes = editor.evaluar_relevancia(candidatos)
+    try:
+        relevantes = editor.evaluar_relevancia(candidatos)
+    except Exception as e:
+        telegram.aviso(f"⚠️ No pude evaluar las novedades de hoy (revisa la llave de Anthropic): {e}")
+        raise
     estado.marcar_fuentes_vistas([c["id"] for c in candidatos])
 
     cupo = config.MAX_PUBLICACIONES_DIA - estado.publicados_hoy() - _esperando_hoy()

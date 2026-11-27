@@ -9,7 +9,7 @@ MARCA = "Debe Saber"
 USUARIO_IG = os.environ.get("USUARIO_IG") or "@debesaber.mx"
 
 # --- Claude (redacción) ---
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 MODELO = os.environ.get("MODELO_CLAUDE") or "claude-sonnet-5-5"
 WEB_SEARCH_TOOL = os.environ.get("WEB_SEARCH_TOOL") or "web_search_20260318"
 WEB_FETCH_TOOL = os.environ.get("WEB_FETCH_TOOL") or "web_fetch_20260318"
@@ -64,15 +64,15 @@ RELEVANCIA_MINIMA = int(os.environ.get("RELEVANCIA_MINIMA") or "4")  # escala 1-
 HORAS_VIGENCIA_BORRADOR = 14  # si no apruebas en este tiempo, el borrador caduca
 
 # --- Telegram (aprobación con un clic) ---
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 
 # --- Instagram (API de Instagram con inicio de sesión unificado de Meta) ---
 # El token de usuario del sistema que genera el panel de Meta (empieza con «EA…») no caduca
 # y se usa con graph.facebook.com. Si algún día usas un token de inicio de sesión de Instagram
 # (empieza con «IG…»), cambia la variable IG_API a https://graph.instagram.com/v26.0
-IG_USER_ID = os.environ.get("IG_USER_ID", "")
-IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
+IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 IG_API = os.environ.get("IG_API") or "https://graph.facebook.com/v26.0"
 
 # --- Imágenes públicas: Instagram descarga las fotos desde una URL pública ---
