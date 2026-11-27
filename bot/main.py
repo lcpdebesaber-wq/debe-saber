@@ -86,7 +86,7 @@ def generar() -> None:
             preparar(editor.redactar_cambio(c, texto), c)
             hechos += 1
         except Exception as e:
-            telegram.aviso(f"⚠️ No pude redactar «{c['titulo'][:120]}»: {e}\n{c['url']}")
+            telegram.aviso(f"⚠️ Novedad sin carrusel: «{c['titulo'][:150]}» — {e}.\nConsúltala aquí: {c['url']}")
 
     es_sabado = estado.ahora().weekday() == 5
     if es_sabado and hechos > 0 and hechos < max(cupo, 0):

@@ -25,11 +25,11 @@ def _norm(texto: str) -> str:
     return t.upper()
 
 
-def _get_json(ruta: str):
+def _get_json(ruta: str, timeout: int = 40):
     ultimo_error = None
     for base in config.SIDOF_BASES:
         try:
-            r = requests.get(f"{base}{ruta}", headers=UA, timeout=40)
+            r = requests.get(f"{base}{ruta}", headers=UA, timeout=timeout)
             if r.status_code == 200 and r.text.strip():
                 return r.json()
             ultimo_error = f"HTTP {r.status_code}"
@@ -95,7 +95,7 @@ def _texto_plano(valor: str) -> str:
 
 def texto_nota_dof(codigo: str, max_chars: int = 60000) -> str:
     """Texto íntegro de la nota según el servicio SIDOF (o cadena vacía si no está disponible)."""
-    datos = _get_json(f"/notas/nota/{codigo}")
+    datos = _get_json(f"/notas/nota/{codigo}", timeout=120)
     if not datos:
         return ""
     contenido = (datos.get("Nota") or {}).get("cadenaContenido") if isinstance(datos, dict) else None

@@ -199,6 +199,9 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
 {FORMATO}"""
     herr = None if texto_fuente else _herramientas(busqueda=False, usos=3)
     pub = _json(_llamar(VOZ, pedido, herr, max_tokens=6000))
+    if not texto_fuente and pub.get("confianza") != "alta":
+        # Sin el texto oficial no se arma carrusel: mejor avisar que publicar algo incompleto
+        raise ValueError("no pude leer el texto oficial, así que no preparé carrusel para no publicar algo incompleto")
     pub["tipo"] = "cambio"
     pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
     return validar(pub)

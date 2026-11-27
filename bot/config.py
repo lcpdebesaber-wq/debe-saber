@@ -17,6 +17,7 @@ WEB_FETCH_TOOL = os.environ.get("WEB_FETCH_TOOL") or "web_fetch_20260318"
 # Solo fuentes oficiales: la página es un faro que remite a la fuente primaria.
 DOMINIOS_OFICIALES = [
     "dof.gob.mx",
+    "www.dof.gob.mx",
     "sidof.segob.gob.mx",
     "sat.gob.mx",
     "gob.mx",
