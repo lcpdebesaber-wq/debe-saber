@@ -1,0 +1,314 @@
+"""El 'editor' de Debe Saber: decide qué publicar y redacta cada carrusel con Claude."""
+from __future__ import annotations
+
+import json
+import re
+from datetime import date
+
+import anthropic
+import yaml
+
+from . import config, estado
+
+_cliente = None
+
+
+def cliente() -> anthropic.Anthropic:
+    global _cliente
+    if _cliente is None:
+        _cliente = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY)
+    return _cliente
+
+
+# ------------------------------------------------------------------ reglas de la marca
+VOZ = """
+Eres el editor de «Debe Saber», una cuenta de Instagram mexicana que reúne en un solo lugar las
+novedades fiscales, contables y laborales publicadas por fuentes oficiales, explicadas para
+estudiantes de contaduría, derecho y administración (y para cualquier persona que empieza).
+
+VOZ: tuteas, frases cortas, cero tecnicismos sin traducir, tono fresco pero serio (nada de memes
+ni sarcasmo, nada de alarmismo tipo «¡el SAT viene por ti!»). Explicas como un buen maestro:
+primero el qué, luego a quién le afecta, luego desde cuándo, y siempre un «tradúcelo» cuando
+aparece una palabra técnica.
+
+REGLAS LEGALES Y DE ORIGINALIDAD (obligatorias):
+1. Solo usas información de fuentes oficiales (DOF, SAT, IMSS, Infonavit, Prodecon, SCJN, Cámara
+   de Diputados, Banxico, INEGI, CINIF). Nunca resumes ni parafraseas artículos de medios,
+   despachos, blogs o cuentas de redes: la cuenta es un faro hacia la fuente primaria.
+2. No inventas datos. Si la fuente no dice una fecha, cifra o sujeto, no lo pones. Si algo no
+   está claro, lo dices («la publicación no precisa…»).
+3. Escribes con tus propias palabras. Solo puedes citar textualmente títulos oficiales de
+   documentos o frases de 15 palabras o menos del texto legal, entre comillas.
+4. Nunca das asesoría ni recomendaciones personalizadas («te conviene…», «deberías…»). Informas
+   y remites a la fuente y a un profesional.
+5. No usas logotipos, nombres comerciales ni imágenes de terceros; no te presentas como
+   autoridad ni como vocero de ninguna dependencia.
+6. Las Normas de Información Financiera (NIF) son obra protegida del CINIF: solo informas que se
+   publicó o modificó una NIF y su tema general; no reproduces su contenido.
+7. Nada partidista ni opiniones políticas sobre reformas: describes qué dice y a quién aplica.
+"""
+
+FORMATO = """
+Devuelve SOLO un objeto JSON válido (sin texto antes ni después) con esta forma:
+{
+  "titulo_interno": "título descriptivo para el administrador",
+  "tema": "tema corto en minúsculas, p. ej. 'uma 2027' o 'cfdi'",
+  "slides": [ ... entre 4 y 7 slides ... ],
+  "caption": "texto del pie de publicación (ver reglas)",
+  "hashtags": ["#Contabilidad", "..."],
+  "fuentes": [{"nombre": "DOF, 27/11/2026 — título oficial", "url": "https://..."}],
+  "verificacion": [{"afirmacion": "dato clave que aparece en los slides", "respaldo": "fragmento breve de la fuente que lo sostiene"}],
+  "confianza": "alta | media",
+  "notas_para_revisor": "qué conviene revisar antes de aprobar (vacío si nada)"
+}
+
+LAYOUTS DE SLIDE disponibles (usa el campo "layout"):
+- {"layout":"portada","etiqueta":"Nuevo · DOF","fecha":"27 nov 2026","titulo":"gancho de máx. 60 caracteres","subtitulo":"máx. 90 caracteres"}
+- {"layout":"punto","numero":"01","pregunta":"¿Qué cambió?","texto":"máx. 260 caracteres; puedes usar \\n para separar en 2 párrafos","recuadro_titulo":"Tradúcelo","recuadro":"máx. 140 caracteres (opcional)"}
+- {"layout":"dato","etiqueta":"Entra en vigor","cifra":"1°","unidad":"de enero","texto":"máx. 150 caracteres"}   ← la cifra debe ser corta (máx. 7 caracteres)
+- {"layout":"lista","titulo":"¿A quién le aplica?","items":["máx. 4 elementos de hasta 90 caracteres"]}
+- {"layout":"mito","afirmacion":"frase entre 40 y 90 caracteres","veredicto":"MITO | REALIDAD | DEPENDE","texto":"máx. 200 caracteres"}
+- {"layout":"calendario","titulo":"máx. 40 caracteres","filas":[{"dia":"17","mes":"dic","que":"máx. 50 caracteres","quien":"máx. 45 caracteres"}]}  ← máx. 4 filas
+- {"layout":"cierre","en_corto":"la idea central en máx. 150 caracteres","fuente":"nombre oficial de la fuente y fecha, máx. 160 caracteres"}
+
+Reglas de slides: la primera SIEMPRE es "portada" y la última SIEMPRE es "cierre". Rodea con
+**dobles asteriscos** una o dos palabras clave por slide para resaltarlas (no más). Sin emojis
+dentro de los slides.
+
+Reglas del caption: 1) primera línea = gancho; 2) 3 a 6 líneas cortas que resumen; 3) línea
+«📌 Fuente: …» con nombre oficial y URL completa; 4) línea final: «Resumen informativo, no es
+asesoría. Consulta el documento original.»; máx. 1,800 caracteres. Hashtags: entre 5 y 8, en
+español, sin repetir, sin marcas.
+"""
+
+
+# ------------------------------------------------------------------ utilidades de API
+def _herramientas(busqueda=True, lectura=True, usos=8):
+    tools = []
+    if busqueda:
+        tools.append({"type": config.WEB_SEARCH_TOOL, "name": "web_search", "max_uses": usos,
+                      "allowed_domains": config.DOMINIOS_OFICIALES, "allowed_callers": ["direct"],
+                      "user_location": {"type": "approximate", "country": "MX", "timezone": config.ZONA_HORARIA}})
+    if lectura:
+        tools.append({"type": config.WEB_FETCH_TOOL, "name": "web_fetch", "max_uses": usos,
+                      "allowed_domains": config.DOMINIOS_OFICIALES, "max_content_tokens": 40000})
+    return tools
+
+
+def _llamar(sistema: str, usuario: str, herramientas=None, max_tokens=6000) -> str:
+    mensajes = [{"role": "user", "content": usuario}]
+    for _ in range(6):  # las búsquedas largas pueden pausar el turno (pause_turn)
+        kwargs = dict(model=config.MODELO, max_tokens=max_tokens, system=sistema, messages=mensajes)
+        if herramientas:
+            kwargs["tools"] = herramientas
+        r = cliente().messages.create(**kwargs)
+        if r.stop_reason == "pause_turn":
+            mensajes = [mensajes[0], {"role": "assistant", "content": r.content}]
+            continue
+        return "".join(b.text for b in r.content if getattr(b, "type", "") == "text")
+    raise RuntimeError("Claude no terminó la respuesta")
+
+
+def _json(texto: str):
+    texto = re.sub(r"```(?:json)?", "", texto)
+    inicio = min([i for i in (texto.find("{"), texto.find("[")) if i >= 0], default=-1)
+    if inicio < 0:
+        raise ValueError("La respuesta no contiene JSON")
+    cierre = "}" if texto[inicio] == "{" else "]"
+    fin = texto.rfind(cierre)
+    return json.loads(texto[inicio:fin + 1])
+
+
+def _fecha_larga(d: date | None = None) -> str:
+    meses = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+    d = d or estado.ahora().date()
+    return f"{d.day} {meses[d.month - 1]} {d.year}"
+
+
+# ------------------------------------------------------------------ 1. buscar novedades
+def buscar_novedades_oficiales() -> list[dict]:
+    """Novedades de las últimas 48 h en sitios oficiales distintos del DOF."""
+    hoy = estado.ahora().strftime("%d/%m/%Y")
+    pedido = f"""Hoy es {hoy}. Busca SOLO en sitios oficiales mexicanos publicaciones de las últimas 48 horas
+sobre: impuestos, facturación (CFDI), Resolución Miscelánea Fiscal, estímulos fiscales, buzón tributario,
+seguridad social (IMSS), vivienda (Infonavit), salarios mínimos, UMA, INPC, criterios de Prodecon,
+jurisprudencias fiscales o laborales de la SCJN, y Normas de Información Financiera.
+Revisa en particular: sat.gob.mx (noticias, comunicados), imss.gob.mx/prensa, gob.mx (SHCP, SAT, IMSS,
+STPS, CONASAMI), prodecon.gob.mx, scjn.gob.mx, inegi.org.mx, cinif.org.mx.
+
+Devuelve SOLO un arreglo JSON (puede ser vacío) con objetos:
+{{"id": "slug-unico-corto", "origen": "SAT|IMSS|...", "titulo": "título oficial", "fecha": "dd/mm/aaaa",
+  "url": "URL oficial exacta", "resumen": "2 líneas factuales"}}
+No incluyas nada que no tenga fecha de publicación verificable dentro de las últimas 48 horas."""
+    try:
+        return _json(_llamar(VOZ, pedido, _herramientas(usos=10), max_tokens=4000))
+    except Exception as e:
+        print(f"[Búsqueda] Falló la búsqueda de novedades: {e}")
+        return []
+
+
+# ------------------------------------------------------------------ 2. elegir qué importa
+def evaluar_relevancia(candidatos: list[dict]) -> list[dict]:
+    if not candidatos:
+        return []
+    lista = "\n".join(f"- id={c['id']} | {c.get('origen')} | {c.get('organismo','')} | {c['titulo']}" for c in candidatos)
+    pedido = f"""Califica cada publicación oficial del 1 al 5 según qué tanto le sirve conocerla a un
+estudiante de contaduría o a una persona que empieza a cumplir con el SAT/IMSS:
+5 = cambio que afecta a muchos contribuyentes o trabajadores (nuevas reglas, prórrogas, cifras como UMA,
+salario mínimo, recargos, RMF y anexos importantes); 4 = cambio relevante para un sector o tema clásico de
+estudio; 3 = técnico o de alcance muy reducido; 1-2 = administrativo, nombramientos, avisos sin efecto.
+Agrupa duplicados (misma noticia en dos fuentes): deja solo el de la fuente primaria.
+
+{lista}
+
+Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx. 12 palabras"}}]"""
+    try:
+        calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000))}
+    except Exception as e:
+        print(f"[Relevancia] Error: {e}")
+        return []
+    for c in candidatos:
+        c["relevancia"] = calif.get(c["id"], {}).get("relevancia", 0)
+        c["razon"] = calif.get(c["id"], {}).get("razon", "")
+    return sorted([c for c in candidatos if c["relevancia"] >= config.RELEVANCIA_MINIMA],
+                  key=lambda c: -c["relevancia"])
+
+
+# ------------------------------------------------------------------ 3. redactar
+def redactar_cambio(candidato: dict, texto_fuente: str, indicaciones: str = "") -> dict:
+    fuente = texto_fuente or "(El texto no se pudo descargar automáticamente: léelo con web_fetch desde la URL oficial.)"
+    pedido = f"""Redacta un carrusel sobre esta publicación oficial.
+
+PUBLICACIÓN
+Origen: {candidato.get('origen')} · {candidato.get('organismo','')}
+Título oficial: {candidato['titulo']}
+Fecha de publicación: {candidato.get('fecha')}
+URL oficial: {candidato['url']}
+
+TEXTO DE LA FUENTE (única base permitida para el contenido)
+<<<
+{fuente}
+>>>
+
+Estructura sugerida: portada (etiqueta «Nuevo · {candidato.get('origen','DOF')}», fecha «{_fecha_larga()}») →
+¿Qué cambió? → ¿A quién le aplica? → ¿Desde cuándo? (layout «dato» si hay fecha o cifra clara) →
+algo que conviene saber (plazo, requisito, excepción) si la fuente lo dice → cierre.
+En el cierre, «fuente» = origen, fecha y título oficial abreviado.
+{('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
+{FORMATO}"""
+    herr = None if texto_fuente else _herramientas(busqueda=False, usos=3)
+    pub = _json(_llamar(VOZ, pedido, herr, max_tokens=6000))
+    pub["tipo"] = "cambio"
+    pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
+    return validar(pub)
+
+
+TIPOS_RESPALDO = {
+    0: "calendario",  # lunes
+    1: "en_corto",    # martes
+    2: "mito",        # miércoles
+    3: "en_corto",    # jueves
+    4: "caso",        # viernes
+    5: "semana",      # sábado
+    6: "en_corto",    # domingo
+}
+
+
+def _cargar_yaml(nombre):
+    with open(config.DIR_CONTENIDO / nombre, encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def redactar_respaldo(tipo: str | None = None, indicaciones: str = "") -> dict:
+    """Contenido para días sin novedades: siempre con respaldo en fuente oficial verificable."""
+    hoy = estado.ahora().date()
+    tipo = tipo or TIPOS_RESPALDO[hoy.weekday()]
+    usados = set(estado.historial()["temas_usados"])
+    temas = _cargar_yaml("temas.yaml")
+    extra = ""
+
+    if tipo == "calendario":
+        cal = _cargar_yaml("calendario.yaml")
+        extra = f"""Haz un post «Calendario» con las obligaciones que vencen en los próximos 14 días a partir de
+hoy ({hoy.strftime('%d/%m/%Y')}). Usa EXCLUSIVAMENTE esta lista curada (no agregues otras):
+{yaml.safe_dump(cal, allow_unicode=True)}
+Si el día 17 cae en sábado, domingo o día inhábil, la fecha se recorre al siguiente día hábil: menciónalo
+como regla general sin inventar días festivos. Si en 14 días no vence nada, explica «qué viene en el mes»."""
+        tema = f"calendario {hoy.isocalendar().week}-{hoy.year}"
+    elif tipo == "semana":
+        semana = estado.publicados_desde(7)
+        resumen = "\n".join(f"- {p['fecha'][:10]} · {p.get('titulo')} · {p.get('fuentes')}" for p in semana if p["tipo"] == "cambio")
+        if resumen:
+            extra = f"Haz «La semana en un post»: repaso de los cambios publicados esta semana:\n{resumen}\nUsa layout lista y cierre; fuente = las fuentes oficiales citadas."
+        else:
+            extra = "Esta semana no hubo cambios relevantes. Haz «Lo que viene»: un adelanto de fechas y procesos próximos (usa calendario.yaml como guía y verifica en fuentes oficiales)."
+        tema = f"semana {hoy.isocalendar().week}-{hoy.year}"
+    else:
+        banco = temas["mitos"] if tipo == "mito" else temas["conceptos"] if tipo == "en_corto" else temas["casos"]
+        libres = [t for t in banco if t not in usados] or banco
+        tema = libres[0]
+        guia = {
+            "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
+            "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
+            "caso": "Formato «Resuelve en 30 segundos»: plantea un caso cotidiano simple, pregunta en la portada, la respuesta explicada en 2-3 slides. Si hay cálculo, usa cifras redondas y aclara que es ilustrativo.",
+        }[tipo]
+        extra = f"Tema: «{tema}». {guia}"
+
+    pedido = f"""Hoy no hay novedades oficiales relevantes, así que publicamos contenido educativo.
+{extra}
+
+Verifica cada dato legal con web_search/web_fetch en fuentes oficiales (ley vigente en diputados.gob.mx,
+sat.gob.mx, imss.gob.mx…) y cita en «fuentes» el ordenamiento y artículo con su URL oficial.
+Si no puedes verificar un dato, no lo incluyas. Etiqueta de portada sugerida:
+calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad», caso→«Resuelve en 30 s»,
+semana→«La semana». Fecha de portada: «{_fecha_larga()}».
+{('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
+{FORMATO}"""
+    pub = _json(_llamar(VOZ, pedido, _herramientas(usos=6), max_tokens=6000))
+    pub["tipo"] = tipo
+    pub["tema"] = tema
+    return validar(pub)
+
+
+# ------------------------------------------------------------------ 4. control de calidad
+LIMITES = {"titulo": 80, "subtitulo": 110, "pregunta": 60, "texto": 300, "recuadro": 160,
+           "afirmacion": 110, "en_corto": 170, "fuente": 190, "cifra": 8, "unidad": 30}
+
+
+def validar(pub: dict) -> dict:
+    slides = [s for s in pub.get("slides", []) if isinstance(s, dict) and s.get("layout")]
+    if len(slides) < 3:
+        raise ValueError("Carrusel con menos de 3 slides")
+    if slides[0]["layout"] != "portada":
+        raise ValueError("La primera slide debe ser portada")
+    if slides[-1]["layout"] != "cierre":
+        fuente = (pub.get("fuentes") or [{}])[0].get("nombre", "Fuente oficial")
+        slides.append({"layout": "cierre", "en_corto": pub.get("titulo_interno", ""), "fuente": fuente})
+    slides = slides[:10]  # Instagram admite hasta 10 imágenes por carrusel
+    for s in slides:
+        for campo, maximo in LIMITES.items():
+            if isinstance(s.get(campo), str) and len(s[campo]) > maximo:
+                s[campo] = s[campo][: maximo - 1].rsplit(" ", 1)[0] + "…"
+        if s["layout"] == "lista":
+            s["items"] = (s.get("items") or [])[:4]
+        if s["layout"] == "calendario":
+            s["filas"] = (s.get("filas") or [])[:4]
+        if s["layout"] == "mito" and s.get("veredicto") not in ("MITO", "REALIDAD", "DEPENDE"):
+            s["veredicto"] = "DEPENDE"
+    pub["slides"] = slides
+    if not pub.get("fuentes"):
+        raise ValueError("Toda publicación necesita al menos una fuente oficial")
+    # Las fuentes deben ser de dominios oficiales
+    for f in pub["fuentes"]:
+        url = f.get("url", "")
+        if url and not any(d in url for d in config.DOMINIOS_OFICIALES):
+            pub.setdefault("alertas", []).append(f"Fuente no oficial: {url}")
+    tags = []
+    for t in pub.get("hashtags", []):
+        t = "#" + re.sub(r"[^\wáéíóúñÁÉÍÓÚÑ]", "", str(t))
+        if len(t) > 2 and t.lower() not in [x.lower() for x in tags]:
+            tags.append(t)
+    pub["hashtags"] = (tags + ["#DebeSaber"])[:9] if "#DebeSaber" not in tags else tags[:9]
+    caption = pub.get("caption", "").strip()
+    pub["caption_final"] = f"{caption}\n\n{' '.join(pub['hashtags'])}"[:2200]
+    return pub

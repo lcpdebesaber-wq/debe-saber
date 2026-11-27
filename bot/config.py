@@ -1,0 +1,90 @@
+"""Configuración central. Los valores secretos llegan como variables de entorno (GitHub Secrets)."""
+import os
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+# --- Marca ---
+MARCA = "Debe Saber"
+USUARIO_IG = os.environ.get("USUARIO_IG") or "@debesaber.mx"
+
+# --- Claude (redacción) ---
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+MODELO = os.environ.get("MODELO_CLAUDE") or "claude-sonnet-5-5"
+WEB_SEARCH_TOOL = os.environ.get("WEB_SEARCH_TOOL") or "web_search_20260318"
+WEB_FETCH_TOOL = os.environ.get("WEB_FETCH_TOOL") or "web_fetch_20260318"
+
+# Solo fuentes oficiales: la página es un faro que remite a la fuente primaria.
+DOMINIOS_OFICIALES = [
+    "dof.gob.mx",
+    "sidof.segob.gob.mx",
+    "sat.gob.mx",
+    "gob.mx",
+    "imss.gob.mx",
+    "infonavit.org.mx",
+    "prodecon.gob.mx",
+    "scjn.gob.mx",
+    "diputados.gob.mx",
+    "banxico.org.mx",
+    "inegi.org.mx",
+    "cinif.org.mx",
+]
+
+# Dependencias del DOF que nos interesan (coincidencia por texto, sin acentos, en mayúsculas)
+DEPENDENCIAS_DOF = [
+    "HACIENDA Y CREDITO PUBLICO",
+    "SERVICIO DE ADMINISTRACION TRIBUTARIA",
+    "INSTITUTO MEXICANO DEL SEGURO SOCIAL",
+    "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA",
+    "TRABAJO Y PREVISION SOCIAL",
+    "COMISION NACIONAL DE LOS SALARIOS MINIMOS",
+    "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE",
+    "BANCO DE MEXICO",
+    "INSTITUTO NACIONAL DE ESTADISTICA",
+    "SUPREMA CORTE",
+    "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+    "ECONOMIA",
+]
+PALABRAS_CLAVE_DOF = [
+    "FISCAL", "TRIBUT", "IMPUESTO", "ISR", "IVA", "IEPS", "MISCELANEA", "CFDI",
+    "ESTIMULO", "CONTRIBUY", "SEGURO SOCIAL", "CUOTAS", "SALARIO", "UMA",
+    "UNIDAD DE MEDIDA Y ACTUALIZACION", "INPC", "RECARGOS", "DECRETO", "ADUAN",
+    "COMERCIO EXTERIOR", "INFONAVIT", "PTU", "REPSE", "LEY DE INGRESOS",
+]
+
+# --- DOF (servicio oficial SIDOF) ---
+SIDOF_BASES = [
+    "https://sidof.segob.gob.mx/dof/sidof",
+    "https://sidofqa.segob.gob.mx/dof/sidof",
+]
+
+# --- Publicación ---
+MAX_PUBLICACIONES_DIA = int(os.environ.get("MAX_PUBLICACIONES_DIA") or "3")
+RELEVANCIA_MINIMA = int(os.environ.get("RELEVANCIA_MINIMA") or "4")  # escala 1-5
+HORAS_VIGENCIA_BORRADOR = 14  # si no apruebas en este tiempo, el borrador caduca
+
+# --- Telegram (aprobación con un clic) ---
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
+
+# --- Instagram (API de Instagram con inicio de sesión unificado de Meta) ---
+# El token de usuario del sistema que genera el panel de Meta (empieza con «EA…») no caduca
+# y se usa con graph.facebook.com. Si algún día usas un token de inicio de sesión de Instagram
+# (empieza con «IG…»), cambia la variable IG_API a https://graph.instagram.com/v26.0
+IG_USER_ID = os.environ.get("IG_USER_ID", "")
+IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
+IG_API = os.environ.get("IG_API") or "https://graph.facebook.com/v26.0"
+
+# --- Imágenes públicas: Instagram descarga las fotos desde una URL pública ---
+# Por defecto, los JPG se guardan en el propio repositorio (público) y se sirven desde GitHub.
+GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "usuario/debe-saber")
+RAMA = os.environ.get("RAMA_MEDIA", "main")
+URL_MEDIA = os.environ.get(
+    "URL_MEDIA", f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/{RAMA}/media"
+)
+
+# --- Rutas ---
+DIR_ESTADO = RAIZ / "estado"
+DIR_MEDIA = RAIZ / "media"
+DIR_CONTENIDO = RAIZ / "contenido"
+ZONA_HORARIA = "America/Mexico_City"

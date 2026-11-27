@@ -1,0 +1,69 @@
+"""Publicación en Instagram con la API oficial de Meta (graph.facebook.com, token de usuario del sistema)."""
+from __future__ import annotations
+
+import time
+
+import requests
+
+from . import config
+
+
+def _post(ruta: str, datos: dict) -> dict:
+    datos = {**datos, "access_token": config.IG_ACCESS_TOKEN}
+    r = requests.post(f"{config.IG_API}/{ruta}", data=datos, timeout=90)
+    res = r.json()
+    if "error" in res:
+        raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")
+    return res
+
+
+def _get(ruta: str, params: dict) -> dict:
+    params = {**params, "access_token": config.IG_ACCESS_TOKEN}
+    res = requests.get(f"{config.IG_API}/{ruta}", params=params, timeout=60).json()
+    if "error" in res:
+        raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")
+    return res
+
+
+def _esperar(contenedor: str, intentos: int = 20) -> None:
+    for _ in range(intentos):
+        estado = _get(contenedor, {"fields": "status_code"}).get("status_code")
+        if estado == "FINISHED":
+            return
+        if estado in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Contenedor {contenedor} terminó en {estado}")
+        time.sleep(4)
+    raise RuntimeError("Instagram tardó demasiado en procesar las imágenes")
+
+
+def publicar(urls_imagenes: list[str], caption: str, textos_alt: list[str] | None = None) -> tuple[str, str | None]:
+    """Publica una imagen o un carrusel. Devuelve (id de la publicación, enlace permanente)."""
+    uid = config.IG_USER_ID
+    textos_alt = textos_alt or [""] * len(urls_imagenes)
+    if len(urls_imagenes) == 1:
+        cont = _post(f"{uid}/media", {"image_url": urls_imagenes[0], "caption": caption, "alt_text": textos_alt[0]})["id"]
+    else:
+        hijos = []
+        for url, alt in zip(urls_imagenes[:10], textos_alt):
+            hijos.append(_post(f"{uid}/media", {"image_url": url, "is_carousel_item": "true", "alt_text": alt})["id"])
+        for h in hijos:
+            _esperar(h)
+        cont = _post(f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": caption})["id"]
+    _esperar(cont)
+    media_id = _post(f"{uid}/media_publish", {"creation_id": cont})["id"]
+    try:
+        permalink = _get(media_id, {"fields": "permalink"}).get("permalink")
+    except Exception:
+        permalink = None
+    return media_id, permalink
+
+
+def refrescar_token() -> str:
+    """Solo para tokens de inicio de sesión de Instagram (60 días). El token de usuario del
+    sistema que usa Debe Saber no caduca, así que este paso normalmente no hace falta."""
+    r = requests.get("https://graph.instagram.com/refresh_access_token",
+                     params={"grant_type": "ig_refresh_token", "access_token": config.IG_ACCESS_TOKEN},
+                     timeout=60).json()
+    if "access_token" not in r:
+        raise RuntimeError(f"No se pudo renovar el token: {r}")
+    return r["access_token"]

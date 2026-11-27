@@ -1,0 +1,167 @@
+"""Punto de entrada.
+
+  python -m bot.main generar          → busca novedades, redacta y te manda los borradores a Telegram
+  python -m bot.main revisar          → procesa tus clics (publicar / rehacer / descartar)
+  python -m bot.main refrescar_token  → renueva el token de Instagram (lo imprime para guardarlo)
+  python -m bot.main chat_id          → muestra tu chat_id de Telegram (configuración inicial)
+  python -m bot.main demo             → genera imágenes de muestra sin usar ninguna API
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+import requests
+
+from . import config, estado
+
+
+# ------------------------------------------------------------------ ayudas
+def _texto_alt(slide: dict) -> str:
+    partes = [str(v) for k, v in slide.items() if k != "layout" and isinstance(v, str)]
+    for k in ("items",):
+        partes += slide.get(k, [])
+    for f in slide.get("filas", []):
+        partes.append(f"{f.get('dia')} {f.get('mes')}: {f.get('que')}")
+    return re.sub(r"\*\*", "", " · ".join(partes))[:1000]
+
+
+def _nuevo_id(sufijo: str = "") -> str:
+    base = estado.ahora().strftime("%Y%m%d")
+    existentes = [k for k in estado.pendientes() if k.startswith(base)]
+    return f"{base}-{len(existentes) + 1}{sufijo}"
+
+
+def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
+    from . import render, telegram
+    pub["id"] = pid or _nuevo_id()
+    carpeta = config.DIR_MEDIA / pub["id"]
+    imagenes = render.renderizar(pub, carpeta)
+    pub["imagenes"] = [p.name for p in imagenes]
+    pub["textos_alt"] = [_texto_alt(s) for s in pub["slides"]]
+    (carpeta / "publicacion.json").write_text(json.dumps(pub, ensure_ascii=False, indent=2), encoding="utf-8")
+    mensaje_id = telegram.enviar_borrador(pub, imagenes, candidato)
+    estado.guardar_pendiente(pub, mensaje_id, candidato)
+    print(f"Borrador {pub['id']} enviado a Telegram")
+
+
+def _esperando_hoy() -> int:
+    hoy = estado.ahora().date().isoformat()
+    return sum(1 for d in estado.pendientes().values() if d["estado"] == "esperando" and d["creado"].startswith(hoy))
+
+
+# ------------------------------------------------------------------ comandos
+def generar() -> None:
+    from . import editor, fuentes, telegram
+
+    for pid in estado.limpiar_pendientes():
+        telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
+
+    vistos = set(estado.historial()["fuentes_vistas"])
+    candidatos = [c for c in fuentes.notas_dof_recientes() + editor.buscar_novedades_oficiales()
+                  if c.get("id") and c.get("url") and c["id"] not in vistos]
+    print(f"{len(candidatos)} candidatos nuevos")
+    relevantes = editor.evaluar_relevancia(candidatos)
+    estado.marcar_fuentes_vistas([c["id"] for c in candidatos])
+
+    cupo = config.MAX_PUBLICACIONES_DIA - estado.publicados_hoy() - _esperando_hoy()
+    hechos = 0
+    for c in relevantes[:max(cupo, 0)]:
+        try:
+            texto = fuentes.texto_nota_dof(c["codigo"]) if c.get("origen") == "DOF" else ""
+            preparar(editor.redactar_cambio(c, texto), c)
+            hechos += 1
+        except Exception as e:
+            telegram.aviso(f"⚠️ No pude redactar «{c['titulo'][:120]}»: {e}\n{c['url']}")
+
+    if hechos == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
+        try:
+            preparar(editor.redactar_respaldo(), None)
+        except Exception as e:
+            telegram.aviso(f"⚠️ Hoy no hubo novedades y falló el contenido de respaldo: {e}")
+
+
+def revisar() -> None:
+    from . import editor, fuentes, instagram, telegram
+
+    for pid in estado.limpiar_pendientes():
+        telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
+
+    for a in telegram.leer_acciones():
+        if a["accion"] == "estado":
+            p = [f"{k}: {v['estado']}" for k, v in estado.pendientes().items()]
+            telegram.aviso("📊 Publicados hoy: %d\n%s" % (estado.publicados_hoy(), "\n".join(p) or "Sin borradores"))
+            continue
+        if a["accion"] == "respaldo":
+            preparar(editor.redactar_respaldo(), None)
+            continue
+
+        pend = estado.pendientes().get(a["id"])
+        if not pend:
+            telegram.aviso(f"No encontré el borrador {a['id']} (quizá ya caducó).")
+            continue
+        if pend["estado"] != "esperando":
+            telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")
+            continue
+        pub, mid = pend["publicacion"], pend["mensaje_id"]
+
+        if a["accion"] == "des":
+            estado.actualizar_pendiente(a["id"], estado="descartado")
+            telegram.cerrar_ficha(mid, "🗑 Descartado. No se publicará.")
+
+        elif a["accion"] == "pub":
+            urls = [f"{config.URL_MEDIA}/{pub['id']}/{n}" for n in pub["imagenes"]]
+            try:
+                if requests.head(urls[0], timeout=30).status_code != 200:
+                    telegram.aviso("⏳ Las imágenes aún no están en línea; vuelve a tocar «Publicar» en unos minutos.")
+                    continue
+                media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
+                estado.registrar_publicado(pub, media_id, enlace)
+                estado.actualizar_pendiente(a["id"], estado="publicado")
+                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado! {enlace or ''}")
+            except Exception as e:
+                telegram.aviso(f"❌ Instagram rechazó la publicación {a['id']}: {e}")
+
+        elif a["accion"] == "reh":
+            estado.actualizar_pendiente(a["id"], estado="rehecho")
+            telegram.cerrar_ficha(mid, "🔁 Rehaciendo con tus indicaciones…" if a.get("indicaciones") else "🔁 Rehaciendo…")
+            cand = pend.get("candidato")
+            try:
+                if cand:
+                    texto = fuentes.texto_nota_dof(cand["codigo"]) if cand.get("origen") == "DOF" else ""
+                    nueva = editor.redactar_cambio(cand, texto, a.get("indicaciones", ""))
+                else:
+                    nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""))
+                preparar(nueva, cand, pid=f"{a['id'].split('r')[0]}r{estado.ahora().strftime('%H%M')}")
+            except Exception as e:
+                telegram.aviso(f"⚠️ No pude rehacer {a['id']}: {e}")
+
+
+def refrescar_token() -> None:
+    from . import instagram
+    print(instagram.refrescar_token())
+
+
+def chat_id() -> None:
+    r = requests.get(f"https://api.telegram.org/bot{config.TELEGRAM_TOKEN}/getUpdates", timeout=30).json()
+    ids = {u["message"]["chat"]["id"] for u in r.get("result", []) if "message" in u}
+    print("Chats que le han escrito al bot:", ids or "ninguno (mándale un mensaje y repite)")
+
+
+def demo() -> None:
+    from . import render
+    for archivo in sorted((config.RAIZ / "muestras").glob("*.json")):
+        pub = json.loads(archivo.read_text(encoding="utf-8"))
+        rutas = render.renderizar(pub, config.RAIZ / "muestras" / pub["id"])
+        print(f"{archivo.name}: {len(rutas)} imágenes en muestras/{pub['id']}/")
+
+
+if __name__ == "__main__":
+    comandos = {"generar": generar, "revisar": revisar, "refrescar_token": refrescar_token,
+                "chat_id": chat_id, "demo": demo}
+    if len(sys.argv) < 2 or sys.argv[1] not in comandos:
+        print(__doc__)
+        sys.exit(1)
+    comandos[sys.argv[1]]()
