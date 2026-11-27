@@ -9,7 +9,7 @@ _token_pagina: str | None = None
 
 
 def activo() -> bool:
-    return bool(config.FB_PAGE_ID and (config.FB_PAGE_TOKEN or config.IG_ACCESS_TOKEN))
+    return config.FACEBOOK_ACTIVO and bool(config.FB_PAGE_ID and (config.FB_PAGE_TOKEN or config.IG_ACCESS_TOKEN))
 
 
 def _token() -> str:
