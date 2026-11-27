@@ -1,0 +1,87 @@
+{
+  "titulo_interno": "DOF 27/11/2026 · Presupuesto de Egresos de la Federación 2027 (versión básica, pendiente de revisión)",
+  "tema": "presupuesto de egresos 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "etiqueta": "Nuevo · DOF",
+      "fecha": "27 nov 2026",
+      "titulo": "Ya salió el **Presupuesto** de Egresos 2027",
+      "subtitulo": "El DOF publicó el documento que ordena el gasto federal del año"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El 27 de noviembre de 2026, la Presidencia de la República publicó en el DOF el **Presupuesto de Egresos de la Federación** para el ejercicio fiscal 2027.\nEs el documento oficial del gasto público federal de ese año.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Egresos: el dinero que gasta el gobierno federal. Ejercicio fiscal: el año que cubre el presupuesto."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Año que cubre",
+      "cifra": "2027",
+      "unidad": "ejercicio fiscal",
+      "texto": "El presupuesto publicado corresponde al **ejercicio fiscal** 2027, es decir, al año de gasto que ordena este documento."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Dónde lo lees completo?",
+      "texto": "La versión oficial está en el **Diario Oficial de la Federación**, dentro de la sección de la Presidencia de la República.\nAhí puedes leer el texto completo, tal como se publicó.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "DOF: el diario donde se publican leyes y decretos para que tengan efecto oficial."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El DOF publicó el **Presupuesto de Egresos** de la Federación 2027. Léelo completo en la fuente oficial.",
+      "fuente": "DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027"
+    }
+  ],
+  "caption": "Ya se publicó el Presupuesto de Egresos de la Federación 2027.\n\nEl 27 de noviembre de 2026, la Presidencia de la República lo publicó en el DOF.\nCorresponde al ejercicio fiscal 2027, o sea, al año de gasto que ordena.\nEgresos = el dinero que gasta el gobierno federal.\nLa versión completa está en el sitio oficial del DOF.\n\n📌 Fuente: DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027. https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#Contabilidad",
+    "#FinanzasPúblicas",
+    "#Presupuesto",
+    "#Egresos2027",
+    "#Derecho",
+    "#Administración",
+    "#EstudiantesDeContaduría",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La Presidencia de la República publicó en el DOF el Presupuesto de Egresos de la Federación 2027 el 27 de noviembre de 2026.",
+      "respaldo": "Datos de la publicación: origen DOF · Presidencia de la República; fecha 27/11/2026; título oficial «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027»."
+    },
+    {
+      "afirmacion": "El presupuesto corresponde al ejercicio fiscal 2027.",
+      "respaldo": "Título oficial: «Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027»."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No pude leer el texto de la fuente: la URL del DOF no se pudo abrir con web_fetch (error url_not_allowed) y el texto no venía en la solicitud. Por eso el carrusel usa solo el título oficial, la fecha y el origen. No incluye cifras, montos, rubros, fechas de entrada en vigor ni sujetos específicos, porque no los pude confirmar. Las definiciones de «egresos» y «DOF», y la descripción del documento como el que organiza el gasto público federal del año, son explicaciones generales y no vienen de la fuente. Antes de aprobar, abre la nota oficial y confirma esas descripciones. Si el texto trae datos relevantes, como la fecha de vigencia, el monto total o los cambios respecto al año anterior, conviene agregar un slide de «dato» o «lista» con esa información.",
+  "tipo": "cambio",
+  "caption_final": "Ya se publicó el Presupuesto de Egresos de la Federación 2027.\n\nEl 27 de noviembre de 2026, la Presidencia de la República lo publicó en el DOF.\nCorresponde al ejercicio fiscal 2027, o sea, al año de gasto que ordena.\nEgresos = el dinero que gasta el gobierno federal.\nLa versión completa está en el sitio oficial del DOF.\n\n📌 Fuente: DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027. https://www.dof.gob.mx/nota_detalle.php?codigo=5805517&fecha=27/11/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #FinanzasPúblicas #Presupuesto #Egresos2027 #Derecho #Administración #EstudiantesDeContaduría #DebeSaber",
+  "id": "20261127-1r1228",
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "textos_alt": [
+    "Nuevo · DOF · 27 nov 2026 · Ya salió el Presupuesto de Egresos 2027 · El DOF publicó el documento que ordena el gasto federal del año",
+    "01 · ¿Qué cambió? · El 27 de noviembre de 2026, la Presidencia de la República publicó en el DOF el Presupuesto de Egresos de la Federación para el ejercicio fiscal 2027.\nEs el documento oficial del gasto público federal de ese año. · Tradúcelo · Egresos: el dinero que gasta el gobierno federal. Ejercicio fiscal: el año que cubre el presupuesto.",
+    "Año que cubre · 2027 · ejercicio fiscal · El presupuesto publicado corresponde al ejercicio fiscal 2027, es decir, al año de gasto que ordena este documento.",
+    "02 · ¿Dónde lo lees completo? · La versión oficial está en el Diario Oficial de la Federación, dentro de la sección de la Presidencia de la República.\nAhí puedes leer el texto completo, tal como se publicó. · Tradúcelo · DOF: el diario donde se publican leyes y decretos para que tengan efecto oficial.",
+    "El DOF publicó el Presupuesto de Egresos de la Federación 2027. Léelo completo en la fuente oficial. · DOF, 27/11/2026 — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027"
+  ]
+}
