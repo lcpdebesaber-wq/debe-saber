@@ -185,6 +185,36 @@ Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx
                   key=lambda c: -c["relevancia"])
 
 
+# ------------------------------------------------------------------ 2b. PDF enviado por el revisor
+def analizar_documento(texto: str, nombre_archivo: str, ya_publicado: list[dict]) -> dict:
+    """Identifica el documento y revisa si ya publicamos (o tenemos pendiente) algo sobre él."""
+    lista = "\n".join(f"- [{x['estado']}] {x['fecha']} · {x['titulo']} · {x.get('fuente', '')}" for x in ya_publicado) or "(nada todavía)"
+    pedido = f"""El revisor de la cuenta envió un PDF que dice ser un documento oficial.
+Nombre del archivo: {nombre_archivo}
+
+INICIO DEL TEXTO DEL PDF
+<<<
+{texto[:15000]}
+>>>
+
+LO QUE YA PUBLICAMOS O TENEMOS PENDIENTE (últimos 90 días)
+{lista}
+
+Tareas:
+1. Identifica el documento: título oficial, autoridad que lo emite, fecha de publicación y medio (DOF, SAT, etc.).
+2. Busca en sitios oficiales la URL oficial del documento (web_search) si la puedes encontrar con seguridad.
+3. Decide si ya publicamos o tenemos pendiente información de ESTE MISMO documento (no de un tema parecido;
+   una reforma posterior o una nueva versión cuenta como documento distinto).
+
+Devuelve SOLO este JSON:
+{{"titulo_oficial": "...", "origen": "DOF|SAT|IMSS|Infonavit|SCJN|Prodecon|INEGI|Otro", "organismo": "...",
+  "fecha_publicacion": "dd/mm/aaaa o vacío", "url_oficial": "URL oficial o vacío",
+  "es_documento_oficial": true|false, "ya_publicado": true|false,
+  "coincide_con": "título de lo ya publicado o pendiente que coincide, o vacío",
+  "explicacion": "1 o 2 frases para el revisor"}}"""
+    return _llamar_json(VOZ, pedido, _herramientas(lectura=False, usos=4), max_tokens=3000)
+
+
 # ------------------------------------------------------------------ 3. redactar
 def redactar_cambio(candidato: dict, texto_fuente: str, indicaciones: str = "") -> dict:
     fuente = texto_fuente or "(El texto no se pudo descargar automáticamente: léelo con web_fetch desde la URL oficial.)"

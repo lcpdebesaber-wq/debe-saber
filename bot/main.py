@@ -144,6 +144,13 @@ def _atender_una(a: dict) -> None:
             _guardar_en_repo()
             return
 
+        if a["accion"] == "pdf":
+            _pdf_recibido(a)
+            return
+        if a["accion"] in ("pdfgo", "pdfno"):
+            _pdf_decision(a)
+            return
+
         pend = estado.pendientes().get(a["id"])
         if not pend:
             telegram.aviso(f"No encontré el borrador {a['id']} (quizá ya caducó).")
@@ -176,7 +183,12 @@ def _atender_una(a: dict) -> None:
             cand = pend.get("candidato")
             try:
                 if cand:
-                    texto = fuentes.texto_nota_dof(cand["codigo"]) if cand.get("origen") == "DOF" else ""
+                    if cand.get("texto_archivo"):
+                        texto = (config.RAIZ / cand["texto_archivo"]).read_text(encoding="utf-8")
+                    elif cand.get("origen") == "DOF" and cand.get("codigo"):
+                        texto = fuentes.texto_nota_dof(cand["codigo"])
+                    else:
+                        texto = ""
                     nueva = editor.redactar_cambio(cand, texto, a.get("indicaciones", ""))
                 else:
                     nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""))
@@ -185,6 +197,92 @@ def _atender_una(a: dict) -> None:
             except Exception as e:
                 estado.actualizar_pendiente(a["id"], estado="esperando")
                 telegram.aviso(f"⚠️ No pude rehacer {a['id']}: {e}. El borrador anterior sigue disponible.")
+
+
+# ------------------------------------------------------------------ PDF enviado por Telegram
+def _texto_pdf(datos: bytes) -> str:
+    import io
+    from pypdf import PdfReader
+    lector = PdfReader(io.BytesIO(datos))
+    return "\n".join((p.extract_text() or "") for p in lector.pages).strip()
+
+
+def _ya_publicado() -> list[dict]:
+    items = []
+    for p in estado.publicados_desde(90):
+        f = (p.get("fuentes") or [{}])[0]
+        items.append({"estado": "publicado", "fecha": p["fecha"][:10], "titulo": p.get("titulo") or "",
+                      "fuente": f"{f.get('nombre', '')} {f.get('url', '')}"})
+    for pid, d in estado.pendientes().items():
+        if d["estado"] in ("esperando", "caducado"):
+            pub = d.get("publicacion") or {}
+            f = (pub.get("fuentes") or [{}])[0]
+            items.append({"estado": "pendiente", "fecha": d["creado"][:10], "titulo": pub.get("titulo_interno", ""),
+                          "fuente": f"{f.get('nombre', '')} {f.get('url', '')}"})
+    return items[-80:]
+
+
+def _pdf_recibido(a: dict) -> None:
+    from . import editor, telegram
+    datos = telegram.descargar(a["file_id"])
+    texto = _texto_pdf(datos)
+    if len(texto) < 300:
+        telegram.aviso("⚠️ No pude leer texto en ese PDF (parece escaneado o es una imagen). "
+                       "Mándame una versión con texto seleccionable o la liga oficial.")
+        return
+    info = editor.analizar_documento(texto, a["nombre"], _ya_publicado())
+    did = "pdf" + estado.ahora().strftime("%m%d%H%M%S")
+    carpeta = config.DIR_ESTADO / "pdfs"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    (carpeta / f"{did}.txt").write_text(texto[:120000], encoding="utf-8")
+    candidato = {
+        "id": did, "origen": info.get("origen") or "Documento oficial", "organismo": info.get("organismo", ""),
+        "titulo": info.get("titulo_oficial") or a["nombre"], "fecha": info.get("fecha_publicacion", ""),
+        "url": info.get("url_oficial") or "", "texto_archivo": f"estado/pdfs/{did}.txt",
+        "relevancia": "—", "razon": "documento enviado por ti",
+    }
+    pend = estado.cargar("pdfs_en_espera", {})
+    pend[did] = {"candidato": candidato, "indicaciones": a.get("indicaciones", ""), "info": info}
+    estado.guardar("pdfs_en_espera", pend)
+
+    dudas = []
+    if info.get("ya_publicado"):
+        dudas.append(f"🔁 Parece que ya lo cubrimos: «{info.get('coincide_con', '')}».")
+    if not info.get("es_documento_oficial", True):
+        dudas.append("⚠️ No parece un documento oficial.")
+    if dudas:
+        telegram.preguntar(
+            f"📄 {candidato['titulo']}\n" + "\n".join(dudas) + f"\n{info.get('explicacion', '')}\n\n¿Preparo el carrusel de todas formas?",
+            [("📄 Sí, prepararlo", f"pdfgo|{did}"), ("✋ No", f"pdfno|{did}")])
+        _guardar_en_repo()
+        return
+    telegram.aviso(f"✅ No encontré publicaciones previas de «{candidato['titulo']}». Preparo el carrusel…")
+    _pdf_generar(did)
+
+
+def _pdf_decision(a: dict) -> None:
+    pend = estado.cargar("pdfs_en_espera", {})
+    if a["id"] not in pend:
+        from . import telegram
+        telegram.aviso("No encontré ese documento en espera (quizá ya se procesó).")
+        return
+    if a["accion"] == "pdfno":
+        del pend[a["id"]]
+        estado.guardar("pdfs_en_espera", pend)
+        return
+    _pdf_generar(a["id"])
+
+
+def _pdf_generar(did: str) -> None:
+    from . import editor
+    pend = estado.cargar("pdfs_en_espera", {})
+    d = pend.pop(did)
+    estado.guardar("pdfs_en_espera", pend)
+    cand = d["candidato"]
+    texto = (config.RAIZ / cand["texto_archivo"]).read_text(encoding="utf-8")
+    pub = editor.redactar_cambio(cand, texto[:60000], d.get("indicaciones", ""))
+    preparar(pub, cand)
+    _guardar_en_repo()
 
 
 def ciclo() -> None:

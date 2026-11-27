@@ -132,7 +132,9 @@ def leer_acciones(espera: int = 0) -> list[dict]:
     pend = estado.pendientes()
     avisos = {"pub": "🚀 Publicando en Instagram… te confirmo en un momento.",
               "reh": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos.",
-              "des": "🗑 Descartando…"}
+              "des": "🗑 Descartando…",
+              "pdfgo": "📄 Va: preparo el carrusel del documento… llega en 1 a 3 minutos.",
+              "pdfno": "👍 Cancelado, no preparo nada de ese documento."}
     for u in updates:
         tg["offset"] = u["update_id"] + 1
         if "callback_query" in u:
@@ -149,6 +151,17 @@ def leer_acciones(espera: int = 0) -> list[dict]:
         elif "message" in u:
             m = u["message"]
             if str(m["chat"]["id"]) != str(config.TELEGRAM_CHAT_ID):
+                continue
+            doc = m.get("document")
+            if doc and (doc.get("mime_type") == "application/pdf" or doc.get("file_name", "").lower().endswith(".pdf")):
+                if doc.get("file_size", 0) > 20 * 1024 * 1024:
+                    _responder("⚠️ El PDF pesa más de 20 MB, el límite de Telegram para bots. "
+                               "Mándame la parte relevante o la liga oficial.", m.get("message_id"))
+                    continue
+                _responder(f"📄 Recibí «{doc.get('file_name', 'documento.pdf')}». Primero reviso si ya publicamos algo "
+                           "de este documento; luego preparo el carrusel. Te aviso en 2 a 4 minutos.", m.get("message_id"))
+                acciones.append({"accion": "pdf", "file_id": doc["file_id"], "nombre": doc.get("file_name", "documento.pdf"),
+                                 "indicaciones": (m.get("caption") or "").strip()})
                 continue
             texto = (m.get("text") or "").strip()
             pid = _ficha_de(m.get("reply_to_message", {}).get("message_id"), pend)
@@ -169,3 +182,17 @@ def leer_acciones(espera: int = 0) -> list[dict]:
     if acciones:
         escribiendo()
     return acciones
+
+
+def descargar(file_id: str) -> bytes:
+    info = _api("getFile", {"file_id": file_id})
+    url = f"https://api.telegram.org/file/bot{config.TELEGRAM_TOKEN}/{info['file_path']}"
+    r = requests.get(url, timeout=120)
+    r.raise_for_status()
+    return r.content
+
+
+def preguntar(texto: str, botones: list[tuple[str, str]]) -> None:
+    teclado = {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in botones]]}
+    _api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": texto[:4000],
+                         "reply_markup": json.dumps(teclado), "disable_web_page_preview": True})
