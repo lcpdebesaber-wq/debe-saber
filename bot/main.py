@@ -60,8 +60,12 @@ def generar() -> None:
         telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
 
     vistos = set(estado.historial()["fuentes_vistas"])
-    candidatos = [c for c in fuentes.notas_dof_recientes() + editor.buscar_novedades_oficiales()
+    dof = fuentes.notas_dof_recientes()
+    rutinarias = [c for c in dof if c.get("rutinaria")]
+    estado.guardar_rutinarias(rutinarias)  # van al resumen del sábado
+    candidatos = [c for c in [c for c in dof if not c.get("rutinaria")] + editor.buscar_novedades_oficiales()
                   if c.get("id") and c.get("url") and c["id"] not in vistos]
+    print(f"{len(rutinarias)} rutinarias guardadas para el resumen semanal")
     print(f"{len(candidatos)} candidatos nuevos")
     try:
         relevantes = editor.evaluar_relevancia(candidatos)
@@ -80,6 +84,13 @@ def generar() -> None:
         except Exception as e:
             telegram.aviso(f"⚠️ No pude redactar «{c['titulo'][:120]}»: {e}\n{c['url']}")
 
+    es_sabado = estado.ahora().weekday() == 5
+    if es_sabado and hechos > 0 and hechos < max(cupo, 0):
+        # Los sábados siempre sale el resumen semanal, aunque haya novedades
+        try:
+            preparar(editor.redactar_respaldo("semana"), None)
+        except Exception as e:
+            telegram.aviso(f"⚠️ Falló el resumen semanal: {e}")
     if hechos == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
         try:
             preparar(editor.redactar_respaldo(), None)
@@ -88,12 +99,27 @@ def generar() -> None:
 
 
 def revisar() -> None:
-    from . import editor, fuentes, instagram, telegram
+    """Escucha Telegram durante unos minutos y atiende cada clic o respuesta en cuanto llega."""
+    import time
+    from . import telegram
 
     for pid in estado.limpiar_pendientes():
         telegram.aviso(f"⌛ El borrador {pid} caducó sin aprobarse. No se publicó.")
 
-    for a in telegram.leer_acciones():
+    fin = time.time() + config.MINUTOS_ESCUCHA * 60
+    while True:
+        restante = int(fin - time.time())
+        if restante <= 5:
+            break
+        acciones = telegram.leer_acciones(espera=min(30, restante))
+        if acciones:
+            _atender(acciones)
+
+
+def _atender(acciones: list[dict]) -> None:
+    from . import editor, fuentes, instagram, telegram
+
+    for a in acciones:
         if a["accion"] == "estado":
             p = [f"{k}: {v['estado']}" for k, v in estado.pendientes().items()]
             telegram.aviso("📊 Publicados hoy: %d\n%s" % (estado.publicados_hoy(), "\n".join(p) or "Sin borradores"))

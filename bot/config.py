@@ -52,6 +52,17 @@ PALABRAS_CLAVE_DOF = [
     "COMERCIO EXTERIOR", "INFONAVIT", "PTU", "REPSE", "LEY DE INGRESOS",
 ]
 
+# Publicaciones rutinarias del DOF: no se publican solas; se juntan en el resumen del sábado.
+RUTINARIAS_DOF = [
+    "TIPO DE CAMBIO",
+    "TASAS DE INTERES INTERBANCARIAS", "TASA DE INTERES INTERBANCARIA", "TIIE",
+    "UNIDAD DE INVERSION",
+    "ESTIMULOS FISCALES A LA GASOLINA", "ESTIMULO FISCAL A LA GASOLINA",
+    "ESTIMULOS FISCALES APLICABLES A LA ENAJENACION DE GASOLINAS",
+    "CUOTAS COMPLEMENTARIAS", "CUOTAS DISMINUIDAS",
+    "COSTO DE CAPTACION", "COSTO PORCENTUAL PROMEDIO",
+]
+
 # --- DOF (servicio oficial SIDOF) ---
 SIDOF_BASES = [
     "https://sidof.segob.gob.mx/dof/sidof",
@@ -62,6 +73,7 @@ SIDOF_BASES = [
 MAX_PUBLICACIONES_DIA = int(os.environ.get("MAX_PUBLICACIONES_DIA") or "3")
 RELEVANCIA_MINIMA = int(os.environ.get("RELEVANCIA_MINIMA") or "4")  # escala 1-5
 HORAS_VIGENCIA_BORRADOR = 14  # si no apruebas en este tiempo, el borrador caduca
+MINUTOS_ESCUCHA = int(os.environ.get("MINUTOS_ESCUCHA") or "8")  # cuánto escucha Telegram cada revisión
 
 # --- Telegram (aprobación con un clic) ---
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()

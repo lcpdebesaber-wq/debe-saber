@@ -139,7 +139,8 @@ STPS, CONASAMI), prodecon.gob.mx, scjn.gob.mx, inegi.org.mx, cinif.org.mx.
 Devuelve SOLO un arreglo JSON (puede ser vacío) con objetos:
 {{"id": "slug-unico-corto", "origen": "SAT|IMSS|...", "titulo": "título oficial", "fecha": "dd/mm/aaaa",
   "url": "URL oficial exacta", "resumen": "2 líneas factuales"}}
-No incluyas nada que no tenga fecha de publicación verificable dentro de las últimas 48 horas."""
+No incluyas nada que no tenga fecha de publicación verificable dentro de las últimas 48 horas.
+No incluyas indicadores rutinarios (tipo de cambio diario, TIIE, UDIS, estímulos semanales a combustibles)."""
     try:
         return _json(_llamar(VOZ, pedido, _herramientas(usos=10), max_tokens=4000))
     except Exception as e:
@@ -156,7 +157,8 @@ def evaluar_relevancia(candidatos: list[dict]) -> list[dict]:
 estudiante de contaduría o a una persona que empieza a cumplir con el SAT/IMSS:
 5 = cambio que afecta a muchos contribuyentes o trabajadores (nuevas reglas, prórrogas, cifras como UMA,
 salario mínimo, recargos, RMF y anexos importantes); 4 = cambio relevante para un sector o tema clásico de
-estudio; 3 = técnico o de alcance muy reducido; 1-2 = administrativo, nombramientos, avisos sin efecto.
+estudio; 3 = técnico o de alcance muy reducido; 1-2 = administrativo, nombramientos, avisos sin efecto, e
+indicadores rutinarios que se publican cada día o cada semana (tipo de cambio, TIIE, UDIS, estímulos a combustibles).
 Agrupa duplicados (misma noticia en dos fuentes): deja solo el de la fuente primaria.
 
 {lista}
@@ -235,8 +237,14 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
     elif tipo == "semana":
         semana = estado.publicados_desde(7)
         resumen = "\n".join(f"- {p['fecha'][:10]} · {p.get('titulo')} · {p.get('fuentes')}" for p in semana if p["tipo"] == "cambio")
+        rutinas = "\n".join(f"- {r['fecha']} · {r['titulo']} · {r['url']}" for r in estado.rutinarias_semana())
+        bloque_rut = (f"\nIndicadores rutinarios publicados en el DOF esta semana (tipo de cambio, TIIE, UDIS, estímulos a "
+                      f"combustibles). Si sirven, dedica UN slide «Indicadores de la semana» con el dato más reciente de cada "
+                      f"uno (usa web_fetch en sus URL para leer la cifra; si no puedes leerla, solo menciona que se publicó):\n{rutinas}") if rutinas else ""
         if resumen:
-            extra = f"Haz «La semana en un post»: repaso de los cambios publicados esta semana:\n{resumen}\nUsa layout lista y cierre; fuente = las fuentes oficiales citadas."
+            extra = f"Haz «La semana en un post»: repaso de los cambios publicados esta semana:\n{resumen}{bloque_rut}\nUsa layout lista y cierre; fuente = las fuentes oficiales citadas."
+        elif rutinas:
+            extra = f"Haz «La semana en un post»: esta semana no hubo cambios normativos relevantes; resume los indicadores.{bloque_rut}\nUsa layout dato o lista y cierre."
         else:
             extra = "Esta semana no hubo cambios relevantes. Haz «Lo que viene»: un adelanto de fechas y procesos próximos (usa calendario.yaml como guía y verifica en fuentes oficiales)."
         tema = f"semana {hoy.isocalendar().week}-{hoy.year}"

@@ -116,3 +116,27 @@ def limpiar_pendientes() -> list[str]:
             del p[pid]
     guardar("pendientes", p)
     return caducados
+
+
+# ---------- Publicaciones rutinarias (para el resumen del sábado) ----------
+def guardar_rutinarias(items: list[dict]) -> None:
+    r = cargar("rutinarias", [])
+    vistos = {x["id"] for x in r}
+    for it in items:
+        if it["id"] not in vistos:
+            r.append({"id": it["id"], "titulo": it["titulo"], "fecha": it.get("fecha"), "url": it["url"]})
+    guardar("rutinarias", r[-200:])
+
+
+def rutinarias_semana() -> list[dict]:
+    from datetime import date
+    limite = ahora().date() - timedelta(days=7)
+    salida = []
+    for x in cargar("rutinarias", []):
+        try:
+            d, m, a = (int(v) for v in (x.get("fecha") or "").split("/"))
+            if date(a, m, d) >= limite:
+                salida.append(x)
+        except ValueError:
+            continue
+    return salida

@@ -12,7 +12,7 @@ API = "https://api.telegram.org/bot{token}/{metodo}"
 
 
 def _api(metodo: str, datos=None, archivos=None):
-    r = requests.post(API.format(token=config.TELEGRAM_TOKEN, metodo=metodo), data=datos, files=archivos, timeout=60)
+    r = requests.post(API.format(token=config.TELEGRAM_TOKEN, metodo=metodo), data=datos, files=archivos, timeout=90)
     res = r.json()
     if not res.get("ok"):
         raise RuntimeError(f"Telegram {metodo}: {res}")
@@ -74,10 +74,10 @@ def cerrar_ficha(mensaje_id: int, nota: str) -> None:
         print(f"[Telegram] {e}")
 
 
-def leer_acciones() -> list[dict]:
-    """Lee clics y respuestas nuevas. Solo acepta las que vienen de TU chat."""
+def leer_acciones(espera: int = 0) -> list[dict]:
+    """Lee clics y respuestas nuevas (esperando hasta `espera` segundos). Solo acepta las de TU chat."""
     tg = estado.cargar("telegram", {"offset": 0})
-    updates = _api("getUpdates", {"offset": tg["offset"], "timeout": 0,
+    updates = _api("getUpdates", {"offset": tg["offset"], "timeout": espera,
                                   "allowed_updates": json.dumps(["callback_query", "message"])})
     acciones = []
     mapa_mensajes = {d.get("mensaje_id"): pid for pid, d in estado.pendientes().items()}

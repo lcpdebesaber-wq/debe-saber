@@ -60,7 +60,9 @@ def notas_dof(dia: date) -> list[dict]:
         if not n.get("titulo") or not _es_relevante(n):
             continue
         cod = str(n.get("codNota"))
+        titulo_n = _norm(n["titulo"])
         salida.append({
+            "rutinaria": any(r in titulo_n for r in config.RUTINARIAS_DOF),
             "id": f"dof-{cod}",
             "origen": "DOF",
             "codigo": cod,
