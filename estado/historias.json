@@ -1,0 +1,14 @@
+{
+  "h20261128-121012": {
+    "afirmacion": "Si no cumplí un **año** en la empresa, no me toca **aguinaldo**.",
+    "veredicto": "FALSO",
+    "explicacion": "Sí toca: quien no completó el año recibe la **parte proporcional** al tiempo trabajado, aunque ya no esté en la empresa cuando se paga. Tradúcelo: proporcional = por los días que sí laboró.",
+    "fuente": "Ley Federal del Trabajo, art. 87",
+    "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+    "cita": "parte proporcional del mismo, conforme al tiempo que hubieren trabajado, cualquiera que fuere éste",
+    "notas_para_revisor": "Abrí el PDF de la LFT en diputados.gob.mx. La portada dice «Última Reforma DOF 14-05-2026». El art. 87 aparece reformado el 16-12-2024 en el primer párrafo, que fija el pago antes del 20 de diciembre y un mínimo de 15 días de salario. El segundo párrafo, el de la parte proporcional, viene de la reforma del DOF 31-12-1975 y no ha cambiado. Comprueba que no haya reformas posteriores al 14-05-2026, porque hay iniciativas para subir los días de aguinaldo y ninguna está en el texto vigente. La cita tiene 14 palabras. El art. 87 aplica a trabajadores regidos por la LFT, no a los del apartado B (servidores públicos). Para la próxima historia se puede usar «el aguinaldo se paga antes del 20 de diciembre» como VERDADERO.",
+    "fecha": "2026-11-28",
+    "estado": "esperando",
+    "mensaje_id": 127
+  }
+}
