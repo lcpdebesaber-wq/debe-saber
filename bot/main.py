@@ -114,6 +114,30 @@ def _publicar_facebook(urls: list[str], pub: dict) -> str:
         return f"\n⚠️ Facebook no se publicó: {e}"
 
 
+BLOQUEOS_META = ("api access blocked", "unusual activity", "actividad inusual", "checkpoint",
+                  "temporarily blocked", "account has been restricted", "(#368)", "code\": 368")
+
+
+def _explicar_error_meta(pid: str, e: Exception) -> str:
+    """Traduce los rechazos de Meta a instrucciones claras. El borrador siempre se conserva."""
+    txt = str(e)
+    bajo = txt.lower()
+    if any(b in bajo for b in BLOQUEOS_META):
+        return (f"🔒 Meta bloqueó temporalmente la cuenta de desarrollador (actividad inusual), así que no pudo "
+                f"publicarse {pid}. No es una falla del bot.\n\n"
+                "Qué hacer:\n1. Entra a https://developers.facebook.com/apps/ con la cuenta Debe Saber.\n"
+                "2. Toca «Confirmar cuenta» y sigue los pasos (código por correo y «No soy un robot»).\n"
+                "3. Vuelve a tocar «Publicar» en la ficha: el borrador sigue disponible 7 días.")
+    if "error validating access token" in bajo or "session has expired" in bajo or "(#190)" in bajo or "code\": 190" in bajo:
+        return (f"🔑 El permiso (token) de Instagram dejó de ser válido, así que no pudo publicarse {pid}. "
+                "Suele pasar si cambiaste la contraseña de Facebook o Meta pidió confirmar la cuenta. "
+                "Avísame y lo renovamos; el borrador sigue disponible 7 días.")
+    if "rate limit" in bajo or "(#4)" in bajo or "(#32)" in bajo or "too many" in bajo:
+        return (f"⏳ Meta pidió esperar (límite de solicitudes) al publicar {pid}. "
+                "Vuelve a tocar «Publicar» en una hora; el borrador sigue disponible.")
+    return f"❌ Instagram rechazó la publicación {pid}: {txt}\nEl borrador sigue disponible: puedes volver a tocar «Publicar»."
+
+
 def _publicar_reels(pub: dict) -> str:
     """Publica el Reel del borrador en Instagram y Facebook. Un fallo aquí no afecta al carrusel."""
     from . import facebook, instagram
@@ -325,7 +349,7 @@ def _atender_una(a: dict) -> None:
                 linea_reel = _publicar_reels(pub)
                 telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}{linea_reel}")
             except Exception as e:
-                telegram.aviso(f"❌ Instagram rechazó la publicación {a['id']}: {e}")
+                telegram.aviso(_explicar_error_meta(a["id"], e))
 
         elif a["accion"] == "reh":
             estado.actualizar_pendiente(a["id"], estado="rehecho")
