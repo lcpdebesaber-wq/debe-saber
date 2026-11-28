@@ -155,7 +155,10 @@ def leer_acciones(espera: int = 0) -> list[dict]:
               "reh": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos.",
               "des": "🗑 Descartando…",
               "pdfgo": "📄 Va: preparo el carrusel del documento… llega en 1 a 3 minutos.",
-              "pdfno": "👍 Cancelado, no preparo nada de ese documento."}
+              "pdfno": "👍 Cancelado, no preparo nada de ese documento.",
+              "hok": "✅ Historia aprobada.",
+              "hreh": "🔁 Preparo otra historia… llega en 1 a 3 minutos.",
+              "hdes": "🗑 Historia descartada: hoy no habrá historia."}
     for u in updates:
         tg["offset"] = u["update_id"] + 1
         if "callback_query" in u:
@@ -217,3 +220,20 @@ def preguntar(texto: str, botones: list[tuple[str, str]]) -> None:
     teclado = {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in botones]]}
     _api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": texto[:4000],
                          "reply_markup": json.dumps(teclado), "disable_web_page_preview": True})
+
+
+def enviar_historia(hid: str, h: dict, video, hora: str) -> int:
+    """Manda el video de la historia con su ficha y botones. Devuelve el id del mensaje de la ficha."""
+    _api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "supports_streaming": "true", "width": 1080, "height": 1920,
+                       "caption": f"📱 HISTORIA · ¿Verdadero o falso? · se publica a las {hora}"},
+         {"video": ("historia.mp4", video.read_bytes(), "video/mp4")})
+    ficha = (f"📱 HISTORIA DEL DÍA ({hid})\n\n«{h['afirmacion'].replace('**', '')}»\n➡️ {h['veredicto']}\n\n"
+             f"{h['explicacion'].replace('**', '')}\n\n📚 FUENTE\n{h['fuente']}\n{h.get('url', '')}\n"
+             f"↳ «{h.get('cita', '')}»\n\n🔎 Para revisar: {h.get('notas_para_revisor') or '—'}\n\n"
+             f"Si la apruebas, sale a las {hora}. Si la apruebas después de esa hora, sale en cuanto la apruebes (hasta las 22:30).")
+    teclado = {"inline_keyboard": [[{"text": "✅ Aprobar", "callback_data": f"hok|{hid}"},
+                                    {"text": "🔁 Otra", "callback_data": f"hreh|{hid}"},
+                                    {"text": "🗑 Hoy no", "callback_data": f"hdes|{hid}"}]]}
+    r = _api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": ficha[:4000],
+                             "reply_markup": json.dumps(teclado), "disable_web_page_preview": True})
+    return r["message_id"]

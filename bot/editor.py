@@ -373,3 +373,38 @@ def validar(pub: dict) -> dict:
     caption = pub.get("caption", "").strip()
     pub["caption_final"] = f"{caption}\n\n{' '.join(pub['hashtags'])}"[:2200]
     return pub
+
+
+# ------------------------------------------------------------------ historia diaria «¿Verdadero o falso?»
+def redactar_vf(usadas: list[str], indicaciones: str = "") -> dict:
+    """Una afirmación que mucha gente cree (o duda), verificada contra el texto oficial vigente."""
+    hoy = estado.ahora().strftime("%d/%m/%Y")
+    previas = "\n".join(f"- {u}" for u in usadas[-60:]) or "(ninguna)"
+    pedido = f"""Hoy es {hoy}. Prepara la historia diaria «¿Verdadero o falso?» de la cuenta.
+
+Elige UNA afirmación corta sobre impuestos, facturación, SAT, IMSS, Infonavit, nómina o contabilidad básica
+que estudiantes o personas que empiezan a cumplir suelen creer o dudar (mitos comunes, cifras, plazos, obligaciones).
+Alterna: unas veces la respuesta es VERDADERO y otras FALSO. Prefiere temas útiles en estas fechas.
+
+NO repitas ni parafrasees estas afirmaciones ya usadas:
+{previas}
+
+OBLIGATORIO: antes de responder, abre con web_fetch el texto oficial vigente (ley en diputados.gob.mx, RMF en
+sat.gob.mx o dof.gob.mx, etc.) y confirma la respuesta. Si no puedes confirmarla con el texto, elige otra afirmación.
+{('Indicaciones del revisor: ' + indicaciones) if indicaciones else ''}
+
+Devuelve SOLO este JSON:
+{{"afirmacion": "máx. 110 caracteres, en primera persona o coloquial; marca con **asteriscos** 1 a 3 palabras clave",
+  "veredicto": "VERDADERO" | "FALSO",
+  "explicacion": "máx. 230 caracteres, clara para un estudiante; marca con **asteriscos** la idea clave; sin consejos personalizados",
+  "fuente": "ley o regla y artículo, máx. 60 caracteres (p. ej. «Ley del ISR, art. 150»)",
+  "url": "URL oficial que abriste",
+  "cita": "fragmento textual corto (máx. 25 palabras) del texto oficial que lo respalda",
+  "notas_para_revisor": "dudas, vigencia o matices que el revisor debe comprobar"}}"""
+    h = _llamar_json(VOZ, pedido, _herramientas(busqueda=True, lectura=True, usos=4), max_tokens=4000)
+    if h.get("veredicto") not in ("VERDADERO", "FALSO"):
+        raise ValueError("La historia no trae veredicto VERDADERO o FALSO")
+    for campo, maximo in (("afirmacion", 130), ("explicacion", 260), ("fuente", 80)):
+        if len(str(h.get(campo, ""))) > maximo:
+            raise ValueError(f"El campo {campo} es demasiado largo para la historia")
+    return h

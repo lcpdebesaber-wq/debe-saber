@@ -277,8 +277,12 @@ def revisar() -> None:
         if restante <= 5:
             break
         if time.time() >= proxima_moderacion:
-            proxima_moderacion = time.time() + 5 * 60
+            proxima_moderacion = time.time() + 2 * 60
             _moderar_facebook()
+            try:
+                publicar_historia_si_hora()
+            except Exception as e:
+                print(f"[Historia] {e}")
         try:
             acciones = telegram.leer_acciones(espera=min(30, restante))
         except Exception as e:  # un corte de red no debe tumbar el turno ni perder el estado
@@ -316,6 +320,9 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] in ("pdfgo", "pdfno"):
             _pdf_decision(a)
+            return
+        if a["accion"] in ("hok", "hreh", "hdes"):
+            _atender_historia(a)
             return
 
         pend = estado.pendientes().get(a["id"])
@@ -520,6 +527,103 @@ def sin_comentarios() -> None:
                    + (f"\nFallos: {fallos[0]}" if fallos else ""))
 
 
+# ------------------------------------------------------------------ historia diaria
+def _hhmm(texto: str) -> tuple[int, int]:
+    h, m = texto.split(":")
+    return int(h), int(m)
+
+
+def preparar_historia(indicaciones: str = "") -> None:
+    from . import editor, historia, telegram
+    hoy = estado.ahora().date().isoformat()
+    hid = "h" + estado.ahora().strftime("%Y%m%d-%H%M%S")
+    h = editor.redactar_vf(historia.usadas(), indicaciones)
+    carpeta = config.DIR_MEDIA / hid
+    carpeta.mkdir(parents=True, exist_ok=True)
+    video = historia.renderizar(h, carpeta / "historia.mp4")
+    mid = telegram.enviar_historia(hid, h, video, config.HORA_HISTORIA)
+    hs = estado.cargar("historias", {})
+    hs[hid] = {**h, "fecha": hoy, "estado": "esperando", "mensaje_id": mid}
+    estado.guardar("historias", hs)
+    _guardar_en_repo()
+
+
+def _publicar_historia(hid: str) -> None:
+    from . import instagram, telegram
+    hs = estado.cargar("historias", {})
+    h = hs[hid]
+    try:
+        instagram.publicar_historia(config.DIR_MEDIA / hid / "historia.mp4")
+        h["estado"] = "publicada"
+        telegram.cerrar_ficha(h["mensaje_id"], "📱 ¡Historia publicada en Instagram!")
+    except Exception as e:
+        h["estado"] = "fallida"
+        telegram.aviso(_explicar_error_meta(hid, e).replace("Vuelve a tocar «Publicar» en la ficha: el borrador sigue disponible 7 días.",
+                                                             "La historia de hoy no salió; mañana se prepara otra."))
+    estado.guardar("historias", hs)
+
+
+def historia_si_toca() -> None:
+    """Prepara la historia por la mañana y publica la aprobada a su hora."""
+    from . import telegram
+    if not config.HISTORIA_ACTIVA:
+        return
+    ahora = estado.ahora()
+    hoy = ahora.date().isoformat()
+    actual = (ahora.hour, ahora.minute)
+    control = estado.cargar("control", {})
+    if control.get("historia") != hoy and actual >= _hhmm(config.HORA_PREPARAR_HISTORIA) and actual < _hhmm(config.HORA_HISTORIA):
+        control["historia"] = hoy
+        estado.guardar("control", control)
+        try:
+            preparar_historia()
+        except Exception as e:
+            telegram.aviso(f"⚠️ No pude preparar la historia de hoy: {e}")
+    publicar_historia_si_hora()
+
+
+def publicar_historia_si_hora() -> None:
+    ahora = estado.ahora()
+    actual, hoy = (ahora.hour, ahora.minute), ahora.date().isoformat()
+    if actual >= _hhmm(config.HORA_HISTORIA) and actual <= (22, 30):
+        for hid, h in estado.cargar("historias", {}).items():
+            if h.get("fecha") == hoy and h.get("estado") == "aprobada":
+                _publicar_historia(hid)
+                _guardar_en_repo()
+
+
+def _atender_historia(a: dict) -> None:
+    from . import telegram
+    hs = estado.cargar("historias", {})
+    h = hs.get(a["id"])
+    if not h or h.get("estado") != "esperando":
+        telegram.aviso("Esa historia ya no está disponible (ya se publicó, se descartó o es de otro día).")
+        return
+    ahora = estado.ahora()
+    if a["accion"] == "hdes":
+        h["estado"] = "descartada"
+        estado.guardar("historias", hs)
+        telegram.cerrar_ficha(h["mensaje_id"], "🗑 Historia descartada. Hoy no habrá historia.")
+    elif a["accion"] == "hok":
+        if h["fecha"] != ahora.date().isoformat() or (ahora.hour, ahora.minute) > (22, 30):
+            h["estado"] = "vencida"
+            estado.guardar("historias", hs)
+            telegram.cerrar_ficha(h["mensaje_id"], "⌛ Esta historia era para otro día; no se publicó.")
+            return
+        h["estado"] = "aprobada"
+        estado.guardar("historias", hs)
+        if (ahora.hour, ahora.minute) >= _hhmm(config.HORA_HISTORIA):
+            _publicar_historia(a["id"])
+        else:
+            telegram.cerrar_ficha(h["mensaje_id"], f"✅ Aprobada. Sale hoy a las {config.HORA_HISTORIA}.")
+    elif a["accion"] == "hreh":
+        h["estado"] = "rehecha"
+        estado.guardar("historias", hs)
+        telegram.quitar_botones(h["mensaje_id"])
+        preparar_historia(a.get("indicaciones", ""))
+    _guardar_en_repo()
+
+
 def ciclo() -> None:
     """Un turno del bot (cada ~15 min). Entre 6:30 y 22:30 vigila el DOF cada 20 min y los demás sitios
     oficiales cada 3 h; prepara el respaldo si toca; luego escucha Telegram."""
@@ -552,6 +656,10 @@ def ciclo() -> None:
             telegram.aviso(f"❌ Falló la revisión de novedades: {e}")
     if en_horario:
         respaldo_si_toca()
+        try:
+            historia_si_toca()
+        except Exception as e:
+            telegram.aviso(f"⚠️ Falló la historia del día: {e}")
         _guardar_en_repo()
     revisar()
 

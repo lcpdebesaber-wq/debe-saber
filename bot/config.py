@@ -95,6 +95,10 @@ FACEBOOK_ACTIVO = (os.environ.get("FACEBOOK_ACTIVO") or "si").lower() not in ("n
 # Vigilancia de novedades: DOF cada N minutos (sin costo de IA); otros sitios oficiales cada N horas (usa IA)
 MINUTOS_DOF = int(os.environ.get("MINUTOS_DOF") or 20)
 HORAS_WEB = float(os.environ.get("HORAS_WEB") or 3)
+# Historia diaria «¿Verdadero o falso?»: se prepara por la mañana y sale a esta hora (si la apruebas)
+HISTORIA_ACTIVA = (os.environ.get("HISTORIA_ACTIVA") or "si").lower() not in ("no", "0", "false")
+HORA_HISTORIA = os.environ.get("HORA_HISTORIA") or "19:00"
+HORA_PREPARAR_HISTORIA = os.environ.get("HORA_PREPARAR_HISTORIA") or "08:00"
 # Reels: se generan con cada borrador y se publican junto con el carrusel
 REELS = (os.environ.get("REELS") or "si").lower() not in ("no", "0", "false")
 REEL_EN_FEED = (os.environ.get("REEL_EN_FEED") or "no").lower() in ("si", "sí", "1", "true")

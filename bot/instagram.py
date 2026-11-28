@@ -88,12 +88,19 @@ def publicaciones() -> list[str]:
     return ids
 
 
-def publicar_reel(ruta_video, caption: str, en_feed: bool = False) -> tuple[str, str | None]:
-    """Sube un Reel desde un archivo local (subida reanudable) y lo publica."""
+def publicar_historia(ruta_video) -> str:
+    """Sube una historia de video desde un archivo local y la publica. Devuelve el id."""
+    return publicar_reel(ruta_video, "", tipo="STORIES")[0]
+
+
+def publicar_reel(ruta_video, caption: str, en_feed: bool = False, tipo: str = "REELS") -> tuple[str, str | None]:
+    """Sube un Reel (o una historia, tipo=STORIES) desde un archivo local (subida reanudable) y lo publica."""
     from pathlib import Path
     datos = Path(ruta_video).read_bytes()
-    cont = _post(f"{config.IG_USER_ID}/media", {"media_type": "REELS", "upload_type": "resumable",
-                                               "caption": caption, "share_to_feed": "true" if en_feed else "false"})
+    params = {"media_type": tipo, "upload_type": "resumable"}
+    if tipo == "REELS":
+        params.update(caption=caption, share_to_feed="true" if en_feed else "false")
+    cont = _post(f"{config.IG_USER_ID}/media", params)
     r = requests.post(cont["uri"], data=datos, timeout=300, headers={
         "Authorization": f"OAuth {config.IG_ACCESS_TOKEN}", "offset": "0", "file_size": str(len(datos))})
     if r.status_code >= 300:
