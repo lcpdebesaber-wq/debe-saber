@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import os
-import subprocess
 import tempfile
 from pathlib import Path
 
@@ -31,21 +30,9 @@ def renderizar(h: dict, destino: Path) -> Path:
                 pag.screenshot(path=str(td / f"{fase}.png"))
                 tmp.unlink(missing_ok=True)
             nav.close()
-        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-        for fase, d in SECUENCIA:
-            cmd += ["-loop", "1", "-t", f"{d + 0.3:.2f}", "-i", str(td / f"{fase}.png")]
-        total = sum(d for _, d in SECUENCIA)
-        cmd += ["-f", "lavfi", "-t", f"{total + 0.3:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
-        filtros, previo, desplaz = [], "[0:v]", 0.0
-        for i in range(1, len(SECUENCIA)):
-            desplaz += SECUENCIA[i - 1][1]
-            filtros.append(f"{previo}[{i}:v]xfade=transition={TRANSICIONES[i - 1]}:duration=0.3:offset={desplaz - 0.15:.2f}[v{i}]")
-            previo = f"[v{i}]"
-        filtros.append(f"{previo}fps=30,format=yuv420p[v]")
-        cmd += ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", f"{len(SECUENCIA)}:a",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "128k",
-                "-shortest", "-movflags", "+faststart", str(destino)]
-        subprocess.run(cmd, check=True)
+        from .video import componer
+        componer([td / f"{f}.png" for f, _ in SECUENCIA], [d for _, d in SECUENCIA],
+                 [(t, 0.3) for t in TRANSICIONES], destino)
     return destino
 
 

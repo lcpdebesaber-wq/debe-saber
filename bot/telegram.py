@@ -32,7 +32,16 @@ def _api(metodo: str, datos=None, archivos=None):
     return res["result"]
 
 
+def _limpiar(texto: str) -> str:
+    """Evita mandar a Telegram volcados técnicos larguísimos (comandos completos, rutas del servidor)."""
+    import re
+    texto = re.sub(r"Command '\[.*?\]' (died with <Signals\.\w+: \d+>|returned non-zero exit status \d+)\.?",
+                   "el programa de video falló", texto, flags=re.S)
+    return texto
+
+
 def aviso(texto: str) -> None:
+    texto = _limpiar(texto)
     try:
         _api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": texto[:4000], "disable_web_page_preview": True})
     except Exception as e:

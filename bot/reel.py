@@ -98,20 +98,6 @@ def renderizar(pub: dict, imagenes, destino: Path) -> Path:
             if k > 0:
                 misma = cuadros[k - 1][1] == i
                 transiciones.append(("fade", 0.25) if misma else ("slideup", TRANSICION))
-        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-        for (png, _, _), d in zip(cuadros, ds):
-            cmd += ["-loop", "1", "-t", f"{d + TRANSICION:.2f}", "-i", str(png)]
-        total = sum(ds)
-        cmd += ["-f", "lavfi", "-t", f"{total + TRANSICION:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
-        filtros, previo, desplaz = [], "[0:v]", 0.0
-        for k in range(1, len(cuadros)):
-            tipo, dur = transiciones[k - 1]
-            desplaz += ds[k - 1]
-            filtros.append(f"{previo}[{k}:v]xfade=transition={tipo}:duration={dur}:offset={desplaz - dur / 2:.2f}[v{k}]")
-            previo = f"[v{k}]"
-        filtros.append(f"{previo}fps=30,format=yuv420p[v]")
-        cmd += ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", f"{len(cuadros)}:a",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-profile:v", "high",
-                "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(destino)]
-        subprocess.run(cmd, check=True)
+        from .video import componer
+        componer([c[0] for c in cuadros], ds, transiciones, destino)
     return destino

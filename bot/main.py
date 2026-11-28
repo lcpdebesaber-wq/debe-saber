@@ -118,6 +118,16 @@ BLOQUEOS_META = ("api access blocked", "unusual activity", "actividad inusual", 
                   "temporarily blocked", "account has been restricted", "(#368)", "code\": 368")
 
 
+def _corto(e: Exception, n: int = 220) -> str:
+    """Resumen legible de un error (sin volcar comandos enteros en Telegram)."""
+    t = str(e)
+    if "Command" in t and "died with" in t:
+        t = "el programa de video se cerró inesperadamente"
+    elif "returned non-zero exit status" in t:
+        t = "el programa de video falló"
+    return t if len(t) <= n else t[:n] + "…"
+
+
 def _explicar_error_meta(pid: str, e: Exception) -> str:
     """Traduce los rechazos de Meta a instrucciones claras. El borrador siempre se conserva."""
     txt = str(e)
@@ -510,6 +520,38 @@ def probar_facebook() -> None:
     telegram.aviso(msg)
 
 
+def probar_videos() -> None:
+    """Prueba en el servidor real que la historia y el Reel se generan (sin publicar nada)."""
+    import json as _j
+    from pathlib import Path
+    from . import historia, reel, telegram, video
+    h = {"afirmacion": "Prueba: si gano menos de **$400,000** ya no declaro", "veredicto": "FALSO",
+         "explicacion": "Mensaje de **prueba** del sistema.", "fuente": "Prueba"}
+    res = []
+    for nombre, fn in (("historia", lambda d: historia.renderizar(h, d)),
+                       ("reel", lambda d: reel.renderizar({**_j.loads(Path("muestras/ejemplo_cambio.json").read_text()),
+                                                           "tipo": "cambio"}, None, d))):
+        destino = Path(f"/tmp/prueba_{nombre}.mp4")
+        try:
+            fn(destino)
+            res.append(f"✅ {nombre}: {destino.stat().st_size // 1024} KB")
+        except Exception as e:
+            res.append(f"❌ {nombre}: {_corto(e)}")
+    # plan B forzado
+    original = video._con_transiciones
+    video._con_transiciones = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("falla simulada"))
+    try:
+        historia.renderizar(h, Path("/tmp/prueba_planb.mp4"))
+        res.append("✅ plan B (cortes simples): funciona")
+    except Exception as e:
+        res.append(f"❌ plan B: {_corto(e)}")
+    finally:
+        video._con_transiciones = original
+    msg = "🧪 Prueba de videos en el servidor:\n" + "\n".join(res)
+    print(msg)
+    telegram.aviso(msg)
+
+
 def sin_comentarios() -> None:
     """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
     from . import instagram, telegram
@@ -572,13 +614,21 @@ def historia_si_toca() -> None:
     hoy = ahora.date().isoformat()
     actual = (ahora.hour, ahora.minute)
     control = estado.cargar("control", {})
-    if control.get("historia") != hoy and actual >= _hhmm(config.HORA_PREPARAR_HISTORIA) and actual < _hhmm(config.HORA_HISTORIA):
-        control["historia"] = hoy
+    intentos = control.get("historia_intentos", {})
+    n = intentos.get(hoy, 0)
+    if (control.get("historia") != hoy and n < 3
+            and actual >= _hhmm(config.HORA_PREPARAR_HISTORIA) and actual < _hhmm(config.HORA_HISTORIA)):
+        control["historia_intentos"] = {hoy: n + 1}
         estado.guardar("control", control)
         try:
             preparar_historia()
+            control = estado.cargar("control", {})
+            control["historia"] = hoy
+            estado.guardar("control", control)
         except Exception as e:
-            telegram.aviso(f"⚠️ No pude preparar la historia de hoy: {e}")
+            print(f"[Historia] intento {n + 1} falló: {e}")
+            if n + 1 >= 3:  # solo avisa si ya no se va a reintentar
+                telegram.aviso(f"⚠️ Hoy no pude preparar la historia tras 3 intentos ({_corto(e)}). Mañana lo intento de nuevo.")
     publicar_historia_si_hora()
 
 
@@ -696,7 +746,7 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)
