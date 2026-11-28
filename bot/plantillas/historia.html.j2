@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="estilos.css"><style>
+html,body{width:1080px;height:1920px;margin:0;overflow:hidden}
+.r{position:relative;width:1080px;height:1920px;box-sizing:border-box;padding:230px 90px 200px;display:flex;flex-direction:column;font-family:Inter}
+.a{background:#15191E;color:#fff}.b{background:#B8E62E;color:#15191E}.c{background:#F3F5F2;color:#15191E}
+.marca{position:absolute;top:120px;left:90px;font-family:Bricolage;font-weight:800;font-size:38px}.marca em{font-style:normal;color:#B8E62E}
+.b .marca em,.c .marca em{color:#6E9E12}
+.chip{align-self:flex-start;font-family:Bricolage;font-weight:800;font-size:48px;background:#B8E62E;color:#15191E;padding:12px 32px 16px;border-radius:20px}
+.chip.n{background:#15191E;color:#B8E62E}
+.q{font-family:Bricolage;font-weight:800;font-size:{{ 112 if (h.afirmacion|length) < 85 else 96 }}px;line-height:1.02;letter-spacing:-3px;margin-top:auto}
+.q mark{background:none;color:#B8E62E}
+.hint{margin-top:50px;font-size:44px;color:#A3B2A8;font-weight:600}
+.big{font-family:Bricolage;font-weight:800;font-size:700px;line-height:1;margin:auto;letter-spacing:-30px}
+.sub{text-align:center;font-family:Bricolage;font-weight:800;font-size:64px;margin-top:-120px}
+.sello{align-self:flex-start;margin-top:120px;font-family:Bricolage;font-weight:800;font-size:150px;padding:10px 56px;border:14px solid #D64533;color:#D64533;border-radius:34px;transform:rotate(-5deg)}
+.sello.v{border-color:#4E7A0C;color:#4E7A0C}
+.qq{margin-top:70px;font-size:46px;font-weight:600;color:#5F7A6A;text-decoration:line-through}
+.exp{margin-top:40px;font-size:56px;line-height:1.32;font-weight:600}
+.exp mark{background:#B8E62E;color:#15191E;padding:0 10px;border-radius:10px}
+.fuente{margin-top:auto;font-size:30px;color:#5F7A6A;line-height:1.4}
+.pie{position:absolute;bottom:90px;left:90px;right:90px;font-family:Bricolage;font-weight:800;font-size:40px}
+</style></head><body>{%- set M -%}<div class="marca">debe<em>|</em>saber</div>{%- endset -%}
+{% if fase == 'q' %}
+<div class="r a">{{ M|safe }}<div class="chip">¿Verdadero o falso?</div>
+<div class="q">«{{ h.afirmacion|resaltar }}»</div><div class="hint">Piénsalo… la respuesta en 3 segundos ⏳</div></div>
+{% elif fase == 'r' %}
+<div class="r c">{{ M|safe }}<div class="chip n">La respuesta</div>
+<div class="sello {{ 'v' if h.veredicto == 'VERDADERO' else '' }}">{{ h.veredicto }}</div>
+{% if h.veredicto == 'FALSO' %}<div class="qq">{{ h.afirmacion|striptags|replace('**','') }}</div>{% endif %}
+<div class="exp">{{ h.explicacion|resaltar }}</div>
+<div class="fuente">Fuente: {{ h.fuente }} · Informativo, no es asesoría.</div>
+<div class="pie">Síguenos {{ usuario }} · Una cada día</div></div>
+{% else %}
+<div class="r b">{{ M|safe }}<div class="big">{{ fase }}</div><div class="sub">¿Verdadero o falso?</div></div>
+{% endif %}
+</body></html>
