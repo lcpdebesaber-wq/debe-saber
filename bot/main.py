@@ -331,6 +331,16 @@ def _atender_una(a: dict) -> None:
         if a["accion"] in ("pdfgo", "pdfno"):
             _pdf_decision(a)
             return
+        if a["accion"] == "historia":
+            for h in estado.cargar("historias", {}).values():
+                if h.get("fecha") == estado.ahora().date().isoformat() and h.get("estado") in ("esperando", "aprobada"):
+                    telegram.aviso("Ya hay una historia de hoy pendiente o aprobada. Usa «🔁 Otra» en su ficha si quieres cambiarla.")
+                    return
+            preparar_historia()
+            control = estado.cargar("control", {})
+            control["historia"] = estado.ahora().date().isoformat()
+            estado.guardar("control", control)
+            return
         if a["accion"] in ("hok", "hreh", "hdes"):
             _atender_historia(a)
             return
