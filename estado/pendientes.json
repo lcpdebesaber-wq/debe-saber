@@ -95,7 +95,7 @@
   },
   "20261127-2": {
     "creado": "2026-11-27T12:13-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 13,
     "publicacion": {
       "titulo_interno": "Estímulos fiscales a gasolina y diésel (pesquero y agropecuario) — diciembre 2026: porcentajes en 0 %",
@@ -222,7 +222,7 @@
   },
   "20261127-3": {
     "creado": "2026-11-27T12:13-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 20,
     "publicacion": {
       "titulo_interno": "Banxico: tipo de cambio 19.7040 para obligaciones en moneda extranjera (DOF 26/11/2026)",
