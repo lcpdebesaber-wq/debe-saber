@@ -41,6 +41,57 @@
       ],
       "ig_media_id": "18108237062637623",
       "permalink": "https://www.instagram.com/p/DgQbXjnDJXp/"
+    },
+    {
+      "id": "20261128-100813",
+      "fecha": "2026-11-28T10:26-06:00",
+      "tipo": "semana",
+      "tema": "semana 48-2026",
+      "titulo": "La semana en un post — 28 nov 2026: pago digital como única forma de pago en gasolina, diésel y peajes + indicadores",
+      "fuentes": [
+        {
+          "nombre": "DOF, 27/11/2026 — ACUERDO de la Secretaría de Hacienda y Crédito Público por el que se determinan los sectores estratégicos y actividades relevantes, en términos del artículo 13 de la Ley de Economía Digital para Pagos Digitales y Electrónicos",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805525&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 04/11/2026 — DECRETO por el que se expide la Ley de Economía Digital para Pagos Digitales y Electrónicos (artículo 13)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803017&fecha=04/11/2026"
+        },
+        {
+          "nombre": "DOF — Indicadores: Tipo de cambio y tasas al 27/11/2026",
+          "url": "https://dof.gob.mx/indicadores.php"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805538&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Tasas de interés interbancarias de equilibrio",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805539&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805540&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805619&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805620&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 27/11/2026 — Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805621&fecha=27/11/2026"
+        },
+        {
+          "nombre": "DOF, 26/11/2026 — Acuerdo por el que se dan a conocer los estímulos fiscales a la gasolina y al diésel en los sectores pesquero y agropecuario para el mes de diciembre de 2026",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805363&fecha=26/11/2026"
+        }
+      ],
+      "ig_media_id": "18188260930373989",
+      "permalink": "https://www.instagram.com/p/DgSrhw0lxHD/"
     }
   ],
   "fuentes_vistas": [
@@ -103,6 +154,7 @@
   ],
   "temas_usados": [
     "pagos digitales",
-    "vendo ropa por Instagram: ¿tengo que facturar?"
+    "vendo ropa por Instagram: ¿tengo que facturar?",
+    "semana 48-2026"
   ]
 }
