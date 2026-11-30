@@ -92,6 +92,37 @@
       ],
       "ig_media_id": "18188260930373989",
       "permalink": "https://www.instagram.com/p/DgSrhw0lxHD/"
+    },
+    {
+      "id": "20261129-214432",
+      "fecha": "2026-11-29T21:47-06:00",
+      "tipo": "en_corto",
+      "tema": "qué es el RFC y para qué sirve",
+      "titulo": "Educativo: ¿Qué es el RFC y para qué sirve? (CFF art. 27)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados)",
+          "url": "https://www3.diputados.gob.mx/camara/content/download/205919/502502/file/cff.pdf"
+        },
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (texto de la Cámara de Diputados alojado en el portal del SAT)",
+          "url": "https://wwwmat.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461172468824&ssbinary=true"
+        },
+        {
+          "nombre": "Reglamento del Código Fiscal de la Federación, arts. 22 y 26 (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Estructura de la clave en el Registro Federal de Contribuyentes",
+          "url": "https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176322651&ssbinary=true"
+        },
+        {
+          "nombre": "SAT — Anexo 20, Guía de llenado de los comprobantes fiscales digitales por Internet (RFC de emisor y receptor)",
+          "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/Anexo_20_Guia_de_llenado_CFDI.pdf"
+        }
+      ],
+      "ig_media_id": "18133931729490696",
+      "permalink": "https://www.instagram.com/p/DgWeO3ujdHB/"
     }
   ],
   "fuentes_vistas": [
@@ -157,7 +188,8 @@
   "temas_usados": [
     "pagos digitales",
     "vendo ropa por Instagram: ¿tengo que facturar?",
-    "semana 48-2026"
+    "semana 48-2026",
+    "qué es el RFC y para qué sirve"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
