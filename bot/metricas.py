@@ -78,7 +78,7 @@ def recolectar() -> int:
             n += 1
     estado.guardar("metricas", datos)
     try:
-        cuenta = instagram._get(config.IG_USER_ID, {"fields": "followers_count"})
+        cuenta = instagram._get(config.IG_USER_ID, {"fields": "followers_count"}, _token())
         seg = estado.cargar("seguidores", {})
         seg[ahora.date().isoformat()] = cuenta.get("followers_count")
         estado.guardar("seguidores", dict(sorted(seg.items())[-120:]))
