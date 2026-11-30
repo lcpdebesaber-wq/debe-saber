@@ -18,6 +18,8 @@ PRECIOS = {"claude-sonnet-5-5": (2.0, 10.0), "claude-haiku-5-5": (1.0, 5.0)}
 PRECIO_BUSQUEDA = 0.01  # USD por búsqueda web
 # Límite de texto por página leída con web_fetch (tokens)
 MAX_TOKENS_LECTURA = int(os.environ.get("MAX_TOKENS_LECTURA") or 12000)
+# Consultas por lote (50 % más baratas) para la historia y el post educativo del día siguiente
+USAR_LOTES = (os.environ.get("USAR_LOTES") or "si").lower() not in ("no", "0", "false")
 # Horas de revisión de novedades (DOF y sitios oficiales), hora de México
 HORAS_REVISION = [h.strip() for h in (os.environ.get("HORAS_REVISION") or "08:00,16:00").split(",") if h.strip()]
 WEB_SEARCH_TOOL = os.environ.get("WEB_SEARCH_TOOL") or "web_search_20260318"

@@ -283,9 +283,12 @@ def respaldo_si_toca() -> None:
     else:
         return
     try:
-        preparar(editor.redactar_respaldo(tipo), None)
+        from . import lote
+        hoy_tipo = tipo or editor.TIPOS_RESPALDO[ahora.weekday()]
+        pub = lote.respaldo_de_reserva() if hoy_tipo not in ("semana", "calendario") else None
+        preparar(pub or editor.redactar_respaldo(tipo), None)
     except Exception as e:
-        telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {e}")
+        telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {_corto(e)}")
 
 
 def revisar() -> None:
@@ -608,7 +611,8 @@ def preparar_historia(indicaciones: str = "") -> None:
     from . import editor, historia, telegram
     hoy = estado.ahora().date().isoformat()
     hid = "h" + estado.ahora().strftime("%Y%m%d-%H%M%S")
-    h = editor.redactar_vf(historia.usadas(), indicaciones)
+    from . import lote
+    h = (lote.historia_de_hoy() if not indicaciones else None) or editor.redactar_vf(historia.usadas(), indicaciones)
     carpeta = config.DIR_MEDIA / hid
     carpeta.mkdir(parents=True, exist_ok=True)
     video = historia.renderizar(h, carpeta / "historia.mp4")
@@ -771,6 +775,11 @@ def ciclo() -> None:
                 _guardar_en_repo()
         except Exception as e:
             telegram.aviso(f"❌ Falló la revisión de novedades: {_corto(e)}")
+    if config.USAR_LOTES:
+        from . import lote
+        lote.recoger()
+        if ahora.hour >= 21:
+            lote.encargar()
     if en_horario:
         reporte_consumo_si_toca()
         respaldo_si_toca()

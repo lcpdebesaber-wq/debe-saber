@@ -91,7 +91,7 @@ español, sin repetir, sin marcas.
 TAREA = "otra"  # etiqueta para el reporte de consumo; la pone cada función antes de llamar
 
 
-def _registrar_consumo(modelo: str, u) -> None:
+def _registrar_consumo(modelo: str, u, factor: float = 1.0) -> None:
     try:
         entrada = (getattr(u, "input_tokens", 0) or 0)
         cache_w = (getattr(u, "cache_creation_input_tokens", 0) or 0)
@@ -102,6 +102,7 @@ def _registrar_consumo(modelo: str, u) -> None:
         pin, pout = config.PRECIOS.get(modelo, (2.0, 10.0))
         costo = (entrada * pin + cache_w * pin * 1.25 + cache_r * pin * 0.1 + salida * pout) / 1e6 \
             + busquedas * config.PRECIO_BUSQUEDA
+        costo *= factor
         c = estado.cargar("consumo", {})
         dia = c.setdefault(estado.ahora().date().isoformat(), {})
         t = dia.setdefault(TAREA, {"llamadas": 0, "entrada": 0, "cache": 0, "salida": 0, "busquedas": 0, "usd": 0.0})
@@ -313,9 +314,11 @@ def _cargar_yaml(nombre):
         return yaml.safe_load(f)
 
 
-def redactar_respaldo(tipo: str | None = None, indicaciones: str = "") -> dict:
-    """Contenido para días sin novedades: siempre con respaldo en fuente oficial verificable."""
-    hoy = estado.ahora().date()
+def redactar_respaldo(tipo: str | None = None, indicaciones: str = "", fecha: date | None = None,
+                      solo_pedido: bool = False):
+    """Contenido para días sin novedades: siempre con respaldo en fuente oficial verificable.
+    Con solo_pedido=True devuelve (pedido, tipo, tema) para mandarlo por lote, sin llamar a la API."""
+    hoy = fecha or estado.ahora().date()
     tipo = tipo or TIPOS_RESPALDO[hoy.weekday()]
     usados = set(estado.historial()["temas_usados"]) | {
         d["publicacion"].get("tema") for d in estado.pendientes().values() if d.get("publicacion")}
@@ -362,12 +365,18 @@ Verifica cada dato legal con web_search/web_fetch en fuentes oficiales (ley vige
 sat.gob.mx, imss.gob.mx…) y cita en «fuentes» el ordenamiento y artículo con su URL oficial.
 Si no puedes verificar un dato, no lo incluyas. Etiqueta de portada sugerida:
 calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad», caso→«Resuelve en 30 s»,
-semana→«La semana». Fecha de portada: «{_fecha_larga()}».
+semana→«La semana». Fecha de portada: «{_fecha_larga(hoy)}».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
+    if solo_pedido:
+        return pedido, tipo, tema
     global TAREA
     TAREA = "redactar_respaldo"
     pub = _llamar_json(VOZ, pedido, _herramientas(usos=3))
+    return completar_respaldo(pub, tipo, tema)
+
+
+def completar_respaldo(pub: dict, tipo: str, tema: str) -> dict:
     pub["tipo"] = tipo
     pub["tema"] = tema
     return validar(pub)
@@ -423,9 +432,10 @@ def validar(pub: dict) -> dict:
 
 
 # ------------------------------------------------------------------ historia diaria «¿Verdadero o falso?»
-def redactar_vf(usadas: list[str], indicaciones: str = "") -> dict:
-    """Una afirmación que mucha gente cree (o duda), verificada contra el texto oficial vigente."""
-    hoy = estado.ahora().strftime("%d/%m/%Y")
+def redactar_vf(usadas: list[str], indicaciones: str = "", fecha: date | None = None, solo_pedido: bool = False):
+    """Una afirmación que mucha gente cree (o duda), verificada contra el texto oficial vigente.
+    Con solo_pedido=True devuelve el pedido para mandarlo por lote."""
+    hoy = (fecha or estado.ahora().date()).strftime("%d/%m/%Y")
     previas = "\n".join(f"- {u}" for u in usadas[-60:]) or "(ninguna)"
     pedido = f"""Hoy es {hoy}. Prepara la historia diaria «¿Verdadero o falso?» de la cuenta.
 
@@ -448,9 +458,15 @@ Devuelve SOLO este JSON:
   "url": "URL oficial que abriste",
   "cita": "fragmento textual corto (máx. 25 palabras) del texto oficial que lo respalda",
   "notas_para_revisor": "dudas, vigencia o matices que el revisor debe comprobar"}}"""
+    if solo_pedido:
+        return pedido
     global TAREA
     TAREA = "historia"
     h = _llamar_json(VOZ, pedido, _herramientas(busqueda=True, lectura=True, usos=2), max_tokens=3000)
+    return validar_vf(h)
+
+
+def validar_vf(h: dict) -> dict:
     if h.get("veredicto") not in ("VERDADERO", "FALSO"):
         raise ValueError("La historia no trae veredicto VERDADERO o FALSO")
     for campo, maximo in (("afirmacion", 130), ("explicacion", 260), ("fuente", 80)):
