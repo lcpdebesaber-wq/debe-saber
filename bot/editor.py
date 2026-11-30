@@ -88,6 +88,36 @@ español, sin repetir, sin marcas.
 
 
 # ------------------------------------------------------------------ utilidades de API
+TAREA = "otra"  # etiqueta para el reporte de consumo; la pone cada función antes de llamar
+
+
+def _registrar_consumo(modelo: str, u) -> None:
+    try:
+        entrada = (getattr(u, "input_tokens", 0) or 0)
+        cache_w = (getattr(u, "cache_creation_input_tokens", 0) or 0)
+        cache_r = (getattr(u, "cache_read_input_tokens", 0) or 0)
+        salida = (getattr(u, "output_tokens", 0) or 0)
+        stu = getattr(u, "server_tool_use", None)
+        busquedas = (getattr(stu, "web_search_requests", 0) or 0) if stu else 0
+        pin, pout = config.PRECIOS.get(modelo, (2.0, 10.0))
+        costo = (entrada * pin + cache_w * pin * 1.25 + cache_r * pin * 0.1 + salida * pout) / 1e6 \
+            + busquedas * config.PRECIO_BUSQUEDA
+        c = estado.cargar("consumo", {})
+        dia = c.setdefault(estado.ahora().date().isoformat(), {})
+        t = dia.setdefault(TAREA, {"llamadas": 0, "entrada": 0, "cache": 0, "salida": 0, "busquedas": 0, "usd": 0.0})
+        t["llamadas"] += 1
+        t["entrada"] += entrada + cache_w
+        t["cache"] += cache_r
+        t["salida"] += salida
+        t["busquedas"] += busquedas
+        t["usd"] = round(t["usd"] + costo, 4)
+        for vieja in sorted(c)[:-60]:  # guarda 60 días
+            del c[vieja]
+        estado.guardar("consumo", c)
+    except Exception as e:
+        print(f"[Consumo] no se pudo registrar: {e}")
+
+
 def _herramientas(busqueda=True, lectura=True, usos=8):
     tools = []
     if busqueda:
@@ -96,17 +126,21 @@ def _herramientas(busqueda=True, lectura=True, usos=8):
                       "user_location": {"type": "approximate", "country": "MX", "timezone": config.ZONA_HORARIA}})
     if lectura:
         tools.append({"type": config.WEB_FETCH_TOOL, "name": "web_fetch", "max_uses": usos,
-                      "allowed_domains": config.DOMINIOS_OFICIALES, "max_content_tokens": 40000})
+                      "allowed_domains": config.DOMINIOS_OFICIALES, "max_content_tokens": config.MAX_TOKENS_LECTURA})
     return tools
 
 
-def _llamar(sistema: str, usuario: str, herramientas=None, max_tokens=6000) -> str:
+def _llamar(sistema: str, usuario: str, herramientas=None, max_tokens=6000, modelo: str | None = None) -> str:
     mensajes = [{"role": "user", "content": usuario}]
+    modelo = modelo or config.MODELO
+    # Las reglas editoriales (iguales en cada consulta) van en caché: se cobran ~90 % más barato al reutilizarse
+    sistema_cache = [{"type": "text", "text": sistema, "cache_control": {"type": "ephemeral"}}]
     for _ in range(6):  # las búsquedas largas pueden pausar el turno (pause_turn)
-        kwargs = dict(model=config.MODELO, max_tokens=max_tokens, system=sistema, messages=mensajes)
+        kwargs = dict(model=modelo, max_tokens=max_tokens, system=sistema_cache, messages=mensajes)
         if herramientas:
             kwargs["tools"] = herramientas
         r = cliente().messages.create(**kwargs)
+        _registrar_consumo(modelo, getattr(r, "usage", None))
         if r.stop_reason == "pause_turn":
             mensajes = [mensajes[0], {"role": "assistant", "content": r.content}]
             continue
@@ -124,14 +158,16 @@ def _json(texto: str):
     return json.loads(texto[inicio:fin + 1])
 
 
-def _llamar_json(sistema: str, pedido: str, herramientas=None, max_tokens=8000):
-    """Pide el JSON y, si la respuesta llega sin él o cortada, lo vuelve a pedir una vez."""
+def _llamar_json(sistema: str, pedido: str, herramientas=None, max_tokens=8000, modelo: str | None = None):
+    """Pide el JSON. Si la respuesta no lo trae completo, pide convertir ESA respuesta a JSON, sin volver a
+    investigar (antes se repetían todas las búsquedas y lecturas, lo que duplicaba el costo)."""
+    texto = _llamar(sistema, pedido, herramientas, max_tokens=max_tokens, modelo=modelo)
     try:
-        return _json(_llamar(sistema, pedido, herramientas, max_tokens=max_tokens))
+        return _json(texto)
     except (ValueError, json.JSONDecodeError):
-        pedido2 = (pedido + "\n\nIMPORTANTE: tu respuesta anterior no traía el objeto JSON completo. "
-                   "Ya tienes la información; responde ahora SOLO con el JSON completo, sin texto adicional.")
-        return _json(_llamar(sistema, pedido2, herramientas, max_tokens=max_tokens + 4000))
+        pedido2 = (pedido + "\n\nTU RESPUESTA ANTERIOR (ya investigada; no busques de nuevo):\n<<<\n" + texto[-30000:]
+                   + "\n>>>\nDevuelve ahora SOLO el JSON completo con esa información, sin texto adicional.")
+        return _json(_llamar(sistema, pedido2, None, max_tokens=max_tokens + 4000, modelo=modelo))
 
 
 def _fecha_larga(d: date | None = None) -> str:
@@ -156,8 +192,11 @@ Devuelve SOLO un arreglo JSON (puede ser vacío) con objetos:
   "url": "URL oficial exacta", "resumen": "2 líneas factuales"}}
 No incluyas nada que no tenga fecha de publicación verificable dentro de las últimas 48 horas.
 No incluyas indicadores rutinarios (tipo de cambio diario, TIIE, UDIS, estímulos semanales a combustibles)."""
+    global TAREA
+    TAREA = "buscar_sitios"
     try:
-        return _json(_llamar(VOZ, pedido, _herramientas(usos=10), max_tokens=4000))
+        # Solo búsqueda (los resultados traen título, fecha y URL); sin leer páginas completas
+        return _json(_llamar(VOZ, pedido, _herramientas(lectura=False, usos=3), max_tokens=3000))
     except Exception as e:
         print(f"[Búsqueda] Falló la búsqueda de novedades: {e}")
         return []
@@ -165,6 +204,8 @@ No incluyas indicadores rutinarios (tipo de cambio diario, TIIE, UDIS, estímulo
 
 # ------------------------------------------------------------------ 2. elegir qué importa
 def evaluar_relevancia(candidatos: list[dict]) -> list[dict]:
+    global TAREA
+    TAREA = "evaluar"
     if not candidatos:
         return []
     lista = "\n".join(f"- id={c['id']} | {c.get('origen')} | {c.get('organismo','')} | {c['titulo']}" for c in candidatos)
@@ -180,7 +221,7 @@ Agrupa duplicados (misma noticia en dos fuentes): deja solo el de la fuente prim
 
 Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx. 12 palabras"}}]"""
     # Si esto falla, se propaga el error: así los candidatos NO se marcan como vistos
-    calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000))}
+    calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000, modelo=config.MODELO_SIMPLE))}
     for c in candidatos:
         c["relevancia"] = calif.get(c["id"], {}).get("relevancia", 0)
         c["razon"] = calif.get(c["id"], {}).get("razon", "")
@@ -215,7 +256,9 @@ Devuelve SOLO este JSON:
   "es_documento_oficial": true|false, "ya_publicado": true|false,
   "coincide_con": "título de lo ya publicado o pendiente que coincide, o vacío",
   "explicacion": "1 o 2 frases para el revisor"}}"""
-    return _llamar_json(VOZ, pedido, _herramientas(lectura=False, usos=4), max_tokens=3000)
+    global TAREA
+    TAREA = "pdf"
+    return _llamar_json(VOZ, pedido, _herramientas(lectura=False, usos=2), max_tokens=3000)
 
 
 # ------------------------------------------------------------------ 3. redactar
@@ -240,7 +283,9 @@ algo que conviene saber (plazo, requisito, excepción) si la fuente lo dice → 
 En el cierre, «fuente» = origen, fecha y título oficial abreviado.
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
-    herr = None if texto_fuente else _herramientas(busqueda=False, usos=3)
+    global TAREA
+    TAREA = "redactar_novedad"
+    herr = None if texto_fuente else _herramientas(busqueda=False, usos=2)
     pub = _llamar_json(VOZ, pedido, herr)
     if not texto_fuente and pub.get("confianza") != "alta":
         # Sin el texto oficial no se arma carrusel: mejor avisar que publicar algo incompleto
@@ -320,7 +365,9 @@ calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad»
 semana→«La semana». Fecha de portada: «{_fecha_larga()}».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
-    pub = _llamar_json(VOZ, pedido, _herramientas(usos=6))
+    global TAREA
+    TAREA = "redactar_respaldo"
+    pub = _llamar_json(VOZ, pedido, _herramientas(usos=3))
     pub["tipo"] = tipo
     pub["tema"] = tema
     return validar(pub)
@@ -401,10 +448,34 @@ Devuelve SOLO este JSON:
   "url": "URL oficial que abriste",
   "cita": "fragmento textual corto (máx. 25 palabras) del texto oficial que lo respalda",
   "notas_para_revisor": "dudas, vigencia o matices que el revisor debe comprobar"}}"""
-    h = _llamar_json(VOZ, pedido, _herramientas(busqueda=True, lectura=True, usos=4), max_tokens=4000)
+    global TAREA
+    TAREA = "historia"
+    h = _llamar_json(VOZ, pedido, _herramientas(busqueda=True, lectura=True, usos=2), max_tokens=3000)
     if h.get("veredicto") not in ("VERDADERO", "FALSO"):
         raise ValueError("La historia no trae veredicto VERDADERO o FALSO")
     for campo, maximo in (("afirmacion", 130), ("explicacion", 260), ("fuente", 80)):
         if len(str(h.get(campo, ""))) > maximo:
             raise ValueError(f"El campo {campo} es demasiado largo para la historia")
     return h
+
+
+# ------------------------------------------------------------------ ajustes del revisor sin volver a investigar
+def ajustar(pub: dict, indicaciones: str) -> dict:
+    """Aplica las indicaciones del revisor sobre el borrador existente, sin búsquedas ni lecturas nuevas.
+    Si la indicación pide datos que el borrador no tiene, el modelo lo dice en notas_para_revisor."""
+    global TAREA
+    TAREA = "ajustar"
+    base = {k: v for k, v in pub.items() if k not in ("imagenes", "portada", "caption_final", "id", "reel")}
+    pedido = f"""Este es un borrador ya verificado contra su fuente oficial:
+<<<
+{json.dumps(base, ensure_ascii=False)}
+>>>
+Aplica SOLO estas indicaciones del revisor: {indicaciones}
+Reglas: no agregues datos que no estén en el borrador o en sus citas de verificación; si la indicación requiere un dato
+nuevo, déjalo fuera y explícalo en notas_para_revisor. Conserva fuentes y datos_a_verificar.
+Devuelve SOLO el JSON completo del borrador con el mismo formato."""
+    nuevo = _llamar_json(VOZ, pedido, None, max_tokens=8000)
+    for k in ("tipo", "origen", "fecha_fuente", "tema"):
+        if k in pub:
+            nuevo[k] = pub[k]
+    return validar(nuevo)

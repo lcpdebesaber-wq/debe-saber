@@ -205,22 +205,35 @@ def generar(incluir_web: bool = True) -> int:
     se mandan a evaluar. La búsqueda en otros sitios oficiales (SAT, IMSS…) sí usa IA y va aparte."""
     from . import editor, fuentes, telegram
 
-    vistos = set(estado.historial()["fuentes_vistas"])
+    estado.sembrar_vistos()
     dof = fuentes.notas_dof_recientes()
     rutinarias = [c for c in dof if c.get("rutinaria")]
     estado.guardar_rutinarias(rutinarias)  # van al resumen del sábado
     web = editor.buscar_novedades_oficiales() if incluir_web else []
-    candidatos = [c for c in [c for c in dof if not c.get("rutinaria")] + web
-                  if c.get("id") and c.get("url") and c["id"] not in vistos]
+    # Solo lo realmente nuevo: nada que ya se haya evaluado, propuesto, publicado o descartado antes
+    # (se compara por id, por URL normalizada y por título casi igual, porque la búsqueda web inventa ids distintos)
+    candidatos, vistos_ahora = [], []
+    for c in [c for c in dof if not c.get("rutinaria")] + web:
+        if not (c.get("id") and c.get("url")) or estado.ya_visto(c):
+            continue
+        if any(estado._url_clave(c["url"]) == estado._url_clave(x["url"]) for x in candidatos):
+            continue  # misma noticia en DOF y en la búsqueda web
+        candidatos.append(c)
     print(f"{len(candidatos)} candidatos nuevos (web: {'sí' if incluir_web else 'no'})")
     if not candidatos:
         return 0
     try:
         relevantes = editor.evaluar_relevancia(candidatos)
     except Exception as e:
-        telegram.aviso(f"⚠️ No pude evaluar novedades nuevas (revisa la llave de Anthropic): {e}")
-        raise
-    estado.marcar_fuentes_vistas([c["id"] for c in candidatos])
+        control = estado.cargar("control", {})
+        hoy = estado.ahora().date().isoformat()
+        if control.get("aviso_evaluar") != hoy:  # un solo aviso al día, no uno por revisión
+            control["aviso_evaluar"] = hoy
+            estado.guardar("control", control)
+            telegram.aviso(f"⚠️ No pude evaluar novedades nuevas (¿saldo de la API de Claude?): {_corto(e)}. "
+                           "Las reviso en la siguiente revisión.")
+        return 0  # no se marcan como vistos: se reintentan en la siguiente revisión
+    estado.marcar_candidatos_vistos(candidatos)
 
     cupo = config.MAX_PUBLICACIONES_DIA - estado.publicados_hoy() - _esperando_hoy()
     hechos = 0
@@ -331,6 +344,9 @@ def _atender_una(a: dict) -> None:
         if a["accion"] in ("pdfgo", "pdfno"):
             _pdf_decision(a)
             return
+        if a["accion"] == "consumo":
+            telegram.aviso(resumen_consumo(7))
+            return
         if a["accion"] == "historia":
             for h in estado.cargar("historias", {}).values():
                 if h.get("fecha") == estado.ahora().date().isoformat() and h.get("estado") in ("esperando", "aprobada"):
@@ -383,7 +399,10 @@ def _atender_una(a: dict) -> None:
             telegram.quitar_botones(mid)
             cand = pend.get("candidato")
             try:
-                if cand:
+                if a.get("indicaciones") and pub.get("slides"):
+                    # Con indicaciones: se ajusta el borrador sin volver a investigar (mucho más barato)
+                    nueva = editor.ajustar(pub, a["indicaciones"])
+                elif cand:
                     if cand.get("texto_archivo"):
                         texto = (config.RAIZ / cand["texto_archivo"]).read_text(encoding="utf-8")
                     elif cand.get("origen") == "DOF" and cand.get("codigo"):
@@ -684,6 +703,42 @@ def _atender_historia(a: dict) -> None:
     _guardar_en_repo()
 
 
+def resumen_consumo(dias: int = 7) -> str:
+    from datetime import timedelta
+    c = estado.cargar("consumo", {})
+    desde = (estado.ahora().date() - timedelta(days=dias - 1)).isoformat()
+    tareas: dict = {}
+    for dia, ts in c.items():
+        if dia >= desde:
+            for t, v in ts.items():
+                x = tareas.setdefault(t, {"llamadas": 0, "usd": 0.0, "entrada": 0, "salida": 0, "busquedas": 0})
+                for k in x:
+                    x[k] += v.get(k, 0)
+    if not tareas:
+        return "Aún no hay consumo registrado."
+    nombres = {"buscar_sitios": "Búsqueda en sitios oficiales", "evaluar": "Calificar relevancia",
+               "redactar_novedad": "Redactar novedades", "redactar_respaldo": "Redactar respaldo",
+               "historia": "Historia diaria", "ajustar": "Ajustes del revisor", "pdf": "Analizar PDF"}
+    total = sum(v["usd"] for v in tareas.values())
+    lineas = [f"💰 Consumo de IA, últimos {dias} días: {total:.2f} USD (≈ {total / dias:.2f} al día)"]
+    for t, v in sorted(tareas.items(), key=lambda x: -x[1]["usd"]):
+        lineas.append(f"• {nombres.get(t, t)}: {v['usd']:.2f} USD · {v['llamadas']} consultas · "
+                      f"{v['entrada'] // 1000}k tokens leídos · {v['busquedas']} búsquedas")
+    return "\n".join(lineas)
+
+
+def reporte_consumo_si_toca() -> None:
+    """Domingo 20:00: resumen semanal del gasto en IA."""
+    from . import telegram
+    ahora = estado.ahora()
+    control = estado.cargar("control", {})
+    semana = ahora.strftime("%G-%V")
+    if ahora.weekday() == 6 and ahora.hour >= 20 and control.get("reporte_consumo") != semana:
+        control["reporte_consumo"] = semana
+        estado.guardar("control", control)
+        telegram.aviso(resumen_consumo(7))
+
+
 def ciclo() -> None:
     """Un turno del bot (cada ~15 min). Entre 6:30 y 22:30 vigila el DOF cada 20 min y los demás sitios
     oficiales cada 3 h; prepara el respaldo si toca; luego escucha Telegram."""
@@ -703,18 +758,21 @@ def ciclo() -> None:
             return 1e9
 
     en_horario = (6, 30) <= (ahora.hour, ahora.minute) <= (22, 30)
-    if en_horario and minutos_desde("dof_revisado") >= config.MINUTOS_DOF:
-        web = minutos_desde("web_revisado") >= config.HORAS_WEB * 60
-        control["dof_revisado"] = ahora.isoformat(timespec="minutes")
-        if web:
-            control["web_revisado"] = ahora.isoformat(timespec="minutes")
+    # Revisión de novedades solo a las horas fijadas (por defecto 8:00 y 16:00), una vez cada una
+    hoy = ahora.date().isoformat()
+    hechas = control.get("revisiones", {}).get(hoy, [])
+    pendiente = [h for h in config.HORAS_REVISION if h not in hechas and (ahora.hour, ahora.minute) >= _hhmm(h)]
+    if pendiente:
+        control["revisiones"] = {hoy: hechas + pendiente}
+        control["dof_revisado"] = control["web_revisado"] = ahora.isoformat(timespec="minutes")
         estado.guardar("control", control)
         try:
-            if generar(incluir_web=web):
+            if generar(incluir_web=True):
                 _guardar_en_repo()
         except Exception as e:
-            telegram.aviso(f"❌ Falló la revisión de novedades: {e}")
+            telegram.aviso(f"❌ Falló la revisión de novedades: {_corto(e)}")
     if en_horario:
+        reporte_consumo_si_toca()
         respaldo_si_toca()
         try:
             historia_si_toca()

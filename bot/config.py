@@ -11,6 +11,15 @@ USUARIO_IG = os.environ.get("USUARIO_IG") or "@debesaber.mx"
 # --- Claude (redacción) ---
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 MODELO = os.environ.get("MODELO_CLAUDE") or "claude-sonnet-5-5"
+# Modelo económico para tareas simples (calificar relevancia, ajustes de redacción sin investigar)
+MODELO_SIMPLE = os.environ.get("MODELO_SIMPLE") or "claude-haiku-5-5"
+# Precios USD por millón de tokens (para el reporte de consumo; ajústalos si cambian)
+PRECIOS = {"claude-sonnet-5-5": (2.0, 10.0), "claude-haiku-5-5": (1.0, 5.0)}
+PRECIO_BUSQUEDA = 0.01  # USD por búsqueda web
+# Límite de texto por página leída con web_fetch (tokens)
+MAX_TOKENS_LECTURA = int(os.environ.get("MAX_TOKENS_LECTURA") or 12000)
+# Horas de revisión de novedades (DOF y sitios oficiales), hora de México
+HORAS_REVISION = [h.strip() for h in (os.environ.get("HORAS_REVISION") or "08:00,16:00").split(",") if h.strip()]
 WEB_SEARCH_TOOL = os.environ.get("WEB_SEARCH_TOOL") or "web_search_20260318"
 WEB_FETCH_TOOL = os.environ.get("WEB_FETCH_TOOL") or "web_fetch_20260318"
 

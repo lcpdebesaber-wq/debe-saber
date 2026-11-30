@@ -43,6 +43,81 @@ def historial() -> dict:
     return h
 
 
+def _url_clave(url: str) -> str:
+    """Normaliza una URL para reconocer el mismo documento aunque cambie el formato del enlace."""
+    import re
+    from urllib.parse import parse_qs, urlparse
+    u = urlparse((url or "").strip().lower())
+    host = u.netloc.replace("www.", "")
+    q = parse_qs(u.query)
+    if "codigo" in q:  # DOF: el código identifica la nota
+        return f"dof:{q['codigo'][0]}"
+    return host + re.sub(r"/+$", "", u.path)
+
+
+def _titulo_clave(t: str) -> str:
+    import re
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (t or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return " ".join(re.findall(r"[a-z0-9]+", t))
+
+
+def ya_visto(c: dict) -> bool:
+    """¿Ya se evaluó, propuso, publicó o descartó este documento antes? (por id, por URL o por título casi igual)."""
+    from difflib import SequenceMatcher
+    h = historial()
+    if c.get("id") in set(h["fuentes_vistas"]):
+        return True
+    if c.get("codigo") and f"dof:{str(c['codigo']).lower()}" in set(h.get("urls_vistas", [])):
+        return True
+    if c.get("url") and _url_clave(c["url"]) in set(h.get("urls_vistas", [])):
+        return True
+    t = _titulo_clave(c.get("titulo", ""))
+    if len(t) >= 20:
+        for v in h.get("titulos_vistos", []):
+            if SequenceMatcher(None, t, v).ratio() >= 0.85:
+                return True
+    return False
+
+
+def marcar_candidatos_vistos(candidatos: list[dict]) -> None:
+    h = historial()
+    urls = set(h.get("urls_vistas", []))
+    titulos = list(h.get("titulos_vistos", []))
+    for c in candidatos:
+        if c.get("url"):
+            urls.add(_url_clave(c["url"]))
+        if c.get("codigo"):
+            urls.add(f"dof:{str(c['codigo']).lower()}")
+        t = _titulo_clave(c.get("titulo", ""))
+        if len(t) >= 20 and t not in titulos:
+            titulos.append(t)
+    h["urls_vistas"] = sorted(urls)[-3000:]
+    h["titulos_vistos"] = titulos[-1500:]
+    guardar("historial", h)
+    marcar_fuentes_vistas([c["id"] for c in candidatos if c.get("id")])
+
+
+def sembrar_vistos() -> None:
+    """Una sola vez: registra como vistos los documentos de borradores anteriores (propuestos, descartados,
+    caducados o publicados), para que ninguno se vuelva a proponer."""
+    h = historial()
+    if h.get("vistos_sembrados"):
+        return
+    previos = []
+    for d in pendientes().values():
+        if d.get("candidato"):
+            previos.append(d["candidato"])
+        for f in (d.get("publicacion") or {}).get("fuentes") or []:
+            if f.get("url"):
+                previos.append({"url": f["url"], "titulo": ""})
+    marcar_candidatos_vistos(previos)
+    h = historial()
+    h["vistos_sembrados"] = True
+    guardar("historial", h)
+
+
 def marcar_fuentes_vistas(ids: list[str]) -> None:
     h = historial()
     vistos = set(h["fuentes_vistas"])
