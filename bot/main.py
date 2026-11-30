@@ -167,11 +167,11 @@ def _publicar_reels(pub: dict) -> str:
     from . import tiktok
     if tiktok.activo():
         try:
-            tiktok.publicar_video(ruta, tiktok.texto_para_tiktok(pub["caption_final"]))
-            lineas.append("\n🎵 TikTok: publicado" + (" (privado, mientras TikTok aprueba la app)"
-                                                       if config.TIKTOK_PRIVACIDAD == "SELF_ONLY" else ""))
+            from . import tiktok_ficha
+            tiktok_ficha.crear(pub["id"], ruta, tiktok.texto_para_tiktok(pub["caption_final"]))
+            lineas.append("\n🎵 TikTok: te mandé la ficha para elegir privacidad y publicar.")
         except Exception as e:
-            lineas.append(f"\n⚠️ TikTok no se publicó: {_corto(e)}")
+            lineas.append(f"\n⚠️ TikTok: no pude preparar la ficha: {_corto(e)}")
     if facebook.activo():
         try:
             _, enlace = facebook.publicar_reel(ruta, pub["caption_final"])
@@ -357,6 +357,17 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
+            return
+        if a["accion"] == "tt":
+            from . import tiktok_ficha
+            tiktok_ficha.atender(a["id"])
+            if a["id"].split("|")[1] in ("publicar", "omitir"):
+                _guardar_en_repo()
+            return
+        if a["accion"] == "tttitulo":
+            from . import tiktok_ficha
+            tiktok_ficha.cambiar_titulo(a["id"], a["texto"])
+            _guardar_en_repo()
             return
         if a["accion"] == "tiktok":
             from . import tiktok
@@ -593,8 +604,9 @@ def probar_tiktok() -> None:
         else:
             pend = estado.pendientes().get(ultimo["id"], {}).get("publicacion", {})
             texto = tiktok.texto_para_tiktok(pend.get("caption_final") or pend.get("caption") or ultimo.get("titulo") or "Debe Saber")
-            tiktok.publicar_video(config.DIR_MEDIA / ultimo["id"] / "reel.mp4", texto)
-            lineas.append(f"✅ Se subió a TikTok: «{ultimo.get('titulo')}»")
+            from . import tiktok_ficha
+            tiktok_ficha.crear(ultimo["id"] + "-p", config.DIR_MEDIA / ultimo["id"] / "reel.mp4", texto)
+            lineas.append(f"✅ Te mandé la ficha de TikTok para «{ultimo.get('titulo')}».")
     except Exception as e:
         lineas.append(f"❌ {_corto(e)}")
     telegram.aviso("\n".join(lineas))

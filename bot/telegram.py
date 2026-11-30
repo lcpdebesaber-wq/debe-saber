@@ -181,6 +181,9 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 _api("answerCallbackQuery", {"callback_query_id": cq["id"], "text": "✅ Recibido"})
             except Exception:
                 pass
+            if accion == "tt":  # botones de la ficha de TikTok: la ficha misma se actualiza
+                acciones.append({"accion": "tt", "id": pid})
+                continue
             _responder(avisos.get(accion, "✅ Recibido"), cq["message"].get("message_id"))
             acciones.append({"accion": accion, "id": pid})
         elif "message" in u:
@@ -199,6 +202,12 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                                  "indicaciones": (m.get("caption") or "").strip()})
                 continue
             texto = (m.get("text") or "").strip()
+            from . import tiktok_ficha
+            tt = tiktok_ficha.ficha_por_mensaje(m.get("reply_to_message", {}).get("message_id"))
+            if tt and texto:
+                _responder("✏️ Título de TikTok actualizado.", m.get("message_id"))
+                acciones.append({"accion": "tttitulo", "id": tt, "texto": texto})
+                continue
             pid = _ficha_de(m.get("reply_to_message", {}).get("message_id"), pend)
             if pid and texto:
                 _responder("✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; "

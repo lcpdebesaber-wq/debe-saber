@@ -133,20 +133,22 @@ def cuenta() -> dict:
 
 
 # ------------------------------------------------------------------ publicar
-def publicar_video(ruta: Path, texto: str) -> str:
-    """Publica el video directamente en el perfil. Devuelve el publish_id."""
+def publicar_video(ruta: Path, texto: str, ajustes: dict) -> str:
+    """Publica el video con los ajustes que el usuario eligió en la ficha. Devuelve el estado final de TikTok."""
     info = _post("/post/publish/creator_info/query/")
     print(f"[TikTok] cuenta {info.get('creator_username')} · privacidad permitida {info.get('privacy_level_options')}")
-    opciones = info.get("privacy_level_options") or ["SELF_ONLY"]
-    privacidad = config.TIKTOK_PRIVACIDAD if config.TIKTOK_PRIVACIDAD in opciones else (
-        "SELF_ONLY" if "SELF_ONLY" in opciones else opciones[0])
+    if ajustes["privacidad"] not in (info.get("privacy_level_options") or []):
+        raise RuntimeError("esa privacidad ya no está disponible para la cuenta; vuelve a elegirla.")
     tam = ruta.stat().st_size
     trozo = tam if tam <= TROZO else TROZO
     n = max(1, tam // trozo)
+    post_info = {"title": texto[:2200], "privacy_level": ajustes["privacidad"],
+                 "disable_comment": not ajustes.get("comentar"), "disable_duet": not ajustes.get("duo"),
+                 "disable_stitch": not ajustes.get("stitch"),
+                 "brand_organic_toggle": bool(ajustes.get("comercial") and ajustes.get("tu_marca")),
+                 "brand_content_toggle": bool(ajustes.get("comercial") and ajustes.get("de_marca"))}
     datos = _post("/post/publish/video/init/", {
-        "post_info": {"title": texto[:2200], "privacy_level": privacidad, "disable_comment": True,
-                      "disable_duet": True, "disable_stitch": True,
-                      "brand_content_toggle": False, "brand_organic_toggle": False},
+        "post_info": post_info,
         "source_info": {"source": "FILE_UPLOAD", "video_size": tam, "chunk_size": trozo, "total_chunk_count": n}})
     url, pid = datos["upload_url"], datos["publish_id"]
     with open(ruta, "rb") as f:
@@ -160,15 +162,16 @@ def publicar_video(ruta: Path, texto: str) -> str:
                 "Content-Range": f"bytes {ini}-{fin}/{tam}"})
             if r.status_code not in (200, 201, 206):
                 raise RuntimeError(f"TikTok rechazó la subida del video ({r.status_code})")
+    s = ""
     for _ in range(30):
         time.sleep(6)
         st = _post("/post/publish/status/fetch/", {"publish_id": pid})
         s = st.get("status", "")
         if s == "PUBLISH_COMPLETE":
-            return pid
+            return s
         if s == "FAILED":
             raise RuntimeError(f"TikTok no publicó el video: {st.get('fail_reason', 'sin motivo')}")
-    return pid  # sigue procesando; TikTok lo terminará solo
+    return s or "PROCESSING"
 
 
 def texto_para_tiktok(caption: str) -> str:
