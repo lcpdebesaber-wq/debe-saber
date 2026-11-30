@@ -1,0 +1,26 @@
+{
+  "20261129-214432-p": {
+    "pid": "20261129-214432-p",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261129-214432/reel.mp4",
+    "titulo": "¿Qué es el RFC y para qué sirve? Aquí va la versión de primer semestre.\n\n• El RFC es la clave con la que el SAT registra e identifica a cada contribuyente.\n• Tiene 13 caracteres en personas físicas y 12 en personas morales.\n• Los últimos 3 son la homoclave, asignada por el SAT para evitar claves repetidas.\n• Aparece en las facturas electrónicas: la de quien emite y la de quien recibe.\n• Su base legal principal es el artículo 27 del Código Fiscal de la Federación.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (Cámara de Diputados): https://www3.diputados.gob.mx/camara/content/download/205919/502502/file/cff.pdf | Reglamento del Código Fiscal de la Federación, arts. 22 y 26: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf | SAT, Estructura de la clave en el RFC: https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176322651&ssbinary=true\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #RFC #Contabilidad #EducacionFiscal #CodigoFiscal #Impuestos #Contaduria #Estudiantes #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-11-30T09:50:54.066096-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 168,
+    "mensaje_id": 169
+  }
+}
