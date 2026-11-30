@@ -685,6 +685,21 @@ def probar_metricas() -> None:
                        f"Token de estadísticas configurado: {'sí' if config.IG_INSIGHTS_TOKEN else 'no'}")
 
 
+def diagnostico_meta() -> None:
+    """Solo lectura: a qué usuario, páginas y negocio pertenece el token con el que se publica."""
+    from . import instagram, telegram
+    l = ["🔎 Diagnóstico de Meta (token de publicación):"]
+    for ruta, params in (("me", {"fields": "id,name"}),
+                         ("me/accounts", {"fields": "name,id,instagram_business_account"}),
+                         (config.IG_USER_ID, {"fields": "username"}),
+                         ("me/businesses", {"fields": "name,id"})):
+        try:
+            l.append(f"• {ruta}: {json.dumps(instagram._get(ruta, params), ensure_ascii=False)[:400]}")
+        except Exception as e:
+            l.append(f"• {ruta}: {str(e)[:200]}")
+    telegram.aviso("\n".join(l))
+
+
 def probar_videos() -> None:
     """Prueba en el servidor real que la historia y el Reel se generan (sin publicar nada)."""
     import json as _j
@@ -990,7 +1005,8 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas}
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas,
+                "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)
