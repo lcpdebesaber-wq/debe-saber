@@ -146,6 +146,7 @@
     "dof-shcp-economia-digital-pagos-sectores",
     "imss-guarderias-2027-2029",
     "imss-guarderias-contratacion-2027-2029",
+    "pdf1127130822",
     "pef-2027-dof",
     "sat-4ta-rmrgce-2026-anexo2-1a-version",
     "sat-4ta-rmrgce-2026-v1",
@@ -157,5 +158,30 @@
     "pagos digitales",
     "vendo ropa por Instagram: ¿tengo que facturar?",
     "semana 48-2026"
-  ]
+  ],
+  "urls_vistas": [
+    "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
+    "diputados.gob.mx/leyesbiblio/pdf_mov/codigo_de_comercio.pdf",
+    "dof.gob.mx/indicadores.php",
+    "dof:5803017",
+    "dof:5805363",
+    "dof:5805378",
+    "dof:5805517",
+    "dof:5805525",
+    "dof:5805538",
+    "dof:5805539",
+    "dof:5805540",
+    "dof:5805619",
+    "dof:5805620",
+    "dof:5805621",
+    "sat.gob.mx/minisitio/normatividadrmfyrgce/documentos2026/rmf/compiladas/compilado_primera_modificacion_a_la-resolucion_miscelanea_fiscal_para_2026.pdf",
+    "wwwmat.sat.gob.mx/consulta/30167/conoce-cuales-son-las-obligaciones-fiscales-del-regimen-de-actividades-empresariales"
+  ],
+  "titulos_vistos": [
+    "presupuesto de egresos de la federacion para el ejercicio fiscal 2027",
+    "acuerdo por el que se dan a conocer los estimulos fiscales a la gasolina y al diesel en los sectores pesquero y agropecuario para el mes de diciembre de 2026",
+    "tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la republica mexicana",
+    "acuerdo de la secretaria de hacienda y credito publico por el que se determinan los sectores estrategicos y actividades relevantes en terminos del articulo 13 de la ley de economia digital para pagos digitales y electronicos"
+  ],
+  "vistos_sembrados": true
 }
