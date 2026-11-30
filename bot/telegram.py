@@ -134,7 +134,8 @@ def escribiendo() -> None:
 AYUDA = ("ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde.\n"
          "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
          "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra) · "
-         "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana).")
+         "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana) · "
+         "«tiktok» (conectar TikTok).")
 
 
 def _ficha_de(respuesta_a: int | None, pendientes: dict) -> str | None:
@@ -210,6 +211,11 @@ def leer_acciones(espera: int = 0) -> list[dict]:
             elif texto.lower() in ("/historia", "historia"):
                 _responder("📱 Preparo la historia «¿Verdadero o falso?»… llega en 2 a 4 minutos.", m.get("message_id"))
                 acciones.append({"accion": "historia"})
+            elif texto.lower() in ("/tiktok", "tiktok"):
+                acciones.append({"accion": "tiktok"})
+            elif texto.lower().startswith(("tiktok ", "/tiktok ")):
+                _responder("🔗 Conectando TikTok…", m.get("message_id"))
+                acciones.append({"accion": "tiktok", "codigo": texto.split(None, 1)[1]})
             elif texto.lower() in ("/respaldo", "respaldo"):
                 _responder("✅ Recibido. Preparo un post educativo; llega en 1 a 3 minutos.", m.get("message_id"))
                 acciones.append({"accion": "respaldo"})

@@ -111,6 +111,12 @@ HISTORIA_ACTIVA = (os.environ.get("HISTORIA_ACTIVA") or "si").lower() not in ("n
 HORA_HISTORIA = os.environ.get("HORA_HISTORIA") or "19:00"
 HORA_PREPARAR_HISTORIA = os.environ.get("HORA_PREPARAR_HISTORIA") or "08:00"
 # Reels: se generan con cada borrador y se publican junto con el carrusel
+# TikTok (Content Posting API). Mientras la app no esté auditada, TikTok solo permite publicar en privado.
+TIKTOK_CLIENT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
+TIKTOK_CLIENT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
+TIKTOK_ACTIVO = (os.environ.get("TIKTOK_ACTIVO") or "si").lower() not in ("no", "0", "false", "pausa")
+TIKTOK_PRIVACIDAD = os.environ.get("TIKTOK_PRIVACIDAD") or "SELF_ONLY"
+TIKTOK_REDIRECT = os.environ.get("TIKTOK_REDIRECT") or "https://lcpdebesaber-wq.github.io/debe-saber/tiktok.html"
 REELS = (os.environ.get("REELS") or "si").lower() not in ("no", "0", "false")
 REEL_EN_FEED = (os.environ.get("REEL_EN_FEED") or "no").lower() in ("si", "sí", "1", "true")
 

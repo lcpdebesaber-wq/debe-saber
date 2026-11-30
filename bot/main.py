@@ -164,6 +164,14 @@ def _publicar_reels(pub: dict) -> str:
         lineas.append(f"\n🎬 Reel Instagram: {enlace or 'publicado'}")
     except Exception as e:
         lineas.append(f"\n⚠️ Reel Instagram no se publicó: {e}")
+    from . import tiktok
+    if tiktok.activo():
+        try:
+            tiktok.publicar_video(ruta, tiktok.texto_para_tiktok(pub["caption_final"]))
+            lineas.append("\n🎵 TikTok: publicado" + (" (privado, mientras TikTok aprueba la app)"
+                                                       if config.TIKTOK_PRIVACIDAD == "SELF_ONLY" else ""))
+        except Exception as e:
+            lineas.append(f"\n⚠️ TikTok no se publicó: {_corto(e)}")
     if facebook.activo():
         try:
             _, enlace = facebook.publicar_reel(ruta, pub["caption_final"])
@@ -349,6 +357,24 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
+            return
+        if a["accion"] == "tiktok":
+            from . import tiktok
+            if not (config.TIKTOK_CLIENT_KEY and config.TIKTOK_CLIENT_SECRET):
+                telegram.aviso("⚠️ Faltan los secretos TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET en GitHub.")
+            elif a.get("codigo"):
+                try:
+                    nombre = tiktok.conectar(a["codigo"])
+                    telegram.aviso(f"✅ TikTok conectado: {nombre}. Los próximos reels aprobados también se publicarán ahí"
+                                   + ("." if config.TIKTOK_ACTIVO else " cuando actives TIKTOK_ACTIVO."))
+                except Exception as e:
+                    telegram.aviso(f"⚠️ No se pudo conectar TikTok: {_corto(e)}\nEl código dura pocos minutos; "
+                                   "escribe «tiktok» para pedir un enlace nuevo.")
+            else:
+                telegram.aviso("🔗 Para conectar TikTok:\n1. Abre este enlace con la cuenta de Debe Saber y autoriza:\n"
+                               f"{tiktok.enlace_autorizacion()}\n2. Copia el código que aparece y mándamelo así:\n"
+                               "tiktok EL_CODIGO\n(El código dura pocos minutos.)")
+            _guardar_en_repo()
             return
         if a["accion"] == "historia":
             for h in estado.cargar("historias", {}).values():
