@@ -1,0 +1,155 @@
+{
+  "titulo_interno": "Educativo: ¿Qué es el RFC y para qué sirve? (CFF art. 27)",
+  "tema": "qué es el RFC y para qué sirve",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "¿Qué es el RFC y para qué sirve?",
+      "subtitulo": "La clave con la que el SAT identifica a personas físicas y morales"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es?",
+      "texto": "El **RFC** es la clave con la que el SAT te registra y te distingue de otros contribuyentes.\nDebe inscribirse toda persona moral y la persona física que declara periódicamente o expide comprobantes. Las demás pueden hacerlo si cumplen las reglas del SAT.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Persona física: un individuo. Persona moral: una sociedad o empresa. Contribuyente: quien tiene obligaciones fiscales."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Para qué sirve?",
+      "texto": "Sirve para que el SAT te identifique y conozca tu domicilio y tu situación fiscal.\nAdemás, **tu RFC** aparece en las facturas electrónicas: el de quien la emite y el de quien la recibe.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Factura electrónica (CFDI): el comprobante digital de una venta o servicio."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Largo de la clave",
+      "cifra": "13 y 12",
+      "unidad": "caracteres",
+      "texto": "13 para personas físicas y 12 para personas morales. Los últimos 3 son la **homoclave**, que asigna el SAT para evitar claves repetidas."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "Ejemplo cotidiano",
+      "texto": "Ana da clases particulares y cobra $1,000 por paquete. Si vende 10 al mes, son $10,000 de ingresos.\nSi por esa actividad debe declarar o expedir comprobantes, el Código Fiscal le pide **inscribirse**; su RFC iría en cada factura.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Ejemplo inventado solo para explicar; no es un caso real ni una cifra oficial."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿En qué ley está?",
+      "items": [
+        "Código Fiscal de la Federación, **art. 27**: quién se inscribe en el RFC",
+        "Reglamento del CFF, art. 22: tipos de solicitudes de inscripción",
+        "Reglamento del CFF, art. 26: quien recibe un sueldo da sus datos a quien le paga",
+        "SAT, «Estructura de la clave en el RFC»: cómo se forma la clave"
+      ]
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El **RFC** es la clave con la que el SAT identifica a cada contribuyente; su base principal está en el artículo 27 del Código Fiscal de la Federación.",
+      "fuente": "Código Fiscal de la Federación, art. 27; Reglamento del CFF, arts. 22 y 26 (Cámara de Diputados); SAT, «Estructura de la clave en el RFC»."
+    }
+  ],
+  "caption": "¿Qué es el RFC y para qué sirve? Aquí va la versión de primer semestre.\n\n• El RFC es la clave con la que el SAT registra e identifica a cada contribuyente.\n• Tiene 13 caracteres en personas físicas y 12 en personas morales.\n• Los últimos 3 son la homoclave, asignada por el SAT para evitar claves repetidas.\n• Aparece en las facturas electrónicas: la de quien emite y la de quien recibe.\n• Su base legal principal es el artículo 27 del Código Fiscal de la Federación.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (Cámara de Diputados): https://www3.diputados.gob.mx/camara/content/download/205919/502502/file/cff.pdf | Reglamento del Código Fiscal de la Federación, arts. 22 y 26: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf | SAT, Estructura de la clave en el RFC: https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176322651&ssbinary=true\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberEnCorto",
+    "#RFC",
+    "#Contabilidad",
+    "#EducacionFiscal",
+    "#CodigoFiscal",
+    "#Impuestos",
+    "#Contaduria",
+    "#Estudiantes",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados)",
+      "url": "https://www3.diputados.gob.mx/camara/content/download/205919/502502/file/cff.pdf"
+    },
+    {
+      "nombre": "Código Fiscal de la Federación, art. 27 (texto de la Cámara de Diputados alojado en el portal del SAT)",
+      "url": "https://wwwmat.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461172468824&ssbinary=true"
+    },
+    {
+      "nombre": "Reglamento del Código Fiscal de la Federación, arts. 22 y 26 (Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+    },
+    {
+      "nombre": "SAT — Estructura de la clave en el Registro Federal de Contribuyentes",
+      "url": "https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176322651&ssbinary=true"
+    },
+    {
+      "nombre": "SAT — Anexo 20, Guía de llenado de los comprobantes fiscales digitales por Internet (RFC de emisor y receptor)",
+      "url": "http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/Anexo_20_Guia_de_llenado_CFDI.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Deben inscribirse las personas morales y las físicas que declaran periódicamente o expiden comprobantes",
+      "respaldo": "CFF art. 27, párr. 1: personas morales y físicas con declaraciones periódicas u obligadas a expedir comprobantes deben solicitar su inscripción en el RFC del SAT."
+    },
+    {
+      "afirmacion": "Al inscribirse se da información de identidad, domicilio y situación fiscal",
+      "respaldo": "CFF art. 27, párr. 1: proporcionar información sobre su identidad, domicilio y situación fiscal."
+    },
+    {
+      "afirmacion": "Las personas físicas no obligadas pueden inscribirse si cumplen las reglas del SAT",
+      "respaldo": "CFF art. 27: las personas físicas fuera de esos supuestos podrán solicitar su inscripción cumpliendo reglas de carácter general del SAT."
+    },
+    {
+      "afirmacion": "13 caracteres en personas físicas y 12 en morales",
+      "respaldo": "SAT, Estructura de la clave: físicas trece dígitos; morales doce dígitos. Anexo 20: 13 posiciones físicas, 12 morales."
+    },
+    {
+      "afirmacion": "Los últimos 3 caracteres son la homoclave asignada por el SAT para evitar duplicidad",
+      "respaldo": "SAT, Estructura de la clave: homoclave de tres caracteres asignada exclusivamente por el SAT para evitar duplicidad en el RFC."
+    },
+    {
+      "afirmacion": "El RFC del emisor y del receptor se registra en la factura electrónica",
+      "respaldo": "Anexo 20: en el nodo Emisor y en el nodo Receptor se registra la clave del RFC correspondiente."
+    },
+    {
+      "afirmacion": "Reglamento del CFF art. 22 enlista los tipos de solicitudes de inscripción",
+      "respaldo": "Art. 22: para efectos del art. 27 del Código, las solicitudes de inscripción serán las siguientes (fracciones I a X)."
+    },
+    {
+      "afirmacion": "Reglamento art. 26: quien recibe un sueldo da sus datos a quien le paga",
+      "respaldo": "Art. 26: quienes obtengan ingresos del Capítulo I del Título IV de la LISR deben proporcionar a sus empleadores los datos necesarios para su inscripción."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) No pude abrir con web_fetch el texto completo del CFF ni del Reglamento (límite de la herramienta). Los datos salen de fragmentos de búsqueda de textos de la Cámara de Diputados y del SAT. Antes de aprobar, confirma en https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf que el art. 27 sigue vigente en 2026 con ese contenido, porque podría haber reformas posteriores a las copias consultadas. Si prefieres, sustituye la URL por la de la ley vigente. 2) El PDF «Estructura de la clave» y el Anexo 20 consultados pueden ser versiones anteriores. La regla de 13 y 12 caracteres coincide en ambos, pero valídala contra la versión vigente del Anexo 20 y de la RMF. 3) No incluí reglas de la Resolución Miscelánea Fiscal sobre el trámite de inscripción porque no pude verificarlas. 4) El ejemplo de Ana es ilustrativo, con cifras redondas inventadas y sin cálculo de impuestos, y está rotulado como tal. 5) Se asume que el Capítulo I del Título IV de la LISR corresponde a sueldos (trabajo subordinado). En el slide solo se dice «quien recibe un sueldo». 6) No usé cifra de portada: el dato 13 y 12 va en el slide de dato.",
+  "tipo": "en_corto",
+  "caption_final": "¿Qué es el RFC y para qué sirve? Aquí va la versión de primer semestre.\n\n• El RFC es la clave con la que el SAT registra e identifica a cada contribuyente.\n• Tiene 13 caracteres en personas físicas y 12 en personas morales.\n• Los últimos 3 son la homoclave, asignada por el SAT para evitar claves repetidas.\n• Aparece en las facturas electrónicas: la de quien emite y la de quien recibe.\n• Su base legal principal es el artículo 27 del Código Fiscal de la Federación.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (Cámara de Diputados): https://www3.diputados.gob.mx/camara/content/download/205919/502502/file/cff.pdf | Reglamento del Código Fiscal de la Federación, arts. 22 y 26: https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf | SAT, Estructura de la clave en el RFC: https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176322651&ssbinary=true\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #RFC #Contabilidad #EducacionFiscal #CodigoFiscal #Impuestos #Contaduria #Estudiantes #DebeSaber",
+  "id": "20261129-214432",
+  "portada": {
+    "clase": "encorto",
+    "tag": "En corto",
+    "num": "#01",
+    "hashtag": "#DebeSaberEnCorto"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "¿Qué es el RFC y para qué sirve? · La clave con la que el SAT identifica a personas físicas y morales",
+    "01 · ¿Qué es? · El RFC es la clave con la que el SAT te registra y te distingue de otros contribuyentes.\nDebe inscribirse toda persona moral y la persona física que declara periódicamente o expide comprobantes. Las demás pueden hacerlo si cumplen las reglas del SAT. · Tradúcelo · Persona física: un individuo. Persona moral: una sociedad o empresa. Contribuyente: quien tiene obligaciones fiscales.",
+    "02 · ¿Para qué sirve? · Sirve para que el SAT te identifique y conozca tu domicilio y tu situación fiscal.\nAdemás, tu RFC aparece en las facturas electrónicas: el de quien la emite y el de quien la recibe. · Tradúcelo · Factura electrónica (CFDI): el comprobante digital de una venta o servicio.",
+    "Largo de la clave · 13 y 12 · caracteres · 13 para personas físicas y 12 para personas morales. Los últimos 3 son la homoclave, que asigna el SAT para evitar claves repetidas.",
+    "03 · Ejemplo cotidiano · Ana da clases particulares y cobra $1,000 por paquete. Si vende 10 al mes, son $10,000 de ingresos.\nSi por esa actividad debe declarar o expedir comprobantes, el Código Fiscal le pide inscribirse; su RFC iría en cada factura. · Ojo · Ejemplo inventado solo para explicar; no es un caso real ni una cifra oficial.",
+    "¿En qué ley está? · Código Fiscal de la Federación, art. 27: quién se inscribe en el RFC · Reglamento del CFF, art. 22: tipos de solicitudes de inscripción · Reglamento del CFF, art. 26: quien recibe un sueldo da sus datos a quien le paga · SAT, «Estructura de la clave en el RFC»: cómo se forma la clave",
+    "El RFC es la clave con la que el SAT identifica a cada contribuyente; su base principal está en el artículo 27 del Código Fiscal de la Federación. · Código Fiscal de la Federación, art. 27; Reglamento del CFF, arts. 22 y 26 (Cámara de Diputados); SAT, «Estructura de la clave en el RFC»."
+  ]
+}
