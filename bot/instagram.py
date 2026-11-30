@@ -8,8 +8,22 @@ import requests
 from . import config
 
 
+def _tok() -> str:
+    """Token para publicar y leer. Prefiere el de la Página (derivado de IG_INSIGHTS_TOKEN, no caduca y tiene
+    instagram_content_publish); si no está configurado o falla, usa el token original."""
+    if config.IG_INSIGHTS_TOKEN:
+        try:
+            from . import metricas
+            t = metricas._token()
+            if t:
+                return t
+        except Exception as e:
+            print(f"[Instagram] sin token de Página, uso el original: {e}")
+    return config.IG_ACCESS_TOKEN
+
+
 def _post(ruta: str, datos: dict) -> dict:
-    datos = {**datos, "access_token": config.IG_ACCESS_TOKEN}
+    datos = {**datos, "access_token": _tok()}
     r = requests.post(f"{config.IG_API}/{ruta}", data=datos, timeout=90)
     res = r.json()
     if "error" in res:
@@ -18,7 +32,7 @@ def _post(ruta: str, datos: dict) -> dict:
 
 
 def _get(ruta: str, params: dict, token: str | None = None) -> dict:
-    params = {**params, "access_token": token or config.IG_ACCESS_TOKEN}
+    params = {**params, "access_token": token or _tok()}
     res = requests.get(f"{config.IG_API}/{ruta}", params=params, timeout=60).json()
     if "error" in res:
         raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")
@@ -102,7 +116,7 @@ def publicar_reel(ruta_video, caption: str, en_feed: bool = False, tipo: str = "
         params.update(caption=caption, share_to_feed="true" if en_feed else "false")
     cont = _post(f"{config.IG_USER_ID}/media", params)
     r = requests.post(cont["uri"], data=datos, timeout=300, headers={
-        "Authorization": f"OAuth {config.IG_ACCESS_TOKEN}", "offset": "0", "file_size": str(len(datos))})
+        "Authorization": f"OAuth {_tok()}", "offset": "0", "file_size": str(len(datos))})
     if r.status_code >= 300:
         raise RuntimeError(f"Instagram: no se pudo subir el video ({r.status_code} {r.text[:200]})")
     _esperar(cont["id"], intentos=60)
