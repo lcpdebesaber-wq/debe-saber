@@ -223,7 +223,8 @@ def leer_acciones(espera: int = 0) -> list[dict]:
             elif texto.lower() in ("/tiktok", "tiktok"):
                 acciones.append({"accion": "tiktok"})
             elif texto.lower().startswith(("tiktok ", "/tiktok ")):
-                _responder("🔗 Conectando TikTok…", m.get("message_id"))
+                _responder("🎵 Preparando la prueba de TikTok…" if texto.lower().endswith(" prueba") else "🔗 Conectando TikTok…",
+                           m.get("message_id"))
                 acciones.append({"accion": "tiktok", "codigo": texto.split(None, 1)[1]})
             elif texto.lower() in ("/respaldo", "respaldo"):
                 _responder("✅ Recibido. Preparo un post educativo; llega en 1 a 3 minutos.", m.get("message_id"))

@@ -373,6 +373,8 @@ def _atender_una(a: dict) -> None:
             from . import tiktok
             if not (config.TIKTOK_CLIENT_KEY and config.TIKTOK_CLIENT_SECRET):
                 telegram.aviso("⚠️ Faltan los secretos TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET en GitHub.")
+            elif (a.get("codigo") or "").lower() == "prueba":
+                probar_tiktok()
             elif a.get("codigo"):
                 try:
                     nombre = tiktok.conectar(a["codigo"])
