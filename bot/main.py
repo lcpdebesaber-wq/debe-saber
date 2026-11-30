@@ -680,7 +680,9 @@ def probar_metricas() -> None:
         n = metricas.recolectar()
         telegram.aviso(f"📈 Estadísticas conectadas: {n} mediciones nuevas.\n\n{metricas.reporte()}")
     except Exception as e:
-        telegram.aviso(f"📈 No pude leer estadísticas: {_explicar_permiso(e)}")
+        from . import metricas as _m
+        telegram.aviso(f"📈 No pude leer estadísticas: {_explicar_permiso(e)}\nDetalle: {str(e)[:300]}\n"
+                       f"Token de estadísticas configurado: {'sí' if config.IG_INSIGHTS_TOKEN else 'no'}")
 
 
 def probar_videos() -> None:
