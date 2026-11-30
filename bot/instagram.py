@@ -17,8 +17,8 @@ def _post(ruta: str, datos: dict) -> dict:
     return res
 
 
-def _get(ruta: str, params: dict) -> dict:
-    params = {**params, "access_token": config.IG_ACCESS_TOKEN}
+def _get(ruta: str, params: dict, token: str | None = None) -> dict:
+    params = {**params, "access_token": token or config.IG_ACCESS_TOKEN}
     res = requests.get(f"{config.IG_API}/{ruta}", params=params, timeout=60).json()
     if "error" in res:
         raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")

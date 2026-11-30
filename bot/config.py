@@ -97,6 +97,8 @@ TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 # (empieza con «IG…»), cambia la variable IG_API a https://graph.instagram.com/v26.0
 IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
 IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+# Token aparte (de Página, no caduca) con el permiso instagram_manage_insights, solo para estadísticas
+IG_INSIGHTS_TOKEN = os.environ.get("IG_INSIGHTS_TOKEN", "").strip()
 IG_API = os.environ.get("IG_API") or "https://graph.facebook.com/v26.0"
 # Página de Facebook (opcional): si FB_PAGE_ID está vacío, solo se publica en Instagram
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()

@@ -23,11 +23,11 @@ def _valor(item: dict) -> int:
 
 def medir(media_id: str) -> dict:
     try:
-        res = instagram._get(f"{media_id}/insights", {"metric": METRICAS})
+        res = instagram._get(f"{media_id}/insights", {"metric": METRICAS}, config.IG_INSIGHTS_TOKEN or None)
     except RuntimeError as e:
         if "permission" in str(e).lower() or "(#10)" in str(e):
             raise
-        res = instagram._get(f"{media_id}/insights", {"metric": "reach,saved,shares"})
+        res = instagram._get(f"{media_id}/insights", {"metric": "reach,saved,shares"}, config.IG_INSIGHTS_TOKEN or None)
     return {d["name"]: _valor(d) for d in res.get("data", [])}
 
 
