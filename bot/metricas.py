@@ -13,6 +13,31 @@ from . import config, estado, horarios, instagram
 METRICAS = "reach,saved,shares,views,total_interactions"
 
 
+def _token() -> str | None:
+    """Token para estadísticas. Con el token de usuario (60 días) se obtiene una vez el de la Página, que no caduca,
+    y se guarda cifrado; así las estadísticas siguen funcionando aunque el de usuario venza."""
+    import base64, hashlib, json
+    from cryptography.fernet import Fernet, InvalidToken
+    if not config.IG_INSIGHTS_TOKEN:
+        return None
+    llave = Fernet(base64.urlsafe_b64encode(hashlib.sha256(("insights|" + config.IG_ACCESS_TOKEN).encode()).digest()))
+    guardado = estado.cargar("insights", {})
+    if guardado.get("origen") == hashlib.sha256(config.IG_INSIGHTS_TOKEN.encode()).hexdigest()[:16]:
+        try:
+            return llave.decrypt(guardado["token"].encode()).decode()
+        except (InvalidToken, KeyError):
+            pass
+    token = config.IG_INSIGHTS_TOKEN
+    if config.FB_PAGE_ID:
+        try:
+            token = instagram._get(config.FB_PAGE_ID, {"fields": "access_token"}, config.IG_INSIGHTS_TOKEN)["access_token"]
+        except Exception as e:
+            print(f"[Métricas] no pude obtener el token de la Página, uso el de usuario: {e}")
+    estado.guardar("insights", {"origen": hashlib.sha256(config.IG_INSIGHTS_TOKEN.encode()).hexdigest()[:16],
+                                "token": llave.encrypt(token.encode()).decode()})
+    return token
+
+
 def _valor(item: dict) -> int:
     if "total_value" in item:
         return int(item["total_value"].get("value") or 0)
@@ -23,11 +48,11 @@ def _valor(item: dict) -> int:
 
 def medir(media_id: str) -> dict:
     try:
-        res = instagram._get(f"{media_id}/insights", {"metric": METRICAS}, config.IG_INSIGHTS_TOKEN or None)
+        res = instagram._get(f"{media_id}/insights", {"metric": METRICAS}, _token())
     except RuntimeError as e:
         if "permission" in str(e).lower() or "(#10)" in str(e):
             raise
-        res = instagram._get(f"{media_id}/insights", {"metric": "reach,saved,shares"}, config.IG_INSIGHTS_TOKEN or None)
+        res = instagram._get(f"{media_id}/insights", {"metric": "reach,saved,shares"}, _token())
     return {d["name"]: _valor(d) for d in res.get("data", [])}
 
 
