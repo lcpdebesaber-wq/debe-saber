@@ -1,7 +1,7 @@
 {
   "generado": "2026-11-27",
-  "dof_revisado": "2026-11-30T08:13-06:00",
-  "web_revisado": "2026-11-30T08:13-06:00",
+  "dof_revisado": "2026-11-30T16:05-06:00",
+  "web_revisado": "2026-11-30T16:05-06:00",
   "respaldo": "2026-11-30",
   "historia": "2026-11-30",
   "historia_intentos": {
@@ -9,7 +9,8 @@
   },
   "revisiones": {
     "2026-11-30": [
-      "08:00"
+      "08:00",
+      "16:00"
     ]
   },
   "reporte_consumo": "2026-48",
