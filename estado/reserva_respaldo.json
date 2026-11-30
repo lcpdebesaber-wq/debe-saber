@@ -1,0 +1,118 @@
+[
+  {
+    "titulo_interno": "Educativo: qué es el RFC y para qué sirve (CFF art. 27)",
+    "tema": "qué es el RFC y para qué sirve",
+    "slides": [
+      {
+        "layout": "portada",
+        "titulo": "¿Qué es el RFC y para qué sirve?",
+        "subtitulo": "Tu clave ante el SAT, explicada desde cero y sin tecnicismos"
+      },
+      {
+        "layout": "punto",
+        "numero": "01",
+        "pregunta": "¿Qué es el RFC?",
+        "texto": "Son las siglas de **Registro Federal de Contribuyentes**: el padrón donde el SAT inscribe a quienes tienen obligaciones fiscales.\nA cada inscrito le asigna una clave de letras y números.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "Clave alfanumérica: mezcla letras y números. El SAT te la entrega en tu cédula o constancia de registro fiscal."
+      },
+      {
+        "layout": "punto",
+        "numero": "02",
+        "pregunta": "¿Para qué sirve?",
+        "texto": "Sirve para **identificarte** ante la autoridad fiscal: ahí quedan tus datos, tu domicilio y tu situación fiscal.\nTambién aparece en las facturas que emites o recibes y debes citarlo al presentar documentos ante autoridades fiscales.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "Situación fiscal: qué obligaciones tienes frente al SAT, por ejemplo si debes declarar o facturar."
+      },
+      {
+        "layout": "punto",
+        "numero": "03",
+        "pregunta": "Un ejemplo de todos los días",
+        "texto": "Ana diseña un logo y cobra **$1,000** a una tienda. En la factura digital deben aparecer el RFC de Ana, que la emite, y el de la tienda, que la recibe.\nSi el cliente no tiene RFC, se usa una clave genérica.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "CFDI: comprobante fiscal digital por Internet. En el día a día se le llama factura electrónica."
+      },
+      {
+        "layout": "punto",
+        "numero": "04",
+        "pregunta": "¿En qué ley está?",
+        "texto": "En el **Código Fiscal de la Federación**, artículo 27: ahí se dice quién debe inscribirse y qué datos dar.\nLos detalles de cada trámite están en su Reglamento y en la Resolución Miscelánea Fiscal.",
+        "recuadro_titulo": "Y en las facturas",
+        "recuadro": "El artículo 29-A del mismo Código pide el RFC en los comprobantes fiscales digitales."
+      },
+      {
+        "layout": "mito",
+        "afirmacion": "El RFC es solo para empresas o para quien ya tiene un negocio",
+        "veredicto": "MITO",
+        "texto": "El Código dice que las personas físicas mayores de edad deben solicitar su inscripción. Sin actividad económica, se inscriben sin obligación de declarar ni pagar contribuciones."
+      },
+      {
+        "layout": "cierre",
+        "en_corto": "El RFC es tu clave ante el SAT: te identifica y aparece en las facturas. Su base legal es el artículo 27 del CFF.",
+        "fuente": "Código Fiscal de la Federación, arts. 27 y 29-A (texto vigente, última reforma DOF 09-04-2026); SAT, portal de trámites."
+      }
+    ],
+    "caption": "¿Sabes qué es el RFC y para qué sirve? Aquí va la base, desde cero.\n\nEl RFC es el Registro Federal de Contribuyentes: el padrón donde el SAT inscribe a quienes tienen obligaciones fiscales.\nA cada persona inscrita se le asigna una clave de letras y números.\nSirve para identificarte ante la autoridad fiscal y aparece en las facturas que emites o recibes.\nLa ley dice que las personas físicas mayores de edad deben solicitar su inscripción; si no tienen actividad económica, no adquieren la obligación de declarar ni pagar contribuciones.\nSu base está en el artículo 27 del Código Fiscal de la Federación.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 27 y 29-A (texto vigente) — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+    "hashtags": [
+      "#Contabilidad",
+      "#RFC",
+      "#Fiscal",
+      "#Contaduría",
+      "#Impuestos",
+      "#México",
+      "#DebeSaber"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Código Fiscal de la Federación, art. 27 (Registro Federal de Contribuyentes) y art. 29-A (requisitos de los comprobantes fiscales digitales). Cámara de Diputados, texto vigente, última reforma DOF 09-04-2026",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+      },
+      {
+        "nombre": "SAT — Inscripción y avisos al Registro Federal de Contribuyentes (RFC) para personas",
+        "url": "https://www.sat.gob.mx/portal/public/tramites/inscripcion-y-aviso-al-rfc"
+      },
+      {
+        "nombre": "SAT — Realiza tu inscripción en el RFC persona física (fundamento legal: CFF, Reglamento del CFF y Resolución Miscelánea Fiscal)",
+        "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+      }
+    ],
+    "verificacion": [
+      {
+        "afirmacion": "El RFC es una clave alfanumérica que identifica a cada contribuyente ante la autoridad fiscal",
+        "respaldo": "SAT: «El RFC es una clave alfanumérica que identifica a cada contribuyente ante la autoridad fiscal.»"
+      },
+      {
+        "afirmacion": "El SAT lleva un padrón y asigna una clave a cada inscrito, entregada en la cédula o constancia de registro fiscal",
+        "respaldo": "CFF art. 27, apartado C, fracc. VIII: asignar la clave a cada contribuyente inscrito, proporcionada mediante la cédula de identificación fiscal o la constancia de registro fiscal."
+      },
+      {
+        "afirmacion": "En el RFC quedan los datos de identidad, domicilio y situación fiscal",
+        "respaldo": "CFF art. 27, apartado B, fracc. II y III: proporcionar la información sobre identidad, domicilio y situación fiscal, y manifestar el domicilio fiscal."
+      },
+      {
+        "afirmacion": "Debes citar la clave al presentar documentos ante autoridades fiscales",
+        "respaldo": "CFF art. 27: quien presente documentos ante autoridades fiscales y jurisdiccionales, en asuntos donde SHCP o SAT sean parte, debe citar la clave asignada por el SAT."
+      },
+      {
+        "afirmacion": "El RFC aparece en las facturas (CFDI) del emisor y del receptor",
+        "respaldo": "CFF art. 29-A, fracc. I y IV: los comprobantes deben contener la clave del RFC de quien los expide y de la persona a favor de quien se expiden."
+      },
+      {
+        "afirmacion": "Si no hay RFC del cliente se usa una clave genérica",
+        "respaldo": "CFF art. 29-A, fracc. IV: sin clave de RFC se señala la clave genérica que establezca el SAT, y la operación se considera con el público en general."
+      },
+      {
+        "afirmacion": "Las personas físicas mayores de edad deben solicitar su inscripción; sin actividad económica no tienen obligación de declarar ni pagar contribuciones",
+        "respaldo": "CFF art. 27: «Las personas físicas mayores de edad deberán solicitar su inscripción»; sin actividad económica no adquieren la obligación de presentar declaraciones o pagar contribuciones (párrafo adicionado DOF 12-11-2021)."
+      },
+      {
+        "afirmacion": "Los detalles de los trámites están en el Reglamento del CFF y en la Resolución Miscelánea Fiscal",
+        "respaldo": "SAT, trámite de inscripción en el RFC, fundamento legal: Código Fiscal de la Federación, Reglamento del Código Fiscal de la Federación y Resolución Miscelánea Fiscal."
+      }
+    ],
+    "confianza": "alta",
+    "notas_para_revisor": "1) El CFF se verificó en el PDF de diputados.gob.mx (última reforma DOF 09-04-2026); confirma que no haya reformas posteriores el día de publicación. 2) El ejemplo de Ana y los $1,000 es ilustrativo, no un dato de la fuente. 3) No se incluyó la estructura de la clave (12 o 13 caracteres) ni requisitos de trámite, porque no se verificaron en una fuente oficial en esta consulta. 4) El Reglamento del CFF y la Resolución Miscelánea Fiscal se mencionan solo en general, con base en el fundamento legal que indica el SAT; no se citan artículos ni reglas concretos. 5) La URL del SAT para persona física se limpió de parámetros de sesión; revisa que abra correctamente. 6) La palabra «factura electrónica» como equivalente coloquial de CFDI es una traducción didáctica del editor, no texto de la fuente.",
+    "tipo": "en_corto",
+    "caption_final": "¿Sabes qué es el RFC y para qué sirve? Aquí va la base, desde cero.\n\nEl RFC es el Registro Federal de Contribuyentes: el padrón donde el SAT inscribe a quienes tienen obligaciones fiscales.\nA cada persona inscrita se le asigna una clave de letras y números.\nSirve para identificarte ante la autoridad fiscal y aparece en las facturas que emites o recibes.\nLa ley dice que las personas físicas mayores de edad deben solicitar su inscripción; si no tienen actividad económica, no adquieren la obligación de declarar ni pagar contribuciones.\nSu base está en el artículo 27 del Código Fiscal de la Federación.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 27 y 29-A (texto vigente) — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #RFC #Fiscal #Contaduría #Impuestos #México #DebeSaber"
+  }
+]

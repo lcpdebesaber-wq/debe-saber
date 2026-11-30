@@ -1,0 +1,13 @@
+{
+  "2026-11-30": {
+    "historia": {
+      "afirmacion": "Mis gastos médicos pagados en **efectivo** no cuentan como deducción personal en mi declaración anual",
+      "veredicto": "VERDADERO",
+      "explicacion": "Para deducir gastos médicos en la anual, el pago debe hacerse con **cheque, transferencia o tarjeta**. El efectivo no cumple el requisito, salvo excepciones para zonas sin servicios financieros.",
+      "fuente": "Ley del ISR, art. 151, fracc. I",
+      "url": "https://wwwmat.sat.gob.mx/articulo/82615/articulo-151",
+      "cita": "mediante cheque nominativo del contribuyente, transferencias electrónicas de fondos [...] o mediante tarjeta de crédito, de débito, o de servicios",
+      "notas_para_revisor": "NO SE CUMPLIÓ LA CONFIRMACIÓN OBLIGATORIA: web_fetch falló y devolvió «Server tool use limit exceeded» al intentar abrir diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf y la URL del SAT. Por eso la URL de arriba NO fue abierta con web_fetch. El texto del art. 151 solo lo vi en fragmentos de resultados de búsqueda (portal del SAT y diputados.gob.mx). El fragmento del SAT incluye la fracc. I (medios de pago) y el párrafo que permite a las autoridades fiscales liberar el pago por medios bancarios en zonas rurales sin servicios financieros. Antes de publicar, abre el texto vigente a 30/11/2026 y confirma: (1) que la redacción de la fracc. I sobre cheque, transferencia o tarjeta sigue igual, sin reformas recientes; (2) en qué fracciones aplica la regla de medios de pago, porque el fragmento mezcla la fracc. I y otra fracción; (3) la excepción de zonas sin servicios financieros. La cita con [...] une dos tramos literales del mismo párrafo (14 palabras en total). Si la confirmación falla, descarta esta historia y elige otra. Tema útil en estas fechas: los pagos deben hacerse dentro del año de calendario (art. 151) y el cierre del año se acerca. Si el revisor prefiere, puede haber una verificación adicional de la regla sobre el tope global (5 UMA anuales o 15% de los ingresos), pero no se incluyó en la historia."
+    }
+  }
+}
