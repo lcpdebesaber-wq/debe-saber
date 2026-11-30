@@ -24,5 +24,29 @@
     "mensaje_id": 169,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261130-120404": {
+    "pid": "20261130-120404",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261130-120404/reel.mp4",
+    "titulo": "Empezaste a vender comida desde tu casa y no sabes qué te toca en impuestos. Aquí lo resolvemos en 30 segundos.\n\n• No necesitas crear una empresa para vender como persona física.\n• El RESICO es un régimen con tasas de ISR de 1% a 2.5% para quienes no rebasan el tope de ingresos de la ley.\n• Primer paso: inscribirte en el RFC, tu clave ante el SAT.\n• Error común: creer que vender poco significa no declarar. En el RESICO hay pago mensual y declaración anual.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E y 113-F: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Código Fiscal de la Federación, art. 27: https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #ImpuestosMexico #RESICO #RFC #Emprender #FinanzasPersonales #SAT #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-11-30T13:10:52.525932-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 192,
+    "mensaje_id": 193
   }
 }

@@ -123,6 +123,30 @@
       ],
       "ig_media_id": "18133931729490696",
       "permalink": "https://www.instagram.com/p/DgWeO3ujdHB/"
+    },
+    {
+      "id": "20261130-120404",
+      "fecha": "2026-11-30T13:10-06:00",
+      "tipo": "caso",
+      "tema": "empecé a vender comida desde mi casa: ¿qué me toca?",
+      "titulo": "Resuelve en 30 s: empecé a vender comida desde mi casa, ¿qué me toca? (RFC y RESICO)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta (texto vigente), arts. 113-E y 113-F — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "Código Fiscal de la Federación (texto vigente), art. 27 — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Portal oficial (trámite de inscripción en el RFC de personas físicas)",
+          "url": "https://www.sat.gob.mx/"
+        }
+      ],
+      "ig_media_id": "17879871276581968",
+      "permalink": "https://www.instagram.com/p/DgYH5MoDKBA/",
+      "ig_reel_id": "18120819701011987"
     }
   ],
   "fuentes_vistas": [
@@ -198,7 +222,8 @@
     "pagos digitales",
     "vendo ropa por Instagram: ¿tengo que facturar?",
     "semana 48-2026",
-    "qué es el RFC y para qué sirve"
+    "qué es el RFC y para qué sirve",
+    "empecé a vender comida desde mi casa: ¿qué me toca?"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
