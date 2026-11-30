@@ -1,0 +1,120 @@
+{
+  "titulo_interno": "Resuelve en 30 s: empecé a vender comida desde mi casa, ¿qué me toca? (RFC y RESICO)",
+  "tema": "empecé a vender comida desde mi casa: ¿qué me toca?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Empecé a vender comida desde mi **casa**: ¿qué me toca?",
+      "subtitulo": "Resuelve en 30 s: lo básico de impuestos para quien empieza a vender",
+      "cifra": "1%",
+      "unidad": "tasa inicial de ISR"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Necesito una empresa?",
+      "texto": "No necesitas crear una empresa. Si vendes como persona física y no rebasas el tope de ingresos que fija la ley, puedes pagar el impuesto sobre la renta (ISR) en el **RESICO**: de 1% a 2.5% de lo que cobras.",
+      "recuadro_titulo": "Ejemplo ilustrativo",
+      "recuadro": "Si en un mes cobras $20,000 (sin IVA), el ISR sería 1%: $200. Cifras redondas, solo para ilustrar."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Tu primer paso hoy",
+      "texto": "Inscríbete en el **RFC**. Se hace en el portal del SAT o en una oficina con cita. Ten a la mano tu CURP y una identificación oficial vigente.\nPara hacerlo por tu cuenta debes tener 18 años cumplidos.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: Registro Federal de Contribuyentes, tu clave ante el SAT."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "El error más común",
+      "texto": "Creer que, si vendes poco, no hay nada que **declarar**. En el RESICO se presenta un pago cada mes, a más tardar el día 17 del mes siguiente, y una declaración anual.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Declaración anual: el resumen del año; en este régimen se presenta en abril."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Vender desde casa también tiene su parte fiscal: **RFC** primero, RESICO como opción y declarar cada mes.",
+      "fuente": "Ley del ISR, arts. 113-E y 113-F, y Código Fiscal de la Federación, art. 27 (texto vigente, diputados.gob.mx); SAT."
+    }
+  ],
+  "caption": "Empezaste a vender comida desde tu casa y no sabes qué te toca en impuestos. Aquí lo resolvemos en 30 segundos.\n\n• No necesitas crear una empresa para vender como persona física.\n• El RESICO es un régimen con tasas de ISR de 1% a 2.5% para quienes no rebasan el tope de ingresos de la ley.\n• Primer paso: inscribirte en el RFC, tu clave ante el SAT.\n• Error común: creer que vender poco significa no declarar. En el RESICO hay pago mensual y declaración anual.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E y 113-F: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Código Fiscal de la Federación, art. 27: https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#ImpuestosMexico",
+    "#RESICO",
+    "#RFC",
+    "#Emprender",
+    "#FinanzasPersonales",
+    "#SAT",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta (texto vigente), arts. 113-E y 113-F — Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "Código Fiscal de la Federación (texto vigente), art. 27 — Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "SAT — Portal oficial (trámite de inscripción en el RFC de personas físicas)",
+      "url": "https://www.sat.gob.mx/"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Una persona física puede tributar en RESICO sin constituir una empresa, si no rebasa el tope de ingresos de la ley",
+      "respaldo": "LISR, art. 113-E: aplica a personas físicas con actividades empresariales, cuyos ingresos del ejercicio anterior no excedan el límite legal."
+    },
+    {
+      "afirmacion": "Las tasas de ISR en RESICO van de 1% a 2.5%",
+      "respaldo": "LISR, art. 113-E: tabla mensual con tasas de 1.00% hasta 2.50% según el monto de ingresos."
+    },
+    {
+      "afirmacion": "Con $20,000 cobrados en el mes aplica la tasa de 1% (ISR de $200)",
+      "respaldo": "LISR, art. 113-E: el primer renglón de la tabla (hasta $25,000 mensuales) corresponde a 1.00%."
+    },
+    {
+      "afirmacion": "El pago mensual se presenta a más tardar el día 17 del mes siguiente",
+      "respaldo": "LISR, art. 113-E: pagos mensuales a más tardar el día 17 del mes inmediato posterior."
+    },
+    {
+      "afirmacion": "La declaración anual en RESICO se presenta en abril",
+      "respaldo": "LISR, art. 113-F: declaración anual en el mes de abril del año siguiente."
+    },
+    {
+      "afirmacion": "Hay que inscribirse en el RFC para realizar actividades económicas",
+      "respaldo": "CFF, art. 27: las personas físicas que realicen actividades empresariales deben solicitar su inscripción en el RFC."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) Confirmar contra el texto vigente en 2026 (posibles reformas de fin de 2025) los artículos 113-E y 113-F de la LISR: tabla de tasas, tope de ingresos, día 17 y mes de abril. 2) Los requisitos de CURP e identificación oficial vigente y la edad de 18 años provienen de la ficha de trámite del SAT; falta enlazar la URL exacta de la ficha vigente (en fuentes solo va el portal general). 3) Se retiró la frase de que hay que estar al corriente para seguir en el RESICO, por no estar respaldada con artículo preciso. 4) No se menciona la cifra del tope de ingresos en los slides; si se quiere incluir, verificarla en el art. 113-E. 5) Posibles obligaciones adicionales por vender alimentos (licencia municipal, salubridad) no se tratan por no ser fuente oficial de la lista.",
+  "tipo": "caso",
+  "caption_final": "Empezaste a vender comida desde tu casa y no sabes qué te toca en impuestos. Aquí lo resolvemos en 30 segundos.\n\n• No necesitas crear una empresa para vender como persona física.\n• El RESICO es un régimen con tasas de ISR de 1% a 2.5% para quienes no rebasan el tope de ingresos de la ley.\n• Primer paso: inscribirte en el RFC, tu clave ante el SAT.\n• Error común: creer que vender poco significa no declarar. En el RESICO hay pago mensual y declaración anual.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E y 113-F: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Código Fiscal de la Federación, art. 27: https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #ImpuestosMexico #RESICO #RFC #Emprender #FinanzasPersonales #SAT #DebeSaber",
+  "id": "20261130-120404",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#02",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Empecé a vender comida desde mi casa: ¿qué me toca? · Resuelve en 30 s: lo básico de impuestos para quien empieza a vender · 1% · tasa inicial de ISR",
+    "01 · ¿Necesito una empresa? · No necesitas crear una empresa. Si vendes como persona física y no rebasas el tope de ingresos que fija la ley, puedes pagar el impuesto sobre la renta (ISR) en el RESICO: de 1% a 2.5% de lo que cobras. · Ejemplo ilustrativo · Si en un mes cobras $20,000 (sin IVA), el ISR sería 1%: $200. Cifras redondas, solo para ilustrar.",
+    "02 · Tu primer paso hoy · Inscríbete en el RFC. Se hace en el portal del SAT o en una oficina con cita. Ten a la mano tu CURP y una identificación oficial vigente.\nPara hacerlo por tu cuenta debes tener 18 años cumplidos. · Tradúcelo · RFC: Registro Federal de Contribuyentes, tu clave ante el SAT.",
+    "03 · El error más común · Creer que, si vendes poco, no hay nada que declarar. En el RESICO se presenta un pago cada mes, a más tardar el día 17 del mes siguiente, y una declaración anual. · Tradúcelo · Declaración anual: el resumen del año; en este régimen se presenta en abril.",
+    "Vender desde casa también tiene su parte fiscal: RFC primero, RESICO como opción y declarar cada mes. · Ley del ISR, arts. 113-E y 113-F, y Código Fiscal de la Federación, art. 27 (texto vigente, diputados.gob.mx); SAT."
+  ]
+}

@@ -49,6 +49,14 @@
       "salida": 1326,
       "busquedas": 0,
       "usd": 0.0098
+    },
+    "redactar_respaldo": {
+      "llamadas": 2,
+      "entrada": 65500,
+      "cache": 157553,
+      "salida": 16669,
+      "busquedas": 3,
+      "usd": 0.3897
     }
   }
 }
