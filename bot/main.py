@@ -148,6 +148,44 @@ def _explicar_error_meta(pid: str, e: Exception) -> str:
     return f"❌ Instagram rechazó la publicación {pid}: {txt}\nEl borrador sigue disponible: puedes volver a tocar «Publicar»."
 
 
+def _publicar_pendiente(pid: str) -> None:
+    """Publica en Instagram un borrador aprobado (a su hora programada o al pedir «Publicar ahora»)."""
+    import requests
+    from . import instagram, telegram
+    pend = estado.pendientes().get(pid)
+    if not pend or pend["estado"] not in ("programado", "esperando", "caducado"):
+        return
+    pub, mid = pend["publicacion"], pend["mensaje_id"]
+    urls = [f"{config.URL_MEDIA}/{pub['id']}/{n}" for n in pub["imagenes"]]
+    try:
+        if requests.head(urls[0], timeout=30).status_code != 200:
+            print(f"[Publicar] imágenes de {pid} aún no en línea; reintento en el siguiente ciclo")
+            return
+        estado.actualizar_pendiente(pid, estado="publicando")
+        media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
+        estado.registrar_publicado(pub, media_id, enlace)
+        try:
+            instagram.desactivar_comentarios(media_id)  # carruseles: comentarios cerrados
+        except Exception as e:
+            telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios del carrusel: {e}")
+        estado.actualizar_pendiente(pid, estado="publicado")
+        linea_fb = _publicar_facebook(urls, pub)
+        linea_reel = _publicar_reels(pub)
+        telegram.aviso(f"🚀 ¡Publicado! «{pub.get('titulo_interno', pid)}»\nInstagram: {enlace or ''}{linea_fb}{linea_reel}")
+    except Exception as e:
+        estado.actualizar_pendiente(pid, estado="programado")
+        telegram.aviso(_explicar_error_meta(pid, e))
+    _guardar_en_repo()
+
+
+def publicar_programados() -> None:
+    ahora = estado.ahora().isoformat(timespec="minutes")
+    for pid, d in sorted(estado.pendientes().items(), key=lambda kv: kv[1].get("programado_para") or ""):
+        if d.get("estado") == "programado" and (d.get("programado_para") or "") <= ahora:
+            _publicar_pendiente(pid)
+            break  # uno por vuelta; el siguiente sale en la próxima revisión (2 min)
+
+
 def _publicar_reels(pub: dict) -> str:
     """Publica el Reel del borrador en Instagram y Facebook. Un fallo aquí no afecta al carrusel."""
     from . import facebook, instagram
@@ -157,10 +195,7 @@ def _publicar_reels(pub: dict) -> str:
     lineas = []
     try:
         rid, enlace = instagram.publicar_reel(ruta, pub["caption_final"], config.REEL_EN_FEED)
-        try:
-            instagram.desactivar_comentarios(rid)
-        except Exception:
-            pass
+        estado.registrar_reel(pub["id"], rid)  # comentarios abiertos en videos; se moderan cada 30 min
         lineas.append(f"\n🎬 Reel Instagram: {enlace or 'publicado'}")
     except Exception as e:
         lineas.append(f"\n⚠️ Reel Instagram no se publicó: {e}")
@@ -202,7 +237,7 @@ def _moderar_facebook() -> None:
 
 def _esperando_hoy() -> int:
     hoy = estado.ahora().date().isoformat()
-    return sum(1 for d in estado.pendientes().values() if d["estado"] == "esperando" and d["creado"].startswith(hoy))
+    return sum(1 for d in estado.pendientes().values() if d["estado"] in ("esperando", "programado") and d["creado"].startswith(hoy))
 
 
 # ------------------------------------------------------------------ comandos
@@ -279,7 +314,8 @@ def respaldo_si_toca() -> None:
     if control.get("respaldo") == hoy:
         return
     es_sabado = ahora.weekday() == 5
-    hora_limite = (10, 0) if es_sabado else (12, 0)
+    # fin de semana: se prepara temprano para que salga en el horario de mayor alcance del día
+    hora_limite = (8, 30) if ahora.weekday() >= 5 else (12, 0)
     if (ahora.hour, ahora.minute) < hora_limite:
         return
     control["respaldo"] = hoy
@@ -306,6 +342,7 @@ def revisar() -> None:
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
     proxima_moderacion = 0.0
+    proxima_comentarios = 0.0
     while True:
         restante = int(fin - time.time())
         if restante <= 5:
@@ -317,6 +354,19 @@ def revisar() -> None:
                 publicar_historia_si_hora()
             except Exception as e:
                 print(f"[Historia] {e}")
+            try:
+                publicar_programados()
+            except Exception as e:
+                print(f"[Programados] {e}")
+        if time.time() >= proxima_comentarios:
+            proxima_comentarios = time.time() + 30 * 60
+            try:
+                from . import comentarios
+                nuevos = comentarios.moderar()
+                if nuevos:
+                    telegram.aviso("\n\n".join(nuevos[:10]) + ("" if len(nuevos) <= 10 else f"\n\n…y {len(nuevos) - 10} más."))
+            except Exception as e:
+                print(f"[Comentarios] {e}")
         try:
             acciones = telegram.leer_acciones(espera=min(30, restante))
         except Exception as e:  # un corte de red no debe tumbar el turno ni perder el estado
@@ -357,6 +407,14 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
+            return
+        if a["accion"] == "metricas":
+            from . import metricas
+            try:
+                metricas.recolectar()
+                telegram.aviso(metricas.reporte())
+            except Exception as e:
+                telegram.aviso(f"📈 {_explicar_permiso(e)}")
             return
         if a["accion"] == "tt":
             from . import tiktok_ficha
@@ -408,6 +466,9 @@ def _atender_una(a: dict) -> None:
             telegram.aviso(f"No encontré el borrador {a['id']}: caducó hace más de 7 días o se perdió en un fallo del bot. "
                            "Escribe «respaldo» o reenvía el PDF para generarlo de nuevo.")
             return
+        if a["accion"] == "ya" and pend["estado"] == "programado":
+            _publicar_pendiente(a["id"])
+            return
         if pend["estado"] not in ("esperando", "caducado"):
             telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")
             return
@@ -418,23 +479,16 @@ def _atender_una(a: dict) -> None:
             telegram.cerrar_ficha(mid, "🗑 Descartado. No se publicará.")
 
         elif a["accion"] == "pub":
-            urls = [f"{config.URL_MEDIA}/{pub['id']}/{n}" for n in pub["imagenes"]]
-            try:
-                if requests.head(urls[0], timeout=30).status_code != 200:
-                    telegram.aviso("⏳ Las imágenes aún no están en línea; vuelve a tocar «Publicar» en unos minutos.")
-                    return
-                media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
-                estado.registrar_publicado(pub, media_id, enlace)
-                try:
-                    instagram.desactivar_comentarios(media_id)
-                except Exception as e:
-                    telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios en Instagram: {e}")
-                estado.actualizar_pendiente(a["id"], estado="publicado")
-                linea_fb = _publicar_facebook(urls, pub)
-                linea_reel = _publicar_reels(pub)
-                telegram.cerrar_ficha(mid, f"🚀 ¡Publicado!\nInstagram: {enlace or ''}{linea_fb}{linea_reel}")
-            except Exception as e:
-                telegram.aviso(_explicar_error_meta(a["id"], e))
+            from . import horarios
+            cuando = horarios.siguiente_hueco()
+            estado.actualizar_pendiente(a["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
+            telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, el horario de mayor alcance disponible.")
+            telegram.preguntar(f"¿Lo quieres antes? «{pub.get('titulo_interno', a['id'])}»",
+                               [("⚡ Publicar ahora", f"ya|{a['id']}")])
+            _guardar_en_repo()
+
+        elif a["accion"] == "ya":
+            _publicar_pendiente(a["id"])
 
         elif a["accion"] == "reh":
             estado.actualizar_pendiente(a["id"], estado="rehecho")
@@ -612,6 +666,21 @@ def probar_tiktok() -> None:
     except Exception as e:
         lineas.append(f"❌ {_corto(e)}")
     telegram.aviso("\n".join(lineas))
+
+
+def comentarios_videos() -> None:
+    """Abre los comentarios en los reels ya publicados (los carruseles siguen cerrados)."""
+    from . import comentarios, telegram
+    telegram.aviso(f"💬 Comentarios abiertos en {comentarios.abrir_en_reels()} reels. Los carruseles siguen cerrados.")
+
+
+def probar_metricas() -> None:
+    from . import metricas, telegram
+    try:
+        n = metricas.recolectar()
+        telegram.aviso(f"📈 Estadísticas conectadas: {n} mediciones nuevas.\n\n{metricas.reporte()}")
+    except Exception as e:
+        telegram.aviso(f"📈 No pude leer estadísticas: {_explicar_permiso(e)}")
 
 
 def probar_videos() -> None:
@@ -803,6 +872,38 @@ def reporte_consumo_si_toca() -> None:
         control["reporte_consumo"] = semana
         estado.guardar("control", control)
         telegram.aviso(resumen_consumo(7))
+        try:
+            from . import metricas
+            metricas.recolectar()
+            telegram.aviso(metricas.reporte())
+            cambio = metricas.ajustar_horarios()
+            if cambio:
+                telegram.aviso(cambio)
+        except Exception as e:
+            telegram.aviso(f"📈 Reporte de Instagram pendiente: {_explicar_permiso(e)}")
+
+
+def _explicar_permiso(e: Exception) -> str:
+    t = str(e)
+    if "permission" in t.lower() or "(#10)" in t or "(#200)" in t:
+        return "falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
+    return _corto(e)
+
+
+def metricas_si_toca() -> None:
+    """Una vez al día, después de las 7:00, mide las publicaciones de más de 24 horas."""
+    ahora = estado.ahora()
+    control = estado.cargar("control", {})
+    hoy = ahora.date().isoformat()
+    if ahora.hour < 7 or control.get("metricas") == hoy:
+        return
+    control["metricas"] = hoy
+    estado.guardar("control", control)
+    try:
+        from . import metricas
+        print(f"[Métricas] {metricas.recolectar()} mediciones")
+    except Exception as e:
+        print(f"[Métricas] {e}")
 
 
 def ciclo() -> None:
@@ -843,6 +944,7 @@ def ciclo() -> None:
         if ahora.hour >= 21:
             lote.encargar()
     if en_horario:
+        metricas_si_toca()
         reporte_consumo_si_toca()
         respaldo_si_toca()
         try:
@@ -885,7 +987,8 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)

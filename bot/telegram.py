@@ -135,7 +135,7 @@ AYUDA = ("ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde.\n"
          "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
          "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra) · "
          "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana) · "
-         "«tiktok» (conectar TikTok).")
+         "«tiktok» (conectar TikTok) · «métricas» (estadísticas de la semana).")
 
 
 def _ficha_de(respuesta_a: int | None, pendientes: dict) -> str | None:
@@ -162,7 +162,8 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                                   "allowed_updates": json.dumps(["callback_query", "message"])})
     acciones = []
     pend = estado.pendientes()
-    avisos = {"pub": "🚀 Publicando en Instagram… te confirmo en un momento.",
+    avisos = {"pub": "📅 Aprobado: lo programo en el mejor horario disponible…",
+              "ya": "🚀 Publicando ahora… te confirmo en un momento.",
               "reh": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos.",
               "des": "🗑 Descartando…",
               "pdfgo": "📄 Va: preparo el carrusel del documento… llega en 1 a 3 minutos.",
@@ -215,6 +216,8 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 acciones.append({"accion": "reh", "id": pid, "indicaciones": texto})
             elif texto.lower() in ("/estado", "estado"):
                 acciones.append({"accion": "estado"})
+            elif texto.lower() in ("/metricas", "metricas", "métricas", "estadisticas", "estadísticas"):
+                acciones.append({"accion": "metricas"})
             elif texto.lower() in ("/consumo", "consumo", "gasto"):
                 acciones.append({"accion": "consumo"})
             elif texto.lower() in ("/historia", "historia"):

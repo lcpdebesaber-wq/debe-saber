@@ -1,0 +1,75 @@
+"""Comentarios abiertos solo en videos (Reels). Los carruseles siguen cerrados.
+
+Cada 30 minutos se revisan los reels de los últimos 60 días: se ocultan comentarios con enlaces, teléfonos,
+promesas de dinero o insultos, y te llegan a Telegram los comentarios nuevos para responderlos o usarlos como temas.
+"""
+from __future__ import annotations
+
+import re
+from datetime import timedelta
+
+from . import estado, instagram
+
+PATRONES = [
+    r"https?://|www\.|\.com\b|\.mx\b|bit\.ly",
+    r"\+?\d[\d\s\-]{8,}\d",                         # teléfonos
+    r"whats ?app|telegram|wa\.me|escr[ií]beme|mand(a|e)me (un )?(dm|mensaje)|\bdm\b",
+    r"inversi[oó]n|criptomoneda|bitcoin|forex|gana dinero|ganancias diarias|trading|duplica",
+    r"pendej|idiota|imb[eé]cil|est[uú]pid|chinga|puto|puta|verga|culer",
+    r"hackeo|recupera(r)? (tu )?cuenta|pr[eé]stamo inmediato",
+]
+_RX = re.compile("|".join(PATRONES), re.I)
+
+
+def es_spam(texto: str) -> bool:
+    return bool(_RX.search(texto or ""))
+
+
+def _reels_recientes() -> list[dict]:
+    from datetime import datetime
+    limite = estado.ahora() - timedelta(days=60)
+    res = instagram._get(f"{instagram.config.IG_USER_ID}/media",
+                         {"fields": "id,media_product_type,timestamp,caption", "limit": 50})
+    return [{"ig_reel_id": m["id"], "titulo": (m.get("caption") or "").split("\n")[0]}
+            for m in res.get("data", []) if m.get("media_product_type") == "REELS"
+            and datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) >= limite]
+
+
+def moderar() -> list[str]:
+    """Oculta lo que es spam y devuelve los comentarios nuevos legítimos (texto para Telegram)."""
+    vistos = set(estado.cargar("comentarios_vistos", []))
+    nuevos = []
+    for p in _reels_recientes():
+        try:
+            res = instagram._get(f"{p['ig_reel_id']}/comments", {"fields": "id,text,username,hidden", "limit": 50})
+        except Exception as e:
+            print(f"[Comentarios] {p['ig_reel_id']}: {e}")
+            continue
+        for c in res.get("data", []):
+            if c["id"] in vistos:
+                continue
+            vistos.add(c["id"])
+            if es_spam(c.get("text", "")):
+                try:
+                    instagram._post(c["id"], {"hide": "true"})
+                    print(f"[Comentarios] oculto {c['id']}")
+                except Exception as e:
+                    print(f"[Comentarios] no pude ocultar {c['id']}: {e}")
+                continue
+            nuevos.append(f"💬 @{c.get('username', '?')} en «{(p.get('titulo') or '')[:50]}»:\n{c.get('text', '')[:300]}")
+    estado.guardar("comentarios_vistos", sorted(vistos)[-5000:])
+    return nuevos
+
+
+def abrir_en_reels() -> int:
+    """Activa los comentarios en los reels ya publicados (los carruseles no se tocan)."""
+    n = 0
+    res = instagram._get(f"{instagram.config.IG_USER_ID}/media", {"fields": "id,media_product_type", "limit": 100})
+    for m in res.get("data", []):
+        if m.get("media_product_type") == "REELS":
+            try:
+                instagram._post(m["id"], {"comment_enabled": "true"})
+                n += 1
+            except Exception as e:
+                print(f"[Comentarios] {m['id']}: {e}")
+    return n

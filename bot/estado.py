@@ -126,6 +126,15 @@ def marcar_fuentes_vistas(ids: list[str]) -> None:
     guardar("historial", h)
 
 
+def registrar_reel(pub_id: str, reel_id: str) -> None:
+    h = historial()
+    for p in reversed(h["publicados"]):
+        if p["id"] == pub_id:
+            p["ig_reel_id"] = reel_id
+            break
+    guardar("historial", h)
+
+
 def registrar_publicado(pub: dict, media_id: str, permalink: str | None) -> None:
     h = historial()
     h["publicados"].append({
@@ -188,7 +197,7 @@ def limpiar_pendientes() -> list[str]:
         if d["estado"] == "esperando" and ahora() - creado > timedelta(hours=config.HORAS_VIGENCIA_BORRADOR):
             d["estado"] = "caducado"
             caducados.append(pid)
-        if d["estado"] != "esperando" and ahora() - creado > timedelta(days=7):
+        if d["estado"] not in ("esperando", "programado") and ahora() - creado > timedelta(days=7):
             del p[pid]
     guardar("pendientes", p)
     return caducados
