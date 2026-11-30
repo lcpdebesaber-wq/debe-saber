@@ -578,6 +578,28 @@ def probar_facebook() -> None:
     telegram.aviso(msg)
 
 
+def probar_tiktok() -> None:
+    """Revisa la conexión con TikTok y vuelve a intentar subir el último reel publicado en Instagram."""
+    from . import telegram, tiktok
+    lineas = ["🎵 Prueba de TikTok:"]
+    try:
+        info = tiktok._post("/post/publish/creator_info/query/")
+        lineas.append(f"• Cuenta: {info.get('creator_username')} · privacidad permitida: "
+                      f"{', '.join(info.get('privacy_level_options') or [])}")
+        ultimo = next((p for p in reversed(estado.historial()["publicados"])
+                       if (config.DIR_MEDIA / p["id"] / "reel.mp4").exists()), None)
+        if not ultimo:
+            lineas.append("• No encontré un reel publicado para reintentar.")
+        else:
+            pend = estado.pendientes().get(ultimo["id"], {}).get("publicacion", {})
+            texto = tiktok.texto_para_tiktok(pend.get("caption_final") or pend.get("caption") or ultimo.get("titulo") or "Debe Saber")
+            tiktok.publicar_video(config.DIR_MEDIA / ultimo["id"] / "reel.mp4", texto)
+            lineas.append(f"✅ Se subió a TikTok: «{ultimo.get('titulo')}»")
+    except Exception as e:
+        lineas.append(f"❌ {_corto(e)}")
+    telegram.aviso("\n".join(lineas))
+
+
 def probar_videos() -> None:
     """Prueba en el servidor real que la historia y el Reel se generan (sin publicar nada)."""
     import json as _j
@@ -849,7 +871,7 @@ def demo() -> None:
 
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
-                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos}
+                "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
         sys.exit(1)

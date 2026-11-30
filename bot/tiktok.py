@@ -23,6 +23,17 @@ AUTORIZAR = "https://www.tiktok.com/v2/auth/authorize/"
 SCOPES = "user.info.basic,video.publish,video.upload"
 TROZO = 10 * 1024 * 1024  # 10 MB por trozo
 
+EXPLICACION = {
+    "unaudited_client_can_only_post_to_private_accounts":
+        "la app aún no está aprobada y la cuenta de TikTok no está en privado (o TikTok aún no registra el cambio).",
+    "privacy_level_option_mismatch": "la privacidad elegida no está permitida para esta cuenta.",
+    "spam_risk_too_many_posts": "TikTok limitó publicaciones por hoy en esta cuenta.",
+    "spam_risk_user_banned_from_posting": "TikTok bloqueó temporalmente las publicaciones de esta cuenta.",
+    "reached_active_user_cap": "se alcanzó el límite diario de cuentas de la app.",
+    "access_token_invalid": "la conexión venció; escribe «tiktok» para reconectar.",
+    "scope_not_authorized": "falta el permiso de publicar; escribe «tiktok» para reconectar.",
+}
+
 
 def activo() -> bool:
     return bool(config.TIKTOK_ACTIVO and config.TIKTOK_CLIENT_KEY and config.TIKTOK_CLIENT_SECRET and _tokens())
@@ -110,7 +121,8 @@ def _post(ruta: str, cuerpo: dict | None = None, params: dict | None = None) -> 
     j = r.json() if r.content else {}
     err = j.get("error", {})
     if r.status_code >= 400 or (err.get("code") not in (None, "ok")):
-        raise RuntimeError(f"TikTok: {err.get('message') or err.get('code') or r.status_code}")
+        codigo = err.get("code") or r.status_code
+        raise RuntimeError(f"TikTok [{codigo}]: {EXPLICACION.get(codigo, err.get('message') or '')}".strip())
     return j.get("data", {})
 
 
@@ -124,6 +136,7 @@ def cuenta() -> dict:
 def publicar_video(ruta: Path, texto: str) -> str:
     """Publica el video directamente en el perfil. Devuelve el publish_id."""
     info = _post("/post/publish/creator_info/query/")
+    print(f"[TikTok] cuenta {info.get('creator_username')} · privacidad permitida {info.get('privacy_level_options')}")
     opciones = info.get("privacy_level_options") or ["SELF_ONLY"]
     privacidad = config.TIKTOK_PRIVACIDAD if config.TIKTOK_PRIVACIDAD in opciones else (
         "SELF_ONLY" if "SELF_ONLY" in opciones else opciones[0])
