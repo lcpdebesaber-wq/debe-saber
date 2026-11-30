@@ -9,6 +9,23 @@ import requests
 from . import config, estado
 
 API = "https://api.telegram.org/bot{token}/{metodo}"
+ENVIOS = {"sendMessage": "text", "sendVideo": "caption", "sendPhoto": "caption", "editMessageText": "text"}
+
+
+def _bitacora(direccion: str, texto: str) -> None:
+    """Registro breve de lo que el bot manda y lo que se le responde (estado/bitacora.json, últimos 400).
+    El repositorio es público: solo la primera línea, sin enlaces largos ni claves."""
+    import re
+    try:
+        linea = next((l.strip() for l in (texto or "").splitlines() if l.strip()), "")
+        linea = re.sub(r"[A-Za-z0-9_\-]{32,}", "…", linea)[:200]
+        if not linea:
+            return
+        b = estado.cargar("bitacora", [])
+        b.append({"t": estado.ahora().isoformat(timespec="minutes"), "d": direccion, "x": linea})
+        estado.guardar("bitacora", b[-400:])
+    except Exception as e:
+        print(f"[Bitácora] {e}")
 
 
 def _api(metodo: str, datos=None, archivos=None):
@@ -29,6 +46,8 @@ def _api(metodo: str, datos=None, archivos=None):
     res = r.json()
     if not res.get("ok"):
         raise RuntimeError(f"Telegram {metodo}: {res}")
+    if metodo in ENVIOS and isinstance(datos, dict):
+        _bitacora("bot", datos.get(ENVIOS[metodo]) or "")
     return res["result"]
 
 
@@ -237,6 +256,12 @@ def leer_acciones(espera: int = 0) -> list[dict]:
             else:
                 _responder(AYUDA, m.get("message_id"))
     estado.guardar("telegram", tg)
+    for a in acciones:
+        if a["accion"] == "tiktok" and a.get("codigo"):
+            _bitacora("tú", "tiktok prueba" if a["codigo"].lower() == "prueba" else "tiktok (código de autorización)")
+        else:
+            extra = a.get("indicaciones") or a.get("texto") or a.get("nombre") or ""
+            _bitacora("tú", f"{a['accion']} {a.get('id', '')} {extra}".strip())
     if acciones:
         escribiendo()
     return acciones
