@@ -299,12 +299,12 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
 
 
 TIPOS_RESPALDO = {
-    0: "calendario",  # lunes
+    0: "caso",        # lunes: para quien va empezando
     1: "en_corto",    # martes
     2: "mito",        # miércoles
     3: "en_corto",    # jueves
-    4: "caso",        # viernes
-    5: "semana",      # sábado
+    4: "mito",        # viernes
+    5: "caso",        # sábado: para quien va empezando
     6: "en_corto",    # domingo
 }
 
@@ -354,7 +354,7 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
         guia = {
             "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
             "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
-            "caso": "Formato «Resuelve en 30 segundos»: plantea un caso cotidiano simple, pregunta en la portada, la respuesta explicada en 2-3 slides. Si hay cálculo, usa cifras redondas y aclara que es ilustrativo.",
+            "caso": "Formato «Resuelve en 30 segundos», pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca (sí/no y por qué), el primer paso concreto que puede dar hoy, y el error más común que debe evitar. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
         }[tipo]
         extra = f"Tema: «{tema}». {guia}"
 

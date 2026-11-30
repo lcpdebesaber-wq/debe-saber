@@ -306,23 +306,20 @@ def _novedades_hoy(control: dict) -> int:
 
 
 def respaldo_si_toca() -> None:
-    """Contenido educativo: el sábado, resumen semanal a las 10:00; los demás días, a las 12:00 si no hubo novedades."""
+    """Contenido educativo si ese día no hubo novedades: fin de semana a las 8:30, entre semana a las 12:00."""
     from . import editor, telegram
     ahora = estado.ahora()
     hoy = ahora.date().isoformat()
     control = estado.cargar("control", {})
     if control.get("respaldo") == hoy:
         return
-    es_sabado = ahora.weekday() == 5
     # fin de semana: se prepara temprano para que salga en el horario de mayor alcance del día
     hora_limite = (8, 30) if ahora.weekday() >= 5 else (12, 0)
     if (ahora.hour, ahora.minute) < hora_limite:
         return
     control["respaldo"] = hoy
     estado.guardar("control", control)
-    if es_sabado:
-        tipo = "semana"
-    elif _novedades_hoy(control) == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
+    if _novedades_hoy(control) == 0 and estado.publicados_hoy() == 0 and _esperando_hoy() == 0:
         tipo = None
     else:
         return

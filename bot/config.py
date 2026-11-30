@@ -64,7 +64,7 @@ PALABRAS_CLAVE_DOF = [
     "COMERCIO EXTERIOR", "INFONAVIT", "PTU", "REPSE", "LEY DE INGRESOS",
 ]
 
-# Publicaciones rutinarias del DOF: no se publican solas; se juntan en el resumen del sábado.
+# Publicaciones rutinarias del DOF (tipo de cambio, TIIE, UDIS…): no se publican.
 RUTINARIAS_DOF = [
     "TIPO DE CAMBIO",
     "TASAS DE INTERES INTERBANCARIAS", "TASA DE INTERES INTERBANCARIA", "TIIE",
