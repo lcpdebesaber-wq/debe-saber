@@ -13,5 +13,16 @@
       "16:00"
     ]
   },
-  "reporte_consumo": "2026-48"
+  "reporte_consumo": "2026-48",
+  "lote": {
+    "fecha": "2026-11-30",
+    "id": "msgbatch_018Ndz8B2RFNc9o1tuiN91Da",
+    "estado": "enviado",
+    "meta": {
+      "respaldo": {
+        "tipo": "en_corto",
+        "tema": "qué es el RFC y para qué sirve"
+      }
+    }
+  }
 }
