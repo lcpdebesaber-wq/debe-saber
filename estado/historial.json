@@ -171,6 +171,14 @@
     "dof-5805809",
     "dof-5805815",
     "dof-5805817",
+    "dof-5805838",
+    "dof-5805844",
+    "dof-5805846",
+    "dof-5805847",
+    "dof-5805849",
+    "dof-5805854",
+    "dof-5805864",
+    "dof-5805870",
     "dof-decreto-vehiculos-usados-2026-11-27",
     "dof-pef-2027",
     "dof-sectores-pagos-digitales-271126",
@@ -183,7 +191,8 @@
     "sat-4ta-rmrgce-2026-v1",
     "sat-5a-rmrmf-2026-4a-version-anticipada",
     "sat-5a-rmrmf-2026-v4",
-    "sat-anexo2-rgce-2026-v1"
+    "sat-anexo2-rgce-2026-v1",
+    "sat-sorteo-buen-fin-2026"
   ],
   "temas_usados": [
     "pagos digitales",
@@ -206,6 +215,15 @@
     "dof:5805619",
     "dof:5805620",
     "dof:5805621",
+    "dof:5805838",
+    "dof:5805844",
+    "dof:5805846",
+    "dof:5805847",
+    "dof:5805849",
+    "dof:5805854",
+    "dof:5805864",
+    "dof:5805870",
+    "gob.mx/sat",
     "sat.gob.mx/minisitio/normatividadrmfyrgce/documentos2026/rmf/compiladas/compilado_primera_modificacion_a_la-resolucion_miscelanea_fiscal_para_2026.pdf",
     "wwwmat.sat.gob.mx/consulta/30167/conoce-cuales-son-las-obligaciones-fiscales-del-regimen-de-actividades-empresariales"
   ],
@@ -213,7 +231,16 @@
     "presupuesto de egresos de la federacion para el ejercicio fiscal 2027",
     "acuerdo por el que se dan a conocer los estimulos fiscales a la gasolina y al diesel en los sectores pesquero y agropecuario para el mes de diciembre de 2026",
     "tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la republica mexicana",
-    "acuerdo de la secretaria de hacienda y credito publico por el que se determinan los sectores estrategicos y actividades relevantes en terminos del articulo 13 de la ley de economia digital para pagos digitales y electronicos"
+    "acuerdo de la secretaria de hacienda y credito publico por el que se determinan los sectores estrategicos y actividades relevantes en terminos del articulo 13 de la ley de economia digital para pagos digitales y electronicos",
+    "aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociacion religiosa que presento el c andres saul olivan castro y firmantes de la agrupacion denominada iglesia cristiana el decreto",
+    "norma oficial mexicana nom 001 nucl 2026 factores para el calculo del equivalente de dosis y equivalente de dosis efectivo",
+    "resolucion final de la investigacion antidumping sobre las importaciones de vajillas y piezas sueltas de vajillas de ceramica incluidas las de porcelana originarias de la republica popular china independientemente del pais de procedencia que se emite en cumplimiento a las sentencias del 27 de octubre de 2015 30 de noviembre de 2017 y su aclaracion del 29 de mayo de 2018 y 22 de noviembre de 2022 que emitio la primera seccion de la sala superior del tribunal federal de justicia administrativa en los juicios contenciosos administrativos 13462 14 17 10 8 818 15 s1 03 01 26032 14 17 14 4 ac1 2663 17 s1 04 01 y su acumulado 26031 14 17 07 7 y 989 17 ec1 01 7 1295 22 s1 04 01 asi como a la sentencia del 8 de junio de 2017 en la instancia de queja 13462 14 17 10 8 818 15 s1 03 01 qc dictada por la primera seccion de la sala superior del tribunal federal de justicia administrativa",
+    "resolucion preliminar del procedimiento administrativo de investigacion antidumping sobre las importaciones de cables de acero originarias de la federacion de malasia y la republica socialista de vietnam independientemente del pais de procedencia",
+    "circular por la que se comunica a las dependencias y entidades de la administracion publica federal a las entidades federativas y sus municipios a los entes publicos de unas y otros asi como a las demarcaciones territoriales de la ciudad de mexico que el juzgado tercero de distrito en el estado de tabasco dentro del incidente de suspension deducido del juicio de amparo indirecto numero 2118 2026 7mt promovido por la empresa sistemas practicos en seguridad privada s a de c v mediante acuerdo de trece de noviembre de dos mil veintiseis concedio la suspension provisional del acto reclamado para el efecto de que el titular del area de responsabilidades del organo interno de control en la secretaria de cultura deje temporalmente sin efectos la instruccion de abstenerse de recibir propuestas o celebrar contratos con dicha empresa contenida en la circular oiccultura ar 03 2026",
+    "acuerdo por el que se establecen acciones de simplificacion para tramites y servicios en relacion al programa para regularizar asentamientos humanos prah que se realizan ante el instituto nacional del suelo sustentable",
+    "sentencia dictada por el tribunal pleno de la suprema corte de justicia de la nacion en la accion de inconstitucionalidad 55 2024 asi como los votos concurrentes de las senoras ministras maria estela rios gonzalez y sara irene herrerias guerra y particular de la senora ministra lenia batres guadarrama",
+    "circular c 004 2026 por la que se instruye a todas las personas servidoras publicas adscritas a la institucion para conocer y aplicar los cinco principios de actuacion para la atencion con perspectiva de genero en el ambito de sus respectivas competencias",
+    "alista sat sorteo el buen fin con bolsa de 500 mdp para consumidores y negocios"
   ],
   "vistos_sembrados": true
 }

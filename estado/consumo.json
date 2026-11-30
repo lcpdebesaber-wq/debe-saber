@@ -32,5 +32,23 @@
       "busquedas": 2,
       "usd": 0.3602
     }
+  },
+  "2026-11-30": {
+    "buscar_sitios": {
+      "llamadas": 1,
+      "entrada": 57973,
+      "cache": 3611,
+      "salida": 1430,
+      "busquedas": 3,
+      "usd": 0.1897
+    },
+    "evaluar": {
+      "llamadas": 1,
+      "entrada": 2907,
+      "cache": 0,
+      "salida": 1326,
+      "busquedas": 0,
+      "usd": 0.0098
+    }
   }
 }
