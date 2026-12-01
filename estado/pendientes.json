@@ -1877,7 +1877,7 @@
   },
   "20261201-125219": {
     "creado": "2026-12-01T12:52-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 290,
     "publicacion": {
       "titulo_interno": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
@@ -2042,6 +2042,7 @@
       "texto_archivo": "estado/pdfs/drv8f928975e434.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-01-1230-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-01T13:00-06:00"
   }
 }
