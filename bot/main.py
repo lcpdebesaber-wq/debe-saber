@@ -169,6 +169,12 @@ def _publicar_pendiente(pid: str) -> None:
             # Noticias: el enlace a la fuente oficial va en un comentario (los comentarios quedan abiertos y moderados)
             try:
                 instagram.comentar(media_id, _texto_fuente(pub, url_fuente))
+                h = estado.historial()
+                for p in reversed(h["publicados"]):
+                    if p["id"] == pub["id"]:
+                        p["fuente_comentada"] = True
+                        break
+                estado.guardar("historial", h)
             except Exception as e:
                 telegram.aviso(f"⚠️ Publicado, pero no pude dejar el comentario con la fuente: {_corto(e)}")
         else:
@@ -415,6 +421,34 @@ def _drive_decision(a: dict) -> None:
     _guardar_en_repo()
 
 
+def fuentes_pendientes() -> None:
+    """Deja el comentario con la fuente en las noticias de los últimos 3 días que salieron sin él."""
+    from datetime import timedelta
+    from . import instagram, telegram
+    h = estado.historial()
+    limite = (estado.ahora() - timedelta(days=3)).isoformat()
+    hechos = []
+    for p in h["publicados"]:
+        if p.get("tipo") != "cambio" or p.get("fecha", "") < limite or p.get("fuente_comentada"):
+            continue
+        url = _url_fuente(p)
+        if not url:
+            continue
+        texto = _texto_fuente(p, url)
+        try:
+            instagram._post(p["ig_media_id"], {"comment_enabled": "true"})
+            instagram.comentar(p["ig_media_id"], texto)
+            if p.get("ig_reel_id"):
+                instagram.comentar(p["ig_reel_id"], texto)
+            p["fuente_comentada"] = True
+            hechos.append(p.get("titulo") or p["id"])
+        except Exception as e:
+            telegram.aviso(f"⚠️ No pude comentar la fuente en «{p.get('titulo')}»: {_corto(e)}")
+    estado.guardar("historial", h)
+    if hechos:
+        telegram.aviso("📄 Agregué el enlace a la fuente en:\n• " + "\n• ".join(hechos))
+
+
 def probar_drive() -> None:
     """Solo lectura: lista la carpeta y muestra qué noticias encontraría (no redacta ni publica)."""
     from . import drive, telegram
@@ -596,7 +630,9 @@ def _atender_una(a: dict) -> None:
         if a["accion"] == "ya" and pend["estado"] == "programado":
             _publicar_pendiente(a["id"])
             return
-        if pend["estado"] not in ("esperando", "caducado"):
+        if pend["estado"] == "programado" and a["accion"] in ("des", "reh"):
+            pass  # aún no sale: se puede descartar o corregir antes de su hora
+        elif pend["estado"] not in ("esperando", "caducado"):
             telegram.aviso(f"El borrador {a['id']} ya estaba en estado «{pend['estado']}».")
             return
         pub, mid = pend["publicacion"], pend["mensaje_id"]
@@ -1138,7 +1174,7 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive,
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "fuentes_pendientes": fuentes_pendientes,
                 "noticias_drive": noticias_drive,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
