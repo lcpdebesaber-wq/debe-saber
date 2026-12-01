@@ -74,5 +74,23 @@
       "busquedas": 3,
       "usd": 0.8363
     }
+  },
+  "2026-12-01": {
+    "buscar_sitios": {
+      "llamadas": 1,
+      "entrada": 41277,
+      "cache": 3611,
+      "salida": 1599,
+      "busquedas": 3,
+      "usd": 0.1496
+    },
+    "evaluar": {
+      "llamadas": 1,
+      "entrada": 8171,
+      "cache": 0,
+      "salida": 3000,
+      "busquedas": 0,
+      "usd": 0.0234
+    }
   }
 }
