@@ -1290,7 +1290,7 @@
   },
   "20261201-081436": {
     "creado": "2026-12-01T08:14-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 211,
     "publicacion": {
       "titulo_interno": "SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97)",
@@ -1445,6 +1445,7 @@
       "texto_archivo": "estado/pdfs/pdf1201081351.txt",
       "relevancia": "—",
       "razon": "documento enviado por ti"
-    }
+    },
+    "programado_para": "2026-12-01T13:00-06:00"
   }
 }
