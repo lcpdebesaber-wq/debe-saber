@@ -313,5 +313,30 @@
     "t": "2026-12-01T11:30-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-01T12:06-06:00",
+    "d": "bot",
+    "x": "📰 Va: la redacto y la publico… te aviso en 2 a 5 minutos."
+  },
+  {
+    "t": "2026-12-01T12:06-06:00",
+    "d": "tú",
+    "x": "drvsi 6fb0f1b8b385"
+  },
+  {
+    "t": "2026-12-01T12:07-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-01T12:07-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-01-1100-revision.md))"
+  },
+  {
+    "t": "2026-12-01T12:07-06:00",
+    "d": "bot",
+    "x": "📰 «SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)» se publica sola en cuanto las imágenes estén en línea (2 a 5 min)."
   }
 ]

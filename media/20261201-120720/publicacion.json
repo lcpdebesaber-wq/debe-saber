@@ -1,0 +1,134 @@
+{
+  "titulo_interno": "SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)",
+  "tema": "refinanciamiento deuda pública",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Hacienda **alarga** los plazos de la deuda pública",
+      "subtitulo": "La SHCP refinanció 195,862 millones de pesos en el mercado local",
+      "cifra": "3.35",
+      "unidad": "años más de plazo"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "La SHCP sustituyó deuda que vencía entre 2026 y 2029 por **los mismos instrumentos**, pero con vencimientos entre 2027 y 2047.\nEl monto total fue de 195,862 millones de pesos.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Refinanciar es cambiar deuda que vence pronto por deuda que vence más adelante."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Plazo promedio",
+      "cifra": "3.35",
+      "unidad": "años más",
+      "texto": "Es lo que se extendió el **plazo promedio** de la deuda refinanciada."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué vencía y cuándo?",
+      "texto": "Del total recomprado, esto vencía cada año:\n2026: 34,536 mdp · 2027: **92,861 mdp**\n2028: 50,063 mdp · 2029: 18,402 mdp",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "mdp significa millones de pesos."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "La operación la ejecutó la **SHCP** con deuda pública en el mercado local",
+        "Instrumentos sustituidos: Cetes, Bondes F, Bonos M y Udibonos",
+        "Es contexto útil para clientes con inversiones en Cetes, Bonos M o Udibonos"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Para qué se hizo?",
+      "texto": "Hacienda la presenta como parte de su estrategia de **manejo proactivo de pasivos**, en línea con el Plan Anual de Financiamiento 2026.\nSe plantea que mejora el perfil de vencimientos y la liquidez del mercado local de valores gubernamentales.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Manejo proactivo de pasivos: ajustar con anticipación los plazos de la deuda."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Hacienda cambió deuda que vencía antes por deuda con vencimientos más lejanos: **195,862 mdp** y 3.35 años más de plazo promedio.",
+      "fuente": "SHCP, 01/12/2026 — Séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026 (Comunicado No. 98)"
+    }
+  ],
+  "caption": "Hacienda cambió deuda de vencimiento cercano por deuda con plazos más largos.\n\nLa SHCP informó una operación de refinanciamiento por 195,862 millones de pesos.\nSustituyó Cetes, Bondes F, Bonos M y Udibonos que vencían entre 2026 y 2029 por los mismos instrumentos con vencimientos entre 2027 y 2047.\nEl plazo promedio de la deuda refinanciada se extendió 3.35 años.\nDel total, 34,536 mdp vencían en 2026; 92,861 mdp en 2027; 50,063 mdp en 2028 y 18,402 mdp en 2029.\nForma parte de la estrategia de manejo proactivo de pasivos y del Plan Anual de Financiamiento 2026.\n\n📌 Fuente: SHCP, 01/12/2026 — «SHCP: séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026». https://www.gob.mx/shcp/prensa/comunicado-no-98-442050\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSHCP",
+    "#Contabilidad",
+    "#DeudaPública",
+    "#FinanzasPúblicas",
+    "#Cetes",
+    "#Hacienda",
+    "#EconomíaMéxico",
+    "#EstudiantesDeContaduría",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SHCP, 01/12/2026 — SHCP: séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026 (Comunicado No. 98)",
+      "url": "https://www.gob.mx/shcp/prensa/comunicado-no-98-442050"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El refinanciamiento fue por 195,862 millones de pesos",
+      "respaldo": "Hacienda ejecutó una operación de refinanciamiento por 195,862 millones de pesos"
+    },
+    {
+      "afirmacion": "Se sustituyeron Cetes, Bondes F, Bonos M y Udibonos con vencimientos 2026-2029 por los mismos instrumentos con vencimientos 2027-2047",
+      "respaldo": "sustituyó Cetes, Bondes F, Bonos M y Udibonos con vencimientos entre 2026 y 2029 por los mismos instrumentos con vencimientos entre 2027 y 2047"
+    },
+    {
+      "afirmacion": "El plazo promedio de la deuda refinanciada se extendió 3.35 años",
+      "respaldo": "El plazo promedio de la deuda refinanciada se extendió 3.35 años"
+    },
+    {
+      "afirmacion": "Desglose por año de vencimiento: 34,536 (2026), 92,861 (2027), 50,063 (2028) y 18,402 (2029) mdp",
+      "respaldo": "34,536 mdp vencían en 2026; 92,861 mdp en 2027; 50,063 mdp en 2028 y 18,402 mdp en 2029"
+    },
+    {
+      "afirmacion": "La operación forma parte del manejo proactivo de pasivos y del Plan Anual de Financiamiento 2026",
+      "respaldo": "estrategia de manejo proactivo de pasivos, en línea con el Plan Anual de Financiamiento 2026"
+    },
+    {
+      "afirmacion": "Se plantea que mejora el perfil de vencimientos y la liquidez del mercado local",
+      "respaldo": "mejora el perfil de vencimientos de la deuda pública y la liquidez del mercado local de valores gubernamentales"
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) La fuente no precisa la fecha exacta de ejecución de la operación ni una fecha de entrada en vigor, por eso no hay slide de «¿Desde cuándo?». 2) La frase «Por qué importa» (perfil de vencimientos, liquidez, clientes con inversiones) aparece en el texto de apoyo sin atribución explícita a la SHCP; en el slide 6 se redactó como «se plantea que». Confirmar contra el PDF del comunicado. 3) Las definiciones de «refinanciar», «mdp» y «manejo proactivo de pasivos» son explicaciones editoriales generales, no texto de la fuente. 4) No se revisó el PDF de 2 páginas, solo el texto proporcionado. 5) La etiqueta «Nuevo · SHCP» y la fecha «1 dic 2026» de la portada las debe colocar el sistema. 6) La suma del desglose por año (195,862 mdp) coincide con el monto total.",
+  "tipo": "cambio",
+  "origen": "SHCP",
+  "fecha_fuente": "01/12/2026",
+  "caption_final": "Hacienda cambió deuda de vencimiento cercano por deuda con plazos más largos.\n\nLa SHCP informó una operación de refinanciamiento por 195,862 millones de pesos.\nSustituyó Cetes, Bondes F, Bonos M y Udibonos que vencían entre 2026 y 2029 por los mismos instrumentos con vencimientos entre 2027 y 2047.\nEl plazo promedio de la deuda refinanciada se extendió 3.35 años.\nDel total, 34,536 mdp vencían en 2026; 92,861 mdp en 2027; 50,063 mdp en 2028 y 18,402 mdp en 2029.\nForma parte de la estrategia de manejo proactivo de pasivos y del Plan Anual de Financiamiento 2026.\n\n📌 Fuente: SHCP, 01/12/2026 — «SHCP: séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026». https://www.gob.mx/shcp/prensa/comunicado-no-98-442050\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #DeudaPública #FinanzasPúblicas #Cetes #Hacienda #EconomíaMéxico #EstudiantesDeContaduría #DebeSaber",
+  "id": "20261201-120720",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SHCP",
+    "num": "1 dic",
+    "hashtag": "#DebeSaberSHCP"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Hacienda alarga los plazos de la deuda pública · La SHCP refinanció 195,862 millones de pesos en el mercado local · 3.35 · años más de plazo",
+    "01 · ¿Qué cambió? · La SHCP sustituyó deuda que vencía entre 2026 y 2029 por los mismos instrumentos, pero con vencimientos entre 2027 y 2047.\nEl monto total fue de 195,862 millones de pesos. · Tradúcelo · Refinanciar es cambiar deuda que vence pronto por deuda que vence más adelante.",
+    "Plazo promedio · 3.35 · años más · Es lo que se extendió el plazo promedio de la deuda refinanciada.",
+    "02 · ¿Qué vencía y cuándo? · Del total recomprado, esto vencía cada año:\n2026: 34,536 mdp · 2027: 92,861 mdp\n2028: 50,063 mdp · 2029: 18,402 mdp · Tradúcelo · mdp significa millones de pesos.",
+    "¿A quién le aplica? · La operación la ejecutó la SHCP con deuda pública en el mercado local · Instrumentos sustituidos: Cetes, Bondes F, Bonos M y Udibonos · Es contexto útil para clientes con inversiones en Cetes, Bonos M o Udibonos",
+    "03 · ¿Para qué se hizo? · Hacienda la presenta como parte de su estrategia de manejo proactivo de pasivos, en línea con el Plan Anual de Financiamiento 2026.\nSe plantea que mejora el perfil de vencimientos y la liquidez del mercado local de valores gubernamentales. · Tradúcelo · Manejo proactivo de pasivos: ajustar con anticipación los plazos de la deuda.",
+    "Hacienda cambió deuda que vencía antes por deuda con vencimientos más lejanos: 195,862 mdp y 3.35 años más de plazo promedio. · SHCP, 01/12/2026 — Séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026 (Comunicado No. 98)"
+  ]
+}
