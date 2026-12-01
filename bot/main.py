@@ -164,10 +164,18 @@ def _publicar_pendiente(pid: str) -> None:
         estado.actualizar_pendiente(pid, estado="publicando")
         media_id, enlace = instagram.publicar(urls, pub["caption_final"], pub.get("textos_alt"))
         estado.registrar_publicado(pub, media_id, enlace)
-        try:
-            instagram.desactivar_comentarios(media_id)  # carruseles: comentarios cerrados
-        except Exception as e:
-            telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios del carrusel: {e}")
+        url_fuente = _url_fuente(pub)
+        if url_fuente:
+            # Noticias: el enlace a la fuente oficial va en un comentario (los comentarios quedan abiertos y moderados)
+            try:
+                instagram.comentar(media_id, _texto_fuente(pub, url_fuente))
+            except Exception as e:
+                telegram.aviso(f"⚠️ Publicado, pero no pude dejar el comentario con la fuente: {_corto(e)}")
+        else:
+            try:
+                instagram.desactivar_comentarios(media_id)  # carruseles educativos: comentarios cerrados
+            except Exception as e:
+                telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios del carrusel: {e}")
         estado.actualizar_pendiente(pid, estado="publicado")
         linea_fb = _publicar_facebook(urls, pub)
         linea_reel = _publicar_reels(pub)
@@ -186,6 +194,18 @@ def publicar_programados() -> None:
             break  # uno por vuelta; el siguiente sale en la próxima revisión (2 min)
 
 
+def _url_fuente(pub: dict) -> str:
+    """Solo las noticias llevan el enlace a la fuente en comentarios (casos, mitos, historias, etc. no)."""
+    if pub.get("tipo") != "cambio":
+        return ""
+    return next((f.get("url") for f in pub.get("fuentes") or [] if (f.get("url") or "").startswith("http")), "")
+
+
+def _texto_fuente(pub: dict, url: str) -> str:
+    nombre = next((f.get("nombre") for f in pub.get("fuentes") or [] if f.get("url") == url), "") or "documento oficial"
+    return f"📄 Fuente oficial ({nombre[:120]}): {url}"
+
+
 def _publicar_reels(pub: dict) -> str:
     """Publica el Reel del borrador en Instagram y Facebook. Un fallo aquí no afecta al carrusel."""
     from . import facebook, instagram
@@ -196,6 +216,12 @@ def _publicar_reels(pub: dict) -> str:
     try:
         rid, enlace = instagram.publicar_reel(ruta, pub["caption_final"], config.REEL_EN_FEED)
         estado.registrar_reel(pub["id"], rid)  # comentarios abiertos en videos; se moderan cada 30 min
+        url_fuente = _url_fuente(pub)
+        if url_fuente:
+            try:
+                instagram.comentar(rid, _texto_fuente(pub, url_fuente))
+            except Exception as e:
+                lineas.append(f"\n⚠️ Reel: no pude dejar el comentario con la fuente: {_corto(e)}")
         lineas.append(f"\n🎬 Reel Instagram: {enlace or 'publicado'}")
     except Exception as e:
         lineas.append(f"\n⚠️ Reel Instagram no se publicó: {e}")

@@ -29,9 +29,10 @@ def _reels_recientes() -> list[dict]:
     from datetime import datetime
     limite = estado.ahora() - timedelta(days=60)
     res = instagram._get(f"{instagram.config.IG_USER_ID}/media",
-                         {"fields": "id,media_product_type,timestamp,caption", "limit": 50})
+                         {"fields": "id,media_product_type,timestamp,caption,is_comment_enabled", "limit": 50})
+    # Reels y, además, los carruseles de noticias (que quedan con comentarios abiertos por el enlace a la fuente)
     return [{"ig_reel_id": m["id"], "titulo": (m.get("caption") or "").split("\n")[0]}
-            for m in res.get("data", []) if m.get("media_product_type") == "REELS"
+            for m in res.get("data", []) if (m.get("media_product_type") == "REELS" or m.get("is_comment_enabled"))
             and datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) >= limite]
 
 
@@ -49,6 +50,8 @@ def moderar() -> list[str]:
             if c["id"] in vistos:
                 continue
             vistos.add(c["id"])
+            if (c.get("username") or "").lower() == instagram.config.USUARIO_IG.lstrip("@").lower():
+                continue  # comentarios de la propia cuenta (p. ej. el enlace a la fuente)
             if es_spam(c.get("text", "")):
                 try:
                     instagram._post(c["id"], {"hide": "true"})

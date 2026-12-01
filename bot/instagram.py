@@ -83,6 +83,11 @@ def refrescar_token() -> str:
     return r["access_token"]
 
 
+def comentar(media_id: str, texto: str) -> str:
+    """Deja un comentario de la cuenta en la publicación (requiere instagram_manage_comments)."""
+    return _post(f"{media_id}/comments", {"message": texto[:2200]})["id"]
+
+
 def desactivar_comentarios(media_id: str) -> None:
     """Apaga los comentarios de una publicación (requiere el permiso instagram_manage_comments)."""
     _post(media_id, {"comment_enabled": "false"})
