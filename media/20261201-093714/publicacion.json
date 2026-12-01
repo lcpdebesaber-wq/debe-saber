@@ -1,0 +1,123 @@
+{
+  "titulo_interno": "SAT: Oficina Móvil, 44 módulos en 43 municipios (30 nov - 6 dic 2026)",
+  "tema": "oficina móvil sat",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Oficina Móvil del SAT: **trámites** sin cita",
+      "subtitulo": "44 módulos en 43 municipios de 23 estados, del 30 nov al 6 dic",
+      "cifra": "44",
+      "unidad": "módulos del SAT"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El SAT instala **44 módulos** de su programa Oficina Móvil en 43 municipios de 23 estados.\nSe hacen trámites sin cita: inscripción al RFC, e.firma (generarla o renovarla), Constancia de Situación Fiscal y orientación fiscal.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: tu registro ante el SAT. e.firma: tu firma electrónica. Constancia: documento con tus datos fiscales."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "A quien necesite inscribirse al **RFC** o generar o renovar su e.firma",
+        "A quien requiera su Constancia de Situación Fiscal u orientación fiscal",
+        "El SAT prevé atender a 7,050 personas en los módulos",
+        "Todos los trámites de este programa son sin cita"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Fechas de operación",
+      "cifra": "30 nov",
+      "unidad": "al 6 de dic",
+      "texto": "Los módulos operan del 30 de noviembre al 6 de diciembre de 2026."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿En qué horario y dónde?",
+      "texto": "Horario general: lunes a jueves de 9:00 a 17:00 horas y viernes de 9:00 a 15:00 horas.\nLa ubicación y el **horario** de cada sede se consultan en el Portal del SAT."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El SAT lleva **trámites sin cita** a 43 municipios hasta el 6 de dic. Sedes y horarios, en su Portal.",
+      "fuente": "SAT, 01/12/2026 — «SAT: Oficinas Móviles del 30 de noviembre al 6 de diciembre»"
+    }
+  ],
+  "caption": "¿Necesitas hacer un trámite ante el SAT sin cita? Hay Oficinas Móviles esta semana.\n\n• 44 módulos en 43 municipios de 23 estados.\n• Del 30 de noviembre al 6 de diciembre de 2026.\n• Trámites: inscripción al RFC, e.firma (generación y renovación), Constancia de Situación Fiscal y orientación fiscal.\n• Horario general: lunes a jueves de 9:00 a 17:00 h; viernes de 9:00 a 15:00 h.\n• Ubicaciones y horarios de cada sede: Portal del SAT.\n\n📌 Fuente: SAT, 01/12/2026 — SAT: Oficinas Móviles del 30 de noviembre al 6 de diciembre. https://www.gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSAT",
+    "#Contabilidad",
+    "#SAT",
+    "#RFC",
+    "#Efirma",
+    "#ConstanciaDeSituacionFiscal",
+    "#Fiscal",
+    "#Contaduria",
+    "#Mexico"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, 01/12/2026 — SAT: Oficinas Móviles del 30 de noviembre al 6 de diciembre",
+      "url": "https://www.gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "44 módulos de Oficina Móvil en 43 municipios de 23 estados",
+      "respaldo": "El SAT desplegará 44 módulos de su programa Oficina Móvil en 43 municipios de 23 estados"
+    },
+    {
+      "afirmacion": "Periodo de operación: 30 de noviembre al 6 de diciembre",
+      "respaldo": "del 30 de noviembre al 6 de diciembre"
+    },
+    {
+      "afirmacion": "Se prevé atender a 7,050 personas",
+      "respaldo": "para atender a 7,050 personas y realizar 15,191 trámites sin cita"
+    },
+    {
+      "afirmacion": "Trámites disponibles sin cita: RFC, e.firma, Constancia de Situación Fiscal y orientación fiscal",
+      "respaldo": "inscripción al RFC, generación y renovación de la e.firma, Constancia de Situación Fiscal y orientación fiscal"
+    },
+    {
+      "afirmacion": "Horario general: lunes a jueves 9:00-17:00 y viernes 9:00-15:00",
+      "respaldo": "lunes a jueves de 9:00 a 17:00 horas y viernes de 9:00 a 15:00 horas"
+    },
+    {
+      "afirmacion": "Ubicaciones y horarios de cada sede en el Portal del SAT",
+      "respaldo": "las ubicaciones y horarios de cada sede se consultan en el Portal del SAT"
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) El texto del comunicado está fechado el 30/11/2026 y la publicación el 01/12/2026; la portada usa la fecha de publicación (1 dic 2026). 2) El carrusel sale cuando el programa ya inició y termina el 6 dic: verificar que aún sea oportuno publicarlo. 3) La fuente no lista estados ni municipios concretos ni da horario para sábado o domingo; solo se incluyó el horario general. 4) La línea «Por qué importa para un contador» venía en el insumo pero no es texto del SAT; se omitió para no dar recomendaciones. 5) Los «Tradúcelo» de RFC, e.firma y Constancia son explicaciones editoriales generales, no vienen del comunicado; confirmar que sean aceptables. 6) No se revisó el PDF de 5 páginas (solo se usó el texto provisto). La URL oficial conserva el error «municpios» del original.",
+  "tipo": "cambio",
+  "origen": "SAT",
+  "fecha_fuente": "01/12/2026",
+  "caption_final": "¿Necesitas hacer un trámite ante el SAT sin cita? Hay Oficinas Móviles esta semana.\n\n• 44 módulos en 43 municipios de 23 estados.\n• Del 30 de noviembre al 6 de diciembre de 2026.\n• Trámites: inscripción al RFC, e.firma (generación y renovación), Constancia de Situación Fiscal y orientación fiscal.\n• Horario general: lunes a jueves de 9:00 a 17:00 h; viernes de 9:00 a 15:00 h.\n• Ubicaciones y horarios de cada sede: Portal del SAT.\n\n📌 Fuente: SAT, 01/12/2026 — SAT: Oficinas Móviles del 30 de noviembre al 6 de diciembre. https://www.gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSAT #Contabilidad #SAT #RFC #Efirma #ConstanciaDeSituacionFiscal #Fiscal #Contaduria #Mexico",
+  "id": "20261201-093714",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SAT",
+    "num": "1 dic",
+    "hashtag": "#DebeSaberSAT"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Oficina Móvil del SAT: trámites sin cita · 44 módulos en 43 municipios de 23 estados, del 30 nov al 6 dic · 44 · módulos del SAT",
+    "01 · ¿Qué cambió? · El SAT instala 44 módulos de su programa Oficina Móvil en 43 municipios de 23 estados.\nSe hacen trámites sin cita: inscripción al RFC, e.firma (generarla o renovarla), Constancia de Situación Fiscal y orientación fiscal. · Tradúcelo · RFC: tu registro ante el SAT. e.firma: tu firma electrónica. Constancia: documento con tus datos fiscales.",
+    "¿A quién le aplica? · A quien necesite inscribirse al RFC o generar o renovar su e.firma · A quien requiera su Constancia de Situación Fiscal u orientación fiscal · El SAT prevé atender a 7,050 personas en los módulos · Todos los trámites de este programa son sin cita",
+    "Fechas de operación · 30 nov · al 6 de dic · Los módulos operan del 30 de noviembre al 6 de diciembre de 2026.",
+    "02 · ¿En qué horario y dónde? · Horario general: lunes a jueves de 9:00 a 17:00 horas y viernes de 9:00 a 15:00 horas.\nLa ubicación y el horario de cada sede se consultan en el Portal del SAT.",
+    "El SAT lleva trámites sin cita a 43 municipios hasta el 6 de dic. Sedes y horarios, en su Portal. · SAT, 01/12/2026 — «SAT: Oficinas Móviles del 30 de noviembre al 6 de diciembre»"
+  ]
+}

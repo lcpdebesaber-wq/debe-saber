@@ -101,12 +101,12 @@
       "usd": 0.1074
     },
     "redactar_novedad": {
-      "llamadas": 1,
-      "entrada": 17460,
-      "cache": 0,
-      "salida": 6774,
+      "llamadas": 3,
+      "entrada": 22295,
+      "cache": 871,
+      "salida": 16196,
       "busquedas": 0,
-      "usd": 0.1031
+      "usd": 0.2076
     }
   }
 }
