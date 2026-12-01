@@ -1,3 +1,14 @@
 {
-  "2026-11-30": {}
+  "2026-11-30": {},
+  "2026-12-01": {
+    "historia": {
+      "afirmacion": "Mis deducciones personales de la declaración anual tienen un **tope**, no son ilimitadas.",
+      "veredicto": "VERDADERO",
+      "explicacion": "La ley pone un **límite global**: lo que sea menor entre 5 UMA anuales o el 15% de tus ingresos totales. Las aportaciones complementarias de retiro (fracción V) quedan fuera de ese tope.",
+      "fuente": "Ley del ISR, art. 151, último párrafo",
+      "url": "https://wwwmat.sat.gob.mx/articulo/82615/articulo-151",
+      "cita": "no podrá exceder de la cantidad que resulte menor entre cinco veces el valor anual de la Unidad de Medida y Actualización, o del 15% del total de los ingresos",
+      "notas_para_revisor": "Confirmado con el texto del art. 151 en el portal del SAT (se abrió con web_fetch). El PDF de diputados.gob.mx no se pudo abrir con web_fetch, así que no se contrastó la fecha de la última reforma; conviene revisar que no haya reformas posteriores a DOF 01-04-2024, incluida la miscelánea fiscal 2026. La cita pasa de 25 palabras (son 26), así que recórtala a «el menor entre cinco veces el valor anual de la UMA o el 15% del total de los ingresos». «UMA» = Unidad de Medida y Actualización; traducirla en el slide. No incluí la cifra en pesos de la UMA 2026 porque no la verifiqué en INEGI. El tope no aplica a la fracción V (retiro); por eso la explicación lo aclara. Se evitó repetir las afirmaciones previas de aguinaldo y gastos médicos en efectivo, aunque el tema general (deducciones personales) es cercano a la segunda."
+    }
+  }
 }
