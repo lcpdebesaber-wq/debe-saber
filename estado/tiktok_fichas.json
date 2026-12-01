@@ -128,5 +128,29 @@
     "mensaje_id": 274,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261201-125219": {
+    "pid": "20261201-125219",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261201-125219/reel.mp4",
+    "titulo": "Ya está disponible el simulador de la Declaración Anual 2026 para personas morales.\n\nEl SAT lo habilita del 1 al 31 de diciembre de 2026.\nPermite ver con anticipación la información precargada del ejercicio y corregirla con declaraciones complementarias antes del cierre.\nAplica a Régimen General, RESICO y Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras.\nPlazos de presentación: 18 de enero de 2027 (sociedades en liquidación), 15 de febrero de 2027 (personas morales sin fines de lucro) y 31 de marzo de 2027 (demás regímenes del Título II de la LISR y RESICO).\n\n📌 Fuente: SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales. https://anualpm.clouda.sat.gob.mx/MoralesV2\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSAT #Contabilidad #SAT #DeclaracionAnual #PersonasMorales #Fiscal #RESICO #Contaduria #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-12-01T12:54:55.399888-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 295,
+    "mensaje_id": 296
   }
 }

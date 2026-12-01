@@ -194,6 +194,23 @@
       "ig_media_id": "18127342427472596",
       "permalink": "https://www.instagram.com/p/DgalsgIEtMb/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261201-125219",
+      "fecha": "2026-12-01T12:54-06:00",
+      "tipo": "cambio",
+      "tema": "declaración anual personas morales",
+      "titulo": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
+      "fuentes": [
+        {
+          "nombre": "SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales (portal oficial del simulador)",
+          "url": "https://anualpm.clouda.sat.gob.mx/MoralesV2"
+        }
+      ],
+      "ig_media_id": "18111094121578831",
+      "permalink": "https://www.instagram.com/p/Dgaq3jiD2tT/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18116634329129553"
     }
   ],
   "fuentes_vistas": [
@@ -277,7 +294,8 @@
     "empecé a vender comida desde mi casa: ¿qué me toca?",
     "finanzas públicas octubre 2026",
     "presunción de ingresos por depósitos bancarios",
-    "refinanciamiento deuda pública"
+    "refinanciamiento deuda pública",
+    "declaración anual personas morales"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
