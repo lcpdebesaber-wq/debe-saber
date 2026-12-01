@@ -21,6 +21,10 @@ MAX_TOKENS_LECTURA = int(os.environ.get("MAX_TOKENS_LECTURA") or 7000)
 # Consultas por lote (50 % más baratas) para la historia y el post educativo del día siguiente
 USAR_LOTES = (os.environ.get("USAR_LOTES") or "si").lower() not in ("no", "0", "false")
 # Horas de revisión de novedades (DOF y sitios oficiales), hora de México
+# Noticias desde la carpeta de Google Drive (id de la carpeta, compartida con enlace). Si está configurada,
+# ya no se buscan novedades en el DOF ni en sitios oficiales: solo se publica lo que llega a la carpeta.
+DRIVE_CARPETA = os.environ.get("DRIVE_CARPETA", "").strip()
+MINUTOS_ENTRE_NOTICIAS = int(os.environ.get("MINUTOS_ENTRE_NOTICIAS") or "30")
 HORAS_REVISION = [h.strip() for h in (os.environ.get("HORAS_REVISION") or "08:00,16:00").split(",") if h.strip()]
 WEB_SEARCH_TOOL = os.environ.get("WEB_SEARCH_TOOL") or "web_search_20260318"
 WEB_FETCH_TOOL = os.environ.get("WEB_FETCH_TOOL") or "web_fetch_20260318"

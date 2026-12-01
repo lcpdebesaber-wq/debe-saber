@@ -305,6 +305,89 @@ def _novedades_hoy(control: dict) -> int:
     return n.get("n", 0) if n.get("fecha") == estado.ahora().date().isoformat() else 0
 
 
+def _hora_noticia() -> "datetime":
+    """Ahora, o 30 min después de la última noticia de la carpeta programada hoy (para no salir juntas)."""
+    from datetime import datetime, timedelta
+    ahora = estado.ahora()
+    d = estado.cargar("drive", {})
+    try:
+        ultima = datetime.fromisoformat(d.get("ultima_hora", ""))
+    except ValueError:
+        ultima = None
+    cuando = ahora if not ultima or ultima.date() != ahora.date() else \
+        max(ahora, ultima + timedelta(minutes=config.MINUTOS_ENTRE_NOTICIAS))
+    d["ultima_hora"] = cuando.isoformat(timespec="minutes")
+    estado.guardar("drive", d)
+    return cuando
+
+
+def noticias_drive(limite: int = 3) -> int:
+    """Revisa la carpeta de Drive (sin IA) y publica solas las noticias nuevas. Devuelve cuántas preparó."""
+    from . import drive, editor, horarios, telegram
+    try:
+        lista = drive.nuevas()
+    except Exception as e:
+        control = estado.cargar("control", {})
+        hoy = estado.ahora().date().isoformat()
+        if control.get("aviso_drive") != hoy:
+            control["aviso_drive"] = hoy
+            estado.guardar("control", control)
+            telegram.aviso(f"⚠️ No pude leer la carpeta de noticias en Drive: {_corto(e)}. Reintento en la siguiente vuelta.")
+        return 0
+    hechas = 0
+    for archivo, n in lista[:limite]:
+        if drive.ya_publicada(n):
+            drive.marcar_hecha(n)
+            telegram.aviso(f"🔁 «{n['titulo']}» (de {archivo['nombre']}) ya se había publicado; no la repito.")
+            continue
+        clave = "drv" + n["clave"]
+        carpeta = config.DIR_ESTADO / "pdfs"
+        carpeta.mkdir(parents=True, exist_ok=True)
+        (carpeta / f"{clave}.txt").write_text(n["texto"], encoding="utf-8")
+        cand = {"id": clave, "origen": n["origen"] or "Oficial", "organismo": "", "titulo": n["titulo"],
+                "fecha": estado.ahora().strftime("%d/%m/%Y"), "url": n["url"], "texto_archivo": f"estado/pdfs/{clave}.txt",
+                "relevancia": "—", "razon": f"noticia de tu carpeta ({archivo['nombre']})"}
+        try:
+            pub = editor.redactar_cambio(cand, n["texto"])
+        except Exception as e:
+            d = estado.cargar("drive", {})
+            d.setdefault("fallos", {})[n["clave"]] = d.get("fallos", {}).get(n["clave"], 0) + 1
+            estado.guardar("drive", d)
+            if d["fallos"][n["clave"]] >= 2:
+                drive.marcar_hecha(n)
+                telegram.aviso(f"❌ No pude redactar «{n['titulo']}» tras 2 intentos ({_corto(e)}). No se publicó.")
+            continue
+        preparar(pub, cand)
+        cuando = _hora_noticia()
+        estado.actualizar_pendiente(pub["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
+        estado.marcar_candidatos_vistos([cand])
+        drive.marcar_hecha(n)
+        inmediato = cuando <= estado.ahora()
+        telegram.aviso(f"📰 Noticia de tu carpeta: «{pub.get('titulo_interno', n['titulo'])}». Se publica sola, sin aprobación, "
+                       + ("en cuanto las imágenes estén en línea (2 a 5 min)." if inmediato else f"{horarios.texto(cuando)}."))
+        hechas += 1
+    if lista:
+        _guardar_en_repo()
+    return hechas
+
+
+def probar_drive() -> None:
+    """Solo lectura: lista la carpeta y muestra qué noticias encontraría (no redacta ni publica)."""
+    from . import drive, telegram
+    archivos = drive.listar()
+    l = [f"📂 Carpeta de noticias: {len(archivos)} archivo(s)"]
+    for a in archivos[:10]:
+        try:
+            ns = drive.separar_noticias(drive.descargar_texto(a))
+            l.append(f"• {a['nombre']}: {len(ns)} noticia(s)")
+            for n in ns:
+                l.append(f"   – {n['titulo'][:80]}{' (ya publicada)' if drive.ya_publicada(n) else ''}")
+        except Exception as e:
+            l.append(f"• {a['nombre']}: no pude leerlo ({_corto(e)})")
+    telegram.aviso("\n".join(l))
+    print("\n".join(l))
+
+
 def respaldo_si_toca() -> None:
     """Contenido educativo si ese día no hubo novedades: fin de semana a las 8:30, entre semana a las 12:00."""
     from . import editor, telegram
@@ -942,7 +1025,8 @@ def ciclo() -> None:
     # Revisión de novedades solo a las horas fijadas (por defecto 8:00 y 16:00), una vez cada una
     hoy = ahora.date().isoformat()
     hechas = control.get("revisiones", {}).get(hoy, [])
-    pendiente = [h for h in config.HORAS_REVISION if h not in hechas and (ahora.hour, ahora.minute) >= _hhmm(h)]
+    pendiente = [] if config.DRIVE_CARPETA else \
+        [h for h in config.HORAS_REVISION if h not in hechas and (ahora.hour, ahora.minute) >= _hhmm(h)]
     if pendiente:
         control["revisiones"] = {hoy: hechas + pendiente}
         control["dof_revisado"] = control["web_revisado"] = ahora.isoformat(timespec="minutes")
@@ -958,6 +1042,11 @@ def ciclo() -> None:
         if ahora.hour >= 21:
             lote.encargar()
     if en_horario:
+        if config.DRIVE_CARPETA:
+            try:
+                noticias_drive()
+            except Exception as e:
+                print(f"[Drive] {e}")
         metricas_si_toca()
         reporte_consumo_si_toca()
         respaldo_si_toca()
@@ -1002,7 +1091,8 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas,
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive,
+                "noticias_drive": noticias_drive,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)

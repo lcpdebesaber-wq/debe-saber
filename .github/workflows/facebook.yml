@@ -15,6 +15,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_INSIGHTS_TOKEN: ${{ secrets.IG_INSIGHTS_TOKEN }}
+      DRIVE_CARPETA: ${{ vars.DRIVE_CARPETA }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_API: ${{ vars.IG_API }}
       FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
