@@ -76,5 +76,29 @@
     "mensaje_id": 217,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261201-093626": {
+    "pid": "20261201-093626",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261201-093626/reel.mp4",
+    "titulo": "Depósitos bancarios que no cuadran con tu contabilidad: la SCJN ya se pronunció.\n\nLa Corte resolvió que el SAT puede aplicar la presunción del artículo 59, fracción III, del Código Fiscal de la Federación a esos depósitos.\nEl Pleno votó 6-3 y el criterio es precedente obligatorio.\nEl expediente regresa al TFJA para una nueva sentencia.\nPara quien trabaja en contabilidad, es un criterio clave al revisar depósitos de clientes.\n\n📌 Fuente: SCJN, 01/12/2026 — «SCJN: el SAT puede presumir ingresos por depósitos sin registro contable». https://www2.scjn.gob.mx/ConsultasTematica/detalle/367412\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSCJN #Contabilidad #DerechoFiscal #SCJN #SAT #CodigoFiscal #Contadores #FiscalMexico #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-12-01T09:41:10.093504-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 241,
+    "mensaje_id": 242
   }
 }
