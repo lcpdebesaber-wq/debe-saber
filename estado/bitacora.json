@@ -368,5 +368,45 @@
     "t": "2026-12-01T12:09-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-01T12:12-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-01T12:12-06:00",
+    "d": "tú",
+    "x": "reh 20261201-120720 Una palabra no se ve"
+  },
+  {
+    "t": "2026-12-01T12:12-06:00",
+    "d": "bot",
+    "x": "El borrador 20261201-120720 ya estaba en estado «publicado»."
+  },
+  {
+    "t": "2026-12-01T12:14-06:00",
+    "d": "tú",
+    "x": "tt 20261201-120720|priv|SELF_ONLY"
+  },
+  {
+    "t": "2026-12-01T12:14-06:00",
+    "d": "bot",
+    "x": "🎵 PUBLICAR EN TIKTOK"
+  },
+  {
+    "t": "2026-12-01T12:14-06:00",
+    "d": "tú",
+    "x": "tt 20261201-120720|publicar"
+  },
+  {
+    "t": "2026-12-01T12:14-06:00",
+    "d": "bot",
+    "x": "🎵 PUBLICAR EN TIKTOK"
+  },
+  {
+    "t": "2026-12-01T12:14-06:00",
+    "d": "bot",
+    "x": "🎵 PUBLICAR EN TIKTOK"
   }
 ]
