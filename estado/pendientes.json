@@ -1287,5 +1287,164 @@
     },
     "candidato": null,
     "programado_para": "2026-11-30T13:00-06:00"
+  },
+  "20261201-081436": {
+    "creado": "2026-12-01T08:14-06:00",
+    "estado": "esperando",
+    "mensaje_id": 211,
+    "publicacion": {
+      "titulo_interno": "SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97)",
+      "tema": "finanzas públicas octubre 2026",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Así van las **finanzas públicas** a octubre de 2026",
+          "subtitulo": "Hacienda reportó ingresos, gasto y deuda de enero a octubre",
+          "cifra": "51.7%",
+          "unidad": "del PIB: deuda amplia"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué reportó Hacienda?",
+          "texto": "La SHCP publicó el avance de enero a octubre de 2026. Entraron **6.99 billones** de pesos y se gastaron 7.94 billones.\nEl déficit fue 350 mil millones de pesos menor al programado.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Déficit: se gasta más de lo que entra. Superávit primario: entra más de lo que se gasta, sin contar intereses."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "IVA, enero-octubre",
+          "cifra": "+14%",
+          "unidad": "real anual",
+          "texto": "Según la SHCP, es el **mayor** alza para enero-octubre desde 2014 y superó en 171 mil millones lo programado. Real = sin inflación."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Ingresos tributarios: qué subió y qué bajó",
+          "items": [
+            "Total: 4.73 billones de pesos, **+1.3%** real anual",
+            "Importaciones +11.6% e IEPS distinto de combustibles +11.3%",
+            "Accesorios (multas y recargos) +18.4%",
+            "Bajaron: ISR -4.6% e IEPS de gasolinas y diesel -14.7%"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Y el gasto?",
+          "texto": "El gasto creció 0.1% real anual. Desarrollo social subió **7.2%**, la inversión física 10.4% y el gasto de operación distinto de servicios personales bajó 5.5%.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Inversión física: obras e infraestructura. Servicios personales: pago de sueldos y prestaciones."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Cómo va la deuda?",
+          "texto": "La deuda, en su medida más amplia, fue de **51.7% del PIB**. El costo financiero bajó 3.6% real anual y quedó 199 mil millones de pesos debajo de lo programado.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "PIB: lo que produce el país en un año. Costo financiero: lo que se paga por intereses de la deuda."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "A octubre, Hacienda reporta un déficit menor al programado, más IVA recaudado y una deuda amplia de 51.7% del PIB.",
+          "fuente": "SHCP, 30/11/2026 — Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026"
+        }
+      ],
+      "caption": "Así van las finanzas públicas de México a octubre de 2026.\n\nLa SHCP reportó cifras preliminares de enero a octubre:\n• Ingresos presupuestarios: 6.99 billones de pesos. Gasto neto: 7.94 billones.\n• El déficit fue 350 mil millones de pesos menor al programado.\n• IVA: +14.0% real anual. ISR: -4.6%.\n• Desarrollo social +7.2% e inversión física +10.4%, ambos reales.\n• Deuda en su medida más amplia: 51.7% del PIB.\n\nReal anual = variación descontando la inflación.\n\n📌 Fuente: SHCP, Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026 (30/11/2026). Estadísticas: http://presto.hacienda.gob.mx/EstoporLayout/estadisticas.jsp\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#FinanzasPublicas",
+        "#DeudaPublica",
+        "#IVA",
+        "#Contabilidad",
+        "#Fiscal",
+        "#Economia",
+        "#Mexico",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "SHCP, 30/11/2026 — Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026 (estadísticas oficiales de finanzas y deuda pública)",
+          "url": "http://presto.hacienda.gob.mx/EstoporLayout/estadisticas.jsp"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El déficit presupuestario fue 350 mil millones de pesos menor al programado",
+          "respaldo": "el déficit presupuestario fue 350 mil millones de pesos menor al previsto"
+        },
+        {
+          "afirmacion": "Ingresos presupuestarios de 6.99 billones y gasto neto de 7.94 billones de pesos",
+          "respaldo": "los ingresos presupuestarios ascendieron a 6.99 billones de pesos, mientras que el gasto neto presupuestario se ubicó en 7.94 billones de pesos"
+        },
+        {
+          "afirmacion": "IVA +14% real anual, mayor crecimiento enero-octubre desde 2014 y 171 mil millones sobre lo programado",
+          "respaldo": "aumentó 14% real anual, el mayor crecimiento para un periodo enero-octubre desde 2014, y superó en 171 mil millones de pesos el monto programado"
+        },
+        {
+          "afirmacion": "Ingresos tributarios de 4.73 billones, +1.3% real anual",
+          "respaldo": "los ingresos tributarios ascendieron a 4.73 billones de pesos, con un crecimiento real anual de 1.3%"
+        },
+        {
+          "afirmacion": "Importaciones +11.6%, IEPS distinto de combustibles +11.3%, accesorios +18.4%",
+          "respaldo": "impuestos a las importaciones (+11.6%), el IEPS distinto de combustibles (+11.3%) y los accesorios (+18.4%)"
+        },
+        {
+          "afirmacion": "ISR -4.6% e IEPS de gasolinas y diesel -14.7%",
+          "respaldo": "el ISR, la cual disminuyó 4.6% real anual / la recaudación del IEPS de gasolinas y diesel disminuyó 14.7%"
+        },
+        {
+          "afirmacion": "Gasto +0.1% real; desarrollo social +7.2%; inversión física +10.4%; gasto de operación distinto de servicios personales -5.5%",
+          "respaldo": "El gasto en desarrollo social aumentó 7.2% real anual y la inversión física creció 10.4%, mientras que el gasto de operación distinto de servicios personales disminuyó 5.5%"
+        },
+        {
+          "afirmacion": "Deuda en su medida más amplia: 51.7% del PIB; costo financiero -3.6% real y 199 mil millones bajo lo programado",
+          "respaldo": "se ubicó en 51.7% del PIB / el costo financiero del sector público disminuyó 3.6% real anual y se situó 199 mil millones de pesos por debajo de lo programado"
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) El campo URL oficial del comunicado llegó vacío. Se usó provisionalmente la liga de estadísticas de finanzas y deuda pública que aparece al final del comunicado; sustitúyela por la URL del Comunicado No. 97 antes de publicar. 2) La SHCP no está en la lista de fuentes oficiales de las reglas, pero la publicación llega como origen «Otro» y es fuente primaria gubernamental; confirma que se puede publicar. 3) Es un informe de resultados, no una disposición: no hay sujetos obligados ni fecha de entrada en vigor, así que el carrusel no incluye esos slides. El dato de la tercera diapositiva (IVA) toma el periodo enero-octubre como referencia. 4) Las cifras son preliminares según la fuente. Las valoraciones del comunicado («más favorables», «disciplina») no se reprodujeron como opinión propia; solo se reportan cifras atribuidas a la SHCP. 5) Las definiciones de «Tradúcelo» (déficit, superávit primario, inversión física, servicios personales, PIB, costo financiero) son explicaciones generales y no vienen textuales de la fuente. Revisa que sean adecuadas.",
+      "tipo": "cambio",
+      "origen": "Otro",
+      "fecha_fuente": "30/11/2026",
+      "caption_final": "Así van las finanzas públicas de México a octubre de 2026.\n\nLa SHCP reportó cifras preliminares de enero a octubre:\n• Ingresos presupuestarios: 6.99 billones de pesos. Gasto neto: 7.94 billones.\n• El déficit fue 350 mil millones de pesos menor al programado.\n• IVA: +14.0% real anual. ISR: -4.6%.\n• Desarrollo social +7.2% e inversión física +10.4%, ambos reales.\n• Deuda en su medida más amplia: 51.7% del PIB.\n\nReal anual = variación descontando la inflación.\n\n📌 Fuente: SHCP, Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026 (30/11/2026). Estadísticas: http://presto.hacienda.gob.mx/EstoporLayout/estadisticas.jsp\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #FinanzasPublicas #DeudaPublica #IVA #Contabilidad #Fiscal #Economia #Mexico #DebeSaber",
+      "id": "20261201-081436",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "30 nov",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Así van las finanzas públicas a octubre de 2026 · Hacienda reportó ingresos, gasto y deuda de enero a octubre · 51.7% · del PIB: deuda amplia",
+        "01 · ¿Qué reportó Hacienda? · La SHCP publicó el avance de enero a octubre de 2026. Entraron 6.99 billones de pesos y se gastaron 7.94 billones.\nEl déficit fue 350 mil millones de pesos menor al programado. · Tradúcelo · Déficit: se gasta más de lo que entra. Superávit primario: entra más de lo que se gasta, sin contar intereses.",
+        "IVA, enero-octubre · +14% · real anual · Según la SHCP, es el mayor alza para enero-octubre desde 2014 y superó en 171 mil millones lo programado. Real = sin inflación.",
+        "Ingresos tributarios: qué subió y qué bajó · Total: 4.73 billones de pesos, +1.3% real anual · Importaciones +11.6% e IEPS distinto de combustibles +11.3% · Accesorios (multas y recargos) +18.4% · Bajaron: ISR -4.6% e IEPS de gasolinas y diesel -14.7%",
+        "02 · ¿Y el gasto? · El gasto creció 0.1% real anual. Desarrollo social subió 7.2%, la inversión física 10.4% y el gasto de operación distinto de servicios personales bajó 5.5%. · Tradúcelo · Inversión física: obras e infraestructura. Servicios personales: pago de sueldos y prestaciones.",
+        "03 · ¿Cómo va la deuda? · La deuda, en su medida más amplia, fue de 51.7% del PIB. El costo financiero bajó 3.6% real anual y quedó 199 mil millones de pesos debajo de lo programado. · Tradúcelo · PIB: lo que produce el país en un año. Costo financiero: lo que se paga por intereses de la deuda.",
+        "A octubre, Hacienda reporta un déficit menor al programado, más IVA recaudado y una deuda amplia de 51.7% del PIB. · SHCP, 30/11/2026 — Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026"
+      ]
+    },
+    "candidato": {
+      "id": "pdf1201081351",
+      "origen": "Otro",
+      "organismo": "Secretaría de Hacienda y Crédito Público (SHCP)",
+      "titulo": "Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026",
+      "fecha": "30/11/2026",
+      "url": "",
+      "texto_archivo": "estado/pdfs/pdf1201081351.txt",
+      "relevancia": "—",
+      "razon": "documento enviado por ti"
+    }
   }
 }

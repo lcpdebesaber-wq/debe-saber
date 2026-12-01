@@ -91,6 +91,22 @@
       "salida": 3000,
       "busquedas": 0,
       "usd": 0.0234
+    },
+    "pdf": {
+      "llamadas": 1,
+      "entrada": 31113,
+      "cache": 26092,
+      "salida": 870,
+      "busquedas": 2,
+      "usd": 0.1074
+    },
+    "redactar_novedad": {
+      "llamadas": 1,
+      "entrada": 17460,
+      "cache": 0,
+      "salida": 6774,
+      "busquedas": 0,
+      "usd": 0.1031
     }
   }
 }
