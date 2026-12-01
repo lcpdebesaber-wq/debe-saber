@@ -1587,7 +1587,7 @@
   },
   "20261201-093714": {
     "creado": "2026-12-01T09:37-06:00",
-    "estado": "programado",
+    "estado": "esperando",
     "mensaje_id": 237,
     "publicacion": {
       "titulo_interno": "SAT: Oficina Móvil, 44 módulos en 43 municipios (30 nov - 6 dic 2026)",
@@ -1722,7 +1722,6 @@
       "texto_archivo": "estado/pdfs/drva95375597554.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-01-0930-revision.md)"
-    },
-    "programado_para": "2026-12-01T10:06-06:00"
+    }
   }
 }
