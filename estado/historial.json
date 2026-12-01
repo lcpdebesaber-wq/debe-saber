@@ -147,6 +147,21 @@
       "ig_media_id": "17879871276581968",
       "permalink": "https://www.instagram.com/p/DgYH5MoDKBA/",
       "ig_reel_id": "18120819701011987"
+    },
+    {
+      "id": "20261201-081436",
+      "fecha": "2026-12-01T08:16-06:00",
+      "tipo": "cambio",
+      "tema": "finanzas públicas octubre 2026",
+      "titulo": "SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97)",
+      "fuentes": [
+        {
+          "nombre": "SHCP, 30/11/2026 — Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026 (estadísticas oficiales de finanzas y deuda pública)",
+          "url": "http://presto.hacienda.gob.mx/EstoporLayout/estadisticas.jsp"
+        }
+      ],
+      "ig_media_id": "18082704401757641",
+      "permalink": "https://www.instagram.com/p/DgaLFLFGDcM/"
     }
   ],
   "fuentes_vistas": [
@@ -223,7 +238,8 @@
     "vendo ropa por Instagram: ¿tengo que facturar?",
     "semana 48-2026",
     "qué es el RFC y para qué sirve",
-    "empecé a vender comida desde mi casa: ¿qué me toca?"
+    "empecé a vender comida desde mi casa: ¿qué me toca?",
+    "finanzas públicas octubre 2026"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",

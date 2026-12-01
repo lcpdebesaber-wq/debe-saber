@@ -50,5 +50,29 @@
     "mensaje_id": 193,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261201-081436": {
+    "pid": "20261201-081436",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261201-081436/reel.mp4",
+    "titulo": "Así van las finanzas públicas de México a octubre de 2026.\n\nLa SHCP reportó cifras preliminares de enero a octubre:\n• Ingresos presupuestarios: 6.99 billones de pesos. Gasto neto: 7.94 billones.\n• El déficit fue 350 mil millones de pesos menor al programado.\n• IVA: +14.0% real anual. ISR: -4.6%.\n• Desarrollo social +7.2% e inversión física +10.4%, ambos reales.\n• Deuda en su medida más amplia: 51.7% del PIB.\n\nReal anual = variación descontando la inflación.\n\n📌 Fuente: SHCP, Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026 (30/11/2026). Estadísticas: http://presto.hacienda.gob.mx/EstoporLayout/estadisticas.jsp\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #FinanzasPublicas #DeudaPublica #IVA #Contabilidad #Fiscal #Economia #Mexico #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-12-01T08:17:15.024192-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 216,
+    "mensaje_id": 217
   }
 }
