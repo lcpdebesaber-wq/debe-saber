@@ -1874,5 +1874,174 @@
       "razon": "noticia de tu carpeta (2026-12-01-1100-revision.md)"
     },
     "programado_para": "2026-12-01T12:07-06:00"
+  },
+  "20261201-125219": {
+    "creado": "2026-12-01T12:52-06:00",
+    "estado": "esperando",
+    "mensaje_id": 290,
+    "publicacion": {
+      "titulo_interno": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
+      "tema": "declaración anual personas morales",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Simulador de la **Anual 2026** para personas morales",
+          "subtitulo": "El SAT lo habilita del 1 al 31 de diciembre de 2026",
+          "cifra": "1–31",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "El SAT puso en marcha un **simulador** mejorado de la Declaración Anual 2026 de personas morales.\nSirve para ver y verificar con anticipación la información precargada del ejercicio y corregirla con declaraciones complementarias antes del cierre.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Precargada: datos que el SAT ya tiene y muestra. CFDI: la factura electrónica."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le aplica?",
+          "items": [
+            "Personas morales del **Régimen General**",
+            "Personas morales del Régimen Simplificado de Confianza (RESICO)",
+            "Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras",
+            "Para el régimen agrícola, el formulario migra a la nueva plataforma desde 2026"
+          ]
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Simulador disponible",
+          "cifra": "1–31",
+          "unidad": "de diciembre",
+          "texto": "El simulador estará disponible del 1 al 31 de diciembre de **2026**."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿Qué información se puede revisar?",
+          "items": [
+            "Pagos provisionales **presentados y pagados**",
+            "PTU (reparto de utilidades) pagada",
+            "Retenciones de ISR pagadas: sueldos, asimilados, arrendamiento y RESICO",
+            "CFDI de devoluciones, descuentos, bonificaciones y CFDI de nómina"
+          ]
+        },
+        {
+          "layout": "calendario",
+          "titulo": "Plazos para presentar la Anual 2026",
+          "filas": [
+            {
+              "dia": "18",
+              "mes": "ene 2027",
+              "que": "Fecha límite de la Declaración Anual 2026",
+              "quien": "Sociedades en liquidación"
+            },
+            {
+              "dia": "15",
+              "mes": "feb 2027",
+              "que": "Fecha límite de la Declaración Anual 2026",
+              "quien": "Personas morales sin fines de lucro"
+            },
+            {
+              "dia": "31",
+              "mes": "mar 2027",
+              "que": "Fecha límite de la Declaración Anual 2026",
+              "quien": "Demás regímenes del Título II LISR y RESICO"
+            }
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Del 1 al 31 de diciembre de 2026 el simulador del SAT permite revisar la información precargada y corregirla con **complementarias**.",
+          "fuente": "SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales"
+        }
+      ],
+      "caption": "Ya está disponible el simulador de la Declaración Anual 2026 para personas morales.\n\nEl SAT lo habilita del 1 al 31 de diciembre de 2026.\nPermite ver con anticipación la información precargada del ejercicio y corregirla con declaraciones complementarias antes del cierre.\nAplica a Régimen General, RESICO y Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras.\nPlazos de presentación: 18 de enero de 2027 (sociedades en liquidación), 15 de febrero de 2027 (personas morales sin fines de lucro) y 31 de marzo de 2027 (demás regímenes del Título II de la LISR y RESICO).\n\n📌 Fuente: SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales. https://anualpm.clouda.sat.gob.mx/MoralesV2\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberSAT",
+        "#Contabilidad",
+        "#SAT",
+        "#DeclaracionAnual",
+        "#PersonasMorales",
+        "#Fiscal",
+        "#RESICO",
+        "#Contaduria",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales (portal oficial del simulador)",
+          "url": "https://anualpm.clouda.sat.gob.mx/MoralesV2"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El simulador está disponible del 1 al 31 de diciembre de 2026",
+          "respaldo": "simulador disponible del 1 al 31 de diciembre de 2026"
+        },
+        {
+          "afirmacion": "Permite verificar la información precargada y corregirla con complementarias antes del cierre del ejercicio",
+          "respaldo": "visualizar y verificar con anticipación la información precargada del ejercicio, y corregirla con declaraciones complementarias antes de que cierre el ejercicio"
+        },
+        {
+          "afirmacion": "Aplica a Régimen General, RESICO y Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras",
+          "respaldo": "Aplica a Régimen General, RESICO y Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras"
+        },
+        {
+          "afirmacion": "El formulario del régimen agrícola migra a la nueva plataforma desde el ejercicio 2026",
+          "respaldo": "el formulario de este último régimen migra a la nueva plataforma a partir del ejercicio 2026"
+        },
+        {
+          "afirmacion": "Información que se puede revisar: pagos provisionales, PTU, retenciones de ISR y CFDI",
+          "respaldo": "pagos provisionales presentados y pagados, PTU pagada, retenciones de ISR efectivamente pagadas por sueldos y salarios, asimilados, arrendamiento y RESICO, CFDI de devoluciones, descuentos y bonificaciones y CFDI con complemento de nómina"
+        },
+        {
+          "afirmacion": "Plazos: 18 ene 2027, 15 feb 2027 y 31 mar 2027 según el tipo de contribuyente",
+          "respaldo": "sociedades en liquidación, hasta el 18 de enero de 2027; personas morales sin fines de lucro, hasta el 15 de febrero de 2027; demás regímenes del Título II de la LISR y RESICO, hasta el 31 de marzo de 2027"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) La URL de la publicación recibida es de un medio (Expansión), no de una fuente oficial. Por la regla de fuentes primarias, en 'fuentes' y en el caption se enlazó solo el portal oficial del simulador (dominio sat.gob.mx), que en la verificación solo mostró la página de autenticación. 2) Al momento de la revisión (12:31 del 01/12/2026) el comunicado del SAT sobre el simulador aún no estaba publicado en gob.mx/sat/archivo/prensa. Las fechas y los detalles provienen de la cobertura de prensa del anuncio, no de un documento oficial. 3) Se recomienda no aprobar hasta confirmar el comunicado oficial o ajustar la fuente citada. 4) No hay PDF oficial descargable. 5) Se omitió la frase editorial sobre evitar saldo a cargo o inconsistencias en enero-marzo de 2027, porque no está respaldada por un documento oficial y podría leerse como recomendación.",
+      "tipo": "cambio",
+      "origen": "SAT",
+      "fecha_fuente": "01/12/2026",
+      "caption_final": "Ya está disponible el simulador de la Declaración Anual 2026 para personas morales.\n\nEl SAT lo habilita del 1 al 31 de diciembre de 2026.\nPermite ver con anticipación la información precargada del ejercicio y corregirla con declaraciones complementarias antes del cierre.\nAplica a Régimen General, RESICO y Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras.\nPlazos de presentación: 18 de enero de 2027 (sociedades en liquidación), 15 de febrero de 2027 (personas morales sin fines de lucro) y 31 de marzo de 2027 (demás regímenes del Título II de la LISR y RESICO).\n\n📌 Fuente: SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales. https://anualpm.clouda.sat.gob.mx/MoralesV2\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSAT #Contabilidad #SAT #DeclaracionAnual #PersonasMorales #Fiscal #RESICO #Contaduria #DebeSaber",
+      "id": "20261201-125219",
+      "portada": {
+        "clase": "novedad",
+        "tag": "SAT",
+        "num": "1 dic",
+        "hashtag": "#DebeSaberSAT"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Simulador de la Anual 2026 para personas morales · El SAT lo habilita del 1 al 31 de diciembre de 2026 · 1–31 · de diciembre",
+        "01 · ¿Qué cambió? · El SAT puso en marcha un simulador mejorado de la Declaración Anual 2026 de personas morales.\nSirve para ver y verificar con anticipación la información precargada del ejercicio y corregirla con declaraciones complementarias antes del cierre. · Tradúcelo · Precargada: datos que el SAT ya tiene y muestra. CFDI: la factura electrónica.",
+        "¿A quién le aplica? · Personas morales del Régimen General · Personas morales del Régimen Simplificado de Confianza (RESICO) · Régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras · Para el régimen agrícola, el formulario migra a la nueva plataforma desde 2026",
+        "Simulador disponible · 1–31 · de diciembre · El simulador estará disponible del 1 al 31 de diciembre de 2026.",
+        "¿Qué información se puede revisar? · Pagos provisionales presentados y pagados · PTU (reparto de utilidades) pagada · Retenciones de ISR pagadas: sueldos, asimilados, arrendamiento y RESICO · CFDI de devoluciones, descuentos, bonificaciones y CFDI de nómina",
+        "Plazos para presentar la Anual 2026 · 18 ene 2027: Fecha límite de la Declaración Anual 2026 · 15 feb 2027: Fecha límite de la Declaración Anual 2026 · 31 mar 2027: Fecha límite de la Declaración Anual 2026",
+        "Del 1 al 31 de diciembre de 2026 el simulador del SAT permite revisar la información precargada y corregirla con complementarias. · SAT, 01/12/2026 — Simulador de la Declaración Anual 2026 para personas morales"
+      ]
+    },
+    "candidato": {
+      "id": "drv8f928975e434",
+      "origen": "SAT",
+      "organismo": "",
+      "titulo": "SAT: simulador de la Declaración Anual 2026 para personas morales, disponible del 1 al 31 de diciembre de 2026",
+      "fecha": "01/12/2026",
+      "url": "https://expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
+      "texto_archivo": "estado/pdfs/drv8f928975e434.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-01-1230-revision.md)"
+    }
   }
 }
