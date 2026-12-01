@@ -376,8 +376,8 @@ def noticias_drive() -> int:
         telegram.preguntar(
             f"📂 Nueva noticia en tu carpeta ({archivo['nombre']}):\n«{n['titulo']}»\n"
             + ("🔁 Parece que ya se publicó algo igual.\n" if repetida else "")
-            + "¿La publico? Si dices que sí, la redacto y sale sola en cuanto esté lista.",
-            [("📰 Publicar", f"drvsi|{n['clave']}"), ("✋ No", f"drvno|{n['clave']}")])
+            + "¿La desarrollo? Si dices que sí, preparo el borrador y te lo mando para que lo apruebes (no se publica solo).",
+            [("📝 Desarrollar", f"drvsi|{n['clave']}"), ("✋ No", f"drvno|{n['clave']}")])
         preguntadas += 1
     if lista:
         estado.guardar("drive_opciones", dict(list(opciones.items())[-200:]))
@@ -386,7 +386,7 @@ def noticias_drive() -> int:
 
 
 def _drive_decision(a: dict) -> None:
-    """Respuesta a «¿La publico?»: con «Publicar» se redacta (aquí sí se usa IA) y se programa sin más aprobación."""
+    """Respuesta a «¿La desarrollo?»: con «Desarrollar» se redacta (aquí sí se usa IA) y llega como borrador para aprobar."""
     from . import editor, horarios, telegram
     opciones = estado.cargar("drive_opciones", {})
     op = opciones.pop(a["id"], None)
@@ -409,15 +409,10 @@ def _drive_decision(a: dict) -> None:
     except Exception as e:
         opciones[a["id"]] = op  # se puede volver a intentar con el mismo botón
         estado.guardar("drive_opciones", opciones)
-        telegram.aviso(f"❌ No pude redactar «{n['titulo']}» ({_corto(e)}). Vuelve a tocar «📰 Publicar» para reintentar.")
+        telegram.aviso(f"❌ No pude redactar «{n['titulo']}» ({_corto(e)}). Vuelve a tocar «📝 Desarrollar» para reintentar.")
         return
-    preparar(pub, cand)
-    cuando = _hora_noticia()
-    estado.actualizar_pendiente(pub["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
+    preparar(pub, cand)  # llega como borrador normal: se publica solo cuando tú lo apruebas
     estado.marcar_candidatos_vistos([cand])
-    inmediato = cuando <= estado.ahora()
-    telegram.aviso(f"📰 «{pub.get('titulo_interno', n['titulo'])}» se publica sola "
-                   + ("en cuanto las imágenes estén en línea (2 a 5 min)." if inmediato else f"{horarios.texto(cuando)}."))
     _guardar_en_repo()
 
 

@@ -53,6 +53,8 @@ h1, h2, h3 { font-family: "Bricolage"; font-weight: 800; letter-spacing: -2px; l
 mark { background: none; color: var(--lima); }
 .claro mark, .lima mark { background: var(--lima); color: var(--tinta); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .lima mark { background: var(--tinta); color: var(--lima); }
+/* Recuadro verde «En corto»: el resaltado va en tinta oscura (antes salía verde sobre verde y no se veía) */
+.encorto mark { background: var(--tinta); color: var(--lima); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 p { font-size: 40px; line-height: 1.38; }
 .claro p { color: #2B3138; }
 
