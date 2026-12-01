@@ -178,6 +178,22 @@
       "ig_media_id": "17877977046650402",
       "permalink": "https://www.instagram.com/p/DgaUsJaEq_H/",
       "ig_reel_id": "18351846019248222"
+    },
+    {
+      "id": "20261201-120720",
+      "fecha": "2026-12-01T12:09-06:00",
+      "tipo": "cambio",
+      "tema": "refinanciamiento deuda pública",
+      "titulo": "SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)",
+      "fuentes": [
+        {
+          "nombre": "SHCP, 01/12/2026 — SHCP: séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026 (Comunicado No. 98)",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-98-442050"
+        }
+      ],
+      "ig_media_id": "18127342427472596",
+      "permalink": "https://www.instagram.com/p/DgalsgIEtMb/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -259,7 +275,8 @@
     "qué es el RFC y para qué sirve",
     "empecé a vender comida desde mi casa: ¿qué me toca?",
     "finanzas públicas octubre 2026",
-    "presunción de ingresos por depósitos bancarios"
+    "presunción de ingresos por depósitos bancarios",
+    "refinanciamiento deuda pública"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",

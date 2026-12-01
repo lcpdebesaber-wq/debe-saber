@@ -102,5 +102,29 @@
     "mensaje_id": 242,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261201-120720": {
+    "pid": "20261201-120720",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261201-120720/reel.mp4",
+    "titulo": "Hacienda cambió deuda de vencimiento cercano por deuda con plazos más largos.\n\nLa SHCP informó una operación de refinanciamiento por 195,862 millones de pesos.\nSustituyó Cetes, Bondes F, Bonos M y Udibonos que vencían entre 2026 y 2029 por los mismos instrumentos con vencimientos entre 2027 y 2047.\nEl plazo promedio de la deuda refinanciada se extendió 3.35 años.\nDel total, 34,536 mdp vencían en 2026; 92,861 mdp en 2027; 50,063 mdp en 2028 y 18,402 mdp en 2029.\nForma parte de la estrategia de manejo proactivo de pasivos y del Plan Anual de Financiamiento 2026.\n\n📌 Fuente: SHCP, 01/12/2026 — «SHCP: séptima operación de refinanciamiento de la deuda pública en el mercado local de 2026». https://www.gob.mx/shcp/prensa/comunicado-no-98-442050\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #DeudaPública #FinanzasPúblicas #Cetes #Hacienda #EconomíaMéxico #EstudiantesDeContaduría #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-12-01T12:09:45.389954-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 273,
+    "mensaje_id": 274
   }
 }
