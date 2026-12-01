@@ -347,9 +347,9 @@ def _hora_noticia() -> "datetime":
     return cuando
 
 
-def noticias_drive(limite: int = 3) -> int:
-    """Revisa la carpeta de Drive (sin IA) y publica solas las noticias nuevas. Devuelve cuántas preparó."""
-    from . import drive, editor, horarios, telegram
+def noticias_drive() -> int:
+    """Revisa la carpeta de Drive (sin IA) y PREGUNTA en Telegram cuáles publicar. Devuelve cuántas preguntó."""
+    from . import drive, telegram
     try:
         lista = drive.nuevas()
     except Exception as e:
@@ -360,41 +360,59 @@ def noticias_drive(limite: int = 3) -> int:
             estado.guardar("control", control)
             telegram.aviso(f"⚠️ No pude leer la carpeta de noticias en Drive: {_corto(e)}. Reintento en la siguiente vuelta.")
         return 0
-    hechas = 0
-    for archivo, n in lista[:limite]:
-        if drive.ya_publicada(n):
-            drive.marcar_hecha(n)
-            telegram.aviso(f"🔁 «{n['titulo']}» (de {archivo['nombre']}) ya se había publicado; no la repito.")
-            continue
-        clave = "drv" + n["clave"]
-        carpeta = config.DIR_ESTADO / "pdfs"
-        carpeta.mkdir(parents=True, exist_ok=True)
-        (carpeta / f"{clave}.txt").write_text(n["texto"], encoding="utf-8")
-        cand = {"id": clave, "origen": n["origen"] or "Oficial", "organismo": "", "titulo": n["titulo"],
-                "fecha": estado.ahora().strftime("%d/%m/%Y"), "url": n["url"], "texto_archivo": f"estado/pdfs/{clave}.txt",
-                "relevancia": "—", "razon": f"noticia de tu carpeta ({archivo['nombre']})"}
-        try:
-            pub = editor.redactar_cambio(cand, n["texto"])
-        except Exception as e:
-            d = estado.cargar("drive", {})
-            d.setdefault("fallos", {})[n["clave"]] = d.get("fallos", {}).get(n["clave"], 0) + 1
-            estado.guardar("drive", d)
-            if d["fallos"][n["clave"]] >= 2:
-                drive.marcar_hecha(n)
-                telegram.aviso(f"❌ No pude redactar «{n['titulo']}» tras 2 intentos ({_corto(e)}). No se publicó.")
-            continue
-        preparar(pub, cand)
-        cuando = _hora_noticia()
-        estado.actualizar_pendiente(pub["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
-        estado.marcar_candidatos_vistos([cand])
-        drive.marcar_hecha(n)
-        inmediato = cuando <= estado.ahora()
-        telegram.aviso(f"📰 Noticia de tu carpeta: «{pub.get('titulo_interno', n['titulo'])}». Se publica sola, sin aprobación, "
-                       + ("en cuanto las imágenes estén en línea (2 a 5 min)." if inmediato else f"{horarios.texto(cuando)}."))
-        hechas += 1
+    opciones = estado.cargar("drive_opciones", {})
+    preguntadas = 0
+    for archivo, n in lista:
+        drive.marcar_hecha(n)  # ya no se vuelve a preguntar por esta noticia
+        repetida = drive.ya_publicada(n)
+        opciones[n["clave"]] = {"archivo": archivo["nombre"], "noticia": n,
+                                "creado": estado.ahora().isoformat(timespec="minutes")}
+        telegram.preguntar(
+            f"📂 Nueva noticia en tu carpeta ({archivo['nombre']}):\n«{n['titulo']}»\n"
+            + ("🔁 Parece que ya se publicó algo igual.\n" if repetida else "")
+            + "¿La publico? Si dices que sí, la redacto y sale sola en cuanto esté lista.",
+            [("📰 Publicar", f"drvsi|{n['clave']}"), ("✋ No", f"drvno|{n['clave']}")])
+        preguntadas += 1
     if lista:
+        estado.guardar("drive_opciones", dict(list(opciones.items())[-200:]))
         _guardar_en_repo()
-    return hechas
+    return preguntadas
+
+
+def _drive_decision(a: dict) -> None:
+    """Respuesta a «¿La publico?»: con «Publicar» se redacta (aquí sí se usa IA) y se programa sin más aprobación."""
+    from . import editor, horarios, telegram
+    opciones = estado.cargar("drive_opciones", {})
+    op = opciones.pop(a["id"], None)
+    estado.guardar("drive_opciones", opciones)
+    if not op:
+        telegram.aviso("Esa noticia ya no está en espera (quizá ya la respondiste).")
+        return
+    if a["accion"] == "drvno":
+        return
+    n = op["noticia"]
+    clave = "drv" + n["clave"]
+    carpeta = config.DIR_ESTADO / "pdfs"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    (carpeta / f"{clave}.txt").write_text(n["texto"], encoding="utf-8")
+    cand = {"id": clave, "origen": n["origen"] or "Oficial", "organismo": "", "titulo": n["titulo"],
+            "fecha": estado.ahora().strftime("%d/%m/%Y"), "url": n["url"], "texto_archivo": f"estado/pdfs/{clave}.txt",
+            "relevancia": "—", "razon": f"noticia de tu carpeta ({op['archivo']})"}
+    try:
+        pub = editor.redactar_cambio(cand, n["texto"])
+    except Exception as e:
+        opciones[a["id"]] = op  # se puede volver a intentar con el mismo botón
+        estado.guardar("drive_opciones", opciones)
+        telegram.aviso(f"❌ No pude redactar «{n['titulo']}» ({_corto(e)}). Vuelve a tocar «📰 Publicar» para reintentar.")
+        return
+    preparar(pub, cand)
+    cuando = _hora_noticia()
+    estado.actualizar_pendiente(pub["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
+    estado.marcar_candidatos_vistos([cand])
+    inmediato = cuando <= estado.ahora()
+    telegram.aviso(f"📰 «{pub.get('titulo_interno', n['titulo'])}» se publica sola "
+                   + ("en cuanto las imágenes estén en línea (2 a 5 min)." if inmediato else f"{horarios.texto(cuando)}."))
+    _guardar_en_repo()
 
 
 def probar_drive() -> None:
@@ -510,6 +528,9 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] in ("pdfgo", "pdfno"):
             _pdf_decision(a)
+            return
+        if a["accion"] in ("drvsi", "drvno"):
+            _drive_decision(a)
             return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))

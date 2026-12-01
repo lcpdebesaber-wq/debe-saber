@@ -187,6 +187,8 @@ def leer_acciones(espera: int = 0) -> list[dict]:
               "des": "🗑 Descartando…",
               "pdfgo": "📄 Va: preparo el carrusel del documento… llega en 1 a 3 minutos.",
               "pdfno": "👍 Cancelado, no preparo nada de ese documento.",
+              "drvsi": "📰 Va: la redacto y la publico… te aviso en 2 a 5 minutos.",
+              "drvno": "👍 Ok, esa no se publica.",
               "hok": "✅ Historia aprobada.",
               "hreh": "🔁 Preparo otra historia… llega en 1 a 3 minutos.",
               "hdes": "🗑 Historia descartada: hoy no habrá historia."}
