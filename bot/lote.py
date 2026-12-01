@@ -38,7 +38,7 @@ def encargar() -> None:
     if not reserva:
         tipo = tipo_manana if tipo_manana in TIPOS_LOTE else "en_corto"
         pedido, tipo, tema = editor.redactar_respaldo(tipo, fecha=manana, solo_pedido=True)
-        peticiones.append({"custom_id": "respaldo", "params": _params(pedido, editor._herramientas(usos=3), 8000)})
+        peticiones.append({"custom_id": "respaldo", "params": _params(pedido, editor._herramientas(usos=2), 8000)})
         meta["respaldo"] = {"tipo": tipo, "tema": tema}
     control["lote"] = {"fecha": manana.isoformat(), "estado": "sin_pedidos"}
     if peticiones:

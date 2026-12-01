@@ -273,7 +273,7 @@ def generar(incluir_web: bool = True) -> int:
         if control.get("aviso_evaluar") != hoy:  # un solo aviso al día, no uno por revisión
             control["aviso_evaluar"] = hoy
             estado.guardar("control", control)
-            telegram.aviso(f"⚠️ No pude evaluar novedades nuevas (¿saldo de la API de Claude?): {_corto(e)}. "
+            telegram.aviso(f"⚠️ No pude evaluar novedades nuevas: {_corto(e)}. "
                            "Las reviso en la siguiente revisión.")
         return 0  # no se marcan como vistos: se reintentan en la siguiente revisión
     estado.marcar_candidatos_vistos(candidatos)

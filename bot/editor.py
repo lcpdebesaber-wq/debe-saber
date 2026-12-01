@@ -140,7 +140,12 @@ def _llamar(sistema: str, usuario: str, herramientas=None, max_tokens=6000, mode
         kwargs = dict(model=modelo, max_tokens=max_tokens, system=sistema_cache, messages=mensajes)
         if herramientas:
             kwargs["tools"] = herramientas
-        r = cliente().messages.create(**kwargs)
+        try:
+            r = cliente().messages.create(**kwargs)
+        except Exception as e:
+            if "credit balance" in str(e).lower():
+                raise RuntimeError("SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing") from e
+            raise
         _registrar_consumo(modelo, getattr(r, "usage", None))
         if r.stop_reason == "pause_turn":
             mensajes = [mensajes[0], {"role": "assistant", "content": r.content}]
@@ -209,6 +214,18 @@ def evaluar_relevancia(candidatos: list[dict]) -> list[dict]:
     TAREA = "evaluar"
     if not candidatos:
         return []
+    calif = {}
+    # En tandas de 20: los lunes el DOF trae muchas publicaciones y una sola respuesta se cortaba a la mitad
+    for i in range(0, len(candidatos), 20):
+        calif.update(_calificar(candidatos[i:i + 20]))
+    for c in candidatos:
+        c["relevancia"] = calif.get(c["id"], {}).get("relevancia", 0)
+        c["razon"] = calif.get(c["id"], {}).get("razon", "")
+    return sorted([c for c in candidatos if c["relevancia"] >= config.RELEVANCIA_MINIMA],
+                  key=lambda c: -c["relevancia"])
+
+
+def _calificar(candidatos: list[dict]) -> dict:
     lista = "\n".join(f"- id={c['id']} | {c.get('origen')} | {c.get('organismo','')} | {c['titulo']}" for c in candidatos)
     pedido = f"""Califica cada publicación oficial del 1 al 5 según qué tanto le sirve conocerla a un
 estudiante de contaduría o a una persona que empieza a cumplir con el SAT/IMSS:
@@ -220,14 +237,9 @@ Agrupa duplicados (misma noticia en dos fuentes): deja solo el de la fuente prim
 
 {lista}
 
-Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx. 12 palabras"}}]"""
+Devuelve SOLO un arreglo JSON: [{{"id": "...", "relevancia": 1-5, "razon": "máx. 8 palabras"}}]"""
     # Si esto falla, se propaga el error: así los candidatos NO se marcan como vistos
-    calif = {c["id"]: c for c in _json(_llamar(VOZ, pedido, max_tokens=3000, modelo=config.MODELO_SIMPLE))}
-    for c in candidatos:
-        c["relevancia"] = calif.get(c["id"], {}).get("relevancia", 0)
-        c["razon"] = calif.get(c["id"], {}).get("razon", "")
-    return sorted([c for c in candidatos if c["relevancia"] >= config.RELEVANCIA_MINIMA],
-                  key=lambda c: -c["relevancia"])
+    return {c["id"]: c for c in _llamar_json(VOZ, pedido, max_tokens=4000, modelo=config.MODELO_SIMPLE)}
 
 
 # ------------------------------------------------------------------ 2b. PDF enviado por el revisor
@@ -372,7 +384,7 @@ semana→«La semana». Fecha de portada: «{_fecha_larga(hoy)}».
         return pedido, tipo, tema
     global TAREA
     TAREA = "redactar_respaldo"
-    pub = _llamar_json(VOZ, pedido, _herramientas(usos=3))
+    pub = _llamar_json(VOZ, pedido, _herramientas(usos=2))
     return completar_respaldo(pub, tipo, tema)
 
 
