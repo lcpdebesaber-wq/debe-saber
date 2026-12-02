@@ -2139,5 +2139,158 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-02-redes-medios-disposicion.pdf)"
     }
+  },
+  "20261202-072458": {
+    "creado": "2026-12-02T07:25-06:00",
+    "estado": "esperando",
+    "mensaje_id": 319,
+    "publicacion": {
+      "titulo_interno": "DOF 02/12/2026 – Disposiciones sobre redes de medios de disposición: topes a cuotas de intercambio",
+      "tema": "cuotas de intercambio",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ponen **topes** a la cuota de intercambio",
+          "subtitulo": "La CNBV y Banxico publicaron nuevas reglas para los pagos con tarjeta",
+          "cifra": "$10.80",
+          "unidad": "tope por pago en débito"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "La CNBV y el Banco de México publicaron nuevas disposiciones para las redes de medios de disposición.\nFijan **topes** a la cuota de intercambio: lo que el adquirente paga al emisor por cada pago con tarjeta.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Adquirente: quien cobra por cuenta del comercio. Emisor: quien emitió la tarjeta."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Los topes en cifras",
+          "items": [
+            "Débito y medios distintos al crédito: máx. **$10.80** por operación",
+            "Débito: acumulado de 12 meses no mayor a 0.30% del monto operado",
+            "Crédito: máx. **1.30%** por operación",
+            "Crédito: acumulado de 12 meses no mayor a 1.00%"
+          ]
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le aplica?",
+          "items": [
+            "Adquirentes y emisores, por la **cuota de intercambio** en pagos con tarjeta",
+            "Agregadores de pagos, que ahora quedan regulados",
+            "Redes y cámaras, que deben ser interoperables",
+            "Comercios que cobran con terminal, por las comisiones que les cobran"
+          ]
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "3 dic",
+          "unidad": "de 2026",
+          "texto": "Día siguiente a su publicación en el DOF. Los topes se aplican de forma **gradual**, según los transitorios."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "Algo que conviene saber",
+          "texto": "Las cuotas deben justificarse con **costos reales** y comprobables.\nEstas disposiciones abrogan las de 2014 y exigen interoperabilidad entre redes y cámaras.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Abrogar: dejar sin efecto una norma anterior. Interoperar: que las redes funcionen entre sí."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Nuevos topes a la cuota de intercambio en pagos con tarjeta, vigentes desde el **3 de diciembre de 2026**, con aplicación gradual.",
+          "fuente": "DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio"
+        }
+      ],
+      "caption": "Hay nuevos topes a lo que se cobra por cada pago con tarjeta.\n\nLa CNBV y el Banco de México publicaron nuevas disposiciones para las redes de medios de disposición.\nFijan topes a la cuota de intercambio (lo que el adquirente paga al emisor).\nDébito: máx. $10.80 por operación y 0.30% acumulado en 12 meses.\nCrédito: máx. 1.30% por operación y 1.00% acumulado en 12 meses.\nTambién regulan a los agregadores y exigen interoperabilidad entre redes y cámaras.\nEntran en vigor el 3 de diciembre de 2026, con aplicación gradual de los topes.\n\n📌 Fuente: DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio. https://dof.gob.mx/nota_detalle.php?codigo=5806331&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#PagosConTarjeta",
+        "#CuotaDeIntercambio",
+        "#DOF",
+        "#Banxico",
+        "#CNBV",
+        "#Fiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806331&fecha=02/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La CNBV y Banxico publicaron nuevas disposiciones para las redes de medios de disposición",
+          "respaldo": "La CNBV y el Banco de México publicaron las nuevas Disposiciones de carácter general aplicables a las redes de medios de disposición"
+        },
+        {
+          "afirmacion": "Débito y medios distintos al crédito: máx. $10.80 por operación y 0.30% acumulado en 12 meses",
+          "respaldo": "en débito (y medios distintos al crédito), máximo $10.80 por operación y acumulado de 12 meses no mayor a 0.30% del monto operado"
+        },
+        {
+          "afirmacion": "Crédito: máx. 1.30% por operación y 1.00% acumulado en 12 meses",
+          "respaldo": "en crédito, máximo 1.30% por operación y acumulado de 12 meses no mayor a 1.00%"
+        },
+        {
+          "afirmacion": "Regulan a los agregadores, exigen interoperabilidad y cuotas justificadas con costos reales",
+          "respaldo": "regulan a los agregadores, exigen interoperabilidad entre redes y cámaras, y que las cuotas se justifiquen con costos reales y comprobables"
+        },
+        {
+          "afirmacion": "Entran en vigor el 3 de diciembre de 2026, con aplicación gradual, y abrogan las de 2014",
+          "respaldo": "3 de diciembre de 2026 (día siguiente a la publicación), con aplicación gradual de los topes conforme a los transitorios. Abroga las disposiciones de 2014."
+        },
+        {
+          "afirmacion": "Los comercios que cobran con terminal son alcanzados por los topes a través de sus comisiones",
+          "respaldo": "avisar a clientes que cobran con terminal que sus comisiones deben ajustarse a los nuevos topes"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) Omití los nombres comerciales de agregadores que aparecen en el texto base (regla 5). 2) La fuente menciona aplicación gradual 'conforme a los transitorios', pero no trae los plazos; conviene revisar los transitorios en el PDF (págs. 161–201 del DOF) por si se quiere añadir un calendario. 3) El punto sobre comercios y comisiones viene del apartado 'por qué importa' del resumen, no necesariamente del texto legal; verificar en el documento original cómo se redacta esa obligación y si la formulación de la slide 4 es exacta. 4) Confirmar en el PDF a qué base se refieren los acumulados de 12 meses (por emisor, por red, etc.), que no se detalla en el resumen. 5) Se omitieron las recomendaciones al contador del texto base (revisar tasas de descuento, avisar a clientes) por la regla 4.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "02/12/2026",
+      "caption_final": "Hay nuevos topes a lo que se cobra por cada pago con tarjeta.\n\nLa CNBV y el Banco de México publicaron nuevas disposiciones para las redes de medios de disposición.\nFijan topes a la cuota de intercambio (lo que el adquirente paga al emisor).\nDébito: máx. $10.80 por operación y 0.30% acumulado en 12 meses.\nCrédito: máx. 1.30% por operación y 1.00% acumulado en 12 meses.\nTambién regulan a los agregadores y exigen interoperabilidad entre redes y cámaras.\nEntran en vigor el 3 de diciembre de 2026, con aplicación gradual de los topes.\n\n📌 Fuente: DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio. https://dof.gob.mx/nota_detalle.php?codigo=5806331&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #PagosConTarjeta #CuotaDeIntercambio #DOF #Banxico #CNBV #Fiscal #DebeSaber",
+      "id": "20261202-072458",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "2 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Ponen topes a la cuota de intercambio · La CNBV y Banxico publicaron nuevas reglas para los pagos con tarjeta · $10.80 · tope por pago en débito",
+        "01 · ¿Qué cambió? · La CNBV y el Banco de México publicaron nuevas disposiciones para las redes de medios de disposición.\nFijan topes a la cuota de intercambio: lo que el adquirente paga al emisor por cada pago con tarjeta. · Tradúcelo · Adquirente: quien cobra por cuenta del comercio. Emisor: quien emitió la tarjeta.",
+        "Los topes en cifras · Débito y medios distintos al crédito: máx. $10.80 por operación · Débito: acumulado de 12 meses no mayor a 0.30% del monto operado · Crédito: máx. 1.30% por operación · Crédito: acumulado de 12 meses no mayor a 1.00%",
+        "¿A quién le aplica? · Adquirentes y emisores, por la cuota de intercambio en pagos con tarjeta · Agregadores de pagos, que ahora quedan regulados · Redes y cámaras, que deben ser interoperables · Comercios que cobran con terminal, por las comisiones que les cobran",
+        "Entra en vigor · 3 dic · de 2026 · Día siguiente a su publicación en el DOF. Los topes se aplican de forma gradual, según los transitorios.",
+        "02 · Algo que conviene saber · Las cuotas deben justificarse con costos reales y comprobables.\nEstas disposiciones abrogan las de 2014 y exigen interoperabilidad entre redes y cámaras. · Tradúcelo · Abrogar: dejar sin efecto una norma anterior. Interoperar: que las redes funcionen entre sí.",
+        "Nuevos topes a la cuota de intercambio en pagos con tarjeta, vigentes desde el 3 de diciembre de 2026, con aplicación gradual. · DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio"
+      ]
+    },
+    "candidato": {
+      "id": "drve1d3ff3af492",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio",
+      "fecha": "02/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806331&fecha=02/12/2026",
+      "texto_archivo": "estado/pdfs/drve1d3ff3af492.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-02-0630-revision.md)"
+    }
   }
 }
