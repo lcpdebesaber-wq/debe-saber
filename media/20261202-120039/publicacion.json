@@ -1,0 +1,156 @@
+{
+  "titulo_interno": "Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026",
+  "tema": "qué es una factura electrónica (CFDI)",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Factura electrónica: ¿qué es el **CFDI**?",
+      "subtitulo": "Lo básico del comprobante que respalda una venta o un servicio en México"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es un CFDI?",
+      "texto": "CFDI significa **Comprobante Fiscal Digital por Internet**. Es el documento digital que se emite por una venta, un servicio, un ingreso o una retención de impuestos.\nSe genera por medios digitales, con las reglas del SAT.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Es la factura de siempre, pero en archivo electrónico y con sello digital del SAT."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Cómo se emite?",
+      "texto": "Quien factura necesita firma electrónica avanzada vigente y un certificado de **sello digital**. Antes de entregarlo, el SAT o un proveedor autorizado valida los requisitos, asigna folio y pone su sello.\nDespués se entrega el archivo al cliente.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Sello digital: la «firma» electrónica que permite saber quién emitió el comprobante."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Para qué sirve?",
+      "texto": "Deja constancia de una operación. Quien compra, recibe un servicio o sufre una retención debe solicitarlo.\nSi al comprobante le falta un requisito legal, lo que ampara **no se puede deducir ni acreditar** fiscalmente.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Deducir: restar un gasto permitido al calcular un impuesto. Acreditar: descontar un impuesto ya pagado."
+    },
+    {
+      "layout": "punto",
+      "numero": "04",
+      "pregunta": "Un ejemplo de todos los días",
+      "texto": "Una papelería vende **10 cuadernos** a $50 cada uno. Total: $500.\nSu CFDI indica quién vende y quién compra, fecha y lugar, «10 cuadernos», $50 de valor unitario y $500 de importe, con folio y sellos.",
+      "recuadro_titulo": "Ejemplo simplificado",
+      "recuadro": "Sin desglosar impuestos: dependen de cada operación."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿Dónde está en la **ley**?",
+      "items": [
+        "CFF art. 29: quién emite CFDI y cómo se genera",
+        "CFF art. 29-A: los datos que debe traer el comprobante",
+        "CFF art. 29 Bis: proveedores autorizados que validan y sellan",
+        "RMF 2026, capítulo 2.7: reglas de detalle sobre el CFDI"
+      ]
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El CFDI es la factura digital: la ley exige emitirla y, sin sus requisitos, lo que ampara no se deduce ni se acredita.",
+      "fuente": "CFF, arts. 29, 29 Bis y 29-A (vigente, DOF 09-04-2026); Resolución Miscelánea Fiscal para 2026, cap. 2.7 (DOF 28-12-2025)"
+    }
+  ],
+  "caption": "Factura electrónica: ¿qué es un CFDI? 🧾\n\nCFDI = Comprobante Fiscal Digital por Internet.\nEs la factura de hoy: un archivo digital que respalda una venta, un servicio o una retención.\nSe emite con firma electrónica y sello digital; el SAT o un proveedor autorizado lo valida y le asigna folio.\nSi le falta un requisito legal, lo que ampara no se puede deducir ni acreditar.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29, 29 Bis y 29-A — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Resolución Miscelánea Fiscal para 2026, cap. 2.7 — https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/rmf/RMF_2026-DOF-28122025.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberEnCorto",
+    "#Contabilidad",
+    "#CFDI",
+    "#FacturaElectronica",
+    "#SAT",
+    "#Fiscal",
+    "#Contaduria",
+    "#EducacionFiscal",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, arts. 29, 29 Bis y 29-A — texto vigente, última reforma DOF 09-04-2026 (Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "DOF, 28/12/2025 — Resolución Miscelánea Fiscal para 2026, Capítulo 2.7 «De los Comprobantes Fiscales Digitales por Internet o Factura Electrónica» (SAT)",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/rmf/RMF_2026-DOF-28122025.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "CFDI significa Comprobante Fiscal Digital por Internet o Factura Electrónica",
+      "respaldo": "RMF 2026, acrónimos: «CFDI. Comprobante Fiscal Digital por Internet o Factura Electrónica.»"
+    },
+    {
+      "afirmacion": "Se emite por actos o actividades, ingresos o retenciones, por medios digitales",
+      "respaldo": "CFF art. 29: comprobantes «por los actos o actividades que realicen, por los ingresos que se perciban o por las retenciones de contribuciones»; se emiten mediante documentos digitales."
+    },
+    {
+      "afirmacion": "El emisor necesita firma electrónica avanzada vigente y certificado de sello digital",
+      "respaldo": "CFF art. 29, fracciones I y II: contar con certificado de firma electrónica avanzada vigente y tramitar el certificado para el uso de los sellos digitales."
+    },
+    {
+      "afirmacion": "El sello digital permite acreditar quién emitió el comprobante",
+      "respaldo": "CFF art. 29, fracc. II: «El sello digital permitirá acreditar la autoría de los comprobantes fiscales digitales por Internet»."
+    },
+    {
+      "afirmacion": "El SAT (o un proveedor autorizado) valida requisitos, asigna folio e incorpora su sello antes de la expedición",
+      "respaldo": "CFF art. 29, fracc. IV: remitir el CFDI al SAT antes de expedirlo para validar requisitos del 29-A, asignar folio e incorporar el sello digital del SAT. Art. 29 Bis: proveedores de certificación autorizados hacen lo mismo."
+    },
+    {
+      "afirmacion": "Después se entrega el archivo electrónico al cliente",
+      "respaldo": "CFF art. 29, fracc. V: entregar o poner a disposición de sus clientes el archivo electrónico del comprobante."
+    },
+    {
+      "afirmacion": "Quien compra, recibe servicios o sufre retenciones debe solicitar el CFDI",
+      "respaldo": "CFF art. 29, primer párrafo: quienes adquieran bienes, reciban servicios o a quienes se hubieren retenido contribuciones «deberán solicitar el comprobante fiscal digital por Internet respectivo»."
+    },
+    {
+      "afirmacion": "Si falta un requisito, lo que ampara no se puede deducir ni acreditar",
+      "respaldo": "CFF art. 29-A, penúltimo párrafo: las cantidades amparadas en comprobantes que no reúnan algún requisito del 29-A o del 29 «no podrán deducirse o acreditarse fiscalmente»."
+    },
+    {
+      "afirmacion": "Datos que lleva un CFDI (quién emite y quién recibe, lugar y fecha, descripción, valor unitario, importe total, folio y sellos)",
+      "respaldo": "CFF art. 29-A, fracciones I a VII: RFC y nombre de emisor y receptor, folio y sellos, lugar y fecha, cantidad y descripción, valor unitario e importe total."
+    },
+    {
+      "afirmacion": "El capítulo 2.7 de la RMF 2026 contiene las reglas de detalle sobre el CFDI",
+      "respaldo": "RMF 2026, Capítulo 2.7 «De los Comprobantes Fiscales Digitales por Internet o Factura Electrónica»."
+    },
+    {
+      "afirmacion": "El art. 29 Bis regula a los proveedores de certificación de CFDI",
+      "respaldo": "CFF art. 29 Bis: el SAT podrá autorizar a particulares para operar como proveedores de certificación de comprobantes fiscales digitales por Internet."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) Verificados directamente en el texto vigente del CFF (diputados.gob.mx, última reforma DOF 09-04-2026): arts. 29, 29 Bis y 29-A. 2) La RMF 2026 (DOF 28-12-2025) se confirmó por el título del capítulo 2.7 y su acrónimo CFDI en el texto del SAT/DOF. La RMF ha tenido modificaciones durante 2026 (p. ej., la primera, DOF 09-07-2026); conviene confirmar que el capítulo 2.7 siga con ese nombre en la versión compilada más reciente. 3) No pude abrir la LISR ni la LIVA en diputados.gob.mx (límite de consultas), por eso no cito sus artículos sobre deducciones o acreditamiento ni la tasa del IVA; el ejemplo usa cifras redondas sin impuestos y se etiqueta como simplificado. 4) La definición de «acreditar» del recuadro del slide 03 es explicación didáctica general, no cita textual de la ley. 5) No se incluyó cifra en la portada porque no hay un dato numérico fuerte que verificar. 6) La etiqueta de portada y la fecha («1 dic 2026») las coloca el sistema.",
+  "tipo": "en_corto",
+  "caption_final": "Factura electrónica: ¿qué es un CFDI? 🧾\n\nCFDI = Comprobante Fiscal Digital por Internet.\nEs la factura de hoy: un archivo digital que respalda una venta, un servicio o una retención.\nSe emite con firma electrónica y sello digital; el SAT o un proveedor autorizado lo valida y le asigna folio.\nSi le falta un requisito legal, lo que ampara no se puede deducir ni acreditar.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29, 29 Bis y 29-A — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Resolución Miscelánea Fiscal para 2026, cap. 2.7 — https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/rmf/RMF_2026-DOF-28122025.pdf\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #CFDI #FacturaElectronica #SAT #Fiscal #Contaduria #EducacionFiscal #DebeSaber",
+  "id": "20261202-120039",
+  "portada": {
+    "clase": "encorto",
+    "tag": "En corto",
+    "num": "#02",
+    "hashtag": "#DebeSaberEnCorto"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Factura electrónica: ¿qué es el CFDI? · Lo básico del comprobante que respalda una venta o un servicio en México",
+    "01 · ¿Qué es un CFDI? · CFDI significa Comprobante Fiscal Digital por Internet. Es el documento digital que se emite por una venta, un servicio, un ingreso o una retención de impuestos.\nSe genera por medios digitales, con las reglas del SAT. · Tradúcelo · Es la factura de siempre, pero en archivo electrónico y con sello digital del SAT.",
+    "02 · ¿Cómo se emite? · Quien factura necesita firma electrónica avanzada vigente y un certificado de sello digital. Antes de entregarlo, el SAT o un proveedor autorizado valida los requisitos, asigna folio y pone su sello.\nDespués se entrega el archivo al cliente. · Tradúcelo · Sello digital: la «firma» electrónica que permite saber quién emitió el comprobante.",
+    "03 · ¿Para qué sirve? · Deja constancia de una operación. Quien compra, recibe un servicio o sufre una retención debe solicitarlo.\nSi al comprobante le falta un requisito legal, lo que ampara no se puede deducir ni acreditar fiscalmente. · Tradúcelo · Deducir: restar un gasto permitido al calcular un impuesto. Acreditar: descontar un impuesto ya pagado.",
+    "04 · Un ejemplo de todos los días · Una papelería vende 10 cuadernos a $50 cada uno. Total: $500.\nSu CFDI indica quién vende y quién compra, fecha y lugar, «10 cuadernos», $50 de valor unitario y $500 de importe, con folio y sellos. · Ejemplo simplificado · Sin desglosar impuestos: dependen de cada operación.",
+    "¿Dónde está en la ley? · CFF art. 29: quién emite CFDI y cómo se genera · CFF art. 29-A: los datos que debe traer el comprobante · CFF art. 29 Bis: proveedores autorizados que validan y sellan · RMF 2026, capítulo 2.7: reglas de detalle sobre el CFDI",
+    "El CFDI es la factura digital: la ley exige emitirla y, sin sus requisitos, lo que ampara no se deduce ni se acredita. · CFF, arts. 29, 29 Bis y 29-A (vigente, DOF 09-04-2026); Resolución Miscelánea Fiscal para 2026, cap. 2.7 (DOF 28-12-2025)"
+  ]
+}
