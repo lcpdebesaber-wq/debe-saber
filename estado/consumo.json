@@ -127,12 +127,12 @@
       "usd": 0.2493
     },
     "historia": {
-      "llamadas": 1,
-      "entrada": 30324,
-      "cache": 72791,
-      "salida": 2597,
-      "busquedas": 1,
-      "usd": 0.1259
+      "llamadas": 2,
+      "entrada": 63568,
+      "cache": 206052,
+      "salida": 5426,
+      "busquedas": 2,
+      "usd": 0.2734
     },
     "pdf": {
       "llamadas": 1,

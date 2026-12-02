@@ -59,5 +59,17 @@
     "estado": "aprobada",
     "mensaje_id": 349,
     "nota": "apartada por Beto para el 10 de dic (cerca de la fecha límite del aguinaldo)"
+  },
+  "h20261202-164149": {
+    "afirmacion": "Si voy a facturar, con el RFC me basta: la **e.firma** es opcional",
+    "veredicto": "FALSO",
+    "explicacion": "Quien debe facturar o presentar declaraciones periódicas tiene que **inscribirse en el RFC y también solicitar su e.firma**: ambas son obligaciones del art. 27 del CFF.",
+    "fuente": "Código Fiscal de la Federación, art. 27, apartado A y B",
+    "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf",
+    "cita": "Solicitar la inscripción en el registro federal de contribuyentes. … Solicitar el certificado de firma electrónica avanzada.",
+    "notas_para_revisor": "Confirmé el texto abriendo el PDF del CFF en diputados.gob.mx (última reforma DOF 09-04-2026, art. 27, apartado A, fracc. I, incisos a) y b), y apartado B, fracc. I y IV). El apartado A, fracc. I dice que quien deba presentar declaraciones periódicas o expedir CFDI cumple las fracciones I a IV del apartado B, y la fracción IV es solicitar la e.firma. Matiz: el mismo apartado A, fracc. I, tiene un párrafo para quienes solo abrieron una cuenta en el sistema financiero y no están en los incisos a) o b). Ese párrafo los obliga solo a las fracciones I a III, sin e.firma. No aplica a quien factura, que es lo que dice la afirmación. Con la afirmación así redactada, la respuesta FALSO se sostiene. La cita junta dos fracciones del texto, B.I y B.IV, y suma 15 palabras. Revisar que la elipsis sea aceptable. No revisé las reglas de la RMF 2026 sobre trámite o vigencia de la e.firma, así que la nota no las cubre. Fecha de consulta: 02/12/2026.",
+    "fecha": "2026-12-02",
+    "estado": "esperando",
+    "mensaje_id": 397
   }
 }
