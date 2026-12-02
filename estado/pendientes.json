@@ -2142,7 +2142,7 @@
   },
   "20261202-072458": {
     "creado": "2026-12-02T07:25-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 319,
     "publicacion": {
       "titulo_interno": "DOF 02/12/2026 – Disposiciones sobre redes de medios de disposición: topes a cuotas de intercambio",
@@ -2291,6 +2291,7 @@
       "texto_archivo": "estado/pdfs/drve1d3ff3af492.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-02-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-02T13:00-06:00"
   }
 }
