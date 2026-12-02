@@ -189,6 +189,7 @@ def leer_acciones(espera: int = 0) -> list[dict]:
               "pdfno": "👍 Cancelado, no preparo nada de ese documento.",
               "drvsi": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos.",
               "drvno": "👍 Ok, esa no se publica.",
+              "tts": "✅ Anotado: ya está en TikTok.",
               "hok": "✅ Historia aprobada.",
               "hreh": "🔁 Preparo otra historia… llega en 1 a 3 minutos.",
               "hdes": "🗑 Historia descartada: hoy no habrá historia."}
@@ -207,7 +208,7 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 acciones.append({"accion": "tt", "id": pid})
                 continue
             _responder(avisos.get(accion, "✅ Recibido"), cq["message"].get("message_id"))
-            acciones.append({"accion": accion, "id": pid})
+            acciones.append({"accion": accion, "id": pid, "mensaje_id": cq["message"].get("message_id")})
         elif "message" in u:
             m = u["message"]
             if str(m["chat"]["id"]) != str(config.TELEGRAM_CHAT_ID):

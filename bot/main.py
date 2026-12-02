@@ -232,7 +232,14 @@ def _publicar_reels(pub: dict) -> str:
     except Exception as e:
         lineas.append(f"\n⚠️ Reel Instagram no se publicó: {e}")
     from . import tiktok
-    if tiktok.activo():
+    if config.TIKTOK_ACTIVO and config.TIKTOK_MODO == "manual":
+        try:
+            from . import tiktok_ficha
+            tiktok_ficha.manual(pub["id"], ruta, pub["caption_final"])
+            lineas.append("\n🎵 TikTok: te mandé el video y el texto para que lo subas.")
+        except Exception as e:
+            lineas.append(f"\n⚠️ TikTok: no pude mandarte el video: {_corto(e)}")
+    elif tiktok.activo():
         try:
             from . import tiktok_ficha
             tiktok_ficha.crear(pub["id"], ruta, tiktok.texto_para_tiktok(pub["caption_final"]))
@@ -554,6 +561,12 @@ def _atender_una(a: dict) -> None:
             return
         if a["accion"] in ("pdfgo", "pdfno"):
             _pdf_decision(a)
+            return
+        if a["accion"] == "tts":
+            from . import tiktok_ficha
+            tiktok_ficha.marcar_subido(a["id"])
+            if a.get("mensaje_id"):
+                telegram.quitar_botones(a["mensaje_id"])
             return
         if a["accion"] in ("drvsi", "drvno"):
             _drive_decision(a)

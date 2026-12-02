@@ -193,3 +193,43 @@ def atender(dato: str) -> None:
                 f["estado"] = f"⚠️ No se publicó en TikTok: {e}"
     _guardar(f)
     _refrescar(f)
+
+
+# ------------------------------------------------------------------ modo manual (lo subes tú desde el teléfono)
+ETIQUETAS_TIKTOK = "#SAT #Impuestos #Contabilidad #FinanzasPersonales #Contador #AprendeEnTikTok #DebeSaber"
+
+
+def texto_manual(caption: str) -> str:
+    """Texto corto para TikTok: las primeras ideas del caption + hashtags propios de TikTok."""
+    import re
+    lineas = [l.strip() for l in caption.splitlines()
+              if l.strip() and not l.strip().startswith("#") and "link en bio" not in l.lower()
+              and not l.lower().startswith(("fuente", "resumen informativo"))]
+    cuerpo = ""
+    for l in lineas:
+        if len(cuerpo) + len(l) > 280:
+            break
+        cuerpo += l + "\n"
+    cuerpo = re.sub(r"https?://\S+", "", cuerpo).strip()
+    return f"{cuerpo}\n\nFuente oficial en el perfil de Instagram @debesaber.mx\n{ETIQUETAS_TIKTOK}"
+
+
+def manual(pid: str, ruta: Path, caption: str) -> None:
+    """Manda el video y el texto listos para subir a mano; un botón deja registro de que ya se subió."""
+    import html
+    with open(ruta, "rb") as v:
+        telegram._api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "supports_streaming": "true",
+                                    "caption": "📲 Para TikTok: mantén presionado el video → Guardar"}, {"video": v})
+    texto = texto_manual(caption)
+    mensaje = ("🎵 <b>SUBIR A TIKTOK</b>\n1. Guarda el video de arriba.\n2. Toca el texto de abajo para copiarlo.\n"
+               "3. En TikTok: <b>+</b> → sube el video → pega el texto → elige un sonido en tendencia (volumen bajo) → Publicar.\n\n"
+               f"<pre>{html.escape(texto)}</pre>")
+    telegram._api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": mensaje[:4000], "parse_mode": "HTML",
+                                  "disable_web_page_preview": True,
+                                  "reply_markup": json.dumps({"inline_keyboard": [[{"text": "✅ Ya lo subí", "callback_data": f"tts|{pid}"}]]})})
+
+
+def marcar_subido(pid: str) -> None:
+    reg = estado.cargar("tiktok_manual", {})
+    reg[pid] = estado.ahora().isoformat(timespec="minutes")
+    estado.guardar("tiktok_manual", reg)

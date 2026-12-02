@@ -122,6 +122,9 @@ TIKTOK_CLIENT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
 TIKTOK_CLIENT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
 TIKTOK_ACTIVO = (os.environ.get("TIKTOK_ACTIVO") or "si").lower() not in ("no", "0", "false", "pausa")
 TIKTOK_PRIVACIDAD = os.environ.get("TIKTOK_PRIVACIDAD") or "SELF_ONLY"
+# manual: el bot te manda el video y el texto para que lo subas tú (cuenta pública, mientras no aprueban la auditoría).
+# api: lo sube el bot con la ficha de privacidad (requiere la auditoría para publicar en público).
+TIKTOK_MODO = (os.environ.get("TIKTOK_MODO") or "manual").lower()
 TIKTOK_REDIRECT = os.environ.get("TIKTOK_REDIRECT") or "https://lcpdebesaber-wq.github.io/debe-saber/tiktok.html"
 REELS = (os.environ.get("REELS") or "si").lower() not in ("no", "0", "false")
 REEL_EN_FEED = (os.environ.get("REEL_EN_FEED") or "no").lower() in ("si", "sí", "1", "true")
