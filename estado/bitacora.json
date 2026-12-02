@@ -975,23 +975,18 @@
     "x": "tts 20261202-120039"
   },
   {
-    "t": "2026-12-02T16:42-06:00",
+    "t": "2026-12-02T16:52-06:00",
     "d": "bot",
-    "x": "📱 HISTORIA · ¿Verdadero o falso? · se publica a las 19:00"
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
   },
   {
-    "t": "2026-12-02T16:42-06:00",
-    "d": "bot",
-    "x": "📱 HISTORIA DEL DÍA (h20261202-164149)"
-  },
-  {
-    "t": "2026-12-02T16:51-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
+    "t": "2026-12-02T16:52-06:00",
+    "d": "tú",
+    "x": "pub 20261202-165131"
   },
   {
     "t": "2026-12-02T16:52-06:00",
     "d": "bot",
-    "x": "📝 BORRADOR · PASO"
+    "x": "No encontré el borrador 20261202-165131: caducó hace más de 7 días o se perdió en un fallo del bot. Escribe «respaldo» o reenvía el PDF para generarlo de nuevo."
   }
 ]
