@@ -1,0 +1,125 @@
+{
+  "titulo_interno": "Banxico: Circular 15/2026, reglas para cámaras de compensación de pagos con tarjeta (DOF 02/12/2026)",
+  "tema": "cámaras de compensación pagos con tarjeta",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Nuevas reglas para las **cámaras** de pagos con tarjeta",
+      "subtitulo": "Banxico publicó la Circular 15/2026 en el DOF. Rige desde el 3 de diciembre.",
+      "cifra": "3 dic",
+      "unidad": "entra en vigor"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "Banxico publicó la **Circular 15/2026**: las reglas para organizar y operar las cámaras de compensación de pagos con tarjeta.\nIncluye requisitos de autorización, interoperabilidad, gestión de riesgos y estándares internacionales de seguridad.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Interoperabilidad: que las cámaras puedan trabajar entre sí."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "A quienes operan como **cámara** de compensación de pagos con tarjeta",
+        "A quienes operan como **adquirentes**",
+        "A quienes operan como **agregadores**",
+        "Si llevas la contabilidad de alguno de ellos, es una norma que conviene conocer"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "3",
+      "unidad": "de diciembre de 2026",
+      "texto": "Rige el día hábil siguiente a su publicación en el **DOF** del 2 de diciembre de 2026."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Algo que conviene saber",
+      "texto": "Las nuevas reglas **abrogan** las de la Circular 4/2014: esa norma anterior deja de aplicarse.\nEl documento completo tiene 55 páginas en el DOF del 2 de diciembre de 2026.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Abrogar: dejar sin efecto una norma anterior para que otra ocupe su lugar."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Banxico emitió nuevas reglas para las **cámaras de compensación** de pagos con tarjeta. Rigen desde el 3 de diciembre de 2026.",
+      "fuente": "DOF, 02/12/2026 — Banxico emite las reglas para las cámaras de compensación de pagos con tarjeta (Circular 15/2026)"
+    }
+  ],
+  "caption": "Banxico estrenó reglas para las cámaras de compensación de pagos con tarjeta.\n\nSe publicaron en el DOF del 2 de diciembre de 2026 como Circular 15/2026.\nCubren autorización, interoperabilidad, gestión de riesgos y estándares internacionales de seguridad.\nEntran en vigor el 3 de diciembre de 2026.\nAbrogan las reglas de la Circular 4/2014.\nSi conoces a alguien que opere como cámara, adquirente o agregador, vale la pena que revise el documento.\n\n📌 Fuente: DOF, 02/12/2026 — Banxico emite las reglas para las cámaras de compensación de pagos con tarjeta. https://dof.gob.mx/nota_detalle.php?codigo=5806355&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Contaduría",
+    "#Banxico",
+    "#PagosConTarjeta",
+    "#DOF",
+    "#DerechoFinanciero",
+    "#NoticiasFiscales",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 02/12/2026 — Banxico emite las reglas para las cámaras de compensación de pagos con tarjeta (Circular 15/2026)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806355&fecha=02/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La Circular 15/2026 de Banxico establece las reglas para organizar y operar las cámaras de compensación de pagos con tarjeta",
+      "respaldo": "La Circular 15/2026 del Banco de México establece las Reglas para la Organización, Funcionamiento y Operación de Cámaras de Compensación para Pagos con Tarjetas"
+    },
+    {
+      "afirmacion": "Incluye autorización, interoperabilidad, gestión de riesgos y estándares internacionales de seguridad",
+      "respaldo": "requisitos de autorización, interoperabilidad entre cámaras, gestión de riesgos y estándares internacionales de seguridad"
+    },
+    {
+      "afirmacion": "Entra en vigor el 3 de diciembre de 2026, día hábil siguiente a la publicación",
+      "respaldo": "Entrada en vigor: al día hábil siguiente a la publicación (3 de diciembre de 2026)"
+    },
+    {
+      "afirmacion": "Abroga las reglas de la Circular 4/2014",
+      "respaldo": "Abroga las reglas de la Circular 4/2014"
+    },
+    {
+      "afirmacion": "Publicada en el DOF del 2 de diciembre de 2026; el documento tiene 55 páginas",
+      "respaldo": "DOF, edición matutina del 2 de diciembre de 2026, código 5806355; 55 páginas, págs. 285–339"
+    },
+    {
+      "afirmacion": "Aplica a quienes operan como agregador, adquirente o cámara",
+      "respaldo": "si algún cliente opera como agregador, adquirente o cámara, debe cumplir los nuevos requisitos de registro y operación ante Banxico"
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) La lista de sujetos (cámaras, adquirentes y agregadores) viene de la nota de relevancia incluida con la fuente, no de un texto citado de la circular. Conviene confirmar en el PDF oficial (págs. 285–339) a quién aplica exactamente y si los nuevos requisitos son de 'registro' o de 'autorización'. 2) La fuente no detalla el contenido concreto de los requisitos, ni plazos de adecuación o transitorios; por eso no se incluyen. Revisar el PDF por si hay transitorios que valga la pena añadir. 3) Las traducciones de 'interoperabilidad' y 'abrogar' son explicaciones generales, no citas. 4) El título de la nota en el cierre está abreviado; el título completo de la circular aparece solo en la fuente y la verificación.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "02/12/2026",
+  "caption_final": "Banxico estrenó reglas para las cámaras de compensación de pagos con tarjeta.\n\nSe publicaron en el DOF del 2 de diciembre de 2026 como Circular 15/2026.\nCubren autorización, interoperabilidad, gestión de riesgos y estándares internacionales de seguridad.\nEntran en vigor el 3 de diciembre de 2026.\nAbrogan las reglas de la Circular 4/2014.\nSi conoces a alguien que opere como cámara, adquirente o agregador, vale la pena que revise el documento.\n\n📌 Fuente: DOF, 02/12/2026 — Banxico emite las reglas para las cámaras de compensación de pagos con tarjeta. https://dof.gob.mx/nota_detalle.php?codigo=5806355&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Contaduría #Banxico #PagosConTarjeta #DOF #DerechoFinanciero #NoticiasFiscales #DebeSaber",
+  "id": "20261202-072820",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "2 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Nuevas reglas para las cámaras de pagos con tarjeta · Banxico publicó la Circular 15/2026 en el DOF. Rige desde el 3 de diciembre. · 3 dic · entra en vigor",
+    "01 · ¿Qué cambió? · Banxico publicó la Circular 15/2026: las reglas para organizar y operar las cámaras de compensación de pagos con tarjeta.\nIncluye requisitos de autorización, interoperabilidad, gestión de riesgos y estándares internacionales de seguridad. · Tradúcelo · Interoperabilidad: que las cámaras puedan trabajar entre sí.",
+    "¿A quién le aplica? · A quienes operan como cámara de compensación de pagos con tarjeta · A quienes operan como adquirentes · A quienes operan como agregadores · Si llevas la contabilidad de alguno de ellos, es una norma que conviene conocer",
+    "Entra en vigor · 3 · de diciembre de 2026 · Rige el día hábil siguiente a su publicación en el DOF del 2 de diciembre de 2026.",
+    "02 · Algo que conviene saber · Las nuevas reglas abrogan las de la Circular 4/2014: esa norma anterior deja de aplicarse.\nEl documento completo tiene 55 páginas en el DOF del 2 de diciembre de 2026. · Tradúcelo · Abrogar: dejar sin efecto una norma anterior para que otra ocupe su lugar.",
+    "Banxico emitió nuevas reglas para las cámaras de compensación de pagos con tarjeta. Rigen desde el 3 de diciembre de 2026. · DOF, 02/12/2026 — Banxico emite las reglas para las cámaras de compensación de pagos con tarjeta (Circular 15/2026)"
+  ]
+}
