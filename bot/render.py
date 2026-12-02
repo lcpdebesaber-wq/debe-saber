@@ -35,6 +35,9 @@ TEMAS = {
     "mito":       [{"punto": "oscuro", "lista": "hueso"}, {"punto": "salvia", "dato": "oscuro"}],
     "caso":       [{"punto": "salvia", "lista": "hueso"}, {"punto": "hueso", "dato": "oscuro", "lista": "lima"}],
     "calendario": [{"dato": "salvia", "lista": "hueso"}, {"punto": "hueso"}],
+    "paso":       [{"punto": "claro", "lista": "hueso"}, {"punto": "hueso", "dato": "salvia"}],
+    "error":      [{"punto": "oscuro", "dato": "lima", "lista": "hueso"}, {"punto": "salvia", "dato": "oscuro"}],
+    "checklist":  [{"lista": "lima", "punto": "hueso"}, {"lista": "oscuro", "dato": "salvia"}],
     "semana":     [{"punto": "hueso", "dato": "salvia"}, {}],
 }
 

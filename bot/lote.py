@@ -9,7 +9,7 @@ from datetime import timedelta
 
 from . import config, editor, estado
 
-TIPOS_LOTE = ("en_corto", "caso")  # el calendario y el resumen semanal dependen del día: se hacen en vivo
+TIPOS_LOTE = ("en_corto", "caso", "paso", "error", "checklist")  # el calendario y el resumen semanal dependen del día: se hacen en vivo
 
 
 def _params(pedido: str, herramientas, max_tokens: int) -> dict:
@@ -106,12 +106,14 @@ def historia_de_hoy() -> dict | None:
     return h
 
 
-def respaldo_de_reserva() -> dict | None:
+def respaldo_de_reserva(tipo: str | None = None) -> dict | None:
+    """Saca de la reserva un respaldo del tipo que toca hoy (los de otro tipo se quedan guardados)."""
     reserva = estado.cargar("reserva_respaldo", [])
     usados = set(estado.historial()["temas_usados"])
-    while reserva:
-        pub = reserva.pop(0)
-        if pub.get("tema") not in usados:
+    reserva = [p for p in reserva if p.get("tema") not in usados]
+    for i, pub in enumerate(reserva):
+        if tipo is None or pub.get("tipo") == tipo:
+            reserva.pop(i)
             estado.guardar("reserva_respaldo", reserva)
             return pub
     estado.guardar("reserva_respaldo", reserva)

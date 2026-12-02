@@ -138,6 +138,9 @@ p { font-size: 40px; line-height: 1.38; }
 .s-calendario{ background:var(--salvia); color:#fff; --acento:var(--lima);  --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#DCE4DF; }
 .s-mito      { background:var(--lima);   color:var(--tinta); --acento:var(--tinta); --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#2f3a12; }
 .s-caso      { background:var(--salvia-c); color:var(--tinta); --acento:var(--tinta); --tag-bg:#fff; --tag-tx:var(--tinta); --sub:#2f3d35; }
+.s-paso      { background:var(--salvia); color:#fff; --acento:var(--lima);  --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#DCE4DF; }
+.s-error     { background:var(--lima);   color:var(--tinta); --acento:var(--tinta); --tag-bg:var(--tinta); --tag-tx:var(--lima); --sub:#2f3a12; }
+.s-checklist { background:#fff;          color:var(--tinta); --acento:var(--lima-p); --tag-bg:var(--lima); --tag-tx:var(--tinta); --sub:var(--salvia); }
 .s-semana    { background:var(--lima-p); color:#fff; --acento:var(--lima); --tag-bg:#fff; --tag-tx:var(--lima-p); --sub:#E9F3D2; }
 .pt .logo .l, .pt .logo .r { border-color: currentColor; }
 .s-novedad .logo .l, .s-novedad .logo .r { border-color: var(--lima); }
@@ -147,8 +150,8 @@ p { font-size: 40px; line-height: 1.38; }
 .pt h1 { font-size:104px; margin-top:auto; letter-spacing:-2.5px; }
 .pt h1.largo { font-size:88px; }
 .pt h1 mark { background:none; color:var(--acento); padding:0; }
-.s-encorto h1 mark, .s-caso h1 mark { background:var(--lima); color:var(--tinta); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
-.s-mito h1 mark { background:var(--tinta); color:var(--lima); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.s-encorto h1 mark, .s-caso h1 mark, .s-checklist h1 mark { background:var(--lima); color:var(--tinta); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.s-mito h1 mark, .s-error h1 mark, .s-paso h1 mark { background:var(--tinta); color:var(--lima); padding:0 12px; border-radius:12px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
 .pt .sub { font-size:36px; line-height:1.35; color:var(--sub); margin-top:30px; max-width:880px; font-weight:500; }
 .cifra-pt { margin-top:auto; font-family:"Bricolage"; font-weight:800; line-height:.85; letter-spacing:-14px; font-size:380px; color:var(--acento); }
 .cifra-pt.med { font-size:260px; letter-spacing:-9px; }

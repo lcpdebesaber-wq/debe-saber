@@ -42,6 +42,9 @@ SECCIONES = {  # tipo → (clase de color, etiqueta, hashtag)
     "en_corto": ("encorto", "En corto", "#DebeSaberEnCorto"),
     "mito": ("mito", "Mito", "#DebeSaberMito"),
     "caso": ("caso", "Caso", "#DebeSaberCaso"),
+    "paso": ("paso", "Paso a paso", "#DebeSaberPasoAPaso"),
+    "error": ("error", "Error común", "#DebeSaberErrorComun"),
+    "checklist": ("checklist", "Checklist", "#DebeSaberChecklist"),
     "calendario": ("calendario", "Calendario", "#DebeSaberCalendario"),
     "semana": ("semana", "Semana", "#DebeSaberSemana"),
 }
@@ -507,6 +510,13 @@ def probar_drive() -> None:
     print("\n".join(l))
 
 
+def respaldo_ahora() -> None:
+    """Prepara ya el carrusel educativo del día (mismo tipo que toca hoy) y lo manda a aprobar."""
+    from . import editor
+    preparar(editor.redactar_respaldo(), None)
+    _guardar_en_repo()
+
+
 def respaldo_si_toca() -> None:
     """Carrusel educativo del día (siempre, aunque haya noticias): fin de semana a las 8:30, entre semana a las 12:00."""
     from . import editor, telegram
@@ -525,7 +535,7 @@ def respaldo_si_toca() -> None:
     try:
         from . import lote
         hoy_tipo = tipo or editor.TIPOS_RESPALDO[ahora.weekday()]
-        pub = lote.respaldo_de_reserva() if hoy_tipo not in ("semana", "calendario") else None
+        pub = lote.respaldo_de_reserva(hoy_tipo) if hoy_tipo not in ("semana", "calendario") else None
         preparar(pub or editor.redactar_respaldo(tipo), None)
     except Exception as e:
         telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {_corto(e)}")
@@ -1220,7 +1230,7 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "historia_emprendimiento": lambda: preparar_historia(
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
                 "noticias_drive": noticias_drive,

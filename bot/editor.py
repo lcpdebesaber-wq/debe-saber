@@ -313,10 +313,10 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
 TIPOS_RESPALDO = {  # prioridad: emprendimiento (caso = «para quien va empezando»)
     0: "caso",        # lunes: para quien va empezando
     1: "en_corto",    # martes
-    2: "caso",        # miércoles: para quien va empezando
-    3: "en_corto",    # jueves
+    2: "paso",        # miércoles: paso a paso de un trámite
+    3: "error",       # jueves: error común
     4: "caso",        # viernes: para quien va empezando (sin «Mito o realidad» desde 2 dic 2026)
-    5: "caso",        # sábado: para quien va empezando
+    5: "checklist",   # sábado: lista para revisar
     6: "en_corto",    # domingo
 }
 
@@ -360,12 +360,16 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
             extra = "Esta semana no hubo cambios relevantes. Haz «Lo que viene»: un adelanto de fechas y procesos próximos (usa calendario.yaml como guía y verifica en fuentes oficiales)."
         tema = f"semana {hoy.isocalendar().week}-{hoy.year}"
     else:
-        banco = temas["mitos"] if tipo == "mito" else temas["conceptos"] if tipo == "en_corto" else temas["casos"]
+        banco = {"mito": temas["mitos"], "en_corto": temas["conceptos"], "paso": temas["pasos"],
+                 "error": temas["errores"], "checklist": temas["checklists"]}.get(tipo, temas["casos"])
         libres = [t for t in banco if t not in usados] or banco
         tema = libres[0]
         guia = {
             "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
             "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
+            "paso": "Formato «Paso a paso» para quien va empezando: portada con el trámite («Cómo… paso a paso»), luego un slide por paso (layout punto, numerados 01, 02…; 4 a 6 pasos) con qué hacer exactamente en el portal oficial y qué necesitas tener a la mano; cierre con el resultado que obtienes. Usa los nombres reales de las opciones del portal solo si los verificas en la fuente oficial; si no, descríbelas de forma general.",
+            "error": "Formato «Error común» para quien va empezando: portada con el error dicho como lo hace la gente («Facturar con…»), slide de por qué pasa, slide de qué consecuencia tiene (multa, rechazo, recargos: solo lo que esté en la ley, con artículo), slide de cómo evitarlo o corregirlo hoy, cierre. Tono directo y sin regaños, de tú.",
+            "checklist": "Formato «Checklist» para quien va empezando: portada «Checklist: …», un slide layout lista con 5 a 7 puntos cortos y accionables (máx. 60 caracteres cada uno), 1 slide que explique el punto más importante, cierre invitando a guardar la publicación.",
             "caso": "Formato «Resuelve en 30 segundos», pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca (sí/no y por qué), el primer paso concreto que puede dar hoy, y el error más común que debe evitar. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
         }[tipo]
         extra = f"Tema: «{tema}». {guia}"
@@ -377,6 +381,7 @@ Verifica cada dato legal con web_search/web_fetch en fuentes oficiales (ley vige
 sat.gob.mx, imss.gob.mx…) y cita en «fuentes» el ordenamiento y artículo con su URL oficial.
 Si no puedes verificar un dato, no lo incluyas. Etiqueta de portada sugerida:
 calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad», caso→«Resuelve en 30 s»,
+paso→«Paso a paso», error→«Error común», checklist→«Checklist»,
 semana→«La semana». Fecha de portada: «{_fecha_larga(hoy)}».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
