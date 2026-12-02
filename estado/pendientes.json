@@ -2739,7 +2739,7 @@
   },
   "20261202-165131": {
     "creado": "2026-12-02T16:52-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 406,
     "publicacion": {
       "titulo_interno": "Paso a paso: cómo darte de alta en el RFC por internet (personas físicas con CURP)",
@@ -2890,6 +2890,7 @@
         "Con tu CURP, tus datos de contacto y tu domicilio haces la inscripción en el portal y obtienes tu acuse con la cédula de identificación fiscal. · SAT, Guía rápida de inscripción en el RFC con CURP (feb. 2021); ficha 3/CFF, Anexo 2 de la RMF 2026 (DOF 29/12/2025)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-02T19:00-06:00"
   }
 }
