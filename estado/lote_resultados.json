@@ -1,15 +1,5 @@
 {
   "2026-11-30": {},
   "2026-12-01": {},
-  "2026-12-02": {
-    "historia": {
-      "afirmacion": "Un gasto médico que pague en **enero de 2027** sí cuenta en mi declaración anual de 2026",
-      "veredicto": "FALSO",
-      "explicacion": "Los honorarios médicos y gastos funerarios deben estar **pagados dentro del año de calendario** que declaras, y con comprobante fiscal. Lo que se paga en 2027 se considera para la anual de 2027.",
-      "fuente": "Ley del ISR, art. 151 (fracs. I y II, penúltimo párrafo)",
-      "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
-      "cita": "fueron efectivamente pagadas en el año de calendario de que se trate",
-      "notas_para_revisor": "1) El PDF que abrí en diputados.gob.mx es la versión con «Última reforma DOF 01-04-2024». Un resultado de búsqueda mostraba una marca «Artículo adicionado DOF 13-11-2026» en otro artículo de la LISR, que no aparece en mi copia. Confirma en el sitio que el art. 151 no cambió con reformas posteriores a 2024, incluida la del paquete económico 2027. 2) La regla del año de calendario aplica a las fracciones I (honorarios médicos, dentales, psicología, nutrición y gastos hospitalarios) y II (gastos funerarios) del art. 151. Otras deducciones personales tienen reglas propias; por ejemplo, los intereses hipotecarios son «efectivamente pagados en el ejercicio». Por eso la afirmación se limita al gasto médico. 3) Tema cercano a «gastos médicos en efectivo», que ya se usó, pero con un ángulo distinto: el plazo, no la forma de pago. Si lo ves demasiado parecido, cambia la afirmación a «gasto funerario» o «donativos». 4) La cita tiene 12 palabras, dentro del límite de 15 para citas del texto legal. 5) El texto del art. 151 también exige que el pago se haga a instituciones o personas residentes en el país, y que el gasto conste en comprobantes fiscales; no lo incluí para mantener la brevedad."
-    }
-  }
+  "2026-12-02": {}
 }
