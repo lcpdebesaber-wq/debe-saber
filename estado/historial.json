@@ -227,6 +227,26 @@
       "ig_media_id": "18139315243669114",
       "permalink": "https://www.instagram.com/p/DgcqNypFpR0/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261202-120039",
+      "fecha": "2026-12-02T13:01-06:00",
+      "tipo": "en_corto",
+      "tema": "qué es una factura electrónica (CFDI)",
+      "titulo": "Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 29, 29 Bis y 29-A — texto vigente, última reforma DOF 09-04-2026 (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "DOF, 28/12/2025 — Resolución Miscelánea Fiscal para 2026, Capítulo 2.7 «De los Comprobantes Fiscales Digitales por Internet o Factura Electrónica» (SAT)",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/rmf/RMF_2026-DOF-28122025.pdf"
+        }
+      ],
+      "ig_media_id": "18089404790329513",
+      "permalink": "https://www.instagram.com/p/DgdQcQImmhw/",
+      "ig_reel_id": "18651975010011559"
     }
   ],
   "fuentes_vistas": [
@@ -315,7 +335,8 @@
     "presunción de ingresos por depósitos bancarios",
     "refinanciamiento deuda pública",
     "declaración anual personas morales",
-    "cuotas de intercambio"
+    "cuotas de intercambio",
+    "qué es una factura electrónica (CFDI)"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
