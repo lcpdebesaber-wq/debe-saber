@@ -2600,7 +2600,7 @@
   },
   "20261202-124140": {
     "creado": "2026-12-02T12:42-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 383,
     "publicacion": {
       "titulo_interno": "Decreto que reforma el Reglamento Interior del IMSS (DOF 02/12/2026)",
@@ -2735,6 +2735,7 @@
       "texto_archivo": "estado/pdfs/pdf1202124106.txt",
       "relevancia": "—",
       "razon": "documento enviado por ti"
-    }
+    },
+    "programado_para": "2026-12-02T19:00-06:00"
   }
 }
