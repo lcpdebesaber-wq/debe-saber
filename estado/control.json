@@ -14,15 +14,10 @@
   },
   "reporte_consumo": "2026-48",
   "lote": {
-    "fecha": "2026-12-01",
-    "id": "msgbatch_01KF6HJPVPYJdGGgyHdDfqZd",
-    "estado": "recogido",
-    "meta": {
-      "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué es una factura electrónica (CFDI)"
-      }
-    }
+    "fecha": "2026-12-02",
+    "id": "msgbatch_01JJoEFER8FcM2ciGJ5D5EfS",
+    "estado": "enviado",
+    "meta": {}
   },
   "metricas": "2026-12-01",
   "aviso_evaluar": "2026-12-01"
