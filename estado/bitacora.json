@@ -828,5 +828,25 @@
     "t": "2026-12-02T12:01-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
+  },
+  {
+    "t": "2026-12-02T12:07-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-02T12:07-06:00",
+    "d": "tú",
+    "x": "pub 20261202-120039"
+  },
+  {
+    "t": "2026-12-02T12:07-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-02T12:07-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026»"
   }
 ]

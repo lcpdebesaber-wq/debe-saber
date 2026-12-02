@@ -2437,7 +2437,7 @@
   },
   "20261202-120039": {
     "creado": "2026-12-02T12:01-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 365,
     "publicacion": {
       "titulo_interno": "Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026",
@@ -2595,6 +2595,7 @@
         "El CFDI es la factura digital: la ley exige emitirla y, sin sus requisitos, lo que ampara no se deduce ni se acredita. · CFF, arts. 29, 29 Bis y 29-A (vigente, DOF 09-04-2026); Resolución Miscelánea Fiscal para 2026, cap. 2.7 (DOF 28-12-2025)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-02T13:00-06:00"
   }
 }
