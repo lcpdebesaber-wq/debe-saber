@@ -310,10 +310,10 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
     return validar(pub)
 
 
-TIPOS_RESPALDO = {
+TIPOS_RESPALDO = {  # prioridad: emprendimiento (caso = «para quien va empezando»)
     0: "caso",        # lunes: para quien va empezando
     1: "en_corto",    # martes
-    2: "mito",        # miércoles
+    2: "caso",        # miércoles: para quien va empezando
     3: "en_corto",    # jueves
     4: "mito",        # viernes
     5: "caso",        # sábado: para quien va empezando
@@ -453,7 +453,9 @@ def redactar_vf(usadas: list[str], indicaciones: str = "", fecha: date | None = 
 
 Elige UNA afirmación corta sobre impuestos, facturación, SAT, IMSS, Infonavit, nómina o contabilidad básica
 que estudiantes o personas que empiezan a cumplir suelen creer o dudar (mitos comunes, cifras, plazos, obligaciones).
-Alterna: unas veces la respuesta es VERDADERO y otras FALSO. Prefiere temas útiles en estas fechas.
+Alterna: unas veces la respuesta es VERDADERO y otras FALSO. PRIORIDAD: temas para quien empieza un negocio o
+emprendimiento (alta en el RFC, régimen, e.firma, primeras facturas, declaraciones, obligaciones del primer mes,
+vender por redes, primer empleado). Prefiere también temas útiles en estas fechas.
 
 NO repitas ni parafrasees estas afirmaciones ya usadas:
 {previas}

@@ -1004,7 +1004,9 @@ def historia_si_toca() -> None:
     control = estado.cargar("control", {})
     intentos = control.get("historia_intentos", {})
     n = intentos.get(hoy, 0)
-    if (control.get("historia") != hoy and n < 3
+    ya_programada = any(h.get("fecha") == hoy and h.get("estado") == "aprobada"
+                        for h in estado.cargar("historias", {}).values())  # p. ej. una que se apartó para este día
+    if (control.get("historia") != hoy and n < 3 and not ya_programada
             and actual >= _hhmm(config.HORA_PREPARAR_HISTORIA) and actual < _hhmm(config.HORA_HISTORIA)):
         control["historia_intentos"] = {hoy: n + 1}
         estado.guardar("control", control)
@@ -1218,7 +1220,9 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "historia_emprendimiento": lambda: preparar_historia(
+                    "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
+                    "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
                 "noticias_drive": noticias_drive,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
