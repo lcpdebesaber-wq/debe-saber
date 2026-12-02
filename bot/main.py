@@ -678,6 +678,10 @@ def _atender_una(a: dict) -> None:
 
         pend = estado.pendientes().get(a["id"])
         if not pend:
+            # Puede venir de una tarea manual que corrió en paralelo: traigo el estado más reciente y reviso de nuevo
+            _guardar_en_repo()
+            pend = estado.pendientes().get(a["id"])
+        if not pend:
             telegram.aviso(f"No encontré el borrador {a['id']}: caducó hace más de 7 días o se perdió en un fallo del bot. "
                            "Escribe «respaldo» o reenvía el PDF para generarlo de nuevo.")
             return
