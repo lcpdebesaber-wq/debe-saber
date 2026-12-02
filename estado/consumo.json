@@ -125,6 +125,14 @@
       "salida": 12444,
       "busquedas": 0,
       "usd": 0.1401
+    },
+    "historia": {
+      "llamadas": 1,
+      "entrada": 30324,
+      "cache": 72791,
+      "salida": 2597,
+      "busquedas": 1,
+      "usd": 0.1259
     }
   }
 }

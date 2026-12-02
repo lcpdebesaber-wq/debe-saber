@@ -743,5 +743,25 @@
     "t": "2026-12-02T09:28-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-02-0800-revision.md):"
+  },
+  {
+    "t": "2026-12-02T09:29-06:00",
+    "d": "bot",
+    "x": "🔁 Preparo otra historia… llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-02T09:29-06:00",
+    "d": "tú",
+    "x": "hreh h20261202-080559"
+  },
+  {
+    "t": "2026-12-02T09:30-06:00",
+    "d": "bot",
+    "x": "📱 HISTORIA · ¿Verdadero o falso? · se publica a las 19:00"
+  },
+  {
+    "t": "2026-12-02T09:30-06:00",
+    "d": "bot",
+    "x": "📱 HISTORIA DEL DÍA (h20261202-093004)"
   }
 ]
