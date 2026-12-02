@@ -1,0 +1,123 @@
+{
+  "titulo_interno": "Decreto que reforma el Reglamento Interior del IMSS (DOF 02/12/2026)",
+  "tema": "reglamento interior imss",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "El IMSS actualiza su **Reglamento Interior**",
+      "subtitulo": "Un decreto del DOF reforma, adiciona y deroga reglas de su organización"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "Un decreto del DOF reforma, adiciona y deroga disposiciones del **Reglamento Interior** del IMSS, la norma que define cómo se organiza el Instituto.\nIncorpora dos direcciones nuevas a su estructura.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Reglamento interior: las reglas internas que dicen quién hace qué dentro de una institución."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "Órganos superiores del IMSS: Asamblea General, Consejo Técnico y Comisión de Vigilancia",
+        "Dirección General, Secretaría General y Órganos Normativos",
+        "Órganos de operación desconcentrada y unidades médicas de alta especialidad",
+        "Personas servidoras públicas del Instituto, que deben observar el Reglamento"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué más trae el texto?",
+      "texto": "Define el **Nivel Central** (Órganos Normativos y sus unidades) y ubica la Unidad de Integridad y Transparencia bajo la Dirección General.\nSe derogan, entre otros, los artículos 21, 100, 101 y 127.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Derogar: dejar sin efecto un artículo."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Convocatoria ordinaria",
+      "cifra": "30",
+      "unidad": "días naturales",
+      "texto": "Anticipación con que se convoca a la Asamblea General a sesión ordinaria. La extraordinaria se convoca con 5 días naturales, vía DOF."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El DOF publicó cambios al Reglamento Interior del IMSS: nuevas direcciones en su estructura y ajustes a cómo operan sus órganos de gobierno.",
+      "fuente": "DOF, 02/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del IMSS"
+    }
+  ],
+  "caption": "El IMSS tiene nuevo Reglamento Interior\n\nEl DOF publicó un decreto que reforma, adiciona y deroga disposiciones de la norma que organiza al Instituto.\nIncorpora a su estructura la Dirección de Operación y Evaluación y la Dirección de Planeación para la Transformación Institucional.\nTambién ubica la Unidad de Integridad y Transparencia bajo la Dirección General.\nEl texto reformado fija que la Asamblea General se convoca a sesión ordinaria con 30 días naturales de anticipación.\nTradúcelo: reglamento interior = las reglas internas de quién hace qué en una institución.\n\n📌 Fuente: DOF, 02/12/2026 — DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social. https://dof.gob.mx/nota_detalle.php?codigo=5806324&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberDOF",
+    "#IMSS",
+    "#SeguridadSocial",
+    "#DOF",
+    "#Contabilidad",
+    "#DerechoLaboral",
+    "#Administración",
+    "#Estudiantes",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 02/12/2026 — DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806324&fecha=02/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El decreto reforma, adiciona y deroga disposiciones del Reglamento Interior del IMSS",
+      "respaldo": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social"
+    },
+    {
+      "afirmacion": "Se incorporan la Dirección de Operación y Evaluación y la Dirección de Planeación para la Transformación Institucional",
+      "respaldo": "Art. 3, fracción II: «h) Dirección de Operación y Evaluación, e i) Dirección de Planeación para la Transformación Institucional»"
+    },
+    {
+      "afirmacion": "Se define el Nivel Central y la Unidad de Integridad y Transparencia depende de la Dirección General",
+      "respaldo": "Art. 2, fracción III Bis: «Nivel Central: Órganos Normativos, así como las unidades administrativas que de ellos dependan»; fracción X: Unidad dependiente de la Dirección General"
+    },
+    {
+      "afirmacion": "Se derogan, entre otros, los artículos 21, 100, 101 y 127",
+      "respaldo": "«se DEROGAN los artículos 21; ... 100; 101; 127; ...»; Artículo 21. Derogado."
+    },
+    {
+      "afirmacion": "La Asamblea General se convoca a sesión ordinaria con 30 días naturales y a extraordinaria con 5, mediante publicación en el DOF",
+      "respaldo": "Art. 19: convocar «a sesión ordinaria, con treinta días naturales de anticipación, y a sesión extraordinaria con cinco días naturales»; publicación en el DOF"
+    },
+    {
+      "afirmacion": "La norma obliga a los órganos superiores, la Secretaría General, los órganos normativos, de operación desconcentrada y operativos, y la Unidad de Integridad y Transparencia",
+      "respaldo": "Art. 4: la observancia «estará a cargo de los Órganos Superiores, de la Secretaría General, de los Órganos Normativos, Colegiados, de Operación Administrativa Desconcentrada y Operativos»"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "El texto proporcionado se corta en el artículo 68 (de 114 páginas), así que el resumen solo cubre lo visible. No aparecen los artículos transitorios, por lo que no se sabe la fecha de entrada en vigor y se omitió el slide de vigencia. Conviene revisar en el DOF original: (1) la vigencia; (2) si hay más cambios relevantes después del art. 68, como el Título Cuarto Bis y las nuevas secciones del Título Séptimo; (3) si el plazo de 30 días naturales del art. 19 es un cambio o ya existía, porque la fuente solo muestra el texto vigente tras el decreto. El slide 'dato' lo presenta como contenido del texto reformado, no como novedad.",
+  "tipo": "cambio",
+  "origen": "DOF",
+  "fecha_fuente": "02/12/2026",
+  "caption_final": "El IMSS tiene nuevo Reglamento Interior\n\nEl DOF publicó un decreto que reforma, adiciona y deroga disposiciones de la norma que organiza al Instituto.\nIncorpora a su estructura la Dirección de Operación y Evaluación y la Dirección de Planeación para la Transformación Institucional.\nTambién ubica la Unidad de Integridad y Transparencia bajo la Dirección General.\nEl texto reformado fija que la Asamblea General se convoca a sesión ordinaria con 30 días naturales de anticipación.\nTradúcelo: reglamento interior = las reglas internas de quién hace qué en una institución.\n\n📌 Fuente: DOF, 02/12/2026 — DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social. https://dof.gob.mx/nota_detalle.php?codigo=5806324&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberDOF #IMSS #SeguridadSocial #DOF #Contabilidad #DerechoLaboral #Administración #Estudiantes #DebeSaber",
+  "id": "20261202-124140",
+  "portada": {
+    "clase": "novedad",
+    "tag": "DOF",
+    "num": "2 dic",
+    "hashtag": "#DebeSaberDOF"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "El IMSS actualiza su Reglamento Interior · Un decreto del DOF reforma, adiciona y deroga reglas de su organización",
+    "01 · ¿Qué cambió? · Un decreto del DOF reforma, adiciona y deroga disposiciones del Reglamento Interior del IMSS, la norma que define cómo se organiza el Instituto.\nIncorpora dos direcciones nuevas a su estructura. · Tradúcelo · Reglamento interior: las reglas internas que dicen quién hace qué dentro de una institución.",
+    "¿A quién le aplica? · Órganos superiores del IMSS: Asamblea General, Consejo Técnico y Comisión de Vigilancia · Dirección General, Secretaría General y Órganos Normativos · Órganos de operación desconcentrada y unidades médicas de alta especialidad · Personas servidoras públicas del Instituto, que deben observar el Reglamento",
+    "02 · ¿Qué más trae el texto? · Define el Nivel Central (Órganos Normativos y sus unidades) y ubica la Unidad de Integridad y Transparencia bajo la Dirección General.\nSe derogan, entre otros, los artículos 21, 100, 101 y 127. · Tradúcelo · Derogar: dejar sin efecto un artículo.",
+    "Convocatoria ordinaria · 30 · días naturales · Anticipación con que se convoca a la Asamblea General a sesión ordinaria. La extraordinaria se convoca con 5 días naturales, vía DOF.",
+    "El DOF publicó cambios al Reglamento Interior del IMSS: nuevas direcciones en su estructura y ajustes a cómo operan sus órganos de gobierno. · DOF, 02/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del IMSS"
+  ]
+}
