@@ -113,7 +113,7 @@ FACEBOOK_ACTIVO = (os.environ.get("FACEBOOK_ACTIVO") or "si").lower() not in ("n
 MINUTOS_DOF = int(os.environ.get("MINUTOS_DOF") or 20)
 HORAS_WEB = float(os.environ.get("HORAS_WEB") or 3)
 # Historia diaria «¿Verdadero o falso?»: se prepara por la mañana y sale a esta hora (si la apruebas)
-HISTORIA_ACTIVA = (os.environ.get("HISTORIA_ACTIVA") or "si").lower() not in ("no", "0", "false")
+HISTORIA_ACTIVA = (os.environ.get("HISTORIA_ACTIVA") or "no").lower() not in ("no", "0", "false")
 HORA_HISTORIA = os.environ.get("HORA_HISTORIA") or "19:00"
 HORA_PREPARAR_HISTORIA = os.environ.get("HORA_PREPARAR_HISTORIA") or "08:00"
 # Reels: se generan con cada borrador y se publican junto con el carrusel

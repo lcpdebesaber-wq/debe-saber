@@ -315,7 +315,7 @@ TIPOS_RESPALDO = {  # prioridad: emprendimiento (caso = «para quien va empezand
     1: "en_corto",    # martes
     2: "caso",        # miércoles: para quien va empezando
     3: "en_corto",    # jueves
-    4: "mito",        # viernes
+    4: "caso",        # viernes: para quien va empezando (sin «Mito o realidad» desde 2 dic 2026)
     5: "caso",        # sábado: para quien va empezando
     6: "en_corto",    # domingo
 }

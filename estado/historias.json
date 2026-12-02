@@ -56,9 +56,9 @@
     "cita": "deberá pagarse antes del día veinte de diciembre, equivalente a quince días de salario, por lo menos",
     "notas_para_revisor": "Abrí el PDF de la LFT en diputados.gob.mx. La portada dice «Última reforma DOF 14-05-2026», y el art. 87 sigue igual, con 15 días mínimos y pago antes del 20 de diciembre. Su último cambio en el texto es de 1975 (párrafo reformado DOF 31-12-1975), y el encabezado del art. 87 muestra «reformado DOF 16-12-2024». Hay iniciativas en la Cámara de Diputados para subir el mínimo (por ejemplo, la de MC de marzo de 2026), pero son solo propuestas y no están vigentes. No lo menciones en el slide. El texto dice «antes del día veinte», no «a más tardar el 20». Por eso la explicación usa «antes del 20». Esta afirmación toca el aguinaldo, pero es distinta de la de «no cumplí un año» (que fue FALSO). Aquí el tema es el monto mínimo. Si prefieres no repetir tema esta semana, cámbiala por otro tema. No incluí lo del ISR del aguinaldo porque no abrí la LISR.",
     "fecha": "2026-12-10",
-    "estado": "aprobada",
+    "estado": "descartada",
     "mensaje_id": 349,
-    "nota": "apartada por Beto para el 10 de dic (cerca de la fecha límite del aguinaldo)"
+    "nota": "historias V/F eliminadas por Beto (2 dic 2026)"
   },
   "h20261202-164149": {
     "afirmacion": "Si voy a facturar, con el RFC me basta: la **e.firma** es opcional",
@@ -69,7 +69,8 @@
     "cita": "Solicitar la inscripción en el registro federal de contribuyentes. … Solicitar el certificado de firma electrónica avanzada.",
     "notas_para_revisor": "Confirmé el texto abriendo el PDF del CFF en diputados.gob.mx (última reforma DOF 09-04-2026, art. 27, apartado A, fracc. I, incisos a) y b), y apartado B, fracc. I y IV). El apartado A, fracc. I dice que quien deba presentar declaraciones periódicas o expedir CFDI cumple las fracciones I a IV del apartado B, y la fracción IV es solicitar la e.firma. Matiz: el mismo apartado A, fracc. I, tiene un párrafo para quienes solo abrieron una cuenta en el sistema financiero y no están en los incisos a) o b). Ese párrafo los obliga solo a las fracciones I a III, sin e.firma. No aplica a quien factura, que es lo que dice la afirmación. Con la afirmación así redactada, la respuesta FALSO se sostiene. La cita junta dos fracciones del texto, B.I y B.IV, y suma 15 palabras. Revisar que la elipsis sea aceptable. No revisé las reglas de la RMF 2026 sobre trámite o vigencia de la e.firma, así que la nota no las cubre. Fecha de consulta: 02/12/2026.",
     "fecha": "2026-12-02",
-    "estado": "esperando",
-    "mensaje_id": 397
+    "estado": "descartada",
+    "mensaje_id": 397,
+    "nota": "historias V/F eliminadas por Beto (2 dic 2026)"
   }
 }

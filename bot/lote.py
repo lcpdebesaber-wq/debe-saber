@@ -9,7 +9,7 @@ from datetime import timedelta
 
 from . import config, editor, estado
 
-TIPOS_LOTE = ("en_corto", "mito", "caso")  # el calendario y el resumen semanal dependen del día: se hacen en vivo
+TIPOS_LOTE = ("en_corto", "caso")  # el calendario y el resumen semanal dependen del día: se hacen en vivo
 
 
 def _params(pedido: str, herramientas, max_tokens: int) -> dict:
