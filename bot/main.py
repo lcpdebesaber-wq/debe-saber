@@ -451,6 +451,45 @@ def fuentes_pendientes() -> None:
         telegram.aviso("📄 Agregué el enlace a la fuente en:\n• " + "\n• ".join(hechos))
 
 
+def diagnostico_tokens() -> None:
+    """Estado de los tokens de Meta (validez, permisos, vencimiento). No muestra los tokens."""
+    import requests
+    from . import telegram
+    l = ["🔑 Diagnóstico de tokens de Meta:"]
+    for nombre, t in (("estadísticas (IG_INSIGHTS_TOKEN)", config.IG_INSIGHTS_TOKEN),
+                      ("publicación (IG_ACCESS_TOKEN)", config.IG_ACCESS_TOKEN)):
+        if not t:
+            l.append(f"• {nombre}: no configurado")
+            continue
+        try:
+            d = requests.get("https://graph.facebook.com/debug_token", params={"input_token": t, "access_token": t},
+                             timeout=30).json()
+            if "error" in d:
+                l.append(f"• {nombre}: ❌ {d['error'].get('message')}")
+                continue
+            d = d.get("data", {})
+            from datetime import datetime
+            vence = d.get("expires_at") or 0
+            l.append(f"• {nombre}: {'✅ válido' if d.get('is_valid') else '❌ inválido'} · tipo {d.get('type')} · "
+                     f"vence {datetime.fromtimestamp(vence).date() if vence else 'nunca'}"
+                     + (f" · error: {d['error'].get('message')}" if d.get("error") else "")
+                     + f"\n   permisos: {', '.join(d.get('scopes', []))}")
+        except Exception as e:
+            l.append(f"• {nombre}: no pude revisarlo ({_corto(e)})")
+    try:
+        r = requests.get(f"https://graph.facebook.com/v21.0/{config.FB_PAGE_ID}", params={
+            "fields": "access_token,instagram_business_account", "access_token": config.IG_INSIGHTS_TOKEN}, timeout=30).json()
+        l.append("• token de Página: " + ("✅ se obtiene bien" if "access_token" in r else f"❌ {r.get('error', {}).get('message')}"))
+        if "access_token" in r:
+            p = requests.get(f"https://graph.facebook.com/v21.0/{config.IG_USER_ID}",
+                             params={"fields": "username", "access_token": r["access_token"]}, timeout=30).json()
+            l.append("• Instagram con token de Página: " + (f"✅ @{p['username']}" if "username" in p else f"❌ {p.get('error', {}).get('message')}"))
+    except Exception as e:
+        l.append(f"• token de Página: no pude revisarlo ({_corto(e)})")
+    telegram.aviso("\n".join(l))
+    print("\n".join(l))
+
+
 def probar_drive() -> None:
     """Solo lectura: lista la carpeta y muestra qué noticias encontraría (no redacta ni publica)."""
     from . import drive, telegram
@@ -1179,7 +1218,7 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "fuentes_pendientes": fuentes_pendientes,
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
                 "noticias_drive": noticias_drive,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
