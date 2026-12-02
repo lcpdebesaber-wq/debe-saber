@@ -7,7 +7,6 @@
 <body>
 {%- set s = slide -%}
 {%- set L = s.layout -%}
-{%- set tema = {'portada':'oscuro','punto':'claro','dato':'lima','lista':'claro','mito':'oscuro','calendario':'claro','cierre':'oscuro'}[L] -%}
 {%- if L == 'portada' -%}
 <div class="pt s-{{ portada.clase }}">
 {%- else -%}

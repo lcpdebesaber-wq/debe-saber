@@ -25,15 +25,43 @@ _env = Environment(loader=FileSystemLoader(PLANTILLAS), autoescape=True)
 _env.filters["resaltar"] = _resaltar
 
 
+# Colores de las hojas interiores según la sección (y una segunda variante que se alterna por día),
+# para que no todas las publicaciones se vean iguales. El cierre y el mito van siempre en oscuro.
+BASE = {"portada": "oscuro", "punto": "claro", "dato": "lima", "lista": "claro", "mito": "oscuro",
+        "calendario": "claro", "cierre": "oscuro"}
+TEMAS = {
+    "novedad":    [{}, {"punto": "hueso", "dato": "salvia"}],
+    "encorto":    [{"punto": "hueso", "dato": "oscuro", "lista": "lima"}, {"dato": "salvia", "lista": "hueso"}],
+    "mito":       [{"punto": "oscuro", "lista": "hueso"}, {"punto": "salvia", "dato": "oscuro"}],
+    "caso":       [{"punto": "salvia", "lista": "hueso"}, {"punto": "hueso", "dato": "oscuro", "lista": "lima"}],
+    "calendario": [{"dato": "salvia", "lista": "hueso"}, {"punto": "hueso"}],
+    "semana":     [{"punto": "hueso", "dato": "salvia"}, {}],
+}
+
+
+def tema_de(layout: str, clase: str, variante: int = 0) -> str:
+    opciones = TEMAS.get(clase) or [{}]
+    return opciones[variante % len(opciones)].get(layout, BASE.get(layout, "claro"))
+
+
 PORTADA_POR_DEFECTO = {"clase": "novedad", "tag": "Debe saber", "num": "", "hashtag": "#DebeSaber"}
 
 
-def html_de_slide(slide: dict, n: int, total: int, portada: dict | None = None) -> str:
+def html_de_slide(slide: dict, n: int, total: int, portada: dict | None = None, variante: int = 0) -> str:
     if slide.get("layout") not in LAYOUTS:
         raise ValueError(f"Layout desconocido: {slide.get('layout')}")
+    portada = portada or PORTADA_POR_DEFECTO
     return _env.get_template("slide.html.j2").render(
-        slide=slide, n=n, total=total, usuario=config.USUARIO_IG, portada=portada or PORTADA_POR_DEFECTO
+        slide=slide, n=n, total=total, usuario=config.USUARIO_IG, portada=portada,
+        tema=tema_de(slide["layout"], portada.get("clase", "novedad"), variante)
     )
+
+
+def _variante(publicacion: dict) -> int:
+    """Alterna la paleta por día (el mismo día y sección siempre dan el mismo resultado, también al rehacer)."""
+    from datetime import date
+    v = publicacion.get("variante_color")
+    return int(v) if v is not None else date.today().toordinal()
 
 
 def renderizar(publicacion: dict, carpeta_salida: Path) -> list[Path]:
@@ -52,7 +80,8 @@ def renderizar(publicacion: dict, carpeta_salida: Path) -> list[Path]:
         pagina = navegador.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         for i, slide in enumerate(slides, start=1):
             tmp = PLANTILLAS / f"_tmp_{os.getpid()}.html"
-            tmp.write_text(html_de_slide(slide, i, len(slides), publicacion.get("portada")), encoding="utf-8")
+            tmp.write_text(html_de_slide(slide, i, len(slides), publicacion.get("portada"), _variante(publicacion)),
+                           encoding="utf-8")
             pagina.goto(tmp.resolve().as_uri())
             pagina.evaluate("document.fonts.ready")
             pagina.wait_for_timeout(150)

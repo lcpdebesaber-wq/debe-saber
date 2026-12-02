@@ -26,6 +26,8 @@ body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
 .oscuro { background: var(--tinta); color: var(--blanco); }
 .claro  { background: var(--blanco); color: var(--tinta); }
 .lima   { background: var(--lima); color: var(--tinta); }
+.salvia { background: var(--salvia); color: var(--blanco); }
+.hueso  { background: var(--hueso); color: var(--tinta); }
 
 /* ---------- Encabezado y pie comunes ---------- */
 .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 72px; }
@@ -156,3 +158,23 @@ p { font-size: 40px; line-height: 1.38; }
 .pie .hash { opacity:.75; letter-spacing:.5px; }
 .pie .flecha { width:64px; height:64px; border-radius:50%; background:var(--tag-bg); color:var(--tag-tx); display:grid; place-items:center; font-size:34px; }
 .pt .cuenta-t { color:currentColor; opacity:.08; }
+
+/* ---------- Paletas extra para variar las hojas interiores ---------- */
+.salvia .logo .l, .salvia .logo .r { border-color: var(--lima); }
+.hueso .logo .l, .hueso .logo .r { border-color: var(--tinta); }
+.hueso .progreso i { background: var(--lima-p); }
+.salvia .progreso i { background: var(--lima); }
+.salvia .cuenta-t { color: var(--lima); opacity: .14; }
+.hueso mark { background: var(--lima); color: var(--tinta); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.salvia mark { background: var(--tinta); color: var(--lima); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hueso p { color: #2B3138; }
+.salvia .pildora, .hueso .pildora { background: var(--tinta); color: var(--lima); }
+.hueso.punto-slide .caja { background: var(--blanco); }
+.oscuro.lista li, .salvia.lista li { color: #E7ECE9; }
+.oscuro.lista li b, .salvia.lista li b { color: var(--blanco); }
+.lima.lista li { color: var(--tinta); }
+.lima.lista li .ck { background: var(--tinta); color: var(--lima); }
+.salvia.lista li .ck { background: var(--lima); color: var(--tinta); }
+.oscuro.dato .cifra, .salvia.dato .cifra { color: var(--lima); }
+/* El recuadro «Tradúcelo/Ojo» siempre es claro: su resaltado va en verde con letra oscura, sea cual sea el fondo */
+.punto-slide .caja mark { background: var(--lima); color: var(--tinta); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
