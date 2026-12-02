@@ -1587,7 +1587,7 @@
   },
   "20261201-093714": {
     "creado": "2026-12-01T09:37-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 237,
     "publicacion": {
       "titulo_interno": "SAT: Oficina Móvil, 44 módulos en 43 municipios (30 nov - 6 dic 2026)",
