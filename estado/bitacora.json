@@ -988,5 +988,20 @@
     "t": "2026-12-02T16:52-06:00",
     "d": "bot",
     "x": "No encontré el borrador 20261202-165131: caducó hace más de 7 días o se perdió en un fallo del bot. Escribe «respaldo» o reenvía el PDF para generarlo de nuevo."
+  },
+  {
+    "t": "2026-12-02T17:06-06:00",
+    "d": "bot",
+    "x": "🗑 Descartando…"
+  },
+  {
+    "t": "2026-12-02T17:06-06:00",
+    "d": "tú",
+    "x": "des 20261202-165131"
+  },
+  {
+    "t": "2026-12-02T17:06-06:00",
+    "d": "bot",
+    "x": "🗑 Descartado. No se publicará."
   }
 ]
