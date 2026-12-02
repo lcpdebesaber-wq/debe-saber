@@ -528,5 +528,25 @@
     "t": "2026-12-02T07:16-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (….pdf):"
+  },
+  {
+    "t": "2026-12-02T07:20-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-02T07:20-06:00",
+    "d": "tú",
+    "x": "drvsi 3498034b88dc"
+  },
+  {
+    "t": "2026-12-02T07:21-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-02T07:21-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….pdf))"
   }
 ]

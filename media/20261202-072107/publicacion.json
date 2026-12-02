@@ -1,0 +1,79 @@
+{
+  "titulo_interno": "BORRADOR BLOQUEADO: publicación oficial «Noticia» del 02/12/2026 (fuente sin texto ni URL)",
+  "tema": "publicación oficial sin contenido",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Nueva publicación **oficial**",
+      "subtitulo": "Publicada el 2 de diciembre de 2026"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué se publicó?",
+      "texto": "Una fuente oficial difundió una **noticia** con fecha del 2 de diciembre de 2026.\nEste carrusel te deja la referencia para que vayas al documento original.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Fuente primaria: el documento que publica la propia autoridad, no un resumen de terceros."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Fecha de publicación",
+      "cifra": "2",
+      "unidad": "de diciembre",
+      "texto": "Día en que apareció la publicación oficial, en el año **2026**."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Hay una **publicación oficial** nueva con fecha del 2 de diciembre de 2026. Consúltala en su fuente original.",
+      "fuente": "Publicación oficial, 2 dic 2026 — «Noticia»"
+    }
+  ],
+  "caption": "Hay una publicación oficial nueva con fecha del 2 de diciembre de 2026.\n\nTe dejamos la referencia para que vayas directo a la fuente.\nAsí revisas el documento original y no un resumen de terceros.\n\n📌 Fuente: Publicación oficial, 2 dic 2026 — «Noticia».\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Fiscal",
+    "#DebeSaber",
+    "#Mexico",
+    "#Derecho",
+    "#Administracion"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Publicación oficial, 02/12/2026 — «Noticia»",
+      "url": ""
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La publicación oficial lleva fecha del 2 de diciembre de 2026",
+      "respaldo": "Fecha de publicación indicada en los metadatos: 02/12/2026"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "NO APROBAR TAL CUAL. El texto de la fuente llegó vacío, el título oficial es genérico («Noticia»), no se indica la dependencia emisora y no hay URL. No hay base para explicar qué cambió, a quién aplica ni desde cuándo, y no se inventó ninguno de esos puntos. Los slides solo recogen la fecha de publicación. Para publicar: reenviar con el texto completo, la dependencia y la URL oficial, y regenerar el carrusel. La línea «Fuente» del caption queda sin URL hasta entonces, y el campo fuentes[0].url está vacío.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "02/12/2026",
+  "caption_final": "Hay una publicación oficial nueva con fecha del 2 de diciembre de 2026.\n\nTe dejamos la referencia para que vayas directo a la fuente.\nAsí revisas el documento original y no un resumen de terceros.\n\n📌 Fuente: Publicación oficial, 2 dic 2026 — «Noticia».\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fiscal #DebeSaber #Mexico #Derecho #Administracion",
+  "id": "20261202-072107",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "2 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Nueva publicación oficial · Publicada el 2 de diciembre de 2026",
+    "01 · ¿Qué se publicó? · Una fuente oficial difundió una noticia con fecha del 2 de diciembre de 2026.\nEste carrusel te deja la referencia para que vayas al documento original. · Tradúcelo · Fuente primaria: el documento que publica la propia autoridad, no un resumen de terceros.",
+    "Fecha de publicación · 2 · de diciembre · Día en que apareció la publicación oficial, en el año 2026.",
+    "Hay una publicación oficial nueva con fecha del 2 de diciembre de 2026. Consúltala en su fuente original. · Publicación oficial, 2 dic 2026 — «Noticia»"
+  ]
+}
