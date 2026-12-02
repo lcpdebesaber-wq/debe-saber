@@ -164,7 +164,7 @@
     "opciones": [
       "SELF_ONLY"
     ],
-    "privacidad": null,
+    "privacidad": "SELF_ONLY",
     "comentar": false,
     "duo": false,
     "stitch": false,
@@ -177,6 +177,8 @@
       "stitch": true
     },
     "preview_id": 324,
-    "mensaje_id": 325
+    "mensaje_id": 325,
+    "estado": "✅ Publicado en TikTok.",
+    "cerrada": true
   }
 }
