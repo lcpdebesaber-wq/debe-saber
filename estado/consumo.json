@@ -107,6 +107,14 @@
       "salida": 28561,
       "busquedas": 0,
       "usd": 0.3451
+    },
+    "historia_lote": {
+      "llamadas": 1,
+      "entrada": 193957,
+      "cache": 0,
+      "salida": 3941,
+      "busquedas": 1,
+      "usd": 0.2187
     }
   }
 }
