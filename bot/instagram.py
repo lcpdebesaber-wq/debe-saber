@@ -22,18 +22,40 @@ def _tok() -> str:
     return config.IG_ACCESS_TOKEN
 
 
+def _es_permiso(err: dict) -> bool:
+    m = (err.get("message") or "").lower()
+    return err.get("code") in (10, 190, 200) or "permission" in m or "access token" in m or "blocked" in m
+
+
+def _pedir(hacer, token: str | None = None) -> dict:
+    """Hace la llamada; si el token de la Página falla por permisos, lo vuelve a obtener y, si sigue fallando,
+    usa el token original de publicación."""
+    if token:
+        return hacer(token)
+    tok = _tok()
+    res = hacer(tok)
+    if "error" in res and tok != config.IG_ACCESS_TOKEN and _es_permiso(res["error"]):
+        print(f"[Instagram] token de Página rechazado ({res['error'].get('message')}); reintento")
+        from . import estado
+        estado.guardar("insights", {})  # obliga a obtener de nuevo el token de la Página
+        tok2 = _tok()
+        if tok2 != tok:
+            res = hacer(tok2)
+        if "error" in res and _es_permiso(res["error"]) and config.IG_ACCESS_TOKEN:
+            res = hacer(config.IG_ACCESS_TOKEN)
+    return res
+
+
 def _post(ruta: str, datos: dict) -> dict:
-    datos = {**datos, "access_token": _tok()}
-    r = requests.post(f"{config.IG_API}/{ruta}", data=datos, timeout=90)
-    res = r.json()
+    res = _pedir(lambda t: requests.post(f"{config.IG_API}/{ruta}", data={**datos, "access_token": t}, timeout=90).json())
     if "error" in res:
         raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")
     return res
 
 
 def _get(ruta: str, params: dict, token: str | None = None) -> dict:
-    params = {**params, "access_token": token or _tok()}
-    res = requests.get(f"{config.IG_API}/{ruta}", params=params, timeout=60).json()
+    res = _pedir(lambda t: requests.get(f"{config.IG_API}/{ruta}", params={**params, "access_token": t}, timeout=60).json(),
+                 token)
     if "error" in res:
         raise RuntimeError(f"Instagram {ruta}: {res['error'].get('message')}")
     return res
