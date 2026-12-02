@@ -154,5 +154,29 @@
     "mensaje_id": 296,
     "estado": "✅ Publicado en TikTok.",
     "cerrada": true
+  },
+  "20261202-072458": {
+    "pid": "20261202-072458",
+    "ruta": "/home/runner/work/debe-saber/debe-saber/media/20261202-072458/reel.mp4",
+    "titulo": "Hay nuevos topes a lo que se cobra por cada pago con tarjeta.\n\nLa CNBV y el Banco de México publicaron nuevas disposiciones para las redes de medios de disposición.\nFijan topes a la cuota de intercambio (lo que el adquirente paga al emisor).\nDébito: máx. $10.80 por operación y 0.30% acumulado en 12 meses.\nCrédito: máx. 1.30% por operación y 1.00% acumulado en 12 meses.\nTambién regulan a los agregadores y exigen interoperabilidad entre redes y cámaras.\nEntran en vigor el 3 de diciembre de 2026, con aplicación gradual de los topes.\n\n📌 Fuente: DOF, 02/12/2026 — Nuevas reglas para pagos con tarjeta: topes a las cuotas de intercambio. https://dof.gob.mx/nota_detalle.php?codigo=5806331&fecha=02/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #PagosConTarjeta #CuotaDeIntercambio #DOF #Banxico #CNBV #Fiscal #DebeSaber",
+    "cuenta": "Debe Saber · Info en corto",
+    "creado": "2026-12-02T07:27:40.499741-06:00",
+    "opciones": [
+      "SELF_ONLY"
+    ],
+    "privacidad": null,
+    "comentar": false,
+    "duo": false,
+    "stitch": false,
+    "comercial": false,
+    "tu_marca": false,
+    "de_marca": false,
+    "bloqueado": {
+      "comentar": false,
+      "duo": true,
+      "stitch": true
+    },
+    "preview_id": 324,
+    "mensaje_id": 325
   }
 }
