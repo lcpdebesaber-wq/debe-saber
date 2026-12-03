@@ -1,0 +1,151 @@
+{
+  "titulo_interno": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
+  "tema": "facturar con el régimen fiscal equivocado",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Facturar con el régimen fiscal equivocado",
+      "subtitulo": "Qué dice la ley y cómo se corrige una factura con ese dato mal."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Por qué pasa?",
+      "texto": "La ley pide que cada factura diga el **régimen fiscal** en que tributas conforme a la Ley del ISR (CFF, art. 29-A, fr. I).\nEs un campo más al llenar la factura, y no siempre se revisa contra el régimen real.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Régimen fiscal: la forma en que la Ley del ISR te ubica para calcular y pagar tus impuestos."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué consecuencia tiene?",
+      "texto": "El régimen es un **requisito** de la factura. Lo que ampara una factura que no cumple requisitos no puede deducirse ni acreditarse fiscalmente (CFF, art. 29-A).\nEso afecta a quien la recibe.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Deducir: restar un gasto para pagar menos ISR. Acreditar: restar el IVA pagado del IVA a pagar."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Multa posible · CFF, art. 84, IV, a)",
+      "cifra": "$22,300",
+      "unidad": "a $127,530",
+      "texto": "Por expedir facturas sin los requisitos (art. 83, VII), si se descubre en una revisión. Montos vigentes a dic 2026."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Cómo se corrige?",
+      "texto": "Primero emite una factura nueva con los datos correctos y relaciónala con la clave **04** “Sustitución de los CFDI previos”.\nLuego solicita cancelar la original con el motivo “01” e indica el folio de la nueva.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Folio fiscal: el identificador único de cada factura."
+    },
+    {
+      "layout": "lista",
+      "titulo": "Ten presente al cancelar",
+      "items": [
+        "Se puede cancelar a más tardar en el mes de la declaración anual de ISR de ese año.",
+        "Según el caso, quien recibió la factura debe aceptar la cancelación.",
+        "Si no responde en 3 días hábiles, se toma como aceptación.",
+        "Si la factura amparaba ingresos, hay que soportar por escrito el motivo."
+      ]
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El régimen fiscal es un requisito de la factura. Si salió mal, se corrige emitiendo una nueva y cancelando la anterior.",
+      "fuente": "CFF, arts. 29-A, 83 y 84 (texto vigente, última reforma DOF 09-04-2026); SAT, Preguntas frecuentes de cancelación 2026."
+    }
+  ],
+  "caption": "Error común: facturar con el régimen fiscal equivocado.\n\nEl régimen en que tributas es un requisito de la factura (CFF, art. 29-A, fr. I).\nLo que ampara una factura sin requisitos no puede deducirse ni acreditarse.\nExpedir facturas sin requisitos tiene multa en el art. 84, fr. IV (montos vigentes a dic 2026).\nSi salió mal: factura nueva con relación 04 y cancelación de la original con motivo 01.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29-A, 83 y 84 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | SAT, Proceso de cancelación de factura — https://www.sat.gob.mx/minisitio/Factura/cancela_procesocancelacion.htm\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberErrorComun",
+    "#Contabilidad",
+    "#Facturación",
+    "#CFDI",
+    "#RégimenFiscal",
+    "#CódigoFiscal",
+    "#Contaduría",
+    "#FiscalMX",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación (texto vigente, última reforma DOF 09-04-2026), arts. 29-A, 83, fr. VII y 84, fr. IV",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "SAT — Proceso de cancelación de factura",
+      "url": "https://www.sat.gob.mx/minisitio/Factura/cancela_procesocancelacion.htm"
+    },
+    {
+      "nombre": "SAT — Preguntas frecuentes y escenarios de cancelación 2026",
+      "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf"
+    },
+    {
+      "nombre": "SAT — Esquema de cancelación de CFDI 2026",
+      "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/EsquemaCancelacionCFDI.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La factura debe indicar el régimen fiscal en que tributa quien la expide",
+      "respaldo": "CFF 29-A, I: «el régimen fiscal en que tributen conforme a la Ley del Impuesto sobre la Renta»"
+    },
+    {
+      "afirmacion": "Lo amparado en facturas que no reúnan requisitos no se deduce ni acredita",
+      "respaldo": "CFF 29-A: las cantidades amparadas en comprobantes que no reúnan algún requisito «no podrán deducirse o acreditarse fiscalmente»"
+    },
+    {
+      "afirmacion": "Expedir CFDI sin requisitos es infracción, si se descubre en facultades de comprobación",
+      "respaldo": "CFF 83 (encabezado y fr. VII): expedirlos sin cumplir los requisitos del Código, su Reglamento o reglas del SAT"
+    },
+    {
+      "afirmacion": "Multa de $22,300 a $127,530",
+      "respaldo": "CFF 84, IV, a) (monto actualizado DOF 28-12-2025): «De $22,300.00 a $127,530.00»"
+    },
+    {
+      "afirmacion": "Corrección: emitir nuevo CFDI con relación 04 y cancelar el original con motivo 01 indicando el folio",
+      "respaldo": "SAT, Preguntas frecuentes de cancelación 2026: se emite nueva factura relacionada con clave 04 y se solicita cancelación con 01"
+    },
+    {
+      "afirmacion": "Plazo para cancelar: a más tardar en el mes de la declaración anual de ISR del ejercicio de emisión, con aceptación del receptor",
+      "respaldo": "CFF 29-A: se podrán cancelar «a más tardar en el mes» de la declaración anual y siempre que el receptor acepte"
+    },
+    {
+      "afirmacion": "El receptor tiene 3 días hábiles; sin respuesta se considera aceptación",
+      "respaldo": "SAT, Proceso de cancelación: tres días hábiles; de no responder se considera aceptación"
+    },
+    {
+      "afirmacion": "Quien cancela CFDI de ingresos debe justificar y soportar documentalmente el motivo",
+      "respaldo": "CFF 29-A: «deberán justificar y soportar documentalmente el motivo de dicha cancelación»"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El CFF 29-A, fr. I exige el régimen del emisor. El régimen del receptor en CFDI 4.0 viene del Anexo 20/RMF y no se verificó, por eso el contenido se centra en el régimen de quien emite. 2) Vincular «régimen equivocado» con el incumplimiento de requisitos (art. 29-A, fr. I; art. 83, VII) es una lectura del editor. No hay un artículo que sancione específicamente ese error. 3) Los montos del art. 84, IV, a) son los vigentes en 2026 (actualización DOF 28-12-2025). Suelen actualizarse cada año vía RMF, así que conviene revisarlos antes de programar. El inciso b) fija otro rango para ciertos contribuyentes del Título IV, Cap. II, Secciones II y IV de la LISR (no incluido). La clausura preventiva de 3 a 15 días en reincidencia (art. 84, IV, a) tampoco se incluyó. 4) No se incluyeron «rechazo» ni «recargos» porque no se verificó base legal para este error. 5) La frase de por qué pasa (campo que no siempre se revisa) es explicación editorial, no dato de la fuente. 6) Etiqueta de portada sugerida: «Error común»; fecha «3 dic 2026» (los pone el sistema). 7) El plazo de cancelación depende de la fecha de la declaración anual del ejercicio. El detalle operativo del SAT puede variar según el caso (con o sin aceptación). 8) No se verificó en fuente oficial cómo consultar el régimen registrado ante el SAT, por eso no se menciona.",
+  "tipo": "error",
+  "caption_final": "Error común: facturar con el régimen fiscal equivocado.\n\nEl régimen en que tributas es un requisito de la factura (CFF, art. 29-A, fr. I).\nLo que ampara una factura sin requisitos no puede deducirse ni acreditarse.\nExpedir facturas sin requisitos tiene multa en el art. 84, fr. IV (montos vigentes a dic 2026).\nSi salió mal: factura nueva con relación 04 y cancelación de la original con motivo 01.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29-A, 83 y 84 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | SAT, Proceso de cancelación de factura — https://www.sat.gob.mx/minisitio/Factura/cancela_procesocancelacion.htm\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Contabilidad #Facturación #CFDI #RégimenFiscal #CódigoFiscal #Contaduría #FiscalMX #DebeSaber",
+  "id": "20261203-121301",
+  "portada": {
+    "clase": "error",
+    "tag": "Error común",
+    "num": "#01",
+    "hashtag": "#DebeSaberErrorComun"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Facturar con el régimen fiscal equivocado · Qué dice la ley y cómo se corrige una factura con ese dato mal.",
+    "01 · ¿Por qué pasa? · La ley pide que cada factura diga el régimen fiscal en que tributas conforme a la Ley del ISR (CFF, art. 29-A, fr. I).\nEs un campo más al llenar la factura, y no siempre se revisa contra el régimen real. · Tradúcelo · Régimen fiscal: la forma en que la Ley del ISR te ubica para calcular y pagar tus impuestos.",
+    "02 · ¿Qué consecuencia tiene? · El régimen es un requisito de la factura. Lo que ampara una factura que no cumple requisitos no puede deducirse ni acreditarse fiscalmente (CFF, art. 29-A).\nEso afecta a quien la recibe. · Tradúcelo · Deducir: restar un gasto para pagar menos ISR. Acreditar: restar el IVA pagado del IVA a pagar.",
+    "Multa posible · CFF, art. 84, IV, a) · $22,300 · a $127,530 · Por expedir facturas sin los requisitos (art. 83, VII), si se descubre en una revisión. Montos vigentes a dic 2026.",
+    "03 · ¿Cómo se corrige? · Primero emite una factura nueva con los datos correctos y relaciónala con la clave 04 “Sustitución de los CFDI previos”.\nLuego solicita cancelar la original con el motivo “01” e indica el folio de la nueva. · Tradúcelo · Folio fiscal: el identificador único de cada factura.",
+    "Ten presente al cancelar · Se puede cancelar a más tardar en el mes de la declaración anual de ISR de ese año. · Según el caso, quien recibió la factura debe aceptar la cancelación. · Si no responde en 3 días hábiles, se toma como aceptación. · Si la factura amparaba ingresos, hay que soportar por escrito el motivo.",
+    "El régimen fiscal es un requisito de la factura. Si salió mal, se corrige emitiendo una nueva y cancelando la anterior. · CFF, arts. 29-A, 83 y 84 (texto vigente, última reforma DOF 09-04-2026); SAT, Preguntas frecuentes de cancelación 2026."
+  ]
+}
