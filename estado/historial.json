@@ -292,6 +292,22 @@
       "permalink": "https://www.instagram.com/p/DgfOWAOlelp/",
       "fuente_comentada": true,
       "ig_reel_id": "17918162769564312"
+    },
+    {
+      "id": "20261203-072229",
+      "fecha": "2026-12-03T07:27-06:00",
+      "tipo": "cambio",
+      "tema": "tua aicm 2027",
+      "titulo": "TUA del AICM: actualización de 3.74% para 2027 (SHCP)",
+      "fuentes": [
+        {
+          "nombre": "SHCP, Nota informativa (2 y 3/12/2026) — TUA del AICM sube 3.74% a partir del 1 de enero de 2027",
+          "url": "https://www.gob.mx/shcp/prensa/nota-informativa-442163?idiom=es"
+        }
+      ],
+      "ig_media_id": "18119906162036044",
+      "permalink": "https://www.instagram.com/p/DgfPE45FVt3/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -385,7 +401,8 @@
     "cuotas de intercambio",
     "qué es una factura electrónica (CFDI)",
     "cómo darte de alta en el RFC por internet",
-    "traspasos afore"
+    "traspasos afore",
+    "tua aicm 2027"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
