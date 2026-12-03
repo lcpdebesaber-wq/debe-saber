@@ -70,5 +70,77 @@
     "fecha": "2026-11-30T13:10-06:00",
     "titulo": "Resuelve en 30 s: empecé a vender comida desde mi casa, ¿qué me toca? (RFC y RESICO)",
     "medido": "2026-12-02T07:16-06:00"
+  },
+  "18082704401757641": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "views": 78,
+    "total_interactions": 2,
+    "pub": "20261201-081436",
+    "formato": "carrusel",
+    "fecha": "2026-12-01T08:16-06:00",
+    "titulo": "SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97)",
+    "medido": "2026-12-03T07:02-06:00"
+  },
+  "17877977046650402": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "views": 65,
+    "total_interactions": 0,
+    "pub": "20261201-093626",
+    "formato": "carrusel",
+    "fecha": "2026-12-01T09:40-06:00",
+    "titulo": "SCJN: el SAT puede presumir ingresos por depósitos bancarios que no coincidan con la contabilidad (RA 2/2026)",
+    "medido": "2026-12-03T07:02-06:00"
+  },
+  "18351846019248222": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "views": 24,
+    "total_interactions": 0,
+    "pub": "20261201-093626",
+    "formato": "reel",
+    "fecha": "2026-12-01T09:40-06:00",
+    "titulo": "SCJN: el SAT puede presumir ingresos por depósitos bancarios que no coincidan con la contabilidad (RA 2/2026)",
+    "medido": "2026-12-03T07:02-06:00"
+  },
+  "18127342427472596": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "views": 68,
+    "total_interactions": 2,
+    "pub": "20261201-120720",
+    "formato": "carrusel",
+    "fecha": "2026-12-01T12:09-06:00",
+    "titulo": "SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)",
+    "medido": "2026-12-03T07:02-06:00"
+  },
+  "18111094121578831": {
+    "reach": 28,
+    "saved": 0,
+    "shares": 0,
+    "views": 111,
+    "total_interactions": 3,
+    "pub": "20261201-125219",
+    "formato": "carrusel",
+    "fecha": "2026-12-01T12:54-06:00",
+    "titulo": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
+    "medido": "2026-12-03T07:02-06:00"
+  },
+  "18116634329129553": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "views": 33,
+    "total_interactions": 1,
+    "pub": "20261201-125219",
+    "formato": "reel",
+    "fecha": "2026-12-01T12:54-06:00",
+    "titulo": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
+    "medido": "2026-12-03T07:02-06:00"
   }
 }
