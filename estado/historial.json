@@ -275,6 +275,23 @@
       "ig_media_id": "18081337343733379",
       "permalink": "https://www.instagram.com/p/Dgd5rESDwvz/",
       "ig_reel_id": "18377771053211175"
+    },
+    {
+      "id": "20261203-071832",
+      "fecha": "2026-12-03T07:21-06:00",
+      "tipo": "cambio",
+      "tema": "traspasos afore",
+      "titulo": "CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma Electrónica SAR y cancelación en 4 días hábiles)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026"
+        }
+      ],
+      "ig_media_id": "18145714354718340",
+      "permalink": "https://www.instagram.com/p/DgfOWAOlelp/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17918162769564312"
     }
   ],
   "fuentes_vistas": [
@@ -366,7 +383,8 @@
     "declaración anual personas morales",
     "cuotas de intercambio",
     "qué es una factura electrónica (CFDI)",
-    "cómo darte de alta en el RFC por internet"
+    "cómo darte de alta en el RFC por internet",
+    "traspasos afore"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
