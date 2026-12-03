@@ -1,15 +1,4 @@
 {
-  "47169b8e941f": {
-    "archivo": "2026-12-03-0630-revision.md",
-    "noticia": {
-      "clave": "47169b8e941f",
-      "titulo": "CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR",
-      "texto": "- **Qué cambió:** La Comisión Nacional del Sistema de Ahorro para el Retiro (CONSAR) publicó modificaciones y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro. Para frenar los traspasos indebidos, ahora la Afore receptora debe validar que el correo electrónico y el celular del trabajador coincidan con los registrados en el Expediente Electrónico Único y Portable de la Base de Datos Nacional SAR, verificando la titularidad de ambos medios con un mecanismo de un solo uso; la Solicitud de Traspaso debe firmarse con la Firma Electrónica SAR. Además, las Empresas Operadoras deberán enviar al celular registrado una liga personalizada para confirmar el consentimiento del trabajador, y el trabajador podrá cancelar el traspaso dentro de los 4 días hábiles siguientes a la notificación de su solicitud (con módulo de cancelación en la app AforeMóvil y Afore Web). Si se detecta un registro o traspaso indebido, la Afore debe devolver el saldo total de la cuenta individual y resarcir comisiones y rendimientos.\n- **Publicación oficial:** DOF, edición matutina del 3 de diciembre de 2026, código **5806451**.\n- **Entrada en vigor:** a los 60 días hábiles siguientes a su publicación. Las solicitudes de traspaso en trámite a esa fecha se concluyen conforme a la norma vigente cuando se iniciaron.\n- **Por qué importa para un contador:** afecta a los trabajadores que asesora en temas de retiro y a las empresas con personal que tramita traspasos de Afore: hay que avisarles que el trámite ahora exige celular y correo actualizados en el Expediente Electrónico Único y que recibirán una liga de confirmación por SMS; sin esa confirmación el traspaso no se certifica.\n- **Fuente oficial:** https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026\n- **Documento oficial:** `~/workspace/goals/noticias-fiscales-y-contables-diarias/files/2026-12-03-modificaciones-sar-traspasos-afore.pdf` (8 páginas, DOF 03/12/2026, págs. 20–27)",
-      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026",
-      "origen": ""
-    },
-    "creado": "2026-12-03T06:46-06:00"
-  },
   "c48e36a780e2": {
     "archivo": "2026-12-03-0630-revision.md",
     "noticia": {

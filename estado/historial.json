@@ -337,6 +337,7 @@
     "dof-shcp-economia-digital-pagos-sectores",
     "drv3498034b88dc",
     "drv39bc93ce2daa",
+    "drv47169b8e941f",
     "drv6fb0f1b8b385",
     "drv8f928975e434",
     "drva95375597554",
@@ -392,6 +393,7 @@
     "dof:5805870",
     "dof:5806331",
     "dof:5806355",
+    "dof:5806451",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gob.mx/sat",
     "gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios",
@@ -419,7 +421,8 @@
     "shcp septima operacion de refinanciamiento de la deuda publica en el mercado local de 2026",
     "sat simulador de la declaracion anual 2026 para personas morales disponible del 1 al 31 de diciembre de 2026",
     "nuevas reglas para pagos con tarjeta topes a las cuotas de intercambio",
-    "banxico emite las reglas para las camaras de compensacion de pagos con tarjeta"
+    "banxico emite las reglas para las camaras de compensacion de pagos con tarjeta",
+    "consar endurece los traspasos entre afores codigo de un solo uso y firma electronica sar"
   ],
   "vistos_sembrados": true
 }

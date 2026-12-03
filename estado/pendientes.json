@@ -2892,5 +2892,159 @@
     },
     "candidato": null,
     "programado_para": "2026-12-02T19:00-06:00"
+  },
+  "20261203-071832": {
+    "creado": "2026-12-03T07:19-06:00",
+    "estado": "esperando",
+    "mensaje_id": 426,
+    "publicacion": {
+      "titulo_interno": "CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma Electrónica SAR y cancelación en 4 días hábiles)",
+      "tema": "traspasos afore",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Cambiarte de **Afore** ahora tiene más candados",
+          "subtitulo": "Código de un solo uso, Firma Electrónica SAR y 4 días hábiles para cancelar",
+          "cifra": "4",
+          "unidad": "días hábiles"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "La CONSAR ajustó las reglas para cambiarse de Afore. La Afore que recibe al trabajador debe comprobar que su correo y su celular coinciden con los de su **Expediente Electrónico Único** y que son suyos, con un código de un solo uso.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Código de un solo uso: una clave que sirve una sola vez para comprobar que el celular o el correo es de quien hace el trámite."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué más se exige?",
+          "texto": "La Solicitud de Traspaso debe firmarse con la **Firma Electrónica SAR**.\nAdemás, las Empresas Operadoras enviarán al celular registrado una liga personalizada para confirmar el consentimiento del trabajador.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Traspaso: el cambio de tu cuenta individual de ahorro para el retiro de una Afore a otra."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le aplica?",
+          "items": [
+            "Trabajadores que solicitan **cambiarse de Afore**",
+            "Afores receptoras: validan correo, celular y firma del trabajador",
+            "Empresas Operadoras: envían la liga de confirmación al celular registrado"
+          ]
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "60",
+          "unidad": "días hábiles",
+          "texto": "Se cuentan desde su publicación en el DOF (3 dic 2026). Los trámites en curso se concluyen con la norma vigente al iniciarse."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Hay marcha atrás?",
+          "texto": "Sí: el trabajador puede cancelar el traspaso dentro de los **4 días hábiles** siguientes a la notificación de su solicitud, desde AforeMóvil o Afore Web.\nSi se detecta un traspaso indebido, la Afore devuelve el saldo total y resarce comisiones y rendimientos.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Resarcir: compensar lo perdido; aquí, las comisiones y los rendimientos."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Cambiarse de Afore ahora exige código de un solo uso, Firma Electrónica SAR, liga de confirmación y permite cancelar en 4 días hábiles.",
+          "fuente": "DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR"
+        }
+      ],
+      "caption": "Cambiarte de Afore ya no será un trámite tan sencillo: la CONSAR puso más candados.\n\nLa Afore que recibe al trabajador debe validar que su correo y celular coinciden con los de su Expediente Electrónico Único.\nLa verificación se hace con un código de un solo uso.\nLa Solicitud de Traspaso se firma con la Firma Electrónica SAR y se confirma con una liga enviada al celular registrado.\nEl trabajador puede cancelar dentro de los 4 días hábiles siguientes a la notificación de su solicitud.\nEntra en vigor a los 60 días hábiles siguientes a su publicación en el DOF del 3 de diciembre de 2026.\n\n📌 Fuente: DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR. https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Afore",
+        "#CONSAR",
+        "#AhorroParaElRetiro",
+        "#DOF",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#SeguridadSocial",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La Afore receptora debe validar que correo y celular coincidan con los del Expediente Electrónico Único, verificando su titularidad con un mecanismo de un solo uso",
+          "respaldo": "la Afore receptora debe validar que el correo electrónico y el celular del trabajador coincidan con los registrados en el Expediente Electrónico Único y Portable"
+        },
+        {
+          "afirmacion": "La Solicitud de Traspaso se firma con la Firma Electrónica SAR",
+          "respaldo": "la Solicitud de Traspaso debe firmarse con la Firma Electrónica SAR"
+        },
+        {
+          "afirmacion": "Las Empresas Operadoras envían al celular registrado una liga personalizada para confirmar el consentimiento",
+          "respaldo": "las Empresas Operadoras deberán enviar al celular registrado una liga personalizada para confirmar el consentimiento del trabajador"
+        },
+        {
+          "afirmacion": "El trabajador puede cancelar dentro de los 4 días hábiles siguientes a la notificación, en AforeMóvil y Afore Web",
+          "respaldo": "podrá cancelar el traspaso dentro de los 4 días hábiles siguientes a la notificación de su solicitud (con módulo de cancelación en la app AforeMóvil y Afore Web)"
+        },
+        {
+          "afirmacion": "Ante un traspaso indebido, la Afore devuelve el saldo total y resarce comisiones y rendimientos",
+          "respaldo": "la Afore debe devolver el saldo total de la cuenta individual y resarcir comisiones y rendimientos"
+        },
+        {
+          "afirmacion": "Entra en vigor a los 60 días hábiles siguientes a su publicación; los trámites en curso se concluyen con la norma vigente cuando se iniciaron",
+          "respaldo": "a los 60 días hábiles siguientes a su publicación. Las solicitudes de traspaso en trámite a esa fecha se concluyen conforme a la norma vigente cuando se iniciaron"
+        },
+        {
+          "afirmacion": "Publicación en el DOF del 3 de diciembre de 2026",
+          "respaldo": "DOF, edición matutina del 3 de diciembre de 2026, código 5806451"
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) No se calculó la fecha exacta de entrada en vigor (60 días hábiles desde el 3/12/2026): depende del calendario de días hábiles aplicable. Si se quiere publicar la fecha, hay que calcularla y verificarla contra el documento. 2) Se omitió la frase del resumen «sin esa confirmación el traspaso no se certifica» y la mención de que la liga llega «por SMS»: el bloque «Por qué importa para un contador» las plantea como consecuencias prácticas, pero el texto normativo resumido solo habla de «liga personalizada» al celular registrado. Conviene confirmarlas en el PDF (págs. 20–27) antes de agregarlas. 3) Tampoco se incluyó la sugerencia de «avisar» a trabajadores y empresas, porque sería una recomendación. 4) En «¿A quién le aplica?» se dedujo el alcance (trabajadores que solicitan traspaso, Afores receptoras y Empresas Operadoras) de las obligaciones descritas; verificar que coincida con el ámbito de aplicación de las Disposiciones. 5) Se mencionan AforeMóvil y Afore Web porque son los canales oficiales de cancelación que cita la fuente; confirmar que sea aceptable nombrarlos. 6) El contenido se redactó a partir del resumen entregado, no del PDF completo; conviene cotejar cifras y plazos con el documento.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "03/12/2026",
+      "caption_final": "Cambiarte de Afore ya no será un trámite tan sencillo: la CONSAR puso más candados.\n\nLa Afore que recibe al trabajador debe validar que su correo y celular coinciden con los de su Expediente Electrónico Único.\nLa verificación se hace con un código de un solo uso.\nLa Solicitud de Traspaso se firma con la Firma Electrónica SAR y se confirma con una liga enviada al celular registrado.\nEl trabajador puede cancelar dentro de los 4 días hábiles siguientes a la notificación de su solicitud.\nEntra en vigor a los 60 días hábiles siguientes a su publicación en el DOF del 3 de diciembre de 2026.\n\n📌 Fuente: DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR. https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Afore #CONSAR #AhorroParaElRetiro #DOF #Contabilidad #DerechoLaboral #SeguridadSocial #DebeSaber",
+      "id": "20261203-071832",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "3 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Cambiarte de Afore ahora tiene más candados · Código de un solo uso, Firma Electrónica SAR y 4 días hábiles para cancelar · 4 · días hábiles",
+        "01 · ¿Qué cambió? · La CONSAR ajustó las reglas para cambiarse de Afore. La Afore que recibe al trabajador debe comprobar que su correo y su celular coinciden con los de su Expediente Electrónico Único y que son suyos, con un código de un solo uso. · Tradúcelo · Código de un solo uso: una clave que sirve una sola vez para comprobar que el celular o el correo es de quien hace el trámite.",
+        "02 · ¿Qué más se exige? · La Solicitud de Traspaso debe firmarse con la Firma Electrónica SAR.\nAdemás, las Empresas Operadoras enviarán al celular registrado una liga personalizada para confirmar el consentimiento del trabajador. · Tradúcelo · Traspaso: el cambio de tu cuenta individual de ahorro para el retiro de una Afore a otra.",
+        "¿A quién le aplica? · Trabajadores que solicitan cambiarse de Afore · Afores receptoras: validan correo, celular y firma del trabajador · Empresas Operadoras: envían la liga de confirmación al celular registrado",
+        "Entra en vigor · 60 · días hábiles · Se cuentan desde su publicación en el DOF (3 dic 2026). Los trámites en curso se concluyen con la norma vigente al iniciarse.",
+        "03 · ¿Hay marcha atrás? · Sí: el trabajador puede cancelar el traspaso dentro de los 4 días hábiles siguientes a la notificación de su solicitud, desde AforeMóvil o Afore Web.\nSi se detecta un traspaso indebido, la Afore devuelve el saldo total y resarce comisiones y rendimientos. · Tradúcelo · Resarcir: compensar lo perdido; aquí, las comisiones y los rendimientos.",
+        "Cambiarse de Afore ahora exige código de un solo uso, Firma Electrónica SAR, liga de confirmación y permite cancelar en 4 días hábiles. · DOF, 03/12/2026 — CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR"
+      ]
+    },
+    "candidato": {
+      "id": "drv47169b8e941f",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "CONSAR endurece los traspasos entre Afores: código de un solo uso y Firma Electrónica SAR",
+      "fecha": "03/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026",
+      "texto_archivo": "estado/pdfs/drv47169b8e941f.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-03-0630-revision.md)"
+    }
   }
 }
