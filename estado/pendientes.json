@@ -3050,7 +3050,7 @@
   },
   "20261203-072229": {
     "creado": "2026-12-03T07:22-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 442,
     "publicacion": {
       "titulo_interno": "TUA del AICM: actualización de 3.74% para 2027 (SHCP)",
@@ -3187,6 +3187,7 @@
       "texto_archivo": "estado/pdfs/drvc48e36a780e2.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-03-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-03T13:00-06:00"
   }
 }
