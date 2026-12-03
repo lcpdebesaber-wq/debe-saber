@@ -1193,5 +1193,25 @@
     "t": "2026-12-03T12:13-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · ERROR"
+  },
+  {
+    "t": "2026-12-03T12:27-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-03T12:27-06:00",
+    "d": "tú",
+    "x": "pub 20261203-121301"
+  },
+  {
+    "t": "2026-12-03T12:27-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-03T12:27-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)»"
   }
 ]

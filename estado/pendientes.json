@@ -3192,7 +3192,7 @@
   },
   "20261203-121301": {
     "creado": "2026-12-03T12:13-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 460,
     "publicacion": {
       "titulo_interno": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
@@ -3345,6 +3345,7 @@
         "El régimen fiscal es un requisito de la factura. Si salió mal, se corrige emitiendo una nueva y cancelando la anterior. · CFF, arts. 29-A, 83 y 84 (texto vigente, última reforma DOF 09-04-2026); SAT, Preguntas frecuentes de cancelación 2026."
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-03T13:00-06:00"
   }
 }
