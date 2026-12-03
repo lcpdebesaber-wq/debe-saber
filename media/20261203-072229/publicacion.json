@@ -1,0 +1,125 @@
+{
+  "titulo_interno": "TUA del AICM: actualización de 3.74% para 2027 (SHCP)",
+  "tema": "tua aicm 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "La **TUA** del AICM sube en 2027",
+      "subtitulo": "Las tarifas nacional e internacional se actualizan desde el 1 de enero",
+      "cifra": "3.74%",
+      "unidad": "de actualización"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "La SHCP informó que la **TUA** del AICM se actualiza 3.74%.\nLa nacional pasa de 30.59 a 31.73 dólares. La internacional, de 58.09 a 60.26 dólares. En ambos casos, más IVA.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "TUA es la Tarifa de Uso de Aeropuerto: el cobro por usar las instalaciones, que se suma al precio del boleto."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "TUA nacional del AICM: 31.73 dólares, más IVA (antes 30.59)",
+        "TUA internacional del AICM: 60.26 dólares, más IVA (antes 58.09)",
+        "Exentos: menores de hasta 2 años y viajeros en tránsito o en conexión",
+        "También exentos: representantes y agentes diplomáticos, en caso de reciprocidad"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "1°",
+      "unidad": "de enero de 2027",
+      "texto": "La tarifa actualizada aplica del 1 de enero al 31 de diciembre de 2027."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Y en pesos cuánto es?",
+      "texto": "La tarifa se expresa en **dólares**. Su equivalente en pesos se calcula cada mes con el promedio del tipo de cambio que Banxico publicó en el DOF el mes anterior.\nEn 2026 no hubo una nueva TUA.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Tipo de cambio: cuántos pesos vale un dólar. Por eso el monto en pesos puede variar de un mes a otro."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Desde el 1 de enero de 2027, la TUA del AICM sube 3.74%: 31.73 dólares nacional y 60.26 internacional, más IVA.",
+      "fuente": "SHCP, nota informativa del 2 de diciembre de 2026: «TUA del AICM sube 3.74% a partir del 1 de enero de 2027»"
+    }
+  ],
+  "caption": "La TUA del AICM sube 3.74% a partir del 1 de enero de 2027 ✈️\n\nLa SHCP informó la actualización de la Tarifa de Uso de Aeropuerto (TUA) del AICM.\nNacional: de 30.59 a 31.73 dólares, más IVA.\nInternacional: de 58.09 a 60.26 dólares, más IVA.\nAplica del 1 de enero al 31 de diciembre de 2027.\nSe expresa en dólares; el equivalente en pesos se calcula cada mes con el tipo de cambio publicado por Banxico en el DOF.\nExentos: menores de hasta 2 años, viajeros en tránsito y en conexión, y representantes y agentes diplomáticos en caso de reciprocidad.\n\n📌 Fuente: SHCP, «TUA del AICM sube 3.74% a partir del 1 de enero de 2027» https://www.gob.mx/shcp/prensa/nota-informativa-442163?idiom=es\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Fiscal",
+    "#TUA",
+    "#AICM",
+    "#SHCP",
+    "#Aeropuerto",
+    "#Tarifas2027",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SHCP, Nota informativa (2 y 3/12/2026) — TUA del AICM sube 3.74% a partir del 1 de enero de 2027",
+      "url": "https://www.gob.mx/shcp/prensa/nota-informativa-442163?idiom=es"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La TUA del AICM se actualiza 3.74%",
+      "respaldo": "La actualización es de 3.74%, aplicable del 1 de enero al 31 de diciembre de 2027"
+    },
+    {
+      "afirmacion": "TUA nacional de 30.59 a 31.73 dólares; internacional de 58.09 a 60.26 dólares, más IVA",
+      "respaldo": "la TUA nacional pasa de 30.59 a 31.73 dólares y la internacional de 58.09 a 60.26 dólares, más IVA"
+    },
+    {
+      "afirmacion": "Vigencia del 1 de enero al 31 de diciembre de 2027",
+      "respaldo": "Entrada en vigor: 1 de enero de 2027; aplicable del 1 de enero al 31 de diciembre de 2027"
+    },
+    {
+      "afirmacion": "La tarifa está en dólares y el equivalente en pesos se determina cada mes con el tipo de cambio de Banxico publicado en el DOF del mes anterior",
+      "respaldo": "su equivalente en pesos se determina mensualmente con el promedio del tipo de cambio publicado por Banxico en el DOF del mes inmediato anterior"
+    },
+    {
+      "afirmacion": "En 2026 no hubo nueva TUA",
+      "respaldo": "No hubo nueva TUA en 2026."
+    },
+    {
+      "afirmacion": "Exentos: menores de hasta 2 años, diplomáticos (con reciprocidad), viajeros en tránsito y en conexión",
+      "respaldo": "Están exentos los menores de hasta 2 años, representantes y agentes diplomáticos en caso de reciprocidad, y los viajeros en tránsito y en conexión"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El código DOF de la actualización no se localizó en los índices matutino ni vespertino del 2 de diciembre. Por eso los slides y el pie no afirman que se publicó en el DOF; solo dicen que la SHCP informó mediante nota informativa. Conviene confirmar si hubo publicación en el DOF y, de ser así, agregar su código. 2) El PDF oficial de la nota no se pudo descargar (404); solo se enlaza la página oficial en gob.mx. 3) Discrepancia de fechas: la ficha marca publicación 03/12/2026, pero la nota es del 2 de diciembre de 2026. La portada usa la fecha del sistema y el cierre cita la fecha de la nota; confirmar cuál prefieres. 4) Se omitió la parte del texto sobre presupuestos de viaje y deducibilidad de la TUA con IVA acreditable: es interpretación contable, no consta como dato de la nota y equivale a una recomendación. Si se quiere incluir, validar contra fuente oficial. 5) La nota no aclara a qué pasajeros se cobra (por ejemplo, solo a quienes salen del AICM). Los slides se limitan a decir 'TUA nacional/internacional del AICM'.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "03/12/2026",
+  "caption_final": "La TUA del AICM sube 3.74% a partir del 1 de enero de 2027 ✈️\n\nLa SHCP informó la actualización de la Tarifa de Uso de Aeropuerto (TUA) del AICM.\nNacional: de 30.59 a 31.73 dólares, más IVA.\nInternacional: de 58.09 a 60.26 dólares, más IVA.\nAplica del 1 de enero al 31 de diciembre de 2027.\nSe expresa en dólares; el equivalente en pesos se calcula cada mes con el tipo de cambio publicado por Banxico en el DOF.\nExentos: menores de hasta 2 años, viajeros en tránsito y en conexión, y representantes y agentes diplomáticos en caso de reciprocidad.\n\n📌 Fuente: SHCP, «TUA del AICM sube 3.74% a partir del 1 de enero de 2027» https://www.gob.mx/shcp/prensa/nota-informativa-442163?idiom=es\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fiscal #TUA #AICM #SHCP #Aeropuerto #Tarifas2027 #DebeSaber",
+  "id": "20261203-072229",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "3 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "La TUA del AICM sube en 2027 · Las tarifas nacional e internacional se actualizan desde el 1 de enero · 3.74% · de actualización",
+    "01 · ¿Qué cambió? · La SHCP informó que la TUA del AICM se actualiza 3.74%.\nLa nacional pasa de 30.59 a 31.73 dólares. La internacional, de 58.09 a 60.26 dólares. En ambos casos, más IVA. · Tradúcelo · TUA es la Tarifa de Uso de Aeropuerto: el cobro por usar las instalaciones, que se suma al precio del boleto.",
+    "¿A quién le aplica? · TUA nacional del AICM: 31.73 dólares, más IVA (antes 30.59) · TUA internacional del AICM: 60.26 dólares, más IVA (antes 58.09) · Exentos: menores de hasta 2 años y viajeros en tránsito o en conexión · También exentos: representantes y agentes diplomáticos, en caso de reciprocidad",
+    "Entra en vigor · 1° · de enero de 2027 · La tarifa actualizada aplica del 1 de enero al 31 de diciembre de 2027.",
+    "02 · ¿Y en pesos cuánto es? · La tarifa se expresa en dólares. Su equivalente en pesos se calcula cada mes con el promedio del tipo de cambio que Banxico publicó en el DOF el mes anterior.\nEn 2026 no hubo una nueva TUA. · Tradúcelo · Tipo de cambio: cuántos pesos vale un dólar. Por eso el monto en pesos puede variar de un mes a otro.",
+    "Desde el 1 de enero de 2027, la TUA del AICM sube 3.74%: 31.73 dólares nacional y 60.26 internacional, más IVA. · SHCP, nota informativa del 2 de diciembre de 2026: «TUA del AICM sube 3.74% a partir del 1 de enero de 2027»"
+  ]
+}
