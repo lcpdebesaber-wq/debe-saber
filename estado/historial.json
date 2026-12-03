@@ -247,6 +247,34 @@
       "ig_media_id": "18089404790329513",
       "permalink": "https://www.instagram.com/p/DgdQcQImmhw/",
       "ig_reel_id": "18651975010011559"
+    },
+    {
+      "id": "20261202-165131",
+      "fecha": "2026-12-02T19:01-06:00",
+      "tipo": "paso",
+      "tema": "cómo darte de alta en el RFC por internet",
+      "titulo": "Paso a paso: cómo darte de alta en el RFC por internet (personas físicas con CURP)",
+      "fuentes": [
+        {
+          "nombre": "SAT — Guía rápida para Inscripción en el RFC con CURP (febrero 2021)",
+          "url": "https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461174977172&ssbinary=true"
+        },
+        {
+          "nombre": "SAT — Catálogo de Servicios y Trámites, ficha 3/CFF «Solicitud de inscripción en el RFC de personas físicas con CURP» (Código Fiscal de la Federación, art. 27)",
+          "url": "https://www.sat.gob.mx/gobmx/Paginas/ficha_3_cff.html"
+        },
+        {
+          "nombre": "DOF, 29/12/2025 (edición vespertina) — Anexo 2 de la Resolución Miscelánea Fiscal para 2026, ficha 3/CFF «Solicitud de inscripción en el RFC de personas físicas a través de oficina virtual» (fundamento: art. 27 del CFF; 22 del RCFF; regla 2.4.10 de la RMF)",
+          "url": "https://dof.gob.mx/2025/SHCP/SHCP_291225_VES.pdf"
+        },
+        {
+          "nombre": "Código Fiscal de la Federación, artículo 27 (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        }
+      ],
+      "ig_media_id": "18081337343733379",
+      "permalink": "https://www.instagram.com/p/Dgd5rESDwvz/",
+      "ig_reel_id": "18377771053211175"
     }
   ],
   "fuentes_vistas": [
@@ -336,7 +364,8 @@
     "refinanciamiento deuda pública",
     "declaración anual personas morales",
     "cuotas de intercambio",
-    "qué es una factura electrónica (CFDI)"
+    "qué es una factura electrónica (CFDI)",
+    "cómo darte de alta en el RFC por internet"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
