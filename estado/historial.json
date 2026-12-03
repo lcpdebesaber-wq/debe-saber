@@ -308,6 +308,34 @@
       "ig_media_id": "18119906162036044",
       "permalink": "https://www.instagram.com/p/DgfPE45FVt3/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261203-121301",
+      "fecha": "2026-12-03T13:01-06:00",
+      "tipo": "error",
+      "tema": "facturar con el régimen fiscal equivocado",
+      "titulo": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación (texto vigente, última reforma DOF 09-04-2026), arts. 29-A, 83, fr. VII y 84, fr. IV",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Proceso de cancelación de factura",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/cancela_procesocancelacion.htm"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes y escenarios de cancelación 2026",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf"
+        },
+        {
+          "nombre": "SAT — Esquema de cancelación de CFDI 2026",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/EsquemaCancelacionCFDI.pdf"
+        }
+      ],
+      "ig_media_id": "17968186344237076",
+      "permalink": "https://www.instagram.com/p/Dgf1PpeD19Y/",
+      "ig_reel_id": "17919656220555148"
     }
   ],
   "fuentes_vistas": [
@@ -402,7 +430,8 @@
     "qué es una factura electrónica (CFDI)",
     "cómo darte de alta en el RFC por internet",
     "traspasos afore",
-    "tua aicm 2027"
+    "tua aicm 2027",
+    "facturar con el régimen fiscal equivocado"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
