@@ -2895,7 +2895,7 @@
   },
   "20261203-071832": {
     "creado": "2026-12-03T07:19-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 426,
     "publicacion": {
       "titulo_interno": "CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma Electrónica SAR y cancelación en 4 días hábiles)",
@@ -3045,6 +3045,7 @@
       "texto_archivo": "estado/pdfs/drv47169b8e941f.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-03-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-03T13:00-06:00"
   }
 }
