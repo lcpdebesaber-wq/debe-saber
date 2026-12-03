@@ -12,8 +12,10 @@ from .render import PLANTILLAS
 ANCHO, ALTO = 1080, 1920
 TRANSICION = 0.45
 
-FONDOS_SECCION = {"novedad": "oscuro", "encorto": "claro", "mito": "lima", "caso": "salviac",
-                  "calendario": "salvia", "semana": "verde"}
+# Mismos colores que el carrusel: portada según la sección y hojas interiores con la paleta de render.tema_de
+FONDOS_SECCION = {"novedad": "oscuro", "encorto": "blanco", "mito": "lima", "caso": "salviac",
+                  "calendario": "salvia", "semana": "verde", "paso": "salvia", "error": "lima", "checklist": "blanco"}
+DEL_CARRUSEL = {"oscuro": "oscuro", "claro": "blanco", "lima": "lima", "salvia": "salvia", "hueso": "claro"}
 
 
 def _texto(slide: dict) -> str:
@@ -40,19 +42,18 @@ def duraciones(slides: list[dict]) -> list[float]:
     return ds
 
 
-def _fondo_de(slide: dict, i: int, clase_portada: str) -> str:
-    """Portada con el color de la sección; el resto alterna oscuro y claro; el cierre en lima."""
+def _fondo_de(slide: dict, i: int, clase_portada: str, variante: int = 0) -> str:
+    """El mismo color que esa hoja tiene en el carrusel (portada por sección, interiores y cierre por paleta)."""
+    from .render import tema_de
     if slide.get("layout") == "portada":
         return FONDOS_SECCION.get(clase_portada, "oscuro")
-    if slide.get("layout") == "cierre":
-        return "lima"
-    return "oscuro" if i % 2 else "claro"
+    return DEL_CARRUSEL.get(tema_de(slide.get("layout", ""), clase_portada, variante), "oscuro")
 
 
 def _cuadros(pub: dict, td: Path) -> list[tuple[Path, int, int]]:
     """Renderiza cada lámina en dos fases (titular / titular + explicación). Devuelve (png, lámina, fase)."""
     from playwright.sync_api import sync_playwright
-    from .render import _env
+    from .render import _env, _variante
     portada = pub.get("portada") or {"clase": "novedad", "tag": "Debe saber", "num": "", "hashtag": "#DebeSaber"}
     slides = pub["slides"]
     opciones = {"executable_path": os.environ["CHROME_PATH"]} if os.environ.get("CHROME_PATH") else {}
@@ -65,7 +66,7 @@ def _cuadros(pub: dict, td: Path) -> list[tuple[Path, int, int]]:
             for fase in fases:
                 html = _env.get_template("reel.html.j2").render(
                     slide=s, n=i + 1, total=len(slides), fase=fase, portada=portada,
-                    fondo=_fondo_de(s, i, portada.get("clase", "novedad")), usuario=config.USUARIO_IG)
+                    fondo=_fondo_de(s, i, portada.get("clase", "novedad"), _variante(pub)), usuario=config.USUARIO_IG)
                 tmp = PLANTILLAS / f"_reel_{os.getpid()}.html"
                 tmp.write_text(html, encoding="utf-8")
                 pag.goto(tmp.resolve().as_uri())
