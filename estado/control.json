@@ -16,7 +16,7 @@
   "lote": {
     "fecha": "2026-12-03",
     "id": "msgbatch_01CiZQrJSTkN6DtFqf1Rwxwh",
-    "estado": "enviado",
+    "estado": "recogido",
     "meta": {
       "respaldo": {
         "tipo": "error",
