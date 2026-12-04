@@ -179,12 +179,12 @@
   },
   "2026-12-04": {
     "redactar_novedad": {
-      "llamadas": 3,
-      "entrada": 6450,
-      "cache": 871,
-      "salida": 10455,
+      "llamadas": 6,
+      "entrada": 11375,
+      "cache": 3484,
+      "salida": 20691,
       "busquedas": 0,
-      "usd": 0.0881
+      "usd": 0.1727
     }
   }
 }

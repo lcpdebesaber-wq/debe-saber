@@ -3522,5 +3522,193 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-04-0630-revision.md)"
     }
+  },
+  "20261204-070803": {
+    "creado": "2026-12-04T07:08-06:00",
+    "estado": "esperando",
+    "mensaje_id": 491,
+    "publicacion": {
+      "titulo_interno": "Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)",
+      "tema": "vucem mantenimiento",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "VUCEM y VUTCE estarán **fuera de servicio** el sábado",
+          "subtitulo": "Mantenimiento programado: sin acceso ni trámites durante ciertos horarios",
+          "cifra": "5",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "Habrá mantenimiento en la infraestructura tecnológica de los sistemas del SAT.\nLas plataformas **VUCEM** y VUTCE saldrán de operación y, mientras tanto, no se podrá acceder a los servicios ni registrar o gestionar trámites.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Ventana de mantenimiento: periodo programado en que un sistema se apaga para hacerle ajustes técnicos."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le aplica?",
+          "items": [
+            "A quien registra o gestiona **trámites de comercio exterior** en la plataforma VUCEM",
+            "A quien lo hace en VUTCE, que es la plataforma VUCEM migrada",
+            "A los trámites nuevos de la Secretaría de Economía, que desde el 5 de dic inician en VUTCE"
+          ]
+        },
+        {
+          "layout": "calendario",
+          "titulo": "¿Desde cuándo? Horarios sin servicio",
+          "filas": [
+            {
+              "dia": "5",
+              "mes": "dic",
+              "que": "VUCEM fuera de operación de 0:00 a 16:30 h",
+              "quien": "Plataforma VUCEM"
+            },
+            {
+              "dia": "5",
+              "mes": "dic",
+              "que": "VUTCE fuera de operación de 0:00 a 11:00 h",
+              "quien": "Plataforma VUCEM migrada (VUTCE)"
+            }
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "Algo que conviene saber",
+          "texto": "A partir del 5 de diciembre, los trámites nuevos de la Secretaría de Economía se inician en la nueva plataforma **VUTCE**, según el Atento Aviso No. 04.\nEl aviso del mantenimiento es el No. 06.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Atento Aviso: comunicado breve de la ventanilla para avisar cambios en sus servicios."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El sábado 5 de diciembre, **VUCEM** y VUTCE no estarán disponibles durante los horarios del mantenimiento programado.",
+          "fuente": "Ventanilla Única de Trámites de Comercio Exterior, 4 dic 2026 — «VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento»"
+        }
+      ],
+      "caption": "El sábado 5 de diciembre VUCEM y VUTCE se toman un descanso técnico.\n\nHabrá mantenimiento en la infraestructura tecnológica de los sistemas del SAT.\nVUCEM estará fuera de operación de 0:00 a 16:30 h.\nVUTCE (la plataforma VUCEM migrada) estará fuera de operación de 0:00 a 11:00 h.\nEn esos horarios no se podrá acceder a los servicios ni registrar o gestionar trámites.\nDesde el 5 de diciembre, los trámites nuevos de la Secretaría de Economía inician en VUTCE (Atento Aviso No. 04).\n\n📌 Fuente: Ventanilla Única de Trámites de Comercio Exterior, Atento Aviso No. 06 — «VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento» (4/12/2026). https://www.ventanillaunica.gob.mx/vucem/hojasinformativas.html\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#ComercioExterior",
+        "#TramitesDigitales",
+        "#Contabilidad",
+        "#Fiscal",
+        "#Mexico",
+        "#EstudiantesDeContaduria",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ventanilla Única de Trámites de Comercio Exterior, 04/12/2026 — VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento (Atento Aviso No. 06)",
+          "url": "https://www.ventanillaunica.gob.mx/vucem/hojasinformativas.html"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Habrá mantenimiento en la infraestructura tecnológica de los sistemas del SAT",
+          "respaldo": "ventana de mantenimiento en la infraestructura tecnológica de los sistemas del SAT"
+        },
+        {
+          "afirmacion": "VUCEM estará fuera de operación de 0:00 a 16:30 h",
+          "respaldo": "la plataforma VUCEM estará fuera de operación de 0:00 a 16:30 h"
+        },
+        {
+          "afirmacion": "VUTCE (VUCEM migrada) estará fuera de operación de 0:00 a 11:00 h",
+          "respaldo": "la plataforma VUCEM migrada (VUTCE) de 0:00 a 11:00 h"
+        },
+        {
+          "afirmacion": "No se podrá acceder a los servicios ni registrar o gestionar trámites en esos periodos",
+          "respaldo": "Durante esos periodos no se podrá acceder a los servicios ni registrar o gestionar trámites"
+        },
+        {
+          "afirmacion": "El mantenimiento es el sábado 5 de diciembre",
+          "respaldo": "Título oficial: VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento"
+        },
+        {
+          "afirmacion": "Desde el 5 de diciembre los trámites nuevos de la Secretaría de Economía inician en VUTCE (Atento Aviso No. 04)",
+          "respaldo": "a partir del 5 de diciembre los trámites nuevos de la Secretaría de Economía se inician en la nueva plataforma VUTCE (Atento Aviso No. 04)"
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) La fuente sugiere anticipar los trámites al viernes o fuera de los horarios de mantenimiento; se omitió para no dar una recomendación. 2) El Atento Aviso No. 06 lleva fecha del 3 de diciembre y la publicación está fechada el 4 de diciembre de 2026; en los slides se usó la fecha de publicación (4 dic) y se evitó «mañana». 3) La fecha del 5 de diciembre aparece explícita en el título oficial; el cuerpo solo da los horarios. 4) El Atento Aviso No. 04 solo se cita a través del texto de la fuente y no se revisó directamente. 5) No se desglosó la sigla VUCEM porque la fuente no la desarrolla. 6) El sujeto «quien realiza trámites de comercio exterior» se infiere de que la plataforma sirve para esos trámites. 7) Las definiciones de «ventana de mantenimiento» y «Atento Aviso» son explicaciones generales del editor, no vienen de la fuente.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "04/12/2026",
+      "caption_final": "El sábado 5 de diciembre VUCEM y VUTCE se toman un descanso técnico.\n\nHabrá mantenimiento en la infraestructura tecnológica de los sistemas del SAT.\nVUCEM estará fuera de operación de 0:00 a 16:30 h.\nVUTCE (la plataforma VUCEM migrada) estará fuera de operación de 0:00 a 11:00 h.\nEn esos horarios no se podrá acceder a los servicios ni registrar o gestionar trámites.\nDesde el 5 de diciembre, los trámites nuevos de la Secretaría de Economía inician en VUTCE (Atento Aviso No. 04).\n\n📌 Fuente: Ventanilla Única de Trámites de Comercio Exterior, Atento Aviso No. 06 — «VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento» (4/12/2026). https://www.ventanillaunica.gob.mx/vucem/hojasinformativas.html\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #ComercioExterior #TramitesDigitales #Contabilidad #Fiscal #Mexico #EstudiantesDeContaduria #DebeSaber",
+      "id": "20261204-070803",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "4 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "guion_video": [
+        {
+          "texto": "¿Trámites de *comercio exterior*? *Ojo* este sábado",
+          "etiqueta": ""
+        },
+        {
+          "texto": "El *sábado 5 de diciembre* habrá mantenimiento.",
+          "etiqueta": "OJO"
+        },
+        {
+          "texto": "Mantenimiento: ajustes técnicos a los *sistemas del SAT*.",
+          "etiqueta": "DATO"
+        },
+        {
+          "texto": "*Trámites de comercio exterior* en VUCEM o VUTCE.",
+          "etiqueta": "A QUIÉN"
+        },
+        {
+          "texto": "Desde el 5 de diciembre, *trámites nuevos* en *VUTCE*.",
+          "etiqueta": "CLAVE"
+        },
+        {
+          "texto": "*VUCEM* fuera de operación: 0:00 a 16:30 h.",
+          "etiqueta": "HORARIO"
+        },
+        {
+          "texto": "*VUTCE* fuera de operación: 0:00 a 11:00 h.",
+          "etiqueta": "DATO"
+        },
+        {
+          "texto": "*Atento Aviso 04*: trámites nuevos en *VUTCE*.",
+          "etiqueta": "CLAVE"
+        },
+        {
+          "texto": "Guárdalo y *síguenos* para la parte 2.",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "VUCEM y VUTCE estarán fuera de servicio el sábado · Mantenimiento programado: sin acceso ni trámites durante ciertos horarios · 5 · de diciembre",
+        "01 · ¿Qué cambió? · Habrá mantenimiento en la infraestructura tecnológica de los sistemas del SAT.\nLas plataformas VUCEM y VUTCE saldrán de operación y, mientras tanto, no se podrá acceder a los servicios ni registrar o gestionar trámites. · Tradúcelo · Ventana de mantenimiento: periodo programado en que un sistema se apaga para hacerle ajustes técnicos.",
+        "¿A quién le aplica? · A quien registra o gestiona trámites de comercio exterior en la plataforma VUCEM · A quien lo hace en VUTCE, que es la plataforma VUCEM migrada · A los trámites nuevos de la Secretaría de Economía, que desde el 5 de dic inician en VUTCE",
+        "¿Desde cuándo? Horarios sin servicio · 5 dic: VUCEM fuera de operación de 0:00 a 16:30 h · 5 dic: VUTCE fuera de operación de 0:00 a 11:00 h",
+        "04 · Algo que conviene saber · A partir del 5 de diciembre, los trámites nuevos de la Secretaría de Economía se inician en la nueva plataforma VUTCE, según el Atento Aviso No. 04.\nEl aviso del mantenimiento es el No. 06. · Tradúcelo · Atento Aviso: comunicado breve de la ventanilla para avisar cambios en sus servicios.",
+        "El sábado 5 de diciembre, VUCEM y VUTCE no estarán disponibles durante los horarios del mantenimiento programado. · Ventanilla Única de Trámites de Comercio Exterior, 4 dic 2026 — «VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento»"
+      ]
+    },
+    "candidato": {
+      "id": "drv83f54acd5ba9",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "VUCEM y VUTCE fuera de servicio mañana, sábado 5 de diciembre, por mantenimiento",
+      "fecha": "04/12/2026",
+      "url": "https://www.ventanillaunica.gob.mx/vucem/hojasinformativas.html",
+      "texto_archivo": "estado/pdfs/drv83f54acd5ba9.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-04-0630-revision.md)"
+    }
   }
 }
