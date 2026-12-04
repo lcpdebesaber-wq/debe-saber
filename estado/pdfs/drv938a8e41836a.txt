@@ -1,0 +1,36 @@
+# Reforma a los seguros de gastos médicos mayores
+
+**Fecha de la noticia:** 1 de diciembre de 2026
+**Guardada en Drive por indicación de Adalberto:** 2026-12-04
+
+## Resumen
+
+La Cámara de Diputados aprobó el 1 de diciembre de 2026, por unanimidad, con 387 votos, el dictamen que reforma diversas disposiciones en materia de seguros de gastos médicos mayores y abusos de aseguradoras y hospitales privados.
+
+Modifica cinco ordenamientos: Ley Federal de Protección al Consumidor, Ley sobre el Contrato de Seguro, Ley de Instituciones de Seguros y de Fianzas, Ley de Protección y Defensa al Usuario de Servicios Financieros, y Ley General de Salud.
+
+## Principales cambios
+
+- **Portabilidad:** el asegurado puede cambiar de aseguradora sin perder antigüedad ni beneficios; la aseguradora de origen debe expedir la constancia de portabilidad en un máximo de 10 días; en pólizas individuales los siniestros en curso los cubre la empresa de origen.
+- **Libre elección** de médico y hospital, dentro o fuera de la red de la aseguradora, sin penalizaciones.
+- **Hospitales privados:** obligados a publicar catálogos actualizados de servicios, insumos, paquetes y prestaciones con sus precios y cargos adicionales, y a entregar estados de cuenta diarios desglosados durante la hospitalización.
+- **Adultos mayores de 60 años:** las aseguradoras deben ofrecer un producto dirigido a ellos, con reconocimiento de antigüedad; se contempla un fondo individualizado para cubrir total o parcialmente el costo de las primas a partir de esa edad.
+- **Renovación:** las aseguradoras deben informar las condiciones de renovación al menos 20 días antes del vencimiento.
+- **Multas de 1,000 a 5,000 UMA** para las instituciones que modifiquen unilateralmente coberturas, aumenten primas sin justificación técnica o cancelen pólizas por causas no previstas.
+- **Multas de 58,655 a 234,620 pesos** para hospitales que incumplan las obligaciones de transparencia.
+- **Competencia de la PROFECO** en materia de abusos de las empresas, en lugar de la CONDUSEF.
+- **Informes semestrales** de la SHCP y la CNSF al Congreso sobre la evolución del mercado de seguros de gastos médicos mayores.
+
+## Estatus
+
+**Aún no es ley.** La minuta fue turnada al Senado el 2 de diciembre de 2026, a las Comisiones Unidas de Hacienda y Crédito Público y de Estudios Legislativos, Primera. Iba por vía rápida, pero se retiró de la orden del día porque la Presidencia pidió escuchar a las aseguradoras (AMIS).
+
+## Por qué importa para un contador
+
+Si tiene clientes con pólizas de gastos médicos o empresas que las otorgan como prestación, esta reforma les cambia las reglas de renovación, portabilidad y lo que pueden reclamar. Conviene seguir su votación en el Senado.
+
+## Fuentes
+
+- Minuta oficial (Gaceta del Senado, 02/12/2026, documento CD-LXVI-III-1P-151): https://infosen.senado.gob.mx/sgsp/gaceta/66/3/2026-12-02-1/assets/documentos/CD_minuta_Ley_Federal_Protección_al_Consumidor.pdf
+- La Jornada, 01/12/2026: https://www.jornada.com.mx/noticia/2026/12/01/politica/camara-de-diputados-aprueba-por-unanimidad-reforma-para-impedir-abusos-de-aseguradoras-de-gastos-medicos
+- Canal del Congreso: https://www.canaldelcongreso.gob.mx/noticias/10384

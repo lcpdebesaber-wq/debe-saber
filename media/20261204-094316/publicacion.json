@@ -1,0 +1,181 @@
+{
+  "titulo_interno": "Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Senado)",
+  "tema": "seguros de gastos médicos mayores",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Diputados aprueba **reforma** a seguros de gastos médicos",
+      "subtitulo": "Cinco leyes, portabilidad y libre elección de médico. Falta el Senado.",
+      "cifra": "387",
+      "unidad": "votos, por unanimidad"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "Diputados aprobó una reforma a **cinco leyes** sobre seguros de gastos médicos mayores, contra abusos de aseguradoras y hospitales privados.\nIncluye portabilidad, libre elección de médico y precios transparentes.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Portabilidad: poder cambiarte de aseguradora sin perder tu antigüedad ni tus beneficios."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Cómo funcionaría la portabilidad?",
+      "texto": "La reforma establece que el asegurado pueda cambiar de aseguradora sin perder antigüedad ni beneficios. La de origen tendría **10 días** máximo para dar la constancia.\nEn pólizas individuales, los siniestros en curso los cubre la de origen.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Siniestro: el evento cubierto por la póliza, como un accidente o una enfermedad."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "Personas con seguro de gastos médicos mayores: portabilidad y libre elección de médico",
+        "Aseguradoras: avisar la renovación **20 días** antes y ofrecer un producto para mayores de 60",
+        "Hospitales privados: publicar catálogos con precios y dar estados de cuenta diarios",
+        "Adultos mayores de 60 años: producto dirigido a ellos, con antigüedad reconocida"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Aprobada en Diputados",
+      "cifra": "1 dic",
+      "unidad": "de 2026",
+      "texto": "Aún no es ley: la minuta se turnó el 2 de diciembre a comisiones del Senado."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué más trae?",
+      "texto": "Multas de **1,000 a 5,000 UMA** a aseguradoras que cambien coberturas por su cuenta, suban primas sin justificación técnica o cancelen pólizas por causas no previstas.\nHospitales sin transparencia: de 58,655 a 234,620 pesos.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "UMA: Unidad de Medida y Actualización, valor de referencia con el que se calculan multas."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Diputados aprobó la reforma a seguros de gastos médicos mayores; **aún no es ley** y sigue en el Senado.",
+      "fuente": "Canal del Congreso, 04/12/2026 — Reforma a los seguros de gastos médicos mayores"
+    }
+  ],
+  "caption": "Diputados aprobó por unanimidad una reforma a los seguros de gastos médicos mayores.\n\nModifica cinco leyes y busca frenar abusos de aseguradoras y hospitales privados.\nPlantea portabilidad sin perder antigüedad y libre elección de médico y hospital.\nLos hospitales privados tendrían que publicar precios y dar estados de cuenta diarios.\nHay multas para aseguradoras y hospitales que incumplan.\nAún no es ley: la minuta está en comisiones del Senado.\n\n📌 Fuente: Canal del Congreso, «Reforma a los seguros de gastos médicos mayores» — https://www.canaldelcongreso.gob.mx/noticias/10384\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Seguros",
+    "#GastosMedicosMayores",
+    "#Contabilidad",
+    "#Derecho",
+    "#Congreso",
+    "#Consumidor",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Canal del Congreso, 04/12/2026 — Reforma a los seguros de gastos médicos mayores",
+      "url": "https://www.canaldelcongreso.gob.mx/noticias/10384"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Diputados aprobó por unanimidad, con 387 votos, el 1 de diciembre de 2026",
+      "respaldo": "aprobó el 1 de diciembre de 2026, por unanimidad, con 387 votos, el dictamen"
+    },
+    {
+      "afirmacion": "La reforma modifica cinco leyes",
+      "respaldo": "Modifica cinco ordenamientos: Ley Federal de Protección al Consumidor, Ley sobre el Contrato de Seguro..."
+    },
+    {
+      "afirmacion": "La aseguradora de origen tiene máximo 10 días para expedir la constancia de portabilidad; los siniestros en curso en pólizas individuales los cubre la de origen",
+      "respaldo": "la aseguradora de origen debe expedir la constancia de portabilidad en un máximo de 10 días; en pólizas individuales los siniestros en curso los cubre la empresa de origen"
+    },
+    {
+      "afirmacion": "Aseguradoras deben informar condiciones de renovación 20 días antes; deben ofrecer un producto para mayores de 60 años con reconocimiento de antigüedad",
+      "respaldo": "informar las condiciones de renovación al menos 20 días antes del vencimiento; ofrecer un producto dirigido a ellos, con reconocimiento de antigüedad"
+    },
+    {
+      "afirmacion": "Hospitales privados deben publicar catálogos con precios y entregar estados de cuenta diarios",
+      "respaldo": "obligados a publicar catálogos actualizados... con sus precios y cargos adicionales, y a entregar estados de cuenta diarios desglosados"
+    },
+    {
+      "afirmacion": "Multas de 1,000 a 5,000 UMA a aseguradoras y de 58,655 a 234,620 pesos a hospitales",
+      "respaldo": "Multas de 1,000 a 5,000 UMA para las instituciones...; Multas de 58,655 a 234,620 pesos para hospitales que incumplan las obligaciones de transparencia"
+    },
+    {
+      "afirmacion": "Aún no es ley; la minuta se turnó al Senado el 2 de diciembre de 2026",
+      "respaldo": "Aún no es ley. La minuta fue turnada al Senado el 2 de diciembre de 2026, a las Comisiones Unidas de Hacienda y Crédito Público y de Estudios Legislativos, Primera."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El material incluía un enlace a La Jornada (medio): no se usó ni se parafraseó. También se omitió la nota interna sobre Drive. 2) La minuta de la Gaceta del Senado (CD-LXVI-III-1P-151) parece oficial, pero la fuente aprobada es la del Canal del Congreso; conviene validar la minuta antes de añadirla como fuente. 3) La fuente no trae fecha de entrada en vigor, por lo que no se incluyó en slides; se usó la fecha de aprobación en Diputados. La fecha de la noticia es 01/12/2026 y la de publicación es 04/12/2026. 4) No se incluyó que la minuta se retiró de la orden del día por una petición de escuchar a las aseguradoras (AMIS), porque es un asunto político-procesal y conviene confirmarlo en fuente primaria. 5) Se omitió la sección «Por qué importa para un contador» por tener tono de recomendación. 6) También quedaron fuera por espacio el fondo individualizado para primas de mayores de 60, el cambio de competencia de CONDUSEF a PROFECO y los informes semestrales de SHCP y CNSF. 7) Los montos de 58,655 y 234,620 pesos coinciden con 500 y 2,000 UMA al valor de 2026 (117.31), pero la fuente los da en pesos. La definición de UMA y de siniestro en los recuadros es explicación general, no viene de la fuente.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "04/12/2026",
+  "caption_final": "Diputados aprobó por unanimidad una reforma a los seguros de gastos médicos mayores.\n\nModifica cinco leyes y busca frenar abusos de aseguradoras y hospitales privados.\nPlantea portabilidad sin perder antigüedad y libre elección de médico y hospital.\nLos hospitales privados tendrían que publicar precios y dar estados de cuenta diarios.\nHay multas para aseguradoras y hospitales que incumplan.\nAún no es ley: la minuta está en comisiones del Senado.\n\n📌 Fuente: Canal del Congreso, «Reforma a los seguros de gastos médicos mayores» — https://www.canaldelcongreso.gob.mx/noticias/10384\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Seguros #GastosMedicosMayores #Contabilidad #Derecho #Congreso #Consumidor #DebeSaber",
+  "id": "20261204-094316",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "4 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Tu *seguro de gastos médicos* podría cambiar?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Diputados aprobó la reforma por *unanimidad*: 387 votos.",
+      "etiqueta": "AVANCE"
+    },
+    {
+      "texto": "La reforma modifica *cinco leyes* de seguros de gastos médicos mayores.",
+      "etiqueta": "QUÉ CAMBIA"
+    },
+    {
+      "texto": "*Portabilidad*: cambiarte de aseguradora sin perder *antigüedad* ni beneficios.",
+      "etiqueta": "TRADÚCELO"
+    },
+    {
+      "texto": "La aseguradora de origen tendría máximo *10 días* para dar la constancia.",
+      "etiqueta": "PLAZO"
+    },
+    {
+      "texto": "En pólizas individuales, *siniestros en curso* los cubre la aseguradora de origen.",
+      "etiqueta": "OJO"
+    },
+    {
+      "texto": "Aseguradoras deben avisar la renovación *20 días* antes.",
+      "etiqueta": "A QUIÉN"
+    },
+    {
+      "texto": "Aún no es ley: está en *comisiones del Senado*.",
+      "etiqueta": "PENDIENTE"
+    },
+    {
+      "texto": "Guárdalo y *síguenos* para la parte 2.",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Diputados aprueba reforma a seguros de gastos médicos · Cinco leyes, portabilidad y libre elección de médico. Falta el Senado. · 387 · votos, por unanimidad",
+    "01 · ¿Qué cambió? · Diputados aprobó una reforma a cinco leyes sobre seguros de gastos médicos mayores, contra abusos de aseguradoras y hospitales privados.\nIncluye portabilidad, libre elección de médico y precios transparentes. · Tradúcelo · Portabilidad: poder cambiarte de aseguradora sin perder tu antigüedad ni tus beneficios.",
+    "02 · ¿Cómo funcionaría la portabilidad? · La reforma establece que el asegurado pueda cambiar de aseguradora sin perder antigüedad ni beneficios. La de origen tendría 10 días máximo para dar la constancia.\nEn pólizas individuales, los siniestros en curso los cubre la de origen. · Tradúcelo · Siniestro: el evento cubierto por la póliza, como un accidente o una enfermedad.",
+    "¿A quién le aplica? · Personas con seguro de gastos médicos mayores: portabilidad y libre elección de médico · Aseguradoras: avisar la renovación 20 días antes y ofrecer un producto para mayores de 60 · Hospitales privados: publicar catálogos con precios y dar estados de cuenta diarios · Adultos mayores de 60 años: producto dirigido a ellos, con antigüedad reconocida",
+    "Aprobada en Diputados · 1 dic · de 2026 · Aún no es ley: la minuta se turnó el 2 de diciembre a comisiones del Senado.",
+    "03 · ¿Qué más trae? · Multas de 1,000 a 5,000 UMA a aseguradoras que cambien coberturas por su cuenta, suban primas sin justificación técnica o cancelen pólizas por causas no previstas.\nHospitales sin transparencia: de 58,655 a 234,620 pesos. · Tradúcelo · UMA: Unidad de Medida y Actualización, valor de referencia con el que se calculan multas.",
+    "Diputados aprobó la reforma a seguros de gastos médicos mayores; aún no es ley y sigue en el Senado. · Canal del Congreso, 04/12/2026 — Reforma a los seguros de gastos médicos mayores"
+  ]
+}
