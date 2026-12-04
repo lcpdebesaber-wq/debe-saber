@@ -25,6 +25,19 @@ def es_spam(texto: str) -> bool:
     return bool(_RX.search(texto or ""))
 
 
+# Comentarios que piden asesoría sobre su caso: te llega una respuesta sugerida para copiar (no se responde sola)
+_RX_ASESORIA = re.compile(
+    r"\b(mi caso|en mi caso|yo tengo|yo vendo|me conviene|qu[eé] hago|qu[eé] r[eé]gimen|cu[aá]nto (me toca|pago|tengo)|"
+    r"tengo que|debo|puedo|me toca|me ayudas|ay[uú]dame|asesor[ií]a)\b", re.I)
+RESPUESTA_ASESORIA = ("¡Gracias por comentar! Aquí compartimos resúmenes informativos de fuentes oficiales, no asesoría "
+                      "personal. Para tu caso, revisa el documento original (el enlace está en los comentarios o en la "
+                      "leyenda) y consulta con un contador de tu confianza o con Prodecon, que orienta gratis.")
+
+
+def pide_asesoria(texto: str) -> bool:
+    return bool(_RX_ASESORIA.search(texto or ""))
+
+
 def _reels_recientes() -> list[dict]:
     from datetime import datetime
     limite = estado.ahora() - timedelta(days=60)
@@ -59,7 +72,10 @@ def moderar() -> list[str]:
                 except Exception as e:
                     print(f"[Comentarios] no pude ocultar {c['id']}: {e}")
                 continue
-            nuevos.append(f"💬 @{c.get('username', '?')} en «{(p.get('titulo') or '')[:50]}»:\n{c.get('text', '')[:300]}")
+            aviso = f"💬 @{c.get('username', '?')} en «{(p.get('titulo') or '')[:50]}»:\n{c.get('text', '')[:300]}"
+            if pide_asesoria(c.get("text", "")):
+                aviso += f"\n\n✍️ Parece pedir asesoría. Respuesta sugerida:\n{RESPUESTA_ASESORIA}"
+            nuevos.append(aviso)
     estado.guardar("comentarios_vistos", sorted(vistos)[-5000:])
     return nuevos
 

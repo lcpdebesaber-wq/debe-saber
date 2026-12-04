@@ -91,11 +91,11 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     if config.REELS:
         try:  # formato llamativo (gancho + pantallas de 4 s); si falla, el reel clásico
             from . import diseno_video, editor, reel_llamativo
-            from .render import _variante
+            from .render import _variante, sello_de
             pub["diseno_video"] = diseno_video.elegir(pub["id"])  # control para no repetir siempre el mismo diseño
             pub["guion_video"] = pub.get("guion_video") or editor.guion_video(pub)
             reel_llamativo.renderizar(pub["guion_video"], pub["portada"].get("clase", "novedad"),
-                                      carpeta / "reel.mp4", _variante(pub), pub["diseno_video"])
+                                      carpeta / "reel.mp4", _variante(pub), pub["diseno_video"], sello_de(pub))
             pub["reel"] = "reel.mp4"
         except Exception as e:
             print(f"[Reel llamativo] {e}; uso el formato clásico")
@@ -190,7 +190,9 @@ def _publicar_pendiente(pid: str) -> None:
                 estado.guardar("historial", h)
             except Exception as e:
                 telegram.aviso(f"⚠️ Publicado, pero no pude dejar el comentario con la fuente: {_corto(e)}")
-        else:
+        elif "💬" not in pub.get("caption_final", ""):
+            # Desde el 4 dic los posts llevan pregunta de cierre y dejan los comentarios abiertos (moderados).
+            # Solo se cierran los que no traen pregunta (borradores anteriores a ese cambio).
             try:
                 instagram.desactivar_comentarios(media_id)  # carruseles educativos: comentarios cerrados
             except Exception as e:

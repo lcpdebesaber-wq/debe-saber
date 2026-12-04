@@ -61,7 +61,9 @@ Devuelve SOLO un objeto JSON válido (sin texto antes ni después) con esta form
   "fuentes": [{"nombre": "DOF, 27/11/2026 — título oficial", "url": "https://..."}],
   "verificacion": [{"afirmacion": "dato clave que aparece en los slides", "respaldo": "fragmento breve de la fuente que lo sostiene"}],
   "confianza": "alta | media",
-  "notas_para_revisor": "qué conviene revisar antes de aprobar (vacío si nada)"
+  "notas_para_revisor": "qué conviene revisar antes de aprobar (vacío si nada)",
+  "pregunta_cierre": "pregunta directa de máx. 90 caracteres para quien empieza un negocio, que se conteste con su propia situación (p. ej. «¿Ya activaste tu Buzón Tributario?», «¿Ya facturas o todavía vendes sin RFC?»); sin pedir datos personales ni montos",
+  "sello_fuente": "etiqueta corta de la fuente para ponerla en pantalla, máx. 26 caracteres: «DOF · 02 dic 2026», «SAT · 28 nov 2026», «CFF art. 29-A», «LISR art. 113-E»"
 }
 
 LAYOUTS DE SLIDE disponibles (usa el campo "layout"):
@@ -82,7 +84,8 @@ dentro de los slides.
 
 Reglas del caption: 1) primera línea = gancho; 2) 3 a 6 líneas cortas que resumen; 3) línea
 «📌 Fuente: …» con nombre oficial y URL completa; 4) línea final: «Resumen informativo, no es
-asesoría. Consulta el documento original.»; máx. 1,800 caracteres. Hashtags: entre 5 y 8, en
+asesoría. Consulta el documento original.»; máx. 1,800 caracteres. NO pongas la pregunta de cierre en el
+caption: va en «pregunta_cierre» y el sistema la agrega. Hashtags: entre 5 y 8, en
 español, sin repetir, sin marcas.
 """
 
@@ -227,8 +230,9 @@ def evaluar_relevancia(candidatos: list[dict]) -> list[dict]:
 
 def _calificar(candidatos: list[dict]) -> dict:
     lista = "\n".join(f"- id={c['id']} | {c.get('origen')} | {c.get('organismo','')} | {c['titulo']}" for c in candidatos)
-    pedido = f"""Califica cada publicación oficial del 1 al 5 según qué tanto le sirve conocerla a un
-estudiante de contaduría o a una persona que empieza a cumplir con el SAT/IMSS:
+    pedido = f"""Califica cada publicación oficial del 1 al 5 según qué tanto le sirve conocerla a una persona que
+empieza o tiene un negocio (y a un estudiante de contaduría). Pesa sobre todo si le pide HACER algo (trámite,
+plazo, nueva obligación): sin acción para ellos, máximo 3.
 5 = cambio que afecta a muchos contribuyentes o trabajadores (nuevas reglas, prórrogas, cifras como UMA,
 salario mínimo, recargos, RMF y anexos importantes); 4 = cambio relevante para un sector o tema clásico de
 estudio; 3 = técnico o de alcance muy reducido; 1-2 = administrativo, nombramientos, avisos sin efecto, e
@@ -290,10 +294,24 @@ TEXTO DE LA FUENTE (única base permitida para el contenido)
 {fuente}
 >>>
 
-Estructura sugerida: portada (etiqueta «Nuevo · {candidato.get('origen','DOF')}», fecha «{_fecha_larga()}») →
-¿Qué cambió? → ¿A quién le aplica? → ¿Desde cuándo? (layout «dato» si hay fecha o cifra clara) →
-algo que conviene saber (plazo, requisito, excepción) si la fuente lo dice → cierre.
-En el cierre, «fuente» = origen, fecha y título oficial abreviado.
+NO COMPITAS EN RESUMIR: COMPITE EN «QUÉ HAGO YO CON ESTO». Formato fijo de noticia, siempre igual (5 slides):
+1. portada: el cambio en el titular; si la fuente trae una fecha clara (entrada en vigor o fecha límite), ponla en
+   «cifra» (día, p. ej. "31") y «unidad» (p. ej. "de diciembre"). Sin fecha clara, solo titular.
+2. «Qué cambió y cuándo»: layout «dato» (etiqueta «Desde» / «Fecha límite», la fecha y en «texto» el cambio en una
+   frase) si hay fecha; si no, layout «punto» con pregunta «¿Qué cambió?».
+3. «¿A quién le afecta?»: layout «lista» con 2 a 4 perfiles concretos y por qué, empezando por quien tiene o empieza
+   un negocio (vende por redes, persona física con actividad empresarial, RESICO, quien tiene su primer empleado…).
+   Incluye estudiantes o contadores solo si la fuente lo justifica.
+4. «¿Qué haces tú?»: layout «punto», pregunta «¿Qué haces tú?». En «texto», la acción concreta que la
+   fuente pide o permite (trámite, revisión, plazo) y antes de qué fecha, dicha como información («Si te aplica,
+   tienes hasta el… para…»), nunca como consejo personal. En «recuadro_titulo» «Antes del» y en «recuadro» la fecha
+   y el lugar (portal, módulo) si la fuente los dice. Si la fuente no pide ninguna acción, pon lo que conviene
+   revisar para saber si te aplica.
+5. cierre: «en_corto» = la acción en una línea; «fuente» = origen, fecha y título oficial abreviado.
+
+FILTRO: además del JSON normal, agrega "accion_para_quien_empieza": "si" | "no" y "razon_accion" (máx. 15 palabras).
+Es "no" cuando la noticia no cambia nada de lo que tiene que hacer una persona que empieza o tiene un negocio
+(informes de finanzas públicas, deuda, tarifas de aeropuertos, nombramientos…). Aun así redacta el carrusel.
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
     global TAREA
@@ -306,6 +324,11 @@ En el cierre, «fuente» = origen, fecha y título oficial abreviado.
     pub["tipo"] = "cambio"
     pub["origen"] = candidato.get("origen") or "DOF"
     pub["fecha_fuente"] = candidato.get("fecha", "")
+    if str(pub.get("accion_para_quien_empieza", "si")).lower().startswith("n"):
+        # Filtro «qué hago yo con esto»: no se descarta solo; Beto decide con el aviso en el borrador
+        pub.setdefault("alertas", []).append(
+            "Sin acción para quien empieza un negocio" + (f" ({pub['razon_accion']})" if pub.get("razon_accion") else "")
+            + ". Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve.")
     pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
     return validar(pub)
 
@@ -405,6 +428,21 @@ LIMITES = {"titulo": 80, "subtitulo": 110, "pregunta": 60, "texto": 300, "recuad
 LIMITES_PORTADA = {"cifra": 6, "unidad": 26}
 
 
+def _con_pregunta(caption: str, pregunta: str) -> str:
+    """Pregunta directa al final del post (antes del aviso «Resumen informativo»), para generar comentarios y
+    saber qué tema repetir. Si ya está, no la duplica."""
+    pregunta = re.sub(r"\s+", " ", str(pregunta or "")).strip().strip("«»\"")
+    if not pregunta or "💬" in caption:
+        return caption
+    pregunta = pregunta[:110]
+    linea = f"💬 {pregunta} Cuéntanos en los comentarios."
+    lineas = caption.splitlines()
+    for i, l in enumerate(lineas):
+        if l.strip().lower().startswith("resumen informativo"):
+            return "\n".join(lineas[:i] + [linea, ""] + lineas[i:]).strip()
+    return f"{caption}\n\n{linea}".strip()
+
+
 def validar(pub: dict) -> dict:
     slides = [s for s in pub.get("slides", []) if isinstance(s, dict) and s.get("layout")]
     if len(slides) < 3:
@@ -443,7 +481,8 @@ def validar(pub: dict) -> dict:
         if len(t) > 2 and t.lower() not in [x.lower() for x in tags]:
             tags.append(t)
     pub["hashtags"] = (tags + ["#DebeSaber"])[:9] if "#DebeSaber" not in tags else tags[:9]
-    caption = pub.get("caption", "").strip()
+    caption = _con_pregunta(pub.get("caption", "").strip(), pub.get("pregunta_cierre", ""))
+    pub["caption"] = caption
     pub["caption_final"] = f"{caption}\n\n{' '.join(pub['hashtags'])}"[:2200]
     return pub
 

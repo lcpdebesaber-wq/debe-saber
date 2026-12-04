@@ -50,12 +50,35 @@ def tema_de(layout: str, clase: str, variante: int = 0) -> str:
 PORTADA_POR_DEFECTO = {"clase": "novedad", "tag": "Debe saber", "num": "", "hashtag": "#DebeSaber"}
 
 
-def html_de_slide(slide: dict, n: int, total: int, portada: dict | None = None, variante: int = 0) -> str:
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def sello_de(publicacion: dict) -> str:
+    """Texto corto del sello de fuente («DOF · 03 dic 2026», «CFF art. 29-A»). Vacío si el sello está apagado."""
+    if not (config.SELLO_FUENTE or publicacion.get("forzar_sello")):
+        return ""
+    s = re.sub(r"\s+", " ", str(publicacion.get("sello_fuente") or "")).strip()
+    if not s:
+        origen = str(publicacion.get("origen") or "").strip()
+        m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", str(publicacion.get("fecha_fuente") or ""))
+        if origen and origen.lower() not in ("otro", "oficial") and m:
+            s = f"{origen} · {int(m[1]):02d} {MESES[int(m[2]) - 1]} {m[3]}"
+        elif origen and origen.lower() not in ("otro", "oficial"):
+            s = origen
+        else:  # «DOF, 03/12/2026 — título…» → «DOF · 03 dic 2026»
+            nombre = str(((publicacion.get("fuentes") or [{}])[0]).get("nombre", ""))
+            m = re.match(r"\s*([A-ZÁÉÍÓÚÑ][\w.\- ]{1,14}?)[,·\s]+(\d{1,2})/(\d{1,2})/(\d{4})", nombre)
+            s = f"{m[1].strip()} · {int(m[2]):02d} {MESES[int(m[3]) - 1]} {m[4]}" if m else nombre.split("—")[0].strip(" ,")
+    return s[:26]
+
+
+def html_de_slide(slide: dict, n: int, total: int, portada: dict | None = None, variante: int = 0,
+                  sello: str = "") -> str:
     if slide.get("layout") not in LAYOUTS:
         raise ValueError(f"Layout desconocido: {slide.get('layout')}")
     portada = portada or PORTADA_POR_DEFECTO
     return _env.get_template("slide.html.j2").render(
-        slide=slide, n=n, total=total, usuario=config.USUARIO_IG, portada=portada,
+        slide=slide, n=n, total=total, usuario=config.USUARIO_IG, portada=portada, sello=sello,
         tema=tema_de(slide["layout"], portada.get("clase", "novedad"), variante)
     )
 
@@ -83,8 +106,8 @@ def renderizar(publicacion: dict, carpeta_salida: Path) -> list[Path]:
         pagina = navegador.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         for i, slide in enumerate(slides, start=1):
             tmp = PLANTILLAS / f"_tmp_{os.getpid()}.html"
-            tmp.write_text(html_de_slide(slide, i, len(slides), publicacion.get("portada"), _variante(publicacion)),
-                           encoding="utf-8")
+            tmp.write_text(html_de_slide(slide, i, len(slides), publicacion.get("portada"), _variante(publicacion),
+                                         sello_de(publicacion)), encoding="utf-8")
             pagina.goto(tmp.resolve().as_uri())
             pagina.evaluate("document.fonts.ready")
             pagina.wait_for_timeout(150)

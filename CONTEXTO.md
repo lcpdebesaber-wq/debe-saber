@@ -55,7 +55,11 @@ Estado: carpeta estado/ (JSON) y media/ (imágenes y videos) dentro del propio r
 2. El bot lista la carpeta (sin gastar tokens), separa las noticias y por cada una nueva pregunta en Telegram:
    **«¿La desarrollo?» → [📝 Desarrollar] [✋ No]**. Si ya se publicó algo igual, lo advierte (🔁).
 3. Con **Desarrollar**, Claude redacta el carrusel **solo con el texto del archivo** (sin buscar en internet) y el
-   bot genera las imágenes y el video. Llega como **borrador** con [✅ Publicar] [🔁 Rehacer] [🗑 Descartar]
+   bot genera las imágenes y el video. **Formato fijo de noticia (desde el 4 dic):** portada con el cambio y la
+   fecha → qué cambió y cuándo → ¿a quién le afecta? (primero quien tiene o empieza un negocio) → **¿Qué haces tú?**
+   (acción y fecha límite, según la fuente) → cierre. Si la noticia no pide ninguna acción a quien empieza un
+   negocio, el borrador llega con el aviso ⚠️ «Sin acción para quien empieza un negocio» para que Beto decida
+   (descartar o pedir versión «En corto»). Llega como **borrador** con [✅ Publicar] [🔁 Rehacer] [🗑 Descartar]
    (o se responde al mensaje con correcciones).
 4. Al aprobar, toma el siguiente horario libre (o sale ya con **⚡ Publicar ahora**).
 5. Se publica en Instagram: **carrusel + Reel**, y un **comentario con el enlace a la fuente oficial** (solo noticias).
@@ -108,6 +112,13 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   - Si falla, se usa el reel clásico (`bot/reel.py`), también a **4 s por lámina** y con la apertura del control.
   - **Sin voz por ahora.** Se probó una voz con Piper (`bot/voz.py`, comando `muestra_voz`). Opciones pendientes de
     decisión: voz de Beto modificada (cambio de tono o IA tipo ElevenLabs) + sincronización con Whisper.
+- **Pregunta de cierre (desde el 4 dic):** cada post lleva al final de la leyenda una pregunta directa para quien
+  empieza un negocio («💬 ¿Ya activaste tu Buzón Tributario? Cuéntanos en los comentarios.»), también en el texto de
+  TikTok. Por eso los carruseles educativos ya **no se cierran a comentarios** (siguen moderados). Si un comentario
+  parece pedir asesoría personal, el aviso de Telegram trae una respuesta sugerida para copiar (no se responde sola).
+- **Sello de la fuente en pantalla (aprobado el 4 dic, ACTIVO):** etiqueta «FUENTE DOF · 03 dic 2026» arriba de cada
+  lámina, junto al contador, y abajo de la zona de texto en cada pantalla del video. Se apaga con la variable
+  `SELLO_FUENTE=no`. Muestra de referencia: `muestras/ejemplo_sello.json` (noticia STPS ya publicada; no reenviar).
 - **Leyendas:** texto con fuentes. En TikTok el texto es corto, con hashtags propios y sin enlaces («Fuente oficial
   en el perfil de Instagram»).
 
@@ -144,6 +155,7 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
 - Historias **desactivadas** (`HISTORIA_ACTIVA=no`). TikTok en modo `manual`.
 - 30 min entre noticias.
 - `MAX_TOKENS_LECTURA=7000` (bajado el 1 dic para ahorrar).
+- `SELLO_FUENTE=si` (sello de la fuente en pantalla, activo desde el 4 dic).
 
 **Workflows** (`.github/workflows/`):
 - `revisar.yml`: el bot continuo. Se reprograma solo; tiene además un cron cada 30 min como respaldo.
@@ -235,6 +247,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 3 dic | Los videos usan los colores de su carrusel. Más tarde, **formato llamativo de video** (2 s por pantalla) para Reel y TikTok, aplicado a todos los videos. |
 | 3 dic | Regla de **aviso de costo alto** antes de proceder. Se creó este archivo de contexto. |
 | 4 dic | Videos de TikTok y Reels a **4 s por pantalla/imagen** (antes 2 s). **Diseño rotativo con control** para que no todos inicien con la misma pantalla oscura ni se vean iguales. |
+| 4 dic | **Estrategia «qué hago yo con esto»** (evaluada con Beto): formato fijo de noticia en 3 partes (qué cambió y cuándo, a quién le afecta, qué haces tú antes de la fecha), filtro de noticias sin acción para emprendedores (aviso, no descarte automático), pregunta directa al cierre de cada post y comentarios abiertos en todos los carruseles, respuesta sugerida para quien pide asesoría. Sello de la fuente en pantalla: muestra aprobada y activado el mismo día. **Pospuesto:** dividir público por plataforma (Instagram dueños/contadores, TikTok estudiantes): se revisa cuando haya datos de retención; por ahora un solo público (quien empieza un negocio) y solo cambia la leyenda en TikTok. Métrica principal: guardados, compartidos y comentarios, evaluados por bloques de 2-3 semanas. |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 
 ## 10. Pendientes y decisiones abiertas
@@ -252,6 +265,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | Desde | Pendiente |
 |---|---|
 | 30 nov | Aprobación de la auditoría de TikTok, para pasar a publicación automática (ver §4) |
+| 4 dic | Medir 2-3 semanas el formato «qué haces tú» y la pregunta de cierre: guardados, compartidos y comentarios por post; decidir entonces si se divide el público por plataforma |
 | 3 dic | Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar. Desde el 4 dic los videos son de 4 s por pantalla: comparar contra los de 2 s |
 
 **Para más adelante:** conectores de monetización (servicio de correo, Google Drive para la guía, plugin de Marketing).

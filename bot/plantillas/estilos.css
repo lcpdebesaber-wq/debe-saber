@@ -181,3 +181,12 @@ p { font-size: 40px; line-height: 1.38; }
 .oscuro.dato .cifra, .salvia.dato .cifra { color: var(--lima); }
 /* El recuadro «Tradúcelo/Ojo» siempre es claro: su resaltado va en verde con letra oscura, sea cual sea el fondo */
 .punto-slide .caja mark { background: var(--lima); color: var(--tinta); padding: 0 10px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* ---------- Sello de la fuente oficial (arriba, junto al contador) ---------- */
+.top-d { display: flex; align-items: center; gap: 22px; }
+.sello-f { display: inline-flex; align-items: center; gap: 12px; padding: 10px 20px 10px 16px; border-radius: 14px;
+  background: var(--tinta); color: var(--blanco); font-family: "Inter"; font-weight: 700; font-size: 24px; white-space: nowrap; }
+.sello-f svg { color: var(--lima); flex: 0 0 auto; }
+.sello-f b { color: var(--lima); font-size: 18px; letter-spacing: 2px; text-transform: uppercase; }
+/* En fondos oscuros, el sello va con borde lima para no perderse en la tinta */
+.oscuro .sello-f, .s-novedad .sello-f { background: transparent; border: 3px solid var(--lima); padding: 7px 17px 7px 13px; }

@@ -203,7 +203,7 @@ def texto_manual(caption: str) -> str:
     """Texto corto para TikTok: las primeras ideas del caption + hashtags propios de TikTok."""
     import re
     lineas = [l.strip() for l in caption.splitlines()
-              if l.strip() and not l.strip().startswith("#") and "link en bio" not in l.lower()
+              if l.strip() and not l.strip().startswith(("#", "💬")) and "link en bio" not in l.lower()
               and not l.lower().startswith(("fuente", "resumen informativo"))]
     cuerpo = ""
     for l in lineas:
@@ -211,6 +211,9 @@ def texto_manual(caption: str) -> str:
             break
         cuerpo += l + "\n"
     cuerpo = re.sub(r"https?://\S+", "", cuerpo).strip()
+    pregunta = next((l.strip() for l in caption.splitlines() if l.strip().startswith("💬")), "")
+    if pregunta and pregunta not in cuerpo:
+        cuerpo = f"{cuerpo}\n\n{pregunta}"  # la pregunta de cierre también va en TikTok
     return f"{cuerpo}\n\nFuente oficial en el perfil de Instagram @debesaber.mx\n{ETIQUETAS_TIKTOK}"
 
 

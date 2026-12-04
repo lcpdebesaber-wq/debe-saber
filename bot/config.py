@@ -127,6 +127,9 @@ TIKTOK_PRIVACIDAD = os.environ.get("TIKTOK_PRIVACIDAD") or "SELF_ONLY"
 TIKTOK_MODO = (os.environ.get("TIKTOK_MODO") or "manual").lower()
 TIKTOK_REDIRECT = os.environ.get("TIKTOK_REDIRECT") or "https://lcpdebesaber-wq.github.io/debe-saber/tiktok.html"
 REELS = (os.environ.get("REELS") or "si").lower() not in ("no", "0", "false")
+# Sello de la fuente oficial en cada lámina y pantalla de video («DOF · 03 dic 2026»). Aprobado por Beto el 4 dic 2026;
+# se puede apagar con la variable SELLO_FUENTE=no.
+SELLO_FUENTE = (os.environ.get("SELLO_FUENTE") or "si").lower() in ("si", "sí", "1", "true")
 REEL_EN_FEED = (os.environ.get("REEL_EN_FEED") or "no").lower() in ("si", "sí", "1", "true")
 
 # --- Imágenes públicas: Instagram descarga las fotos desde una URL pública ---

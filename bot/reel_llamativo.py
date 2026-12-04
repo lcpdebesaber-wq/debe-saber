@@ -20,6 +20,7 @@ W, H, FPS = 1080, 1920, 30
 SEG_PANTALLA = 4.0
 FUENTES = Path(__file__).parent / "plantillas" / "fuentes"
 F_TIT = str(FUENTES / "bricolage-grotesque-latin-800-normal.ttf")
+F_SELLO = str(FUENTES / "inter-latin-700-normal.ttf")
 C = {"tinta": (21, 25, 30), "lima": (184, 230, 46), "blanco": (255, 255, 255), "salvia": (95, 122, 106),
      "salviac": (163, 178, 168)}
 TEMAS = {  # fondo, texto, resaltado(fondo, texto), etiqueta(fondo, texto)
@@ -137,11 +138,20 @@ def _cuadro(esc, t, pos, tam):
         capa = cz.crop((ox, oy, ox + W, oy + H))
     img.paste(capa, (0, 0), capa)
     d = ImageDraw.Draw(img)
+    if esc.get("sello"):  # sello de la fuente oficial, abajo de la zona del texto y fuera de los botones de TikTok
+        fs, fb = ImageFont.truetype(F_SELLO, 32), ImageFont.truetype(F_SELLO, 24)
+        etq_s = "FUENTE"
+        ws = 24 + fb.getlength(etq_s) + 16 + fs.getlength(esc["sello"]) + 26
+        y = Y1 + 30
+        d.rounded_rectangle((X0, y, X0 + ws, y + 62), radius=16, fill=ef)
+        d.text((X0 + 24, y + 19), etq_s, font=fb, fill=et)
+        d.text((X0 + 24 + fb.getlength(etq_s) + 16, y + 13), esc["sello"], font=fs, fill=et)
     d.rectangle((90, 215, 90 + (W - 180) * min(t / SEG_PANTALLA, 1), 221), fill=rf if tema != "lima" else C["tinta"])
     return img
 
 
-def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | None = None) -> list[dict]:
+def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | None = None,
+            sello: str = "") -> list[dict]:
     """Asigna colores: el gancho con el color de apertura elegido (o el de la sección si no hay diseño) y el resto
     en ciclo, sin repetir el color de la pantalla de al lado."""
     diseno = diseno or {}
@@ -159,13 +169,14 @@ def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | Non
                 k += 1
                 tema = ciclo[k % len(ciclo)]
             k += 1
-        out.append({**g, "tema": tema, "gancho": i == 0, "entrada": entrada})
+        out.append({**g, "tema": tema, "gancho": i == 0, "entrada": entrada, "sello": sello})
         previo = tema
     return out
 
 
-def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, diseno: dict | None = None) -> Path:
-    escs = escenas(guion, clase, variante, diseno)
+def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, diseno: dict | None = None,
+               sello: str = "") -> Path:
+    escs = escenas(guion, clase, variante, diseno, sello)
     total = SEG_PANTALLA * len(escs)
     musica = config.RAIZ / "bot" / "audio" / "fondo.m4a"
     destino.parent.mkdir(parents=True, exist_ok=True)

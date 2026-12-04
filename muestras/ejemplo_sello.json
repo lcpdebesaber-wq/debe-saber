@@ -1,0 +1,25 @@
+{
+  "id": "muestra-sello",
+  "tipo": "cambio",
+  "forzar_sello": true,
+  "origen": "DOF",
+  "fecha_fuente": "03/12/2026",
+  "sello_fuente": "DOF · 03 dic 2026",
+  "portada": {"clase": "novedad", "tag": "Noticia", "num": "", "hashtag": "#DebeSaber"},
+  "slides": [
+    {"layout": "portada", "titulo": "¿Tu personal trabaja **de pie**? Tienes que darle silla", "subtitulo": "La STPS publicó nuevas reglas sobre sillas con respaldo y descansos.", "cifra": "90", "unidad": "días para cumplir"},
+    {"layout": "dato", "etiqueta": "Entran en vigor", "cifra": "90", "unidad": "días", "texto": "Después de publicarse en el DOF (3 dic 2026). Quien emplea debe dar **sillas con respaldo** a quien trabaja de pie."},
+    {"layout": "lista", "titulo": "¿A quién le **afecta**?", "items": ["Negocios de **comercio** y servicios con personal que atiende de pie", "Industrias, cuando la naturaleza del trabajo lo permita", "Solo si alguien de tu personal hace sus tareas **de pie**"]},
+    {"layout": "punto", "numero": "03", "pregunta": "¿Qué haces **tú**?", "texto": "Si te aplica, revisa con el Anexo Único si tu negocio está obligado. Nadie debe pasar más de **2.5 horas** de pie seguidas y las pausas son de al menos 10 minutos.", "recuadro_titulo": "Antes del", "recuadro": "Plazo de 90 días desde el 3 dic 2026. Deja las medidas por escrito en tu Reglamento Interior."},
+    {"layout": "cierre", "en_corto": "Si tienes personal que trabaja de pie: **sillas con respaldo** y pausas de 10 minutos, en un plazo de 90 días.", "fuente": "DOF · STPS · 03/12/2026 — Disposiciones sobre factores de riesgo para personas trabajadoras en bipedestación"}
+  ],
+  "guion_video": [
+    {"texto": "¿Tu personal trabaja *de pie*?", "etiqueta": ""},
+    {"texto": "La STPS publicó reglas: *sillas con respaldo*.", "etiqueta": "NUEVO"},
+    {"texto": "Aplica a comercio y *servicios* con personal de pie.", "etiqueta": "A QUIÉN"},
+    {"texto": "Máximo *2.5 horas* de pie seguidas.", "etiqueta": "DATO"},
+    {"texto": "Pausas de al menos *10 minutos*.", "etiqueta": "DATO"},
+    {"texto": "Tienes *90 días* desde el 3 de diciembre.", "etiqueta": "QUÉ HACES"},
+    {"texto": "*Guárdalo* y compártelo con quien tiene negocio.", "etiqueta": ""}
+  ]
+}
