@@ -336,6 +336,23 @@
       "ig_media_id": "17968186344237076",
       "permalink": "https://www.instagram.com/p/Dgf1PpeD19Y/",
       "ig_reel_id": "17919656220555148"
+    },
+    {
+      "id": "20261204-070642",
+      "fecha": "2026-12-04T07:11-06:00",
+      "tipo": "cambio",
+      "tema": "69-b listado definitivo",
+      "titulo": "SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 04/12/2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806624&fecha=04/12/2026"
+        }
+      ],
+      "ig_media_id": "18123024337769058",
+      "permalink": "https://www.instagram.com/p/Dghx_NPjYSN/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17946104238384691"
     }
   ],
   "fuentes_vistas": [
@@ -433,7 +450,8 @@
     "cómo darte de alta en el RFC por internet",
     "traspasos afore",
     "tua aicm 2027",
-    "facturar con el régimen fiscal equivocado"
+    "facturar con el régimen fiscal equivocado",
+    "69-b listado definitivo"
   ],
   "urls_vistas": [
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
