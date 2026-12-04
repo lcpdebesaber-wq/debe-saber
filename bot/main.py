@@ -89,12 +89,21 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     imagenes = render.renderizar(pub, carpeta)
     pub["imagenes"] = [p.name for p in imagenes]
     if config.REELS:
-        try:
-            from . import reel
-            reel.renderizar(pub, imagenes, carpeta / "reel.mp4")
+        try:  # formato llamativo (gancho + pantallas de 2 s); si falla, el reel clásico
+            from . import editor, reel_llamativo
+            from .render import _variante
+            pub["guion_video"] = pub.get("guion_video") or editor.guion_video(pub)
+            reel_llamativo.renderizar(pub["guion_video"], pub["portada"].get("clase", "novedad"),
+                                      carpeta / "reel.mp4", _variante(pub))
             pub["reel"] = "reel.mp4"
         except Exception as e:
-            print(f"[Reel] no se pudo generar: {e}")
+            print(f"[Reel llamativo] {e}; uso el formato clásico")
+            try:
+                from . import reel
+                reel.renderizar(pub, imagenes, carpeta / "reel.mp4")
+                pub["reel"] = "reel.mp4"
+            except Exception as e2:
+                print(f"[Reel] no se pudo generar: {e2}")
     pub["textos_alt"] = [_texto_alt(s) for s in pub["slides"]]
     (carpeta / "publicacion.json").write_text(json.dumps(pub, ensure_ascii=False, indent=2), encoding="utf-8")
     mensaje_id = telegram.enviar_borrador(pub, imagenes, candidato)
