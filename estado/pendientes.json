@@ -3712,5 +3712,221 @@
       "razon": "noticia de tu carpeta (2026-12-04-0630-revision.md)"
     },
     "programado_para": "2026-12-04T19:00-06:00"
+  },
+  "20261204-092434": {
+    "creado": "2026-12-04T09:25-06:00",
+    "estado": "esperando",
+    "mensaje_id": 519,
+    "publicacion": {
+      "titulo_interno": "STPS: nuevas disposiciones para que quienes trabajan de pie tengan sillas con respaldo (sustituyen a las de jul 2025)",
+      "tema": "trabajo en bipedestación",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Trabajar de pie: nuevas reglas para tener silla",
+          "subtitulo": "La STPS publicó disposiciones que sustituyen a las de julio de 2025",
+          "cifra": "90",
+          "unidad": "días tras publicarse"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "La STPS publicó en el DOF nuevas disposiciones para quienes trabajan **de pie**. Sustituyen a las de julio de 2025, ajustadas para facilitar su cumplimiento.\nLa regla central: quien emplea debe proporcionar asientos o sillas con respaldo.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Bipedestación es trabajar de pie. Estática: casi sin moverte. Dinámica: con más desplazamientos."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le aplica?",
+          "items": [
+            "Centros de trabajo de **servicios**, comercio o similares, en todo el país",
+            "Establecimientos industriales, cuando lo permita la naturaleza del trabajo",
+            "Solo si hay personas trabajadoras que hacen sus tareas de pie",
+            "Cada empleador revisa si es sujeto obligado con el Anexo Único de las disposiciones"
+          ]
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "90",
+          "unidad": "días",
+          "texto": "Después de su publicación en el DOF (3 dic 2026). Ese día dejan de valer las disposiciones del 17 de julio de 2025."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué marcan sobre los descansos?",
+          "texto": "Nadie debe pasar más de **2.5 horas** de pie seguidas, ni siquiera con horas extra. Los descansos periódicos son de al menos **10 minutos**.\nEl tiempo de ir a la silla y volver al puesto no cuenta como descanso.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Si la silla está en el propio puesto de trabajo, no aplican los descansos periódicos."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Otras obligaciones de quien emplea",
+          "items": [
+            "Informar a su personal los riesgos de trabajar de pie y las medidas de prevención",
+            "Dejar las medidas por escrito en el **Reglamento Interior** del centro de trabajo",
+            "Señalizar las áreas de sillas cuando estén fuera del puesto de trabajo",
+            "Canalizar a atención médica si hay molestias que puedan ligarse a esa postura"
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Quien trabaja de pie debe tener sillas con respaldo y pausas de al menos 10 minutos. Las reglas aplican **90 días** después de publicarse.",
+          "fuente": "DOF · STPS · 03/12/2026 — Disposiciones sobre los factores de riesgos de trabajo… personas trabajadoras en bipedestación"
+        }
+      ],
+      "caption": "Si trabajas de pie, esta publicación del DOF te interesa 🪑\n\nLa STPS publicó nuevas disposiciones sobre sillas con respaldo para personas que trabajan de pie.\nSustituyen a las del 17 de julio de 2025.\nAplican en servicios, comercio o similares, y en establecimientos industriales cuando lo permita la naturaleza del trabajo.\nNadie debe pasar más de 2.5 horas de pie seguidas; los descansos son de al menos 10 minutos.\nEntran en vigor 90 días después de su publicación (3 dic 2026).\n\n📌 Fuente: DOF, 03/12/2026 — DISPOSICIONES sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación en los sectores de servicios, comercio, centros de trabajo análogos, y en establecimientos industriales, cuando lo permita la naturaleza del trabajo. https://dof.gob.mx/nota_detalle.php?codigo=5806460&fecha=03/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberDOF",
+        "#DerechoLaboral",
+        "#LeyFederalDelTrabajo",
+        "#DOF",
+        "#STPS",
+        "#SeguridadEnElTrabajo",
+        "#Bipedestación",
+        "#DerechosLaborales",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 03/12/2026 — DISPOSICIONES sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación en los sectores de servicios, comercio, centros de trabajo análogos, y en establecimientos industriales, cuando lo permita la naturaleza del trabajo",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806460&fecha=03/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Las nuevas disposiciones sustituyen a las publicadas el 17 de julio de 2025",
+          "respaldo": "Segundo transitorio: se abrogan las Disposiciones… publicadas en el Diario Oficial de la Federación del 17 de julio de 2025."
+        },
+        {
+          "afirmacion": "Los ajustes buscan facilitar el cumplimiento",
+          "respaldo": "la necesidad de realizar adecuaciones a las referidas Disposiciones, a fin de facilitar el debido cumplimiento por los sujetos obligados"
+        },
+        {
+          "afirmacion": "La persona empleadora debe proporcionar asientos o sillas con respaldo a quien trabaja de pie",
+          "respaldo": "Primera. Objeto: …las personas empleadoras provean el número suficiente y tipo de asientos o sillas con respaldo… en bipedestación estática o dinámica."
+        },
+        {
+          "afirmacion": "Aplican en servicios, comercio o análogos y en establecimientos industriales cuando lo permita la naturaleza del trabajo, en todo el territorio nacional",
+          "respaldo": "Segunda. Campo de aplicación: obligatorias dentro del territorio nacional para todos los centros de trabajo de los sectores de servicios, comercio o análogos y en establecimientos industriales cuando lo permita la naturaleza del trabajo"
+        },
+        {
+          "afirmacion": "Cada empleador determina si es sujeto obligado con el Anexo Único",
+          "respaldo": "Quinta, I: Determinar, de acuerdo con el Anexo Único de estas Disposiciones, si el centro de trabajo es sujeto obligado para su cumplimiento."
+        },
+        {
+          "afirmacion": "Definiciones de bipedestación estática y dinámica",
+          "respaldo": "Cuarta: estática, de pie y prácticamente sin moverse o con desplazamientos mínimos; dinámica, con desplazamientos más amplios y continuos."
+        },
+        {
+          "afirmacion": "Máximo 2.5 horas de pie, incluso con horas extra, y descansos de al menos 10 minutos",
+          "respaldo": "Quinta, III: En ningún caso… por más de dos horas y media, aun en aquellas jornadas… horas extraordinarias. Los descansos periódicos deberán ser, por lo menos de 10 minutos."
+        },
+        {
+          "afirmacion": "Si la silla está en el puesto de trabajo no aplican los descansos periódicos",
+          "respaldo": "Quinta, VII, b: …cuando se instalen en los puestos de trabajo. En esta circunstancia no aplican los descansos periódicos."
+        },
+        {
+          "afirmacion": "El tiempo de traslado a la silla no cuenta como descanso",
+          "respaldo": "Quinta, VIII: Los tiempos de descanso no contemplan los de traslado de la persona trabajadora desde su puesto de trabajo hasta el lugar de ubicación del asiento"
+        },
+        {
+          "afirmacion": "Informar riesgos, asentar medidas en el Reglamento Interior, señalizar y canalizar a atención médica",
+          "respaldo": "Quinta, IV, IX, X y XI"
+        },
+        {
+          "afirmacion": "Entran en vigor 90 días después de su publicación en el DOF (publicada el 3 dic 2026)",
+          "respaldo": "Primero transitorio: entrarán en vigor a los 90 días de su publicación en el Diario Oficial de la Federación. Fecha DOF: 03/12/2026."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) La fuente no da una fecha calendario de entrada en vigor, solo «a los 90 días de su publicación»; por eso los slides no la calculan. Contando días naturales desde el 3 dic 2026 saldría alrededor del 3 de marzo de 2027, pero conviene confirmarlo antes de publicar una fecha exacta. 2) En el texto recibido el Anexo Único aparece vacío (solo una línea); los slides solo dicen que el empleador lo usa para determinar si es sujeto obligado, sin describir su contenido. Revisar el anexo en el DOF. 3) La fecha de publicación en el DOF es 03/12/2026; el «4 dic 2026» de la portada es la fecha de nuestra publicación (la impresión de la fuente es del 4/12/26). 4) La fuente no detalla qué cambió frente a las disposiciones de 2025 (solo dice que se hicieron adecuaciones); no se comparan ambos textos. 5) Las obligaciones de las personas trabajadoras (Sexta) no caben en los slides; solo se resumen en la fuente.",
+      "tipo": "cambio",
+      "origen": "DOF",
+      "fecha_fuente": "03/12/2026",
+      "caption_final": "Si trabajas de pie, esta publicación del DOF te interesa 🪑\n\nLa STPS publicó nuevas disposiciones sobre sillas con respaldo para personas que trabajan de pie.\nSustituyen a las del 17 de julio de 2025.\nAplican en servicios, comercio o similares, y en establecimientos industriales cuando lo permita la naturaleza del trabajo.\nNadie debe pasar más de 2.5 horas de pie seguidas; los descansos son de al menos 10 minutos.\nEntran en vigor 90 días después de su publicación (3 dic 2026).\n\n📌 Fuente: DOF, 03/12/2026 — DISPOSICIONES sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación en los sectores de servicios, comercio, centros de trabajo análogos, y en establecimientos industriales, cuando lo permita la naturaleza del trabajo. https://dof.gob.mx/nota_detalle.php?codigo=5806460&fecha=03/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberDOF #DerechoLaboral #LeyFederalDelTrabajo #DOF #STPS #SeguridadEnElTrabajo #Bipedestación #DerechosLaborales #DebeSaber",
+      "id": "20261204-092434",
+      "portada": {
+        "clase": "novedad",
+        "tag": "DOF",
+        "num": "3 dic",
+        "hashtag": "#DebeSaberDOF"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "deslizar",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Trabajas *de pie* y NO tienes *silla*?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "La *STPS* publicó nuevas reglas en el *DOF*.",
+          "etiqueta": "QUÉ PASÓ"
+        },
+        {
+          "texto": "Quien emplea debe dar *sillas* con *respaldo*.",
+          "etiqueta": "CLAVE"
+        },
+        {
+          "texto": "Aplica a *servicios* y *comercio*, en todo el país.",
+          "etiqueta": "APLICA"
+        },
+        {
+          "texto": "Las de julio de 2025 dejan de valer a los *90 días*.",
+          "etiqueta": "VIGENCIA"
+        },
+        {
+          "texto": "Nadie pasa más de *2.5 horas* de pie seguidas.",
+          "etiqueta": "LÍMITE"
+        },
+        {
+          "texto": "Descansos de al menos *10 minutos*. Ir a la silla no cuenta.",
+          "etiqueta": "DESCANSO"
+        },
+        {
+          "texto": "Informa riesgos y medidas; anótalas en el *Reglamento Interior*.",
+          "etiqueta": "OBLIGA"
+        },
+        {
+          "texto": "Guárdalo y *síguenos* para la parte 2.",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Trabajar de pie: nuevas reglas para tener silla · La STPS publicó disposiciones que sustituyen a las de julio de 2025 · 90 · días tras publicarse",
+        "01 · ¿Qué cambió? · La STPS publicó en el DOF nuevas disposiciones para quienes trabajan de pie. Sustituyen a las de julio de 2025, ajustadas para facilitar su cumplimiento.\nLa regla central: quien emplea debe proporcionar asientos o sillas con respaldo. · Tradúcelo · Bipedestación es trabajar de pie. Estática: casi sin moverte. Dinámica: con más desplazamientos.",
+        "¿A quién le aplica? · Centros de trabajo de servicios, comercio o similares, en todo el país · Establecimientos industriales, cuando lo permita la naturaleza del trabajo · Solo si hay personas trabajadoras que hacen sus tareas de pie · Cada empleador revisa si es sujeto obligado con el Anexo Único de las disposiciones",
+        "Entra en vigor · 90 · días · Después de su publicación en el DOF (3 dic 2026). Ese día dejan de valer las disposiciones del 17 de julio de 2025.",
+        "02 · ¿Qué marcan sobre los descansos? · Nadie debe pasar más de 2.5 horas de pie seguidas, ni siquiera con horas extra. Los descansos periódicos son de al menos 10 minutos.\nEl tiempo de ir a la silla y volver al puesto no cuenta como descanso. · Ojo · Si la silla está en el propio puesto de trabajo, no aplican los descansos periódicos.",
+        "Otras obligaciones de quien emplea · Informar a su personal los riesgos de trabajar de pie y las medidas de prevención · Dejar las medidas por escrito en el Reglamento Interior del centro de trabajo · Señalizar las áreas de sillas cuando estén fuera del puesto de trabajo · Canalizar a atención médica si hay molestias que puedan ligarse a esa postura",
+        "Quien trabaja de pie debe tener sillas con respaldo y pausas de al menos 10 minutos. Las reglas aplican 90 días después de publicarse. · DOF · STPS · 03/12/2026 — Disposiciones sobre los factores de riesgos de trabajo… personas trabajadoras en bipedestación"
+      ]
+    },
+    "candidato": {
+      "id": "pdf1204092349",
+      "origen": "DOF",
+      "organismo": "Secretaría del Trabajo y Previsión Social (STPS)",
+      "titulo": "DISPOSICIONES sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación en los sectores de servicios, comercio, centros de trabajo análogos, y en establecimientos industriales, cuando lo permita la naturaleza del trabajo.",
+      "fecha": "03/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806460&fecha=03/12/2026",
+      "texto_archivo": "estado/pdfs/pdf1204092349.txt",
+      "relevancia": "—",
+      "razon": "documento enviado por ti"
+    }
   }
 }
