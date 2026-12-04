@@ -2,8 +2,15 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización: **3 de diciembre de 2026**. Mantenlo al día: cada cambio de configuración, decisión o
-> acuerdo con Beto se anota aquí (sección «Bitácora de decisiones»).
+> Última actualización manual: **3 de diciembre de 2026**.
+>
+> **Documento vivo:** se mantiene al día de tres formas.
+> 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
+> 2. El bot reescribe cada domingo la sección «Estado actual (automático)», sin IA y sin costo.
+> 3. La revisión semanal de los lunes comprueba que todo coincida con la realidad y corrige lo que no.
+>
+> El día 1 de cada mes el bot manda una copia por Telegram, como respaldo fuera de GitHub y para subirla al
+> proyecto «Debe Saber» de Claude.
 >
 > ⚠️ **Este repositorio es PÚBLICO.** Aquí nunca van tokens, contraseñas, claves, correos personales ni el ID de
 > la carpeta de Drive. Esos datos viven en *GitHub → Settings → Secrets and variables → Actions*.
@@ -219,18 +226,26 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 2 dic | Se suspendió el decreto del Reglamento Interior del IMSS (no se publicó). |
 | 3 dic | Los videos usan los colores de su carrusel. Más tarde, **formato llamativo de video** (2 s por pantalla) para Reel y TikTok, aplicado a todos los videos. |
 | 3 dic | Regla de **aviso de costo alto** antes de proceder. Se creó este archivo de contexto. |
+| 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 
 ## 10. Pendientes y decisiones abiertas
 
-- [ ] **Voz en los videos:** sin voz, voz Piper (A/B), voz de pago o voz de Beto modificada.
-- [ ] **TikTok:** esperar la aprobación de la auditoría y pasar a publicación automática.
-- [ ] Recarga automática y límite de gasto en la consola de Anthropic (Beto).
-- [ ] Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar.
-- [ ] Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de
-      declaración anual 2027), lista de correo.
-- [ ] Conectores a futuro, cuando arranque la monetización: servicio de correo (Mailchimp o MailerLite), Google
-      Drive para la guía, plugin de Marketing.
-- [ ] `README.md` describe el flujo antiguo (búsqueda en DOF). Actualizarlo o remitir a este archivo.
+**Esperando a Beto** (fecha en que quedó pendiente):
+
+| Desde | Pendiente |
+|---|---|
+| 3 dic | Elegir la voz de los videos: sin voz, Piper A/B, voz de pago o la voz de Beto modificada |
+| 1 dic | Activar la recarga automática y un límite mensual en console.anthropic.com → Billing |
+| 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
+
+**Esperando a terceros o a datos:**
+
+| Desde | Pendiente |
+|---|---|
+| 30 nov | Aprobación de la auditoría de TikTok, para pasar a publicación automática (ver §4) |
+| 3 dic | Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar |
+
+**Para más adelante:** conectores de monetización (servicio de correo, Google Drive para la guía, plugin de Marketing).
 
 ## 11. Cómo trabajar en el proyecto (para Claude)
 
@@ -246,3 +261,29 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 - **No tocar sin pedirlo:** Facebook, la privacidad de TikTok, las aprobaciones de Beto, los tokens.
   Evitar pruebas innecesarias en Meta.
 - **Beto quiere:** respuestas en español, prácticas, y que se le avise antes de gastos altos.
+- **Prueba de que el contexto basta:** en una conversación nueva, pregunta «¿qué publica el bot el jueves y qué
+  hago si Meta bloquea la cuenta?». Si la respuesta sale bien solo con este archivo, cumple; si no, complétalo.
+
+## Estado actual (automático)
+
+<!-- AUTO:INICIO -->
+_Actualizado por el bot el 03/12/2026 23:31. No edites esta sección a mano: se reescribe cada domingo._
+
+- **Seguidores en Instagram:** 59 (al 2026-12-03)
+- **Publicado en los últimos 7 días:** 15 · **subidos a TikTok:** 3
+  - 2026-11-29 · En corto · Educativo: ¿Qué es el RFC y para qué sirve? (CFF art. 27) — alcance 26, guardados 0, compartidos 0
+  - 2026-11-30 · Para quien va empezando · Resuelve en 30 s: empecé a vender comida desde mi casa, ¿qué me toca? (RFC y RES — alcance 23, guardados 0, compartidos 0
+  - 2026-12-01 · Noticia · SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97) — alcance 19, guardados 0, compartidos 0
+  - 2026-12-01 · Noticia · SCJN: el SAT puede presumir ingresos por depósitos bancarios que no coincidan co — alcance 19, guardados 0, compartidos 0
+  - 2026-12-01 · Noticia · SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local — alcance 20, guardados 0, compartidos 0
+  - 2026-12-01 · Noticia · SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31  — alcance 19, guardados 0, compartidos 0
+  - 2026-12-02 · Noticia · DOF 02/12/2026 – Disposiciones sobre redes de medios de disposición: topes a cuo
+  - 2026-12-02 · En corto · Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026
+  - 2026-12-02 · Paso a paso · Paso a paso: cómo darte de alta en el RFC por internet (personas físicas con CUR
+  - 2026-12-03 · Noticia · CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma 
+  - 2026-12-03 · Noticia · TUA del AICM: actualización de 3.74% para 2027 (SHCP)
+  - 2026-12-03 · Error común · Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corre
+- **Horarios vigentes:** L-V 13:00, 19:00 · sáb 11:00 · dom 12:00
+- **Gasto en la API de Claude (7 días):** ~5.58 USD
+- **En cola:** 0 borrador(es) esperando aprobación · 0 programado(s)
+<!-- AUTO:FIN -->

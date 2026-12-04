@@ -4,7 +4,7 @@ set -u
 MSG="${1:-Estado $(date +%F_%H%M)}"
 git config user.name "debe-saber-bot"
 git config user.email "bot@users.noreply.github.com"
-git add estado media
+git add estado media CONTEXTO.md 2>/dev/null || git add estado media
 git diff --cached --quiet || git commit -q -m "$MSG"
 for intento in 1 2 3; do
   git fetch -q origin main

@@ -1,5 +1,8 @@
 # Debe Saber — bot de publicaciones
 
+> **El contexto completo y vigente está en [CONTEXTO.md](CONTEXTO.md).** Este README describe el diseño original
+> (búsqueda en el DOF); hoy las noticias llegan desde una carpeta de Drive y se aprueban en Telegram.
+
 Cuenta de Instagram que reúne novedades fiscales, contables y laborales **de fuentes oficiales**
 y las explica en carruseles para estudiantes. Funciona solo; tú solo apruebas con un clic en Telegram.
 

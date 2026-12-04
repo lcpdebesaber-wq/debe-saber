@@ -1130,6 +1130,28 @@ def reporte_consumo_si_toca() -> None:
                 telegram.aviso(cambio)
         except Exception as e:
             telegram.aviso(f"📈 Reporte de Instagram pendiente: {_explicar_permiso(e)}")
+        try:
+            from . import contexto
+            if contexto.actualizar():
+                print("[Contexto] CONTEXTO.md actualizado")
+        except Exception as e:
+            print(f"[Contexto] {e}")
+
+
+def contexto_mensual_si_toca() -> None:
+    """El día 1 de cada mes (después de las 9:00) manda a Telegram una copia de CONTEXTO.md."""
+    ahora = estado.ahora()
+    control = estado.cargar("control", {})
+    mes = ahora.strftime("%Y-%m")
+    if ahora.day == 1 and ahora.hour >= 9 and control.get("contexto_mes") != mes:
+        control["contexto_mes"] = mes
+        estado.guardar("control", control)
+        try:
+            from . import contexto
+            contexto.actualizar()
+            contexto.enviar_copia()
+        except Exception as e:
+            print(f"[Contexto] no pude mandar la copia: {e}")
 
 
 def _explicar_permiso(e: Exception) -> str:
@@ -1200,6 +1222,7 @@ def ciclo() -> None:
             except Exception as e:
                 print(f"[Drive] {e}")
         metricas_si_toca()
+        contexto_mensual_si_toca()
         reporte_consumo_si_toca()
         respaldo_si_toca()
         try:
@@ -1243,7 +1266,7 @@ def demo() -> None:
 if __name__ == "__main__":
     comandos = {"generar": generar, "revisar": revisar, "ciclo": ciclo, "refrescar_token": refrescar_token,
                 "chat_id": chat_id, "demo": demo, "facebook_anteriores": facebook_anteriores, "sin_comentarios": sin_comentarios, "probar_facebook": probar_facebook, "probar_videos": probar_videos, "probar_tiktok": probar_tiktok,
-                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
+                "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
                 "noticias_drive": noticias_drive,
