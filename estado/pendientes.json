@@ -4130,7 +4130,7 @@
   },
   "20261204-120759": {
     "creado": "2026-12-04T12:08-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 548,
     "publicacion": {
       "titulo_interno": "Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en el SAT?",
@@ -4293,6 +4293,7 @@
         "Si tu actividad te obliga a dar factura o declarar, te inscribes en el RFC dentro del mes siguiente. El trámite se hace en el portal del SAT. · Código Fiscal de la Federación, art. 27; Ley del ISR, art. 113-E; SAT, trámite «Realiza tu inscripción en el RFC persona física»"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-04T19:00-06:00"
   }
 }
