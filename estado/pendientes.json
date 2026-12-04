@@ -4127,5 +4127,172 @@
       "razon": "noticia de tu carpeta (2026-12-04-reforma-seguros-gastos-medicos.md)"
     },
     "programado_para": "2026-12-04T13:00-06:00"
+  },
+  "20261204-120759": {
+    "creado": "2026-12-04T12:08-06:00",
+    "estado": "esperando",
+    "mensaje_id": 548,
+    "publicacion": {
+      "titulo_interno": "Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en el SAT?",
+      "tema": "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Hago uñas a domicilio, ¿tengo que estar en el **SAT**?",
+          "subtitulo": "Resuelve en 30 segundos: qué te toca, tu primer paso y un error común"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué te toca?",
+          "texto": "Te toca inscribirte en el **RFC** cuando tu actividad te obliga a dar factura o a presentar declaraciones periódicas. Esa es la regla del Código Fiscal.\nSi cobras por tu cuenta, ahí está la pregunta clave. Un contador puede confirmar tu caso.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "RFC es tu registro ante el SAT. Declaración periódica es avisar cada mes cuánto ingresó y, si toca, pagar."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "Tu primer paso hoy",
+          "texto": "Tu primer paso es la **inscripción** al RFC como persona física, en el portal del SAT. Es para personas de 18 años o más y pide, entre otros requisitos, comprobante de domicilio y CURP válida.\nPuedes hacerla aunque aún no tengas obligaciones.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "CURP es tu clave de población. El SAT la valida con el Registro Nacional de Población."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "El error más común",
+          "texto": "Dejarlo para después. El plazo es de **un mes**, contado desde el día en que nace la obligación de declarar o dar factura.\nInscribirte no es el último paso: en RESICO el pago mensual vence a más tardar el día 17 del mes siguiente.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "RESICO es un régimen simplificado para personas físicas con actividades empresariales o profesionales."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Si tu actividad te obliga a dar factura o declarar, te inscribes en el **RFC** dentro del mes siguiente. El trámite se hace en el portal del SAT.",
+          "fuente": "Código Fiscal de la Federación, art. 27; Ley del ISR, art. 113-E; SAT, trámite «Realiza tu inscripción en el RFC persona física»"
+        }
+      ],
+      "caption": "Hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT? 💅\n\nEmpezar por tu cuenta es válido, y entender lo fiscal desde el inicio también.\n\n• La regla: el Código Fiscal pide inscribirse en el RFC a las personas físicas que deban presentar declaraciones periódicas o dar facturas por su actividad.\n• El trámite de inscripción se hace en el portal del SAT, para personas de 18 años o más.\n• El plazo es dentro del mes siguiente al día en que nace la obligación.\n• En RESICO, el pago mensual se hace a más tardar el día 17 del mes siguiente.\n\nPara confirmar tu caso, revisa la fuente y consulta a un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Ley del ISR, art. 113-E — https://www.sat.gob.mx/articulo/58780/articulo-113-e | SAT, inscripción en el RFC de persona física — https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberCaso",
+        "#Contabilidad",
+        "#Impuestos",
+        "#RFC",
+        "#Emprender",
+        "#EducacionFiscal",
+        "#FinanzasPersonales",
+        "#Mexico",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT — Artículo 113-E, Quiénes pueden tributar (Portal de trámites y servicios)",
+          "url": "https://www.sat.gob.mx/articulo/58780/articulo-113-e"
+        },
+        {
+          "nombre": "SAT — Realiza tu inscripción en el RFC persona física",
+          "url": "https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Se inscriben en el RFC las personas físicas que deban presentar declaraciones periódicas o expedir comprobantes fiscales por su actividad.",
+          "respaldo": "CFF, art. 27: obligación de solicitar la inscripción en el RFC para quienes deban presentar declaraciones periódicas o expedir comprobantes fiscales (resumen de la fuente)."
+        },
+        {
+          "afirmacion": "El plazo para inscribirse es de un mes, contado desde el día en que nace la obligación.",
+          "respaldo": "CFF, art. 27: la solicitud de inscripción se presenta dentro del mes siguiente al día en que se dé el supuesto que la genera (resumen de la fuente)."
+        },
+        {
+          "afirmacion": "El trámite de inscripción como persona física es para personas de 18 años o más, con comprobante de domicilio y CURP válida entre los requisitos.",
+          "respaldo": "SAT, ficha del trámite «Realiza tu inscripción en el RFC persona física»: requisitos de edad, comprobante de domicilio y CURP (resumen de la fuente)."
+        },
+        {
+          "afirmacion": "Se puede hacer la inscripción aunque aún no se tengan obligaciones fiscales.",
+          "respaldo": "SAT, ficha del trámite de inscripción en el RFC persona física (resumen de la fuente)."
+        },
+        {
+          "afirmacion": "En RESICO el pago mensual se hace a más tardar el día 17 del mes siguiente.",
+          "respaldo": "LISR, art. 113-E: pagos mensuales a más tardar el día 17 del mes posterior al que corresponda el pago (resumen de la fuente)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) La pregunta del tema no tiene un sí/no único: depende de si la actividad genera obligación de declarar o facturar, por eso el slide 01 lo plantea como regla y no como veredicto; revisar si se prefiere un tono más directo. 2) Confirmar en la versión vigente al 4 dic 2026 el texto de CFF art. 27 (plazo de un mes) y de LISR art. 113-E (día 17), por si hubo reformas recientes. 3) Los respaldos de la tabla de verificación son resúmenes, no citas textuales; conviene cotejarlos con el texto oficial. 4) No se incluyeron límites de ingresos de RESICO ni tasas porque no se verificaron en esta ronda; no hay cálculos ilustrativos. 5) La portada va sin cifra ni unidad porque no hay un dato fuerte aplicable.",
+      "tipo": "caso",
+      "caption_final": "Hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT? 💅\n\nEmpezar por tu cuenta es válido, y entender lo fiscal desde el inicio también.\n\n• La regla: el Código Fiscal pide inscribirse en el RFC a las personas físicas que deban presentar declaraciones periódicas o dar facturas por su actividad.\n• El trámite de inscripción se hace en el portal del SAT, para personas de 18 años o más.\n• El plazo es dentro del mes siguiente al día en que nace la obligación.\n• En RESICO, el pago mensual se hace a más tardar el día 17 del mes siguiente.\n\nPara confirmar tu caso, revisa la fuente y consulta a un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Ley del ISR, art. 113-E — https://www.sat.gob.mx/articulo/58780/articulo-113-e | SAT, inscripción en el RFC de persona física — https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #Impuestos #RFC #Emprender #EducacionFiscal #FinanzasPersonales #Mexico #DebeSaber",
+      "id": "20261204-120759",
+      "portada": {
+        "clase": "caso",
+        "tag": "Caso",
+        "num": "#03",
+        "hashtag": "#DebeSaberCaso"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "¿Haces uñas? ¿Estás en el *SAT*?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Si das factura o declaras, te toca el *RFC*.",
+          "etiqueta": "QUÉ TOCA"
+        },
+        {
+          "texto": "Tu primer paso: la *inscripción* en el portal del SAT.",
+          "etiqueta": "PASO 1"
+        },
+        {
+          "texto": "Es para personas de *18 años* o más.",
+          "etiqueta": "REQUISITO"
+        },
+        {
+          "texto": "Pide *CURP* válida y comprobante de domicilio.",
+          "etiqueta": "REQUISITO"
+        },
+        {
+          "texto": "Puedes inscribirte aunque aún no tengas *obligaciones*.",
+          "etiqueta": "OJO"
+        },
+        {
+          "texto": "El plazo es de *un mes* desde que nace la obligación.",
+          "etiqueta": "OJO"
+        },
+        {
+          "texto": "*RESICO*: pago mensual a más tardar el día 17 del mes siguiente.",
+          "etiqueta": "DATO"
+        },
+        {
+          "texto": "Guárdalo y síguenos para la parte 2.",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Hago uñas a domicilio, ¿tengo que estar en el SAT? · Resuelve en 30 segundos: qué te toca, tu primer paso y un error común",
+        "01 · ¿Qué te toca? · Te toca inscribirte en el RFC cuando tu actividad te obliga a dar factura o a presentar declaraciones periódicas. Esa es la regla del Código Fiscal.\nSi cobras por tu cuenta, ahí está la pregunta clave. Un contador puede confirmar tu caso. · Tradúcelo · RFC es tu registro ante el SAT. Declaración periódica es avisar cada mes cuánto ingresó y, si toca, pagar.",
+        "02 · Tu primer paso hoy · Tu primer paso es la inscripción al RFC como persona física, en el portal del SAT. Es para personas de 18 años o más y pide, entre otros requisitos, comprobante de domicilio y CURP válida.\nPuedes hacerla aunque aún no tengas obligaciones. · Tradúcelo · CURP es tu clave de población. El SAT la valida con el Registro Nacional de Población.",
+        "03 · El error más común · Dejarlo para después. El plazo es de un mes, contado desde el día en que nace la obligación de declarar o dar factura.\nInscribirte no es el último paso: en RESICO el pago mensual vence a más tardar el día 17 del mes siguiente. · Tradúcelo · RESICO es un régimen simplificado para personas físicas con actividades empresariales o profesionales.",
+        "Si tu actividad te obliga a dar factura o declarar, te inscribes en el RFC dentro del mes siguiente. El trámite se hace en el portal del SAT. · Código Fiscal de la Federación, art. 27; Ley del ISR, art. 113-E; SAT, trámite «Realiza tu inscripción en el RFC persona física»"
+      ]
+    },
+    "candidato": null
   }
 }
