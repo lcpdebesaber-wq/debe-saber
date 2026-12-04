@@ -1,0 +1,248 @@
+# Debe Saber — Contexto completo del proyecto
+
+> **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
+> funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
+> Última actualización: **3 de diciembre de 2026**. Mantenlo al día: cada cambio de configuración, decisión o
+> acuerdo con Beto se anota aquí (sección «Bitácora de decisiones»).
+>
+> ⚠️ **Este repositorio es PÚBLICO.** Aquí nunca van tokens, contraseñas, claves, correos personales ni el ID de
+> la carpeta de Drive. Esos datos viven en *GitHub → Settings → Secrets and variables → Actions*.
+
+---
+
+## 1. Qué es
+
+- **Debe Saber** (Instagram **@debesaber.mx**, TikTok de la misma marca) es una cuenta automatizada de
+  **información fiscal y contable de fuentes oficiales** (SAT, DOF, SHCP, SCJN, IMSS, etc.).
+- **Dueño:** Beto. Trabaja en temas fiscales y da clases de derecho fiscal y contabilidad en la UdeG, en Guadalajara.
+  Trabaja en español.
+- **Público objetivo (prioridad desde el 2 dic 2026):** personas que **empiezan un negocio o emprendimiento**,
+  muchas veces por necesidad y sin saber lo fiscal (vender por redes, comida desde casa, servicios a domicilio…),
+  además de estudiantes de contaduría.
+- **Meta:** crecer y **monetizar**. El plan está en el Claude Doc «Debe Saber — Plan propio de crecimiento y
+  monetización»: lista de correo → guía de declaración anual (preventa en marzo, venta en abril de 2027) → curso →
+  pagos de plataformas (TikTok pide 10 mil seguidores, videos de 1 min o más) → patrocinios.
+- **Principio editorial:** solo información con respaldo oficial. Todo es «resumen informativo, no asesoría».
+  Nada sale sin la aprobación de Beto en Telegram (excepción histórica corregida: ver bitácora del 1 dic).
+
+## 2. Cómo funciona (vista general)
+
+```
+           ┌─────────────────────── GitHub Actions (repo lcpdebesaber-wq/debe-saber) ───────────────────────┐
+Drive  ──► │ revisar.yml: «Bot en escucha (continuo)», rondas de ~15 min, de 6:30 a 22:30 hora de México  │
+(noticias) │   • revisa la carpeta de Drive (sin IA) → pregunta en Telegram «¿La desarrollo?»               │
+Telegram ◄►│   • atiende botones y respuestas de Beto                                                       │
+           │   • prepara el carrusel educativo del día (12:00 entre semana, 8:30 fin de semana)             │
+           │   • publica lo programado (Instagram: carrusel + Reel; TikTok: paquete para subir a mano)      │
+           │   • modera comentarios (cada 30 min) y mide estadísticas (diario)                              │
+           │ facebook.yml: «Tareas manuales» (input `comando`)                                              │
+           └─────────────────────────────────────────────────────────────────────────────────────────────────┘
+Estado: carpeta estado/ (JSON) y media/ (imágenes y videos) dentro del propio repo; el bot las guarda con bot/guardar.sh
+```
+
+### Flujo de una noticia (desde el 1–3 dic 2026)
+
+1. Beto deja la noticia en la carpeta de Google Drive **«Noticias fiscales»** (cuenta de Google de Debe Saber).
+   Formato habitual: un archivo `.md` por revisión con noticias numeradas (`## 1. Título`, texto y
+   «Fuente oficial: URL»). También acepta PDF, Word y Google Docs.
+2. El bot lista la carpeta (sin gastar tokens), separa las noticias y por cada una nueva pregunta en Telegram:
+   **«¿La desarrollo?» → [📝 Desarrollar] [✋ No]**. Si ya se publicó algo igual, lo advierte (🔁).
+3. Con **Desarrollar**, Claude redacta el carrusel **solo con el texto del archivo** (sin buscar en internet) y el
+   bot genera las imágenes y el video. Llega como **borrador** con [✅ Publicar] [🔁 Rehacer] [🗑 Descartar]
+   (o se responde al mensaje con correcciones).
+4. Al aprobar, toma el siguiente horario libre (o sale ya con **⚡ Publicar ahora**).
+5. Se publica en Instagram: **carrusel + Reel**, y un **comentario con el enlace a la fuente oficial** (solo noticias).
+6. Llega a Telegram el **paquete para TikTok**: el video, el texto listo para copiar y el botón **✅ Ya lo subí**.
+
+### Carrusel educativo diario (sale SIEMPRE, haya o no noticias; desde el 2 dic)
+
+Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borrador para aprobar.
+
+| Lun | Mar | Mié | Jue | Vie | Sáb | Dom |
+|---|---|---|---|---|---|---|
+| Para quien va empezando (`caso`) | En corto (`en_corto`) | Paso a paso (`paso`) | Error común (`error`) | Para quien va empezando (`caso`) | Checklist (`checklist`) | En corto (`en_corto`) |
+
+- Los temas salen en orden de las listas de `contenido/temas.yaml` (`casos`, `conceptos`, `pasos`, `errores`,
+  `checklists`); la IA toma el primero que no se haya usado. **Para cambiar prioridades, reordena esas listas.**
+- De noche (desde las 21:00) se encarga por lotes (Message Batches API, 50 % más barato) un respaldo de reserva
+  del tipo que toca al día siguiente.
+- **Eliminados (2 dic):** historias de «Verdadero o falso» y carrusel «Mito o realidad». También dejaron de
+  publicarse el resumen semanal de los sábados y el calendario de los lunes.
+
+### Horarios de publicación
+
+- Entre semana **13:00 y 19:00**, sábado **11:00**, domingo **12:00** (`bot/horarios.py`).
+- **Ajuste automático:** cada domingo a las 20:00 se recalculan los horarios según el alcance medido (por hora, con
+  mínimo 2 muestras) y una semana de cada tres se prueba una hora nueva. Beto pidió que se ajuste **sin preguntarle**.
+
+## 3. Formato visual
+
+- **Marca:** «debe | saber». Colores: tinta `#15191E`, lima `#B8E62E`, lima profundo `#6E9E12`, salvia `#5F7A6A`,
+  salvia claro `#A3B2A8`, hueso `#F3F5F2`, blanco. Tipografías: Bricolage Grotesque (títulos) e Inter (texto).
+  Las fuentes están en `bot/plantillas/fuentes/`.
+- **Carrusel 1080×1350** (`bot/render.py`, `bot/plantillas/slide.html.j2`, `estilos.css`):
+  - La portada tiene un color por sección: noticia oscuro, en corto blanco, caso salvia claro, paso salvia, error
+    lima, checklist blanco.
+  - Las hojas interiores varían por sección y se alternan **por día** (`render.TEMAS` y `tema_de`), para que no se
+    vean siempre iguales.
+  - El resaltado (`**texto**`) se ve en todos los fondos. Se corrigió el 1 y 2 dic: antes salía verde sobre verde.
+- **Video (Reel = TikTok), formato «llamativo» desde el 3 dic** (`bot/reel_llamativo.py`):
+  - **Gancho** en el primer cuadro (frase corta con golpe de entrada y sacudida en la palabra clave).
+  - **Cada pantalla dura 2 s** y lleva una sola idea. El texto entra palabra por palabra con un «pop».
+  - Todo va en la **zona segura** de TikTok. Colores de la sección. Cierre que invita a guardar y seguir.
+  - El guion lo escribe `editor.guion_video()` con el modelo barato, usando solo datos del carrusel.
+  - Si falla, se usa el reel clásico (`bot/reel.py`).
+  - **Sin voz por ahora.** Se probó una voz con Piper (`bot/voz.py`, comando `muestra_voz`). Opciones pendientes de
+    decisión: voz de Beto modificada (cambio de tono o IA tipo ElevenLabs) + sincronización con Whisper.
+- **Leyendas:** texto con fuentes. En TikTok el texto es corto, con hashtags propios y sin enlaces («Fuente oficial
+  en el perfil de Instagram»).
+
+## 4. Plataformas y cuentas
+
+| Plataforma | Estado | Notas |
+|---|---|---|
+| **Instagram** @debesaber.mx | Activo | Publica con la **API de Meta** usando el **token de la Página** (no caduca), derivado de `IG_INSIGHTS_TOKEN`. Si falla por permisos, renueva y luego usa `IG_ACCESS_TOKEN` (que hoy está inválido; no hace falta). |
+| **Facebook** (Página «Información en corto») | **En pausa** (`FACEBOOK_ACTIVO=no`) | No activar sin que Beto lo pida. |
+| **TikTok** | Cuenta **pública**, subida **manual** (`TIKTOK_MODO=manual`) | La app está en auditoría. Mientras tanto el bot manda el video y el texto por Telegram y Beto lo sube desde el teléfono con un sonido en tendencia. Cuando aprueben: cambiar las claves de producción, volver a autorizar, `TIKTOK_MODO=api` y `TIKTOK_PRIVACIDAD=PUBLIC_TO_EVERYONE`. Las historias no van a TikTok. |
+| **Telegram** | Bot @debesaber_revision_bot | Es el centro de aprobación. **No** conectar ese token a ningún otro servicio: le robaría los mensajes al bot. |
+| **Google Drive** | Carpeta «Noticias fiscales» compartida «cualquiera con el enlace: lector» | El ID está en la variable `DRIVE_CARPETA`. No poner aquí el enlace. |
+| **Meta Business** | Portafolio «Debe Saber»; Instagram vinculado a la Página el 30 nov | App de Meta «Debe Saber», en modo desarrollo. |
+
+### Meta: cosas que aprendimos (¡importante!)
+
+- Meta **bloquea la cuenta de desarrollador por «actividad inusual»** si se hacen muchas pruebas o cambios
+  seguidos. Pasó el 30 nov y el 2 dic. Síntoma: «API access blocked» en todas las claves.
+- Solución: Beto entra a developers.facebook.com → **Confirmar cuenta** (códigos y CAPTCHA, solo él). A los
+  ~10 min vuelve a funcionar. Diagnóstico rápido: comando `diagnostico_tokens`.
+- **Regla:** evitar pruebas y cambios de configuración en Meta salvo que sea necesario.
+
+## 5. Configuración (nombres, sin valores)
+
+**Secretos** (GitHub → Secrets): `ANTHROPIC_API_KEY`, `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `IG_ACCESS_TOKEN`,
+`IG_INSIGHTS_TOKEN`, `FB_PAGE_TOKEN`, `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, y los que requiera `token.yml`.
+
+**Variables** (GitHub → Variables): `DRIVE_CARPETA`, `FACEBOOK_ACTIVO=no`, `FB_PAGE_ID`, `USUARIO_IG=@debesaber.mx`
+(y opcionales: `TIKTOK_ACTIVO`, `TIKTOK_MODO`, `TIKTOK_PRIVACIDAD`, `HISTORIA_ACTIVA`, `REELS`, `USAR_LOTES`…).
+
+**Valores por defecto relevantes** (`bot/config.py`):
+- Modelos: redacción `claude-sonnet-5-5`, tareas simples `claude-haiku-5-5`.
+- Lotes nocturnos activos. Reels activos.
+- Historias **desactivadas** (`HISTORIA_ACTIVA=no`). TikTok en modo `manual`.
+- 30 min entre noticias.
+- `MAX_TOKENS_LECTURA=7000` (bajado el 1 dic para ahorrar).
+
+**Workflows** (`.github/workflows/`):
+- `revisar.yml`: el bot continuo. Se reprograma solo; tiene además un cron cada 30 min como respaldo.
+- `facebook.yml`: **Tareas manuales**, con el input `comando`.
+- `generar.yml`: generar borradores a mano.
+- `token.yml`: renovar el token de Instagram.
+
+La instalación (ffmpeg y Playwright) reintenta 3 veces.
+
+**Comandos de «Tareas manuales»:**
+- Pruebas: `probar_metricas`, `probar_drive`, `probar_tiktok`, `probar_videos`, `probar_facebook`.
+- Diagnóstico: `diagnostico_tokens` (validez y permisos de las claves de Meta, sin mostrarlas), `diagnostico_meta`.
+- Generar contenido:
+  - `respaldo_hoy`: prepara ya el educativo del día.
+  - `noticias_drive`.
+  - `historia_emprendimiento`.
+  - `muestra_voz`.
+- Otros:
+  - `fuentes_pendientes`: agrega el comentario con la fuente a noticias recientes que no lo tengan.
+  - `comentarios_videos`, `facebook_anteriores`, `sin_comentarios`, `refrescar_token`, `chat_id`, `demo`.
+
+Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
+`gh api -X POST repos/lcpdebesaber-wq/debe-saber/actions/workflows/facebook.yml/dispatches -f ref=main -f "inputs[comando]=…"`.
+
+## 6. Mapa del código
+
+| Archivo | Qué hace |
+|---|---|
+| `bot/main.py` | Orquestación: ciclo, preparar/publicar, Drive, respaldo diario, acciones de Telegram, comandos |
+| `bot/editor.py` | Prompts y llamadas a Claude: redactar noticia y respaldo, guion de video, calificar, consumo |
+| `bot/drive.py` | Leer la carpeta pública de Drive, separar noticias, deduplicar |
+| `bot/render.py` + `bot/plantillas/` | Imágenes del carrusel (HTML → Playwright), paletas por sección y día |
+| `bot/reel_llamativo.py` | Video vertical nuevo (gancho, 2 s por pantalla) |
+| `bot/reel.py`, `bot/video.py` | Video clásico (respaldo) y composición con ffmpeg |
+| `bot/instagram.py` | API de Meta: publicar, comentar, token de Página con respaldo |
+| `bot/metricas.py` | Estadísticas (alcance, guardados, compartidos, seguidores) y ajuste de horarios |
+| `bot/comentarios.py` | Moderación de spam en Reels y carruseles con comentarios abiertos |
+| `bot/telegram.py` | Mensajes, botones, bitácora (`estado/bitacora.json`) |
+| `bot/tiktok.py`, `bot/tiktok_ficha.py` | API de TikTok (modo api) y paquete manual |
+| `bot/lote.py` | Encargos nocturnos por lotes (50 % más barato) |
+| `bot/horarios.py` | Horarios y huecos libres |
+| `bot/voz.py` | Voz en off con Piper (experimental) |
+| `contenido/temas.yaml` | Listas de temas por formato (el orden = la prioridad) |
+| `estado/*.json` | Memoria del bot: pendientes, historial, métricas, bitácora, Drive, consumo… |
+| `docs/` | Sitio público en GitHub Pages: términos, privacidad, página de autorización de TikTok |
+
+## 7. Costos (API de Claude)
+
+- **Consumo medido:** 1 a 2 USD al día antes de los recortes del 1 dic.
+- **En qué se gasta más:**
+  - el respaldo educativo, sobre todo por leer leyes;
+  - la búsqueda en sitios oficiales (desapareció con Drive);
+  - la redacción de noticias.
+- **Lo que no cuesta tokens:**
+  - revisar Drive;
+  - el guion del video: menos de un centavo, con el modelo barato.
+- **Reporte:** llega a Telegram cada domingo a las 20:00, junto con las estadísticas.
+- **Pendiente de Beto:** activar la **recarga automática** y un **límite mensual** en console.anthropic.com → Billing.
+- **Regla acordada (3 dic):** antes de hacer algo que genere un costo alto, Claude avisa con el costo estimado y
+  espera confirmación.
+
+## 8. Estadísticas de partida
+
+- **30 nov 2026:**
+  - 40 seguidores en Instagram.
+  - Mejor post: Acuerdo 177/2026 de la SHCP (pago digital), con alcance de 85.
+  - Guardados y compartidos: 0. Es la métrica que más hay que empujar; los formatos Paso a paso y Checklist van
+    dirigidos a eso.
+- **TikTok:** la vista promedio era de menos de 2 segundos con el video clásico. Esto motivó el formato llamativo
+  del 3 dic. **Medir una semana y comparar.**
+
+## 9. Bitácora de decisiones y acuerdos
+
+| Fecha | Decisión / acuerdo |
+|---|---|
+| ≤ 29 nov | Bot de Instagram con aprobación por Telegram. Facebook en pausa. TikTok integrado y auditoría enviada (30 nov 10:00). Música original. Batch API. |
+| 30 nov | Comentarios y estadísticas de Meta activados. Publicar también sábado y domingo. Horarios que se ajustan solos sin preguntar. Lunes y sábado: «Para quien va empezando»; viernes: mito. Se quitó el resumen semanal y el calendario de los lunes. |
+| 30 nov | Bitácora del bot en el repo. Revisión semanal automática de Claude cada lunes a las 10:37 (tarea programada). GitHub conectado con permiso de escritura. |
+| 1 dic | Se descartó que «se acabaron los tokens» fuera falta de saldo: era una respuesta cortada. Se califica en tandas de 20 y se recortaron lecturas. |
+| 1 dic | **Noticias desde Google Drive**; ya no se busca en internet. Primero se publicaban solas. Beto pidió que **pregunte** y luego que **espere su aprobación**: flujo final «Desarrollar → borrador → aprobar». |
+| 1 dic | Las noticias llevan un comentario con el enlace a la fuente oficial. Los educativos no. |
+| 1 dic | Corrección: palabras resaltadas invisibles en el recuadro «En corto». Se puede descartar o rehacer un borrador ya programado. |
+| 2 dic | Carrusel educativo **todos los días**, aunque haya noticias. **Paletas de color variadas** por sección y día. |
+| 2 dic | TikTok en **modo manual** (cuenta pública). Los videos privados anteriores los hizo públicos Beto. |
+| 2 dic | Meta bloqueó la cuenta. Beto confirmó la cuenta y se resolvió. Se agregó el respaldo de tokens. |
+| 2 dic | **Prioridad: emprendimiento.** Se eliminaron las historias V/F y el carrusel Mito. Formatos nuevos: Paso a paso (mié), Error común (jue), Checklist (sáb). |
+| 2 dic | Se suspendió el decreto del Reglamento Interior del IMSS (no se publicó). |
+| 3 dic | Los videos usan los colores de su carrusel. Más tarde, **formato llamativo de video** (2 s por pantalla) para Reel y TikTok, aplicado a todos los videos. |
+| 3 dic | Regla de **aviso de costo alto** antes de proceder. Se creó este archivo de contexto. |
+
+## 10. Pendientes y decisiones abiertas
+
+- [ ] **Voz en los videos:** sin voz, voz Piper (A/B), voz de pago o voz de Beto modificada.
+- [ ] **TikTok:** esperar la aprobación de la auditoría y pasar a publicación automática.
+- [ ] Recarga automática y límite de gasto en la consola de Anthropic (Beto).
+- [ ] Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar.
+- [ ] Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de
+      declaración anual 2027), lista de correo.
+- [ ] Conectores a futuro, cuando arranque la monetización: servicio de correo (Mailchimp o MailerLite), Google
+      Drive para la guía, plugin de Marketing.
+- [ ] `README.md` describe el flujo antiguo (búsqueda en DOF). Actualizarlo o remitir a este archivo.
+
+## 11. Cómo trabajar en el proyecto (para Claude)
+
+- **Repositorio local:** clonar `lcpdebesaber-wq/debe-saber`. Para subir cambios:
+  `git pull --rebase origin main` y luego `git -c push.negotiate=true push origin HEAD:main`.
+- El bot guarda estado en el repo cada pocos minutos. **Para editar `estado/*.json` a mano**, hazlo justo después de
+  que termine una ronda del bot. Si no, la ronda en curso puede pisar el cambio: los toques de Beto que procesa esa
+  ronda ganan.
+- **Las tareas manuales** corren en paralelo al bot. La ronda en curso no ve su estado hasta su siguiente guardado.
+  El bot ya vuelve a cargar el estado si no encuentra un borrador.
+- **Antes de cambiar el diseño**, genera muestras y míralas. Hay que revisar sobre todo los resaltados en cada fondo.
+- **Leer la bitácora:** `estado/bitacora.json` tiene lo que el bot manda a Telegram y lo que Beto responde.
+- **No tocar sin pedirlo:** Facebook, la privacidad de TikTok, las aprobaciones de Beto, los tokens.
+  Evitar pruebas innecesarias en Meta.
+- **Beto quiere:** respuestas en español, prácticas, y que se le avise antes de gastos altos.
