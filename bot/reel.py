@@ -1,4 +1,4 @@
-"""Convierte las láminas de un carrusel en un Reel vertical (1080x1920, MP4 H.264, ~20-45 s)."""
+"""Convierte las láminas de un carrusel en un Reel vertical (1080x1920, MP4 H.264, 4 s por lámina)."""
 from __future__ import annotations
 
 import os
@@ -11,6 +11,7 @@ from .render import PLANTILLAS
 
 ANCHO, ALTO = 1080, 1920
 TRANSICION = 0.45
+SEG_LAMINA = 4.0
 
 # Mismos colores que el carrusel: portada según la sección y hojas interiores con la paleta de render.tema_de
 FONDOS_SECCION = {"novedad": "oscuro", "encorto": "blanco", "mito": "lima", "caso": "salviac",
@@ -27,27 +28,21 @@ def _texto(slide: dict) -> str:
 
 
 def duraciones(slides: list[dict]) -> list[float]:
-    """Tiempo de lectura por lámina (unos 17 caracteres por segundo), entre 3 y 7 s; total máx. ~55 s."""
-    ds = []
-    for s in slides:
-        if s.get("layout") == "portada":
-            ds.append(3.2)
-        elif s.get("layout") == "cierre":
-            ds.append(4.0)
-        else:
-            ds.append(min(7.0, max(3.5, 1.5 + len(_texto(s)) / 17)))
-    total = sum(ds)
-    if total > 55:
-        ds = [d * 55 / total for d in ds]
-    return ds
+    """4 s por lámina (acordado con Beto el 4 dic 2026)."""
+    return [SEG_LAMINA for _ in slides]
 
 
-def _fondo_de(slide: dict, i: int, clase_portada: str, variante: int = 0) -> str:
+def _fondo_de(slide: dict, i: int, clase_portada: str, variante: int = 0, apertura: str | None = None) -> str:
     """El mismo color que esa hoja tiene en el carrusel (portada por sección, interiores y cierre por paleta)."""
     from .render import tema_de
     if slide.get("layout") == "portada":
-        return FONDOS_SECCION.get(clase_portada, "oscuro")
+        return apertura or FONDOS_SECCION.get(clase_portada, "oscuro")
     return DEL_CARRUSEL.get(tema_de(slide.get("layout", ""), clase_portada, variante), "oscuro")
+
+
+def _apertura(pub: dict) -> str | None:
+    """Color de la portada del video según el control de diseños (bot/diseno_video.py)."""
+    return (pub.get("diseno_video") or {}).get("apertura")
 
 
 def _cuadros(pub: dict, td: Path) -> list[tuple[Path, int, int]]:
@@ -66,7 +61,7 @@ def _cuadros(pub: dict, td: Path) -> list[tuple[Path, int, int]]:
             for fase in fases:
                 html = _env.get_template("reel.html.j2").render(
                     slide=s, n=i + 1, total=len(slides), fase=fase, portada=portada,
-                    fondo=_fondo_de(s, i, portada.get("clase", "novedad"), _variante(pub)), usuario=config.USUARIO_IG)
+                    fondo=_fondo_de(s, i, portada.get("clase", "novedad"), _variante(pub), _apertura(pub)), usuario=config.USUARIO_IG)
                 tmp = PLANTILLAS / f"_reel_{os.getpid()}.html"
                 tmp.write_text(html, encoding="utf-8")
                 pag.goto(tmp.resolve().as_uri())

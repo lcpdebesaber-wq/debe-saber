@@ -1,7 +1,9 @@
 """Video vertical «llamativo» para Reel y TikTok (formato aprobado por Beto el 3 dic 2026).
 
-Gancho en el primer segundo, una idea por pantalla, cada pantalla dura 2 s, las palabras entran una por una
-con un «pop», todo dentro de la zona segura de TikTok y con los colores de la sección del carrusel.
+Gancho en el primer segundo, una idea por pantalla, cada pantalla dura 4 s (desde el 4 dic; antes 2 s), las
+palabras entran una por una, todo dentro de la zona segura de TikTok.
+El color de apertura, la forma de entrada de las palabras y el ciclo de colores los elige bot/diseno_video.py
+para que no todos los videos se vean iguales ni empiecen con la misma pantalla.
 """
 from __future__ import annotations
 
@@ -15,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 from . import config
 
 W, H, FPS = 1080, 1920, 30
-SEG_PANTALLA = 2.0
+SEG_PANTALLA = 4.0
 FUENTES = Path(__file__).parent / "plantillas" / "fuentes"
 F_TIT = str(FUENTES / "bricolage-grotesque-latin-800-normal.ttf")
 C = {"tinta": (21, 25, 30), "lima": (184, 230, 46), "blanco": (255, 255, 255), "salvia": (95, 122, 106),
@@ -84,6 +86,7 @@ def _suave(t):
 
 def _cuadro(esc, t, pos, tam):
     tema, etq, gancho = esc["tema"], esc.get("etiqueta", ""), esc.get("gancho", False)
+    entrada = esc.get("entrada", "pop")
     fondo, color, (rf, rt), (ef, et) = TEMAS[tema]
     img = Image.new("RGB", (W, H), fondo)
     d = ImageDraw.Draw(img)
@@ -98,15 +101,15 @@ def _cuadro(esc, t, pos, tam):
         if k > .9:
             d.text((X0 + 28, Y0 - 142), etq, font=fe, fill=et)
     f = _f(tam)
-    paso = min(0.11, (SEG_PANTALLA * 0.6) / max(1, len(pos)))
+    paso = min(0.11, 1.2 / max(1, len(pos)))
     inicio = 0.0 if gancho else 0.08
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     for i, (p, r, x, y, w, alto) in enumerate(pos):
         tp = t - (inicio + i * paso)
         if tp < 0:
             break
-        k = _suave(tp / 0.16)
-        esc_p = 1.35 - 0.35 * k
+        k = _suave(tp / (0.16 if entrada == "pop" else 0.22))
+        esc_p = 1.35 - 0.35 * k if entrada == "pop" else 1
         wi, hi = int(w + 40), int(alto + 30)
         pi = Image.new("RGBA", (wi, hi), (0, 0, 0, 0))
         dp = ImageDraw.Draw(pi)
@@ -118,6 +121,12 @@ def _cuadro(esc, t, pos, tam):
         if esc_p != 1:
             pi = pi.resize((max(1, int(wi * esc_p)), max(1, int(hi * esc_p))), Image.LANCZOS)
         cx, cy = x + wi / 2, y + hi / 2
+        if entrada == "deslizar":
+            cx -= 90 * (1 - k)
+        elif entrada == "subir":
+            cy += 70 * (1 - k)
+        if entrada != "pop" and k < 1 and not gancho:  # el gancho se ve desde el cuadro 0 (portada de TikTok)
+            pi.putalpha(pi.getchannel("A").point(lambda a, k=k: int(a * k)))
         if gancho and r and tp < 0.35:
             cx += 10 * math.sin(tp * 90)  # sacudida en la palabra clave del gancho
         capa.alpha_composite(pi, (int(cx - pi.width / 2), int(cy - pi.height / 2)))
@@ -132,9 +141,13 @@ def _cuadro(esc, t, pos, tam):
     return img
 
 
-def escenas(guion: list[dict], clase: str, variante: int = 0) -> list[dict]:
-    """Asigna colores: el gancho con el color de la sección y el resto en ciclo (sin repetir el de al lado)."""
-    out, previo = [], GANCHO.get(clase, "oscuro")
+def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | None = None) -> list[dict]:
+    """Asigna colores: el gancho con el color de apertura elegido (o el de la sección si no hay diseño) y el resto
+    en ciclo, sin repetir el color de la pantalla de al lado."""
+    diseno = diseno or {}
+    out, previo = [], diseno.get("apertura") or GANCHO.get(clase, "oscuro")
+    variante = diseno.get("ciclo", variante)
+    entrada = diseno.get("entrada", "pop")
     ciclo = CICLO[variante % len(CICLO):] + CICLO[:variante % len(CICLO)]
     k = 0
     for i, g in enumerate(guion):
@@ -146,13 +159,13 @@ def escenas(guion: list[dict], clase: str, variante: int = 0) -> list[dict]:
                 k += 1
                 tema = ciclo[k % len(ciclo)]
             k += 1
-        out.append({**g, "tema": tema, "gancho": i == 0})
+        out.append({**g, "tema": tema, "gancho": i == 0, "entrada": entrada})
         previo = tema
     return out
 
 
-def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0) -> Path:
-    escs = escenas(guion, clase, variante)
+def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, diseno: dict | None = None) -> Path:
+    escs = escenas(guion, clase, variante, diseno)
     total = SEG_PANTALLA * len(escs)
     musica = config.RAIZ / "bot" / "audio" / "fondo.m4a"
     destino.parent.mkdir(parents=True, exist_ok=True)

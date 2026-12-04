@@ -2,7 +2,7 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización manual: **3 de diciembre de 2026**.
+> Última actualización manual: **4 de diciembre de 2026**.
 >
 > **Documento vivo:** se mantiene al día de tres formas.
 > 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
@@ -95,10 +95,17 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   - El resaltado (`**texto**`) se ve en todos los fondos. Se corrigió el 1 y 2 dic: antes salía verde sobre verde.
 - **Video (Reel = TikTok), formato «llamativo» desde el 3 dic** (`bot/reel_llamativo.py`):
   - **Gancho** en el primer cuadro (frase corta con golpe de entrada y sacudida en la palabra clave).
-  - **Cada pantalla dura 2 s** y lleva una sola idea. El texto entra palabra por palabra con un «pop».
-  - Todo va en la **zona segura** de TikTok. Colores de la sección. Cierre que invita a guardar y seguir.
+  - **Cada pantalla dura 4 s** (desde el 4 dic; antes 2 s) y lleva una sola idea (máx. 12 palabras). El texto
+    entra palabra por palabra.
+  - **Diseño rotativo con control** (`bot/diseno_video.py`, registro en `estado/disenos_video.json`): cada video
+    combina un color de apertura (oscuro, lima, blanco, salvia, salvia claro), una entrada de palabras (pop,
+    deslizar, subir) y un ciclo de colores. Se elige lo menos usado: la apertura no se repite en los últimos 3
+    videos, ni la entrada ni el ciclo del anterior. Así no todos empiezan con la pantalla oscura. Al rehacer un
+    borrador se conserva su diseño. El mensaje del Reel en Telegram dice qué diseño lleva.
+  - El gancho siempre se ve desde el primer cuadro (es la portada en TikTok).
+  - Todo va en la **zona segura** de TikTok. Cierre que invita a guardar y seguir.
   - El guion lo escribe `editor.guion_video()` con el modelo barato, usando solo datos del carrusel.
-  - Si falla, se usa el reel clásico (`bot/reel.py`).
+  - Si falla, se usa el reel clásico (`bot/reel.py`), también a **4 s por lámina** y con la apertura del control.
   - **Sin voz por ahora.** Se probó una voz con Piper (`bot/voz.py`, comando `muestra_voz`). Opciones pendientes de
     decisión: voz de Beto modificada (cambio de tono o IA tipo ElevenLabs) + sincronización con Whisper.
 - **Leyendas:** texto con fuentes. En TikTok el texto es corto, con hashtags propios y sin enlaces («Fuente oficial
@@ -169,7 +176,8 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | `bot/editor.py` | Prompts y llamadas a Claude: redactar noticia y respaldo, guion de video, calificar, consumo |
 | `bot/drive.py` | Leer la carpeta pública de Drive, separar noticias, deduplicar |
 | `bot/render.py` + `bot/plantillas/` | Imágenes del carrusel (HTML → Playwright), paletas por sección y día |
-| `bot/reel_llamativo.py` | Video vertical nuevo (gancho, 2 s por pantalla) |
+| `bot/reel_llamativo.py` | Video vertical nuevo (gancho, 4 s por pantalla) |
+| `bot/diseno_video.py` | Control de diseños de video: elige apertura, entrada y ciclo sin repetir (`estado/disenos_video.json`) |
 | `bot/reel.py`, `bot/video.py` | Video clásico (respaldo) y composición con ffmpeg |
 | `bot/instagram.py` | API de Meta: publicar, comentar, token de Página con respaldo |
 | `bot/metricas.py` | Estadísticas (alcance, guardados, compartidos, seguidores) y ajuste de horarios |
@@ -226,6 +234,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 2 dic | Se suspendió el decreto del Reglamento Interior del IMSS (no se publicó). |
 | 3 dic | Los videos usan los colores de su carrusel. Más tarde, **formato llamativo de video** (2 s por pantalla) para Reel y TikTok, aplicado a todos los videos. |
 | 3 dic | Regla de **aviso de costo alto** antes de proceder. Se creó este archivo de contexto. |
+| 4 dic | Videos de TikTok y Reels a **4 s por pantalla/imagen** (antes 2 s). **Diseño rotativo con control** para que no todos inicien con la misma pantalla oscura ni se vean iguales. |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 
 ## 10. Pendientes y decisiones abiertas
@@ -243,7 +252,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | Desde | Pendiente |
 |---|---|
 | 30 nov | Aprobación de la auditoría de TikTok, para pasar a publicación automática (ver §4) |
-| 3 dic | Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar |
+| 3 dic | Medir una semana el formato llamativo (retención y vista promedio en TikTok) y ajustar. Desde el 4 dic los videos son de 4 s por pantalla: comparar contra los de 2 s |
 
 **Para más adelante:** conectores de monetización (servicio de correo, Google Drive para la guía, plugin de Marketing).
 

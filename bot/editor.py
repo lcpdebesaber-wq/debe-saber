@@ -517,18 +517,18 @@ Devuelve SOLO el JSON completo del borrador con el mismo formato."""
 
 
 def guion_video(pub: dict) -> list[dict]:
-    """Guion corto para el video llamativo (Reel/TikTok): 7–9 pantallas de 2 s. Usa el modelo barato y solo
+    """Guion corto para el video llamativo (Reel/TikTok): 7–9 pantallas de 4 s. Usa el modelo barato y solo
     datos que ya están en el carrusel. Si falla, arma un guion simple con las láminas."""
     import json as _j
     contenido = _j.dumps([{k: v for k, v in s.items() if k != "layout"} for s in pub.get("slides", [])],
                          ensure_ascii=False)[:6000]
     pedido = f"""Convierte este carrusel en el guion de un video vertical para TikTok/Reels de 7 a 9 pantallas.
-Cada pantalla dura 2 segundos, así que el texto debe leerse de un vistazo.
+Cada pantalla dura 4 segundos: el texto debe leerse cómodo en ese tiempo.
 
 Reglas:
 - Pantalla 1 = GANCHO: máximo 7 palabras, una pregunta o alerta que haga que alguien que va empezando un negocio
   se detenga (p. ej. «¿Vendes y NO estás en el SAT?»). Nada de logos ni títulos formales.
-- Pantallas intermedias: UNA idea cada una, máximo 9 palabras. Puedes poner "etiqueta" corta (máx. 10 caracteres,
+- Pantallas intermedias: UNA idea cada una, máximo 12 palabras. Puedes poner "etiqueta" corta (máx. 10 caracteres,
   mayúsculas): PASO 1, PASO 2, OJO, DATO, LISTO, CLAVE…
 - Última pantalla: cierre que invite a guardar o seguir (p. ej. «Guárdalo y síguenos para la parte 2»).
 - Marca con *asteriscos* 1 o 2 palabras clave por pantalla (frases cortas).

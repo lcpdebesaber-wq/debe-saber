@@ -78,7 +78,10 @@ def enviar_borrador(pub: dict, imagenes: list[Path], candidato: dict | None) -> 
     reel = imagenes[0].parent / "reel.mp4" if imagenes else None
     if reel and reel.exists():
         try:
-            _api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "caption": "🎬 Reel de esta publicación",
+            from .diseno_video import describir
+            diseno = describir(pub.get("diseno_video"))
+            _api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID,
+                               "caption": "🎬 Reel de esta publicación" + (f"\nDiseño: {diseno}" if diseno else ""),
                                "supports_streaming": "true", "width": 1080, "height": 1920},
                  {"video": ("reel.mp4", reel.read_bytes(), "video/mp4")})
         except Exception as e:

@@ -89,12 +89,13 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     imagenes = render.renderizar(pub, carpeta)
     pub["imagenes"] = [p.name for p in imagenes]
     if config.REELS:
-        try:  # formato llamativo (gancho + pantallas de 2 s); si falla, el reel clásico
-            from . import editor, reel_llamativo
+        try:  # formato llamativo (gancho + pantallas de 4 s); si falla, el reel clásico
+            from . import diseno_video, editor, reel_llamativo
             from .render import _variante
+            pub["diseno_video"] = diseno_video.elegir(pub["id"])  # control para no repetir siempre el mismo diseño
             pub["guion_video"] = pub.get("guion_video") or editor.guion_video(pub)
             reel_llamativo.renderizar(pub["guion_video"], pub["portada"].get("clase", "novedad"),
-                                      carpeta / "reel.mp4", _variante(pub))
+                                      carpeta / "reel.mp4", _variante(pub), pub["diseno_video"])
             pub["reel"] = "reel.mp4"
         except Exception as e:
             print(f"[Reel llamativo] {e}; uso el formato clásico")
