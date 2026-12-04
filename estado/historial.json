@@ -387,6 +387,23 @@
       "permalink": "https://www.instagram.com/p/DgiCC_XDmZr/",
       "fuente_comentada": true,
       "ig_reel_id": "17921167989469524"
+    },
+    {
+      "id": "20261204-094316",
+      "fecha": "2026-12-04T13:01-06:00",
+      "tipo": "cambio",
+      "tema": "seguros de gastos médicos mayores",
+      "titulo": "Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Senado)",
+      "fuentes": [
+        {
+          "nombre": "Canal del Congreso, 04/12/2026 — Reforma a los seguros de gastos médicos mayores",
+          "url": "https://www.canaldelcongreso.gob.mx/noticias/10384"
+        }
+      ],
+      "ig_media_id": "17982955464139338",
+      "permalink": "https://www.instagram.com/p/DgiaBhEDRsz/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18136669162706570"
     }
   ],
   "fuentes_vistas": [
@@ -488,7 +505,8 @@
     "facturar con el régimen fiscal equivocado",
     "69-b listado definitivo",
     "vucem mantenimiento",
-    "trabajo en bipedestación"
+    "trabajo en bipedestación",
+    "seguros de gastos médicos mayores"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
