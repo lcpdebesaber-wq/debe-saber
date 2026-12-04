@@ -3932,7 +3932,7 @@
   },
   "20261204-094316": {
     "creado": "2026-12-04T09:44-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 538,
     "publicacion": {
       "titulo_interno": "Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Senado)",
@@ -4125,6 +4125,7 @@
       "texto_archivo": "estado/pdfs/drv938a8e41836a.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-04-reforma-seguros-gastos-medicos.md)"
-    }
+    },
+    "programado_para": "2026-12-04T13:00-06:00"
   }
 }
