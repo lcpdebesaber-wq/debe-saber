@@ -176,5 +176,15 @@
       "busquedas": 2,
       "usd": 0.2138
     }
+  },
+  "2026-12-04": {
+    "redactar_novedad": {
+      "llamadas": 3,
+      "entrada": 6450,
+      "cache": 871,
+      "salida": 10455,
+      "busquedas": 0,
+      "usd": 0.0881
+    }
   }
 }

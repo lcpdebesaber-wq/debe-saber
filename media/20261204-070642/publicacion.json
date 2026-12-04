@@ -1,0 +1,159 @@
+{
+  "titulo_interno": "SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/2026)",
+  "tema": "69-b listado definitivo",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "SAT suma 45 contribuyentes al listado definitivo 69-B",
+      "subtitulo": "Sus comprobantes fiscales no producen efecto fiscal, según el DOF",
+      "cifra": "45",
+      "unidad": "contribuyentes"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El SAT sumó a **45 contribuyentes** al listado definitivo del art. 69-B del CFF. Son quienes no desvirtuaron la presunción de emitir facturas sin tener activos, personal, infraestructura o capacidad para prestar el servicio o entregar el bien.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Desvirtuar es aportar pruebas para demostrar que la sospecha del SAT no es correcta."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "A los 45 contribuyentes que quedaron en el listado definitivo",
+        "A quien tenga a alguno de ellos como **cliente** o proveedor",
+        "A quien lleva la contabilidad y revisa los CFDI (facturas) recibidos",
+        "La publicación tiene efectos generales"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Publicado en el DOF",
+      "cifra": "4",
+      "unidad": "de diciembre de 2026",
+      "texto": "El listado salió en el Diario Oficial de la Federación con el oficio 500-05-00-00-00-2026-30722. El documento tiene 11 páginas."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué implica para los CFDI?",
+      "texto": "Con efectos generales, los comprobantes que esos contribuyentes expidieron **no producen ni produjeron** efecto fiscal.\nPor eso, los CFDI recibidos de ellos no son deducibles ni acreditables.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Deducible: gasto que se resta de los ingresos para calcular el impuesto. Acreditable: IVA que se resta del IVA por pagar."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El SAT publicó 45 contribuyentes en el listado definitivo del 69-B; sus CFDI no producen efecto fiscal.",
+      "fuente": "DOF, 4 dic 2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF)"
+    }
+  ],
+  "caption": "El SAT publicó el listado definitivo de 45 contribuyentes del art. 69-B del CFF.\n\nQué dice, en corto:\n• Son contribuyentes que no desvirtuaron la presunción de emitir facturas sin activos, personal, infraestructura o capacidad material.\n• Con efectos generales, sus comprobantes no producen ni produjeron efecto fiscal.\n• Los CFDI recibidos de ellos no son deducibles ni acreditables.\n• Se publicó en el DOF el 4 de diciembre de 2026.\n\nTradúcelo: desvirtuar es aportar pruebas para demostrar que la presunción no es correcta.\n\n📌 Fuente: Diario Oficial de la Federación, 04/12/2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF). https://dof.gob.mx/nota_detalle.php?codigo=5806624&fecha=04/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#DerechoFiscal",
+    "#CFDI",
+    "#Contaduria",
+    "#Fiscal",
+    "#Facturacion",
+    "#ObligacionesFiscales",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 04/12/2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806624&fecha=04/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El SAT incorporó a 45 contribuyentes al listado definitivo del art. 69-B del CFF",
+      "respaldo": "el SAT incorpora 45 contribuyentes al listado global definitivo"
+    },
+    {
+      "afirmacion": "Son contribuyentes que no desvirtuaron la presunción de emitir comprobantes sin activos, personal, infraestructura o capacidad material",
+      "respaldo": "no desvirtuaron la presunción de haber emitido comprobantes fiscales sin activos, personal, infraestructura o capacidad material"
+    },
+    {
+      "afirmacion": "Con efectos generales, los comprobantes no producen ni produjeron efecto fiscal",
+      "respaldo": "con efectos generales, los comprobantes fiscales expedidos por esos contribuyentes no producen ni produjeron efecto fiscal alguno"
+    },
+    {
+      "afirmacion": "Los CFDI recibidos de esos contribuyentes no son deducibles ni acreditables",
+      "respaldo": "los CFDI recibidos de ellos no son deducibles ni acreditables"
+    },
+    {
+      "afirmacion": "Publicado en el DOF el 4 de diciembre de 2026, oficio 500-05-00-00-00-2026-30722, 11 páginas",
+      "respaldo": "Diario Oficial de la Federación, 4 de diciembre de 2026, código 5806624. Oficio 500-05-00-00-00-2026-30722 / 11 págs., DOF págs. 21–31"
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "La fuente no trae una fecha de entrada en vigor distinta a la de publicación, así que el slide «dato» usa solo la fecha de publicación en el DOF (4 dic 2026) y se omitió «¿Desde cuándo?» como tal. La fuente tampoco incluye los nombres o RFC de los 45 contribuyentes ni el procedimiento del 69-B; no se agregó nada de eso. El texto original dice «hay que revisar si algún cliente o proveedor está en la lista»; se redactó de forma informativa para no dar recomendación personalizada. Conviene verificar contra el PDF del DOF (págs. 21–31) antes de aprobar. Las definiciones de «deducible», «acreditable» y «desvirtuar» son traducciones didácticas, no texto de la fuente.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "04/12/2026",
+  "caption_final": "El SAT publicó el listado definitivo de 45 contribuyentes del art. 69-B del CFF.\n\nQué dice, en corto:\n• Son contribuyentes que no desvirtuaron la presunción de emitir facturas sin activos, personal, infraestructura o capacidad material.\n• Con efectos generales, sus comprobantes no producen ni produjeron efecto fiscal.\n• Los CFDI recibidos de ellos no son deducibles ni acreditables.\n• Se publicó en el DOF el 4 de diciembre de 2026.\n\nTradúcelo: desvirtuar es aportar pruebas para demostrar que la presunción no es correcta.\n\n📌 Fuente: Diario Oficial de la Federación, 04/12/2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF). https://dof.gob.mx/nota_detalle.php?codigo=5806624&fecha=04/12/2026\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DerechoFiscal #CFDI #Contaduria #Fiscal #Facturacion #ObligacionesFiscales #DebeSaber",
+  "id": "20261204-070642",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "4 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "guion_video": [
+    {
+      "texto": "¿Tu proveedor está en el *listado 69-B*?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El SAT sumó *45 contribuyentes* al listado definitivo.",
+      "etiqueta": "NOVEDAD"
+    },
+    {
+      "texto": "Aplica si tienes a alguno como *cliente* o proveedor.",
+      "etiqueta": "¿A QUIÉN?"
+    },
+    {
+      "texto": "Desvirtuar: probar que la sospecha *no es correcta*.",
+      "etiqueta": "TRADÚCELO"
+    },
+    {
+      "texto": "Sus CFDI *no producen ni produjeron* efecto fiscal.",
+      "etiqueta": "CLAVE"
+    },
+    {
+      "texto": "Sus facturas *no son deducibles* ni *acreditables*.",
+      "etiqueta": "OJO"
+    },
+    {
+      "texto": "Deducible: gasto que se *resta de ingresos*.",
+      "etiqueta": "TRADÚCELO"
+    },
+    {
+      "texto": "Acreditable: IVA que se *resta del IVA por pagar*.",
+      "etiqueta": "TRADÚCELO"
+    },
+    {
+      "texto": "Guárdalo y *síguenos* para la parte 2.",
+      "etiqueta": "LISTO"
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "SAT suma 45 contribuyentes al listado definitivo 69-B · Sus comprobantes fiscales no producen efecto fiscal, según el DOF · 45 · contribuyentes",
+    "01 · ¿Qué cambió? · El SAT sumó a 45 contribuyentes al listado definitivo del art. 69-B del CFF. Son quienes no desvirtuaron la presunción de emitir facturas sin tener activos, personal, infraestructura o capacidad para prestar el servicio o entregar el bien. · Tradúcelo · Desvirtuar es aportar pruebas para demostrar que la sospecha del SAT no es correcta.",
+    "¿A quién le aplica? · A los 45 contribuyentes que quedaron en el listado definitivo · A quien tenga a alguno de ellos como cliente o proveedor · A quien lleva la contabilidad y revisa los CFDI (facturas) recibidos · La publicación tiene efectos generales",
+    "Publicado en el DOF · 4 · de diciembre de 2026 · El listado salió en el Diario Oficial de la Federación con el oficio 500-05-00-00-00-2026-30722. El documento tiene 11 páginas.",
+    "02 · ¿Qué implica para los CFDI? · Con efectos generales, los comprobantes que esos contribuyentes expidieron no producen ni produjeron efecto fiscal.\nPor eso, los CFDI recibidos de ellos no son deducibles ni acreditables. · Tradúcelo · Deducible: gasto que se resta de los ingresos para calcular el impuesto. Acreditable: IVA que se resta del IVA por pagar.",
+    "El SAT publicó 45 contribuyentes en el listado definitivo del 69-B; sus CFDI no producen efecto fiscal. · DOF, 4 dic 2026 — SAT publica listado definitivo de 45 contribuyentes con operaciones inexistentes (art. 69-B del CFF)"
+  ]
+}
