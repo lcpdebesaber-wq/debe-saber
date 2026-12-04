@@ -3526,7 +3526,7 @@
   },
   "20261204-070803": {
     "creado": "2026-12-04T07:08-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 491,
     "publicacion": {
       "titulo_interno": "Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)",
@@ -3710,6 +3710,7 @@
       "texto_archivo": "estado/pdfs/drv83f54acd5ba9.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-04-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-04T19:00-06:00"
   }
 }
