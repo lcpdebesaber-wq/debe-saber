@@ -20,6 +20,13 @@
       "apertura": "salviac",
       "entrada": "pop",
       "ciclo": 3
+    },
+    {
+      "id": "20261204-162057",
+      "fecha": "2026-12-04 16:20",
+      "apertura": "salvia",
+      "entrada": "subir",
+      "ciclo": 2
     }
   ]
 }

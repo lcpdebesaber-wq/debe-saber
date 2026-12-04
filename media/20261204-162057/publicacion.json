@@ -1,0 +1,186 @@
+{
+  "titulo_interno": "Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Senado, aún no es ley)",
+  "tema": "ley de servicios de salud imss-bienestar",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Diputados aprueba la Ley del **IMSS-Bienestar**",
+      "subtitulo": "Ahora la analiza el Senado; todavía no es ley",
+      "cifra": "345",
+      "unidad": "votos a favor"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "Diputados aprobó una ley propia para el **IMSS-Bienestar** y ajustes a la Ley General de Salud.\nEl organismo sería descentralizado, con patrimonio propio y autonomía técnica, operativa y de gestión.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Organismo descentralizado: una entidad pública con personalidad jurídica y patrimonio propios."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le aplica?",
+      "items": [
+        "**Personas sin seguridad social**: atención médica integral y gratuita",
+        "Incluiría atención hospitalaria, medicamentos y demás insumos asociados",
+        "Estados con servicios federalizados: aportarían recursos de su presupuesto",
+        "IMSS-Bienestar: tendría un nuevo Consejo General de Coordinación de Servicios de Salud"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué aportarían los estados?",
+      "texto": "Los estados con servicios federalizados darían recursos de su presupuesto, en los montos que fije cada año el organismo.\nLa Federación podría compensarlo con sus **participaciones federales**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Participaciones federales: dinero que la Federación entrega a los estados y que les corresponde por ley."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Plazo anual",
+      "cifra": "31",
+      "unidad": "de diciembre",
+      "texto": "Cada año, a más tardar ese día, se publicarían en el DOF los montos actualizados de las aportaciones estatales."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Desde cuándo?",
+      "texto": "Todavía no rige: **aún no es ley**. Diputados la aprobó el 2 de diciembre de 2026, con 345 votos a favor y 128 en contra en lo general.\nSigue el Senado y, después, su publicación en el DOF.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "DOF: el Diario Oficial de la Federación, donde se publican las leyes para que sean oficiales."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Diputados aprobó la Ley de Servicios de Salud del IMSS-Bienestar y la turnó al Senado; aún no es ley.",
+      "fuente": "Cámara de Diputados, aprobación del 2 dic 2026 — Ley de Servicios de Salud del IMSS-Bienestar"
+    }
+  ],
+  "caption": "La nueva Ley del IMSS-Bienestar ya pasó por Diputados, pero aún falta el Senado. 🏥\n\nEl 2 de diciembre de 2026 la Cámara de Diputados la aprobó y la turnó al Senado.\nBusca dar atención médica integral y gratuita a personas sin seguridad social.\nLos estados con servicios federalizados aportarían recursos de su presupuesto.\nCada año, a más tardar el 31 de diciembre, se publicarían en el DOF los montos actualizados.\nFalta su aprobación en el Senado y su publicación en el DOF: aún no es ley.\n\n📌 Fuente: Cámara de Diputados, Comunicación Social, Boletín No. 4969 (25/11/2026) y aprobación del Pleno del 2/12/2026 — Ley de Servicios de Salud del IMSS-Bienestar. https://comunicacionsocial.diputados.gob.mx/index.php/boletines/recibe-camara-de-diputados-iniciativa-presidencial-para-expedir-ley-de-servicios-de-salud-del-instituto-mexicano-del-seguro-social-para-el-bienestar\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#SeguridadSocial",
+    "#LeyGeneralDeSalud",
+    "#CámaraDeDiputados",
+    "#Derecho",
+    "#Administración",
+    "#Senado",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Cámara de Diputados, Comunicación Social, Boletín No. 4969, 25/11/2026 — recepción de la iniciativa presidencial para expedir la Ley de Servicios de Salud del IMSS-Bienestar",
+      "url": "https://comunicacionsocial.diputados.gob.mx/index.php/boletines/recibe-camara-de-diputados-iniciativa-presidencial-para-expedir-ley-de-servicios-de-salud-del-instituto-mexicano-del-seguro-social-para-el-bienestar"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Diputados aprobó el dictamen el 2 de diciembre de 2026 y lo turnó al Senado",
+      "respaldo": "La Cámara de Diputados aprobó el 2 de diciembre de 2026 el dictamen... Se turnó al Senado de la República"
+    },
+    {
+      "afirmacion": "345 votos a favor y 128 en contra en lo general",
+      "respaldo": "En lo general: 345 votos a favor, 128 en contra."
+    },
+    {
+      "afirmacion": "El organismo sería descentralizado, con personalidad jurídica, patrimonio propio y autonomía técnica, operativa y de gestión",
+      "respaldo": "organismo público descentralizado... con personalidad jurídica, patrimonio propio y autonomía técnica, operativa y de gestión"
+    },
+    {
+      "afirmacion": "Atención médica integral y gratuita, hospitalaria, medicamentos e insumos para personas sin afiliación a seguridad social",
+      "respaldo": "Brindará atención médica integral y gratuita, hospitalaria, medicamentos y demás insumos asociados a las personas sin afiliación"
+    },
+    {
+      "afirmacion": "Los estados con servicios federalizados aportarían recursos, en montos que fija anualmente el organismo; la Federación podría compensar con participaciones federales",
+      "respaldo": "deberán aportar recursos de sus presupuestos... La Federación podrá compensar esas obligaciones con cargo a las participaciones federales"
+    },
+    {
+      "afirmacion": "Publicación anual en el DOF, a más tardar el 31 de diciembre, de los montos actualizados de aportaciones estatales",
+      "respaldo": "deberá publicar, a más tardar el 31 de diciembre de cada año, en el Diario Oficial de la Federación, los montos actualizados"
+    },
+    {
+      "afirmacion": "Se crea el Consejo General de Coordinación de Servicios de Salud del IMSS-Bienestar",
+      "respaldo": "Se crea el Consejo General de Coordinación de Servicios de Salud del IMSS-Bienestar."
+    },
+    {
+      "afirmacion": "Aún no es ley: falta aprobación del Senado y publicación en el DOF",
+      "respaldo": "Aún no es ley... Falta su aprobación en el Senado y su publicación en el DOF."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) La URL oficial de la ficha corresponde al Boletín No. 4969 del 25/11/2026 (recepción y turno de la iniciativa), no a la aprobación del 2/12/2026. Las cifras de votación y la fecha de aprobación se respaldan en una publicación de la cuenta oficial @Mx_Diputados (2/12/2026) que no trae URL en la ficha; conviene agregar el enlace al boletín o a la versión estenográfica de la sesión antes de publicar. 2) Los slides usan condicional («aportarían», «tendría») porque se trata de un dictamen aprobado en Diputados, no de una ley vigente. 3) La fuente no trae fecha de entrada en vigor, así que se omitió; confirmar el avance en el Senado y la publicación en el DOF para actualizar. 4) Se omitió el dato de que el organismo es «no sectorizado» y la abrogación del decreto de creación del 31/08/2022 por falta de espacio; se pueden añadir si se desea. 5) La nota interna «Guardada en Drive por indicación de Adalberto» y el apartado «Por qué importa para un contador» (que sugiere dar seguimiento) no se usaron, para evitar recomendaciones. 6) La definición de «participaciones federales» en el recuadro es explicación general, no texto de la fuente; validar. 7) El campo «Origen» de la ficha venía vacío después de «Oficial».",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "04/12/2026",
+  "caption_final": "La nueva Ley del IMSS-Bienestar ya pasó por Diputados, pero aún falta el Senado. 🏥\n\nEl 2 de diciembre de 2026 la Cámara de Diputados la aprobó y la turnó al Senado.\nBusca dar atención médica integral y gratuita a personas sin seguridad social.\nLos estados con servicios federalizados aportarían recursos de su presupuesto.\nCada año, a más tardar el 31 de diciembre, se publicarían en el DOF los montos actualizados.\nFalta su aprobación en el Senado y su publicación en el DOF: aún no es ley.\n\n📌 Fuente: Cámara de Diputados, Comunicación Social, Boletín No. 4969 (25/11/2026) y aprobación del Pleno del 2/12/2026 — Ley de Servicios de Salud del IMSS-Bienestar. https://comunicacionsocial.diputados.gob.mx/index.php/boletines/recibe-camara-de-diputados-iniciativa-presidencial-para-expedir-ley-de-servicios-de-salud-del-instituto-mexicano-del-seguro-social-para-el-bienestar\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #SeguridadSocial #LeyGeneralDeSalud #CámaraDeDiputados #Derecho #Administración #Senado #DebeSaber",
+  "id": "20261204-162057",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "4 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "subir",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "¿Sin *seguridad social*? Mira esta novedad",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Diputados aprobó una ley para el *IMSS-Bienestar*.",
+      "etiqueta": "NOVEDAD"
+    },
+    {
+      "texto": "Diputados la aprobó el *2 de diciembre de 2026*.",
+      "etiqueta": "DATO"
+    },
+    {
+      "texto": "Aún no es ley: falta el *Senado* y el *DOF*.",
+      "etiqueta": "OJO"
+    },
+    {
+      "texto": "Atención médica integral y *gratuita* para quienes no tienen seguridad social.",
+      "etiqueta": "A QUIÉN"
+    },
+    {
+      "texto": "Los estados con servicios federalizados darían *recursos* de su presupuesto.",
+      "etiqueta": "APORTACIÓN"
+    },
+    {
+      "texto": "*Participaciones federales*: dinero que la Federación da a los estados por ley.",
+      "etiqueta": "TRADÚCELO"
+    },
+    {
+      "texto": "A más tardar el *31 de diciembre*, el DOF publica los montos.",
+      "etiqueta": "CADA AÑO"
+    },
+    {
+      "texto": "Guárdalo y *síguenos* para la parte 2.",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Diputados aprueba la Ley del IMSS-Bienestar · Ahora la analiza el Senado; todavía no es ley · 345 · votos a favor",
+    "01 · ¿Qué cambió? · Diputados aprobó una ley propia para el IMSS-Bienestar y ajustes a la Ley General de Salud.\nEl organismo sería descentralizado, con patrimonio propio y autonomía técnica, operativa y de gestión. · Tradúcelo · Organismo descentralizado: una entidad pública con personalidad jurídica y patrimonio propios.",
+    "¿A quién le aplica? · Personas sin seguridad social: atención médica integral y gratuita · Incluiría atención hospitalaria, medicamentos y demás insumos asociados · Estados con servicios federalizados: aportarían recursos de su presupuesto · IMSS-Bienestar: tendría un nuevo Consejo General de Coordinación de Servicios de Salud",
+    "02 · ¿Qué aportarían los estados? · Los estados con servicios federalizados darían recursos de su presupuesto, en los montos que fije cada año el organismo.\nLa Federación podría compensarlo con sus participaciones federales. · Tradúcelo · Participaciones federales: dinero que la Federación entrega a los estados y que les corresponde por ley.",
+    "Plazo anual · 31 · de diciembre · Cada año, a más tardar ese día, se publicarían en el DOF los montos actualizados de las aportaciones estatales.",
+    "03 · ¿Desde cuándo? · Todavía no rige: aún no es ley. Diputados la aprobó el 2 de diciembre de 2026, con 345 votos a favor y 128 en contra en lo general.\nSigue el Senado y, después, su publicación en el DOF. · Tradúcelo · DOF: el Diario Oficial de la Federación, donde se publican las leyes para que sean oficiales.",
+    "Diputados aprobó la Ley de Servicios de Salud del IMSS-Bienestar y la turnó al Senado; aún no es ley. · Cámara de Diputados, aprobación del 2 dic 2026 — Ley de Servicios de Salud del IMSS-Bienestar"
+  ]
+}
