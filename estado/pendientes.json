@@ -3466,7 +3466,7 @@
   },
   "20261204-162057": {
     "creado": "2026-12-04T16:21-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 565,
     "publicacion": {
       "titulo_interno": "Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Senado, aún no es ley)",
@@ -3664,6 +3664,7 @@
       "texto_archivo": "estado/pdfs/drv6a29b2ae0b38.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-04-ley-imss-bienestar.md)"
-    }
+    },
+    "programado_para": "2026-12-05T11:00-06:00"
   }
 }
