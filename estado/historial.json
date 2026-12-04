@@ -404,6 +404,23 @@
       "permalink": "https://www.instagram.com/p/DgiaBhEDRsz/",
       "fuente_comentada": true,
       "ig_reel_id": "18136669162706570"
+    },
+    {
+      "id": "20261204-162057",
+      "fecha": "2026-12-04T16:30-06:00",
+      "tipo": "cambio",
+      "tema": "ley de servicios de salud imss-bienestar",
+      "titulo": "Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Senado, aún no es ley)",
+      "fuentes": [
+        {
+          "nombre": "Cámara de Diputados, Comunicación Social, Boletín No. 4969, 25/11/2026 — recepción de la iniciativa presidencial para expedir la Ley de Servicios de Salud del IMSS-Bienestar",
+          "url": "https://comunicacionsocial.diputados.gob.mx/index.php/boletines/recibe-camara-de-diputados-iniciativa-presidencial-para-expedir-ley-de-servicios-de-salud-del-instituto-mexicano-del-seguro-social-para-el-bienestar"
+        }
+      ],
+      "ig_media_id": "18461469919124329",
+      "permalink": "https://www.instagram.com/p/DgiyCuHIXaf/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18289955188293124"
     }
   ],
   "fuentes_vistas": [
@@ -507,7 +524,8 @@
     "69-b listado definitivo",
     "vucem mantenimiento",
     "trabajo en bipedestación",
-    "seguros de gastos médicos mayores"
+    "seguros de gastos médicos mayores",
+    "ley de servicios de salud imss-bienestar"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
