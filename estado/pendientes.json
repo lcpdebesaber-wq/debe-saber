@@ -3669,7 +3669,7 @@
   },
   "20261204-233936x": {
     "creado": "2026-12-04T23:39-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 599,
     "publicacion": {
       "id": "20261204-233936x",
@@ -3718,6 +3718,7 @@
       "caption_final": "Que gastes no significa que deduzcas. 💸\n\nPara que un gasto de tu negocio cuente:\n• Que sea indispensable para tu actividad.\n• Que tenga factura (CFDI) a tu nombre y con tu RFC, con uso G03 «Gastos en general».\n• Si pasa de $2,000, págalo sin efectivo: transferencia, tarjeta o cheque nominativo. La gasolina, siempre sin efectivo.\n\n⚠️ Ojo: en RESICO (persona física) no hay deducciones; pagas el ISR sobre lo que cobras. Revisa tu régimen en tu Constancia de Situación Fiscal.\n\n📌 Guárdalo para tu próxima compra.\n\n💬 ¿En qué régimen estás tú? Cuéntanos en los comentarios.\n\n📌 Fuente: Ley del ISR, arts. 27, 147 y 113-E.\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Emprendedores #SAT #Facturas #RESICO #Impuestos #DebeSaber",
       "reel": "reel.mp4"
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-05T11:00-06:00"
   }
 }
