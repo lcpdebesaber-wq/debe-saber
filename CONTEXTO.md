@@ -130,7 +130,8 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
     campo `voz` por pantalla (frase hablada con los mismos datos) y **cada pantalla dura lo que dura su frase** + 0.45 s
     (mínimo 2 s): la sincronía es exacta, sin transcribir. La música queda de fondo muy baja.
   - Respaldo: si OpenAI falla (con la clave puesta), Piper; si también falla, el video sale con música como antes.
-    **Sin el secreto `OPENAI_API_KEY` los videos salen sin voz** (no con Piper).
+    **Sin el secreto `OPENAI_API_KEY` los videos salen sin voz** (no con Piper). Clave puesta y probada el 5 dic
+    (comando `probar_voz`: 5 pistas, 25 s, OpenAI).
   - Costo aproximado: ~1.5 ¢ USD por minuto de voz, ~1 USD al mes. El conteo de caracteres va en `estado/voz.json`
     y sale en el reporte de consumo de los domingos.
   - Variables opcionales: `VOZ_VIDEOS` (`openai`, `piper` o `no`), `OPENAI_VOZ`, `OPENAI_TTS_MODELO`.
@@ -284,7 +285,6 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
-| 4 dic | Crear una clave en platform.openai.com (con saldo de 5 USD o límite mensual) y guardarla en GitHub → Secrets como `OPENAI_API_KEY`. Mientras no esté, los videos salen sin voz |
 | 1 dic | Activar la recarga automática y un límite mensual en console.anthropic.com → Billing |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
 
