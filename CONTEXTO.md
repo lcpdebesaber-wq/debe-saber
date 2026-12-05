@@ -193,6 +193,7 @@ La instalación (ffmpeg y Playwright) reintenta 3 veces.
 - Generar contenido:
   - `respaldo_hoy`: prepara ya el educativo del día.
   - `noticias_drive`.
+  - `probar_voz`: manda a Telegram un video corto de prueba con la voz real (no publica; ~1 centavo).
   - `importar_externas`: manda ya a Telegram las piezas nuevas de `externas/`.
   - `historia_emprendimiento`.
   - `muestra_voz`.

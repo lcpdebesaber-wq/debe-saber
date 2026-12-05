@@ -34,6 +34,7 @@ TEMAS = {  # fondo, texto, resaltado(fondo, texto), etiqueta(fondo, texto)
 GANCHO = {"novedad": "oscuro", "encorto": "blanco", "mito": "lima", "caso": "salviac", "calendario": "salvia",
           "semana": "lima", "paso": "salvia", "error": "lima", "checklist": "blanco"}
 CICLO = ["blanco", "oscuro", "lima", "salvia"]
+ULTIMA_VOZ = ""  # motor de voz del último video (o el motivo por el que salió sin voz)
 X0, X1, Y0, Y1 = 90, 920, 430, 1380  # zona segura: lejos de los botones (derecha) y del texto (abajo) de TikTok
 
 
@@ -189,8 +190,10 @@ def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, 
         for e, d in zip(escs, durs):
             e["dur"] = d
         print(f"[Voz] {motor}: {len(rutas)} pistas, {sum(durs):.1f} s")
+        globals()["ULTIMA_VOZ"] = motor
     except Exception as e:
         print(f"[Voz] sin voz, video con música: {e}")
+        globals()["ULTIMA_VOZ"] = f"sin voz ({str(e)[:160]})"
         for e2 in escs:
             e2["dur"] = SEG_PANTALLA
     total = sum(e["dur"] for e in escs)

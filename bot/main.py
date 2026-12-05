@@ -1043,6 +1043,34 @@ def probar_videos() -> None:
     telegram.aviso(msg)
 
 
+def probar_voz() -> None:
+    """Video corto de prueba con la voz real (no publica nada): llega a Telegram para escucharlo."""
+    from pathlib import Path
+    from . import reel_llamativo, telegram
+    guion = [
+        {"texto": "¿Ese gasto *sí* se deduce?", "voz": "¿Ese gasto de tu negocio sí se puede deducir?"},
+        {"texto": "Pide *factura* con tu RFC", "etiqueta": "PASO 1",
+         "voz": "Primero, pide factura a tu nombre y con tu RFC."},
+        {"texto": "¿Más de $2,000? *Sin efectivo*", "etiqueta": "OJO",
+         "voz": "Si pasa de dos mil pesos, págalo con transferencia o tarjeta, no en efectivo."},
+        {"texto": "En RESICO *no* deduces", "etiqueta": "CLAVE",
+         "voz": "Y ojo: en RESICO, como persona física, no deduces gastos."},
+        {"texto": "*Guárdalo* y síguenos", "voz": "Guárdalo y síguenos en debe saber."},
+    ]
+    destino = Path("/tmp/prueba_voz.mp4")
+    try:
+        reel_llamativo.renderizar(guion, "error", destino, 0, {"apertura": "lima", "entrada": "pop", "ciclo": 0})
+        with open(destino, "rb") as v:
+            telegram._api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "supports_streaming": "true",
+                                        "width": 1080, "height": 1920,
+                                        "caption": f"🧪 Prueba de voz (no se publica)\nMotor: {reel_llamativo.ULTIMA_VOZ}"
+                                                   f" · voz «{config.OPENAI_VOZ}»"}, {"video": v})
+        print(f"Prueba de voz enviada: {reel_llamativo.ULTIMA_VOZ}")
+    except Exception as e:
+        telegram.aviso(f"❌ Prueba de voz: {_corto(e)}")
+    _guardar_en_repo()
+
+
 def sin_comentarios() -> None:
     """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
     from . import instagram, telegram
@@ -1360,7 +1388,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive, "importar_externas": importar_externas,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
