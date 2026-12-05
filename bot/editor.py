@@ -572,14 +572,18 @@ Reglas:
 - Última pantalla: cierre que invite a guardar o seguir (p. ej. «Guárdalo y síguenos para la parte 2»).
 - Marca con *asteriscos* 1 o 2 palabras clave por pantalla (frases cortas).
 - Usa SOLO datos que estén en el carrusel; no inventes cifras, plazos ni requisitos. Sin emojis ni URLs largas.
+- "voz": lo que dice la voz en off en esa pantalla. Frase natural y hablada, de 6 a 20 palabras, que diga lo mismo
+  que el texto en pantalla (puede completarlo un poco, con los mismos datos). Cantidades como se dicen
+  («dos mil pesos»). Sin asteriscos ni emojis.
 
 Carrusel:
 {contenido}
 
-Devuelve solo JSON: [{{"texto": "…", "etiqueta": ""}}, …]"""
+Devuelve solo JSON: [{{"texto": "…", "etiqueta": "", "voz": "…"}}, …]"""
     try:
         g = _llamar_json(VOZ, pedido, max_tokens=1500, modelo=config.MODELO_SIMPLE)
-        g = [{"texto": str(x["texto"]).strip(), "etiqueta": str(x.get("etiqueta") or "")[:12].upper()}
+        g = [{"texto": str(x["texto"]).strip(), "etiqueta": str(x.get("etiqueta") or "")[:12].upper(),
+              "voz": str(x.get("voz") or "").strip()}
              for x in g if str(x.get("texto", "")).strip()]
         if 5 <= len(g) <= 12:
             return g

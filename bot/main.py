@@ -1189,6 +1189,12 @@ def resumen_consumo(dias: int = 7) -> str:
     for t, v in sorted(tareas.items(), key=lambda x: -x[1]["usd"]):
         lineas.append(f"• {nombres.get(t, t)}: {v['usd']:.2f} USD · {v['llamadas']} consultas · "
                       f"{v['entrada'] // 1000}k tokens leídos · {v['busquedas']} búsquedas")
+    try:
+        from . import narracion
+        if narracion.consumo_mes():
+            lineas.append(narracion.consumo_mes())
+    except Exception:
+        pass
     return "\n".join(lineas)
 
 

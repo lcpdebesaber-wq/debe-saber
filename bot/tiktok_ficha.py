@@ -225,7 +225,7 @@ def manual(pid: str, ruta: Path, caption: str) -> None:
                                     "caption": "📲 Para TikTok: mantén presionado el video → Guardar"}, {"video": v})
     texto = texto_manual(caption)
     mensaje = ("🎵 <b>SUBIR A TIKTOK</b>\n1. Guarda el video de arriba.\n2. Toca el texto de abajo para copiarlo.\n"
-               "3. En TikTok: <b>+</b> → sube el video → pega el texto → elige un sonido en tendencia (volumen bajo) → Publicar.\n\n"
+               "3. En TikTok: <b>+</b> → sube el video → pega el texto → el video ya trae voz; si agregas un sonido en tendencia, ponlo casi sin volumen → Publicar.\n\n"
                f"<pre>{html.escape(texto)}</pre>")
     telegram._api("sendMessage", {"chat_id": config.TELEGRAM_CHAT_ID, "text": mensaje[:4000], "parse_mode": "HTML",
                                   "disable_web_page_preview": True,

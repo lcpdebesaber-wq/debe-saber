@@ -1,7 +1,7 @@
 """Video vertical «llamativo» para Reel y TikTok (formato aprobado por Beto el 3 dic 2026).
 
-Gancho en el primer segundo, una idea por pantalla, cada pantalla dura 4 s (desde el 4 dic; antes 2 s), las
-palabras entran una por una, todo dentro de la zona segura de TikTok.
+Gancho en el primer segundo, una idea por pantalla, las palabras entran una por una, todo dentro de la zona segura
+de TikTok. Con voz (desde el 4 dic, bot/narracion.py) cada pantalla dura lo que dura su frase; sin voz, 4 s.
 El color de apertura, la forma de entrada de las palabras y el ciclo de colores los elige bot/diseno_video.py
 para que no todos los videos se vean iguales ni empiecen con la misma pantalla.
 """
@@ -86,6 +86,7 @@ def _suave(t):
 
 
 def _cuadro(esc, t, pos, tam):
+    dur = esc.get("dur", SEG_PANTALLA)
     tema, etq, gancho = esc["tema"], esc.get("etiqueta", ""), esc.get("gancho", False)
     entrada = esc.get("entrada", "pop")
     fondo, color, (rf, rt), (ef, et) = TEMAS[tema]
@@ -132,7 +133,7 @@ def _cuadro(esc, t, pos, tam):
             cx += 10 * math.sin(tp * 90)  # sacudida en la palabra clave del gancho
         capa.alpha_composite(pi, (int(cx - pi.width / 2), int(cy - pi.height / 2)))
     if gancho:
-        z = 1 + 0.06 * (t / SEG_PANTALLA)
+        z = 1 + 0.06 * (t / dur)
         cz = capa.resize((int(W * z), int(H * z)), Image.LANCZOS)
         ox, oy = (cz.width - W) // 2, (cz.height - H) // 2
         capa = cz.crop((ox, oy, ox + W, oy + H))
@@ -146,7 +147,7 @@ def _cuadro(esc, t, pos, tam):
         d.rounded_rectangle((X0, y, X0 + ws, y + 62), radius=16, fill=ef)
         d.text((X0 + 24, y + 19), etq_s, font=fb, fill=et)
         d.text((X0 + 24 + fb.getlength(etq_s) + 16, y + 13), esc["sello"], font=fs, fill=et)
-    d.rectangle((90, 215, 90 + (W - 180) * min(t / SEG_PANTALLA, 1), 221), fill=rf if tema != "lima" else C["tinta"])
+    d.rectangle((90, 215, 90 + (W - 180) * min(t / dur, 1), 221), fill=rf if tema != "lima" else C["tinta"])
     return img
 
 
@@ -177,21 +178,43 @@ def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | Non
 def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, diseno: dict | None = None,
                sello: str = "") -> Path:
     escs = escenas(guion, clase, variante, diseno, sello)
-    total = SEG_PANTALLA * len(escs)
     musica = config.RAIZ / "bot" / "audio" / "fondo.m4a"
     destino.parent.mkdir(parents=True, exist_ok=True)
+    tmp = destino.parent / "_voz"
+    audio = None
+    try:  # voz en off: cada pantalla dura lo que su frase
+        from . import narracion
+        rutas, durs, motor = narracion.pistas(escs, tmp)
+        audio = narracion.mezcla(rutas, durs, musica, tmp / "mezcla.wav")
+        for e, d in zip(escs, durs):
+            e["dur"] = d
+        print(f"[Voz] {motor}: {len(rutas)} pistas, {sum(durs):.1f} s")
+    except Exception as e:
+        print(f"[Voz] sin voz, video con música: {e}")
+        for e2 in escs:
+            e2["dur"] = SEG_PANTALLA
+    total = sum(e["dur"] for e in escs)
+    if audio:
+        entrada_audio = ["-i", str(audio)]
+        mapa = ["-map", "0:v", "-map", "1:a"]
+        filtro = []
+    else:
+        entrada_audio = ["-i", str(musica)]
+        mapa = ["-map", "0:v", "-map", "[a]"]
+        filtro = ["-filter_complex", f"[1:a]atrim=0:{total},afade=t=out:st={max(0, total - 1)}:d=1,volume=0.8[a]"]
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-         "-i", "-", "-i", str(musica), "-filter_complex",
-         f"[1:a]atrim=0:{total},afade=t=out:st={max(0, total - 1)}:d=1,volume=0.8[a]",
-         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-t", str(total), "-movflags", "+faststart", str(destino)], stdin=subprocess.PIPE)
-    n = int(SEG_PANTALLA * FPS)
+         "-i", "-", *entrada_audio, *filtro, *mapa, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart",
+         str(destino)], stdin=subprocess.PIPE)
     for esc in escs:
         pos, tam = _maqueta(_piezas(esc["texto"]), 150 if esc["gancho"] else 104)
-        for j in range(n):
+        for j in range(int(round(esc["dur"] * FPS))):
             ff.stdin.write(_cuadro(esc, j / FPS, pos, tam).tobytes())
     ff.stdin.close()
-    if ff.wait() != 0:
+    ok = ff.wait() == 0
+    import shutil
+    shutil.rmtree(tmp, ignore_errors=True)
+    if not ok:
         raise RuntimeError("ffmpeg no pudo armar el video llamativo")
     return destino

@@ -11,6 +11,10 @@ jobs:
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      VOZ_VIDEOS: ${{ vars.VOZ_VIDEOS }}
+      OPENAI_VOZ: ${{ vars.OPENAI_VOZ }}
+      OPENAI_TTS_MODELO: ${{ vars.OPENAI_TTS_MODELO }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       USUARIO_IG: ${{ vars.USUARIO_IG }}
       MAX_PUBLICACIONES_DIA: ${{ vars.MAX_PUBLICACIONES_DIA }}

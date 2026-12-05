@@ -125,8 +125,15 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   - Todo va en la **zona segura** de TikTok. Cierre que invita a guardar y seguir.
   - El guion lo escribe `editor.guion_video()` con el modelo barato, usando solo datos del carrusel.
   - Si falla, se usa el reel clásico (`bot/reel.py`), también a **4 s por lámina** y con la apertura del control.
-  - **Sin voz por ahora.** Se probó una voz con Piper (`bot/voz.py`, comando `muestra_voz`). Opciones pendientes de
-    decisión: voz de Beto modificada (cambio de tono o IA tipo ElevenLabs) + sincronización con Whisper.
+  - **Voz en off (desde el 4 dic, `bot/narracion.py`):** todos los videos (Reel = TikTok) llevan voz de **OpenAI TTS**
+    (modelo `gpt-4o-mini-tts`, voz `coral`, español de México; si el modelo se retira usa `tts-1`). El guion trae un
+    campo `voz` por pantalla (frase hablada con los mismos datos) y **cada pantalla dura lo que dura su frase** + 0.45 s
+    (mínimo 2 s): la sincronía es exacta, sin transcribir. La música queda de fondo muy baja.
+  - Respaldo: si OpenAI falla (con la clave puesta), Piper; si también falla, el video sale con música como antes.
+    **Sin el secreto `OPENAI_API_KEY` los videos salen sin voz** (no con Piper).
+  - Costo aproximado: ~1.5 ¢ USD por minuto de voz, ~1 USD al mes. El conteo de caracteres va en `estado/voz.json`
+    y sale en el reporte de consumo de los domingos.
+  - Variables opcionales: `VOZ_VIDEOS` (`openai`, `piper` o `no`), `OPENAI_VOZ`, `OPENAI_TTS_MODELO`.
 - **Pregunta de cierre (desde el 4 dic):** cada post lleva al final de la leyenda una pregunta directa para quien
   empieza un negocio («💬 ¿Ya activaste tu Buzón Tributario? Cuéntanos en los comentarios.»), también en el texto de
   TikTok. Por eso los carruseles educativos ya **no se cierran a comentarios** (siguen moderados). Si un comentario
@@ -158,11 +165,11 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
 
 ## 5. Configuración (nombres, sin valores)
 
-**Secretos** (GitHub → Secrets): `ANTHROPIC_API_KEY`, `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `IG_ACCESS_TOKEN`,
+**Secretos** (GitHub → Secrets): `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` (voz de los videos), `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `IG_ACCESS_TOKEN`,
 `IG_INSIGHTS_TOKEN`, `FB_PAGE_TOKEN`, `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, y los que requiera `token.yml`.
 
 **Variables** (GitHub → Variables): `DRIVE_CARPETA`, `FACEBOOK_ACTIVO=no`, `FB_PAGE_ID`, `USUARIO_IG=@debesaber.mx`
-(y opcionales: `TIKTOK_ACTIVO`, `TIKTOK_MODO`, `TIKTOK_PRIVACIDAD`, `HISTORIA_ACTIVA`, `REELS`, `USAR_LOTES`…).
+(y opcionales: `VOZ_VIDEOS`, `OPENAI_VOZ`, `OPENAI_TTS_MODELO`, `TIKTOK_ACTIVO`, `TIKTOK_MODO`, `TIKTOK_PRIVACIDAD`, `HISTORIA_ACTIVA`, `REELS`, `USAR_LOTES`…).
 
 **Valores por defecto relevantes** (`bot/config.py`):
 - Modelos: redacción `claude-sonnet-5-5`, tareas simples `claude-haiku-5-5`.
@@ -215,7 +222,8 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | `bot/tiktok.py`, `bot/tiktok_ficha.py` | API de TikTok (modo api) y paquete manual |
 | `bot/lote.py` | Encargos nocturnos por lotes (50 % más barato) |
 | `bot/horarios.py` | Horarios y huecos libres |
-| `bot/voz.py` | Voz en off con Piper (experimental) |
+| `bot/narracion.py` | Voz en off de los videos: OpenAI TTS por pantalla, respaldo Piper, mezcla con la música |
+| `bot/voz.py` | Voz con Piper (respaldo de la narración) |
 | `contenido/temas.yaml` | Listas de temas por formato (el orden = la prioridad) |
 | `estado/*.json` | Memoria del bot: pendientes, historial, métricas, bitácora, Drive, consumo… |
 | `docs/` | Sitio público en GitHub Pages: términos, privacidad, página de autorización de TikTok |
@@ -266,6 +274,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 4 dic | Videos de TikTok y Reels a **4 s por pantalla/imagen** (antes 2 s). **Diseño rotativo con control** para que no todos inicien con la misma pantalla oscura ni se vean iguales. |
 | 4 dic | **Estrategia «qué hago yo con esto»** (evaluada con Beto): formato fijo de noticia en 3 partes (qué cambió y cuándo, a quién le afecta, qué haces tú antes de la fecha), filtro de noticias sin acción para emprendedores (aviso, no descarte automático), pregunta directa al cierre de cada post y comentarios abiertos en todos los carruseles, respuesta sugerida para quien pide asesoría. Sello de la fuente en pantalla: muestra aprobada y activado el mismo día. **Pospuesto:** dividir público por plataforma (Instagram dueños/contadores, TikTok estudiantes): se revisa cuando haya datos de retención; por ahora un solo público (quien empieza un negocio) y solo cambia la leyenda en TikTok. Métrica principal: guardados, compartidos y comentarios, evaluados por bloques de 2-3 semanas. |
 | 4 dic | **Piezas externas:** el bot acepta carruseles y Reels hechos fuera (carpeta `externas/`), los manda como borrador con botones y respeta una hora sugerida. Primera pieza: «Error común: gastos deducibles y RESICO» (carrusel de 7 láminas + Reel con la voz de Beto), sugerida para el **sábado 5 dic a las 13:00** (la hora con más alcance medido; las 11:00 quedan para el Checklist del día). |
+| 4 dic | **Voz en todos los videos** (Reel y TikTok) con **OpenAI TTS**, elegida por Beto (~1 USD al mes; ElevenLabs con voz clonada costaba 22 USD). Una pista por pantalla y la pantalla dura lo que su frase: sincronía exacta. La pieza «gastos deducibles» llevó la voz que Beto hizo con muse. |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 
 ## 10. Pendientes y decisiones abiertas
@@ -274,7 +283,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
-| 3 dic | Elegir la voz de los videos: sin voz, Piper A/B, voz de pago o la voz de Beto modificada |
+| 4 dic | Crear una clave en platform.openai.com (con saldo de 5 USD o límite mensual) y guardarla en GitHub → Secrets como `OPENAI_API_KEY`. Mientras no esté, los videos salen sin voz |
 | 1 dic | Activar la recarga automática y un límite mensual en console.anthropic.com → Billing |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
 

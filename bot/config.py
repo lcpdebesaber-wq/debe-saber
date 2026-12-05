@@ -8,6 +8,13 @@ RAIZ = Path(__file__).resolve().parent.parent
 MARCA = "Debe Saber"
 USUARIO_IG = os.environ.get("USUARIO_IG") or "@debesaber.mx"
 
+# --- Voz de los videos (Reel = TikTok), desde el 4 dic 2026 ---
+# VOZ_VIDEOS: openai (principal, con Piper de respaldo) · piper · no (solo música)
+VOZ_VIDEOS = (os.environ.get("VOZ_VIDEOS") or "openai").strip().lower()
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
+OPENAI_TTS_MODELO = os.environ.get("OPENAI_TTS_MODELO") or "gpt-4o-mini-tts"
+OPENAI_VOZ = os.environ.get("OPENAI_VOZ") or "coral"
+
 # --- Claude (redacción) ---
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 MODELO = os.environ.get("MODELO_CLAUDE") or "claude-sonnet-5-5"
