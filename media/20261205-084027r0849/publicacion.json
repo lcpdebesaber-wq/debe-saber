@@ -1,0 +1,163 @@
+{
+  "titulo_interno": "Checklist educativo: antes de contratar a tu primer empleado (contrato escrito y alta en el IMSS)",
+  "tema": "antes de contratar a tu primer empleado",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Checklist: antes de contratar a tu primer **empleado**",
+      "subtitulo": "Cinco pendientes que la ley laboral y la del IMSS ponen sobre la mesa",
+      "cifra": "5",
+      "unidad": "días hábiles para alta"
+    },
+    {
+      "layout": "lista",
+      "titulo": "Tu **checklist** previo",
+      "items": [
+        "Define el puesto y sus tareas con precisión",
+        "Elige tipo de contrato y si habrá periodo de prueba",
+        "Fija jornada, lugar, salario y día de pago",
+        "Reúne RFC, CURP y domicilio de ambas partes"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Cuál es el punto clave?",
+      "texto": "Las condiciones de trabajo deben constar **por escrito** cuando no hay contrato colectivo aplicable. Se hacen mínimo dos ejemplares: uno para cada parte.\nSi el escrito falta, el trabajador conserva sus derechos; esa falta se le atribuye a quien emplea.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Imputar es atribuir: la omisión del papel se le carga al patrón, no al trabajador."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Plazo para el alta en el IMSS",
+      "cifra": "5",
+      "unidad": "días hábiles",
+      "texto": "Quien emplea debe registrarse e inscribir a su trabajador en el IMSS, y avisar altas, bajas y cambios de salario, en máximo cinco días hábiles."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Antes de contratar, deja claros por escrito puesto, pago y jornada, y ubica el plazo de alta en el IMSS. **Guarda** esta publicación.",
+      "fuente": "Ley Federal del Trabajo, arts. 24 a 26, y Ley del Seguro Social, art. 15, fracc. I. Cámara de Diputados, textos vigentes."
+    }
+  ],
+  "caption": "Checklist: lo que conviene tener claro antes de contratar a tu primer empleado.\n\nLa Ley Federal del Trabajo pide que las condiciones de trabajo consten por escrito cuando no hay contrato colectivo aplicable, en dos ejemplares como mínimo.\nEse escrito incluye, entre otros datos: el puesto, la jornada, el lugar de trabajo, el salario y el día y lugar de pago.\nLa Ley del Seguro Social fija un plazo máximo de cinco días hábiles para registrarse e inscribir a los trabajadores en el IMSS.\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Ley Federal del Trabajo, arts. 24, 25 y 26 — http://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf | Ley del Seguro Social, art. 15, fracc. I — https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf\n\n💬 ¿Ya tienes por escrito qué hará y cómo se pagará a tu primer colaborador? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberChecklist",
+    "#Contabilidad",
+    "#DerechoLaboral",
+    "#Emprender",
+    "#PrimerEmpleado",
+    "#Contratación",
+    "#Checklist",
+    "#Nómina",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley Federal del Trabajo, arts. 24, 25 y 26 (Cámara de Diputados, texto vigente)",
+      "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "nombre": "Ley del Seguro Social, art. 15, fracc. I (Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Las condiciones de trabajo deben constar por escrito cuando no hay contrato colectivo aplicable, en al menos dos ejemplares, uno para cada parte",
+      "respaldo": "LFT art. 24: «Las condiciones de trabajo deben hacerse constar por escrito cuando no existan contratos colectivos aplicables». Se harán dos ejemplares, por lo menos, uno en poder de cada parte."
+    },
+    {
+      "afirmacion": "El escrito incluye puesto/servicio, tipo de relación y periodo de prueba, lugar, jornada, salario, día y lugar de pago, y datos como RFC, CURP y domicilio de ambas partes",
+      "respaldo": "LFT art. 25, fracciones I a VII: nombre, CURP, RFC y domicilio del trabajador y del patrón; tipo de relación y periodo de prueba; servicio; lugar; jornada; forma y monto del salario; día y lugar de pago."
+    },
+    {
+      "afirmacion": "Si falta el escrito, el trabajador no pierde derechos y la falta se atribuye al patrón",
+      "respaldo": "LFT art. 26: la falta del escrito no priva al trabajador de sus derechos, pues se imputará al patrón la falta de esa formalidad."
+    },
+    {
+      "afirmacion": "El plazo para registrarse e inscribir a los trabajadores en el IMSS y comunicar altas, bajas y cambios de salario es de máximo cinco días hábiles",
+      "respaldo": "LSS art. 15, fracc. I: registrarse e inscribir a sus trabajadores, comunicar altas y bajas y modificaciones de salario, «dentro de plazos no mayores de cinco días hábiles»."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El límite de búsquedas se agotó en esta sesión: no pude abrir directamente el PDF de la LSS en diputados.gob.mx. Verifiqué el art. 15, fracc. I en reproducciones del texto (incluida la versión con «personas empleadoras», reforma DOF 24-01-2024), no en la URL canónica de la Cámara. Conviene abrir la URL antes de aprobar. 2) La LFT sí se verificó en diputados.gob.mx (texto vigente, última reforma 14-05-2026). 3) El layout «lista» admite normalmente 4 elementos; se usaron 5 por el pedido del formato Checklist (máx. 60 caracteres c/u). Si el sistema trunca a 4, quitar el punto 4. 4) No se verificó desde qué momento corre el plazo de cinco días ni la definición de «días hábiles»; por eso no se explican en los slides. 5) Se omitieron a propósito otros temas (ISR, CFDI de nómina, Infonavit, aguinaldo, vacaciones, salario mínimo) por no haberse podido verificar en esta sesión. 6) Los puntos de la lista están redactados como pasos informativos, sin recomendaciones personalizadas.",
+  "pregunta_cierre": "¿Ya tienes por escrito qué hará y cómo se pagará a tu primer colaborador?",
+  "sello_fuente": "LFT arts. 24 a 26",
+  "tipo": "checklist",
+  "caption_final": "Checklist: lo que conviene tener claro antes de contratar a tu primer empleado.\n\nLa Ley Federal del Trabajo pide que las condiciones de trabajo consten por escrito cuando no hay contrato colectivo aplicable, en dos ejemplares como mínimo.\nEse escrito incluye, entre otros datos: el puesto, la jornada, el lugar de trabajo, el salario y el día y lugar de pago.\nLa Ley del Seguro Social fija un plazo máximo de cinco días hábiles para registrarse e inscribir a los trabajadores en el IMSS.\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Ley Federal del Trabajo, arts. 24, 25 y 26 — http://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf | Ley del Seguro Social, art. 15, fracc. I — https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf\n\n💬 ¿Ya tienes por escrito qué hará y cómo se pagará a tu primer colaborador? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #Contabilidad #DerechoLaboral #Emprender #PrimerEmpleado #Contratación #Checklist #Nómina #DebeSaber",
+  "id": "20261205-084027r0849",
+  "portada": {
+    "clase": "checklist",
+    "tag": "Checklist",
+    "num": "#01",
+    "hashtag": "#DebeSaberChecklist"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "pop",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vas a contratar a *tu primer empleado*?",
+      "etiqueta": "",
+      "voz": "¿Vas a contratar a tu primer empleado? Antes de hacerlo, revisa estos pendientes legales."
+    },
+    {
+      "texto": "*Cinco pendientes* de la ley laboral y del IMSS.",
+      "etiqueta": "CHECKLIST",
+      "voz": "Son cinco pendientes de la ley laboral y del IMSS que debes revisar antes de contratar."
+    },
+    {
+      "texto": "Define el *puesto* y sus tareas con precisión.",
+      "etiqueta": "PASO 1",
+      "voz": "Paso uno: define el puesto y sus tareas con precisión."
+    },
+    {
+      "texto": "Elige el *tipo de contrato* y si habrá periodo de prueba.",
+      "etiqueta": "PASO 2",
+      "voz": "Paso dos: elige el tipo de contrato y si habrá periodo de prueba."
+    },
+    {
+      "texto": "Fija la *jornada*, lugar, *salario* y día de pago.",
+      "etiqueta": "PASO 3",
+      "voz": "Paso tres: fija la jornada, el lugar, el salario y el día de pago."
+    },
+    {
+      "texto": "Reúne *RFC, CURP* y domicilio de ambas partes.",
+      "etiqueta": "PASO 4",
+      "voz": "Paso cuatro: reúne el RFC, la CURP y el domicilio de ambas partes."
+    },
+    {
+      "texto": "Sin contrato colectivo aplicable, deben constar *por escrito*.",
+      "etiqueta": "OJO",
+      "voz": "Si no hay contrato colectivo aplicable, las condiciones deben constar por escrito, en dos ejemplares: uno para cada parte."
+    },
+    {
+      "texto": "Alta en el IMSS: *máximo cinco días hábiles*.",
+      "etiqueta": "DATO",
+      "voz": "El plazo para dar de alta al trabajador en el IMSS es máximo cinco días hábiles."
+    },
+    {
+      "texto": "*Guárdalo* y síguenos para la parte 2.",
+      "etiqueta": "LISTO",
+      "voz": "Guárdalo y síguenos para la parte dos."
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Checklist: antes de contratar a tu primer empleado · Cinco pendientes que la ley laboral y la del IMSS ponen sobre la mesa · 5 · días hábiles para alta",
+    "Tu checklist previo · Define el puesto y sus tareas con precisión · Elige tipo de contrato y si habrá periodo de prueba · Fija jornada, lugar, salario y día de pago · Reúne RFC, CURP y domicilio de ambas partes",
+    "01 · ¿Cuál es el punto clave? · Las condiciones de trabajo deben constar por escrito cuando no hay contrato colectivo aplicable. Se hacen mínimo dos ejemplares: uno para cada parte.\nSi el escrito falta, el trabajador conserva sus derechos; esa falta se le atribuye a quien emplea. · Tradúcelo · Imputar es atribuir: la omisión del papel se le carga al patrón, no al trabajador.",
+    "Plazo para el alta en el IMSS · 5 · días hábiles · Quien emplea debe registrarse e inscribir a su trabajador en el IMSS, y avisar altas, bajas y cambios de salario, en máximo cinco días hábiles.",
+    "Antes de contratar, deja claros por escrito puesto, pago y jornada, y ubica el plazo de alta en el IMSS. Guarda esta publicación. · Ley Federal del Trabajo, arts. 24 a 26, y Ley del Seguro Social, art. 15, fracc. I. Cámara de Diputados, textos vigentes."
+  ]
+}

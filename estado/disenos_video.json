@@ -34,6 +34,13 @@
       "apertura": "oscuro",
       "entrada": "deslizar",
       "ciclo": 3
+    },
+    {
+      "id": "20261205-084027r0849",
+      "fecha": "2026-12-05 08:49",
+      "apertura": "blanco",
+      "entrada": "pop",
+      "ciclo": 1
     }
   ]
 }
