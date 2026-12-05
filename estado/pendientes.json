@@ -3901,7 +3901,7 @@
   },
   "20261205-084027r0849": {
     "creado": "2026-12-05T08:50-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 621,
     "publicacion": {
       "titulo_interno": "Checklist educativo: antes de contratar a tu primer empleado (contrato escrito y alta en el IMSS)",
@@ -4066,6 +4066,7 @@
         "Antes de contratar, deja claros por escrito puesto, pago y jornada, y ubica el plazo de alta en el IMSS. Guarda esta publicación. · Ley Federal del Trabajo, arts. 24 a 26, y Ley del Seguro Social, art. 15, fracc. I. Cámara de Diputados, textos vigentes."
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-05T11:00-06:00"
   }
 }
