@@ -112,6 +112,69 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
     print(f"Borrador {pub['id']} enviado a Telegram")
 
 
+# ------------------------------------------------------------------ piezas hechas fuera del bot
+def importar_externas() -> int:
+    """Piezas terminadas fuera del bot (carrusel y/o Reel hechos a mano o con Claude) que se dejan en
+    externas/<carpeta>/ con un pieza.json. Se mandan a Telegram como borrador normal, con sus botones;
+    nada se publica sin que Beto toque «Publicar». Cada carpeta se importa una sola vez."""
+    import shutil
+    from . import telegram
+    raiz = config.RAIZ / "externas"
+    if not raiz.exists():
+        return 0
+    control = estado.cargar("control", {})
+    hechas = set(control.get("externas", []))
+    n = 0
+    for carpeta in sorted(c for c in raiz.iterdir() if c.is_dir() and (c / "pieza.json").exists()):
+        if carpeta.name in hechas:
+            continue
+        datos = json.loads((carpeta / "pieza.json").read_text(encoding="utf-8"))
+        pid = _nuevo_id("x")
+        destino = config.DIR_MEDIA / pid
+        destino.mkdir(parents=True, exist_ok=True)
+        imagenes = []
+        for i, origen in enumerate(sorted(carpeta.glob("[0-9][0-9].jpg")), 1):
+            ruta = destino / f"{i:02d}.jpg"
+            shutil.copyfile(origen, ruta)
+            imagenes.append(ruta)
+        if not imagenes:
+            telegram.aviso(f"⚠️ La pieza externa «{carpeta.name}» no trae imágenes 01.jpg, 02.jpg…; no la importé.")
+            hechas.add(carpeta.name)
+            continue
+        pub = {
+            "id": pid,
+            "externa": carpeta.name,
+            "tipo": datos.get("tipo", "error"),
+            "titulo_interno": datos.get("titulo_interno", carpeta.name),
+            "tema": datos.get("tema"),
+            "caption": datos.get("caption", ""),
+            "hashtags": datos.get("hashtags", []),
+            "fuentes": datos.get("fuentes", []),
+            "slides": [],
+            "imagenes": [r.name for r in imagenes],
+            "textos_alt": (datos.get("textos_alt") or [])[:len(imagenes)],
+            "confianza": "pieza revisada fuera del bot",
+            "notas_para_revisor": datos.get("notas_para_revisor", ""),
+            "programar_para": datos.get("programar_para"),
+        }
+        pub["caption_final"] = f"{pub['caption'].strip()}\n\n{' '.join(pub['hashtags'])}".strip()[:2200]
+        if (carpeta / "reel.mp4").exists():
+            shutil.copyfile(carpeta / "reel.mp4", destino / "reel.mp4")
+            pub["reel"] = "reel.mp4"
+        (destino / "publicacion.json").write_text(json.dumps(pub, ensure_ascii=False, indent=2), encoding="utf-8")
+        mensaje_id = telegram.enviar_borrador(pub, imagenes, None)
+        estado.guardar_pendiente(pub, mensaje_id, None)
+        hechas.add(carpeta.name)
+        n += 1
+        print(f"Pieza externa {carpeta.name} → borrador {pid}")
+    control = estado.cargar("control", {})
+    control["externas"] = sorted(hechas)
+    estado.guardar("control", control)
+    if n:
+        _guardar_en_repo()
+    return n
+
+
 def _publicar_facebook(urls: list[str], pub: dict) -> str:
     """Copia la publicación a la Página de Facebook. Un fallo aquí nunca frena Instagram."""
     from . import facebook
@@ -712,8 +775,19 @@ def _atender_una(a: dict) -> None:
             telegram.cerrar_ficha(mid, "🗑 Descartado. No se publicará.")
 
         elif a["accion"] == "pub":
+            from datetime import datetime, timedelta
             from . import horarios
             cuando = horarios.siguiente_hueco()
+            fijo = pub.get("programar_para")  # pieza externa con hora elegida: se respeta si sigue libre y a tiempo
+            if fijo:
+                try:
+                    f = datetime.fromisoformat(fijo)
+                    if f >= estado.ahora() + timedelta(minutes=5) and \
+                            fijo not in {d.get("programado_para") for d in estado.pendientes().values()
+                                         if d.get("estado") == "programado"}:
+                        cuando = f
+                except ValueError:
+                    pass
             estado.actualizar_pendiente(a["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
             telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, el horario de mayor alcance disponible.")
             telegram.preguntar(f"¿Lo quieres antes? «{pub.get('titulo_interno', a['id'])}»",
@@ -722,6 +796,10 @@ def _atender_una(a: dict) -> None:
 
         elif a["accion"] == "ya":
             _publicar_pendiente(a["id"])
+
+        elif a["accion"] == "reh" and pub.get("externa"):
+            telegram.aviso("✋ Esta pieza se hizo fuera del bot, así que no la puedo rehacer aquí. Pídele los cambios a "
+                           "Claude en el proyecto «Debe Saber»; el borrador sigue disponible para Publicar o Descartar.")
 
         elif a["accion"] == "reh":
             estado.actualizar_pendiente(a["id"], estado="rehecho")
@@ -1219,6 +1297,10 @@ def ciclo() -> None:
         if ahora.hour >= 21:
             lote.encargar()
     if en_horario:
+        try:
+            importar_externas()
+        except Exception as e:
+            telegram.aviso(f"⚠️ No pude importar una pieza externa: {_corto(e)}")
         if config.DRIVE_CARPETA:
             try:
                 noticias_drive()
@@ -1272,7 +1354,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)

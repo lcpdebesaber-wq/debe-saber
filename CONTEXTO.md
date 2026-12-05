@@ -2,7 +2,7 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización manual: **4 de diciembre de 2026**.
+> Última actualización manual: **4 de diciembre de 2026** (noche).
 >
 > **Documento vivo:** se mantiene al día de tres formas.
 > 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
@@ -64,6 +64,21 @@ Estado: carpeta estado/ (JSON) y media/ (imágenes y videos) dentro del propio r
 4. Al aprobar, toma el siguiente horario libre (o sale ya con **⚡ Publicar ahora**).
 5. Se publica en Instagram: **carrusel + Reel**, y un **comentario con el enlace a la fuente oficial** (solo noticias).
 6. Llega a Telegram el **paquete para TikTok**: el video, el texto listo para copiar y el botón **✅ Ya lo subí**.
+
+### Piezas hechas fuera del bot (`externas/`, desde el 4 dic)
+
+- Para carruseles o Reels hechos a mano o con Claude (fuera del bot): se crea `externas/<fecha-tema>/` con las
+  láminas `01.jpg`, `02.jpg`… (JPG 1080×1350), `reel.mp4` opcional y un `pieza.json` (`tipo`, `titulo_interno`,
+  `caption`, `hashtags`, `fuentes`, `textos_alt`, `notas_para_revisor` y, opcional, `programar_para` en formato
+  `2026-12-05T13:00-06:00`).
+- En la siguiente ronda en horario (o con el comando `importar_externas`), el bot la copia a `media/`, la manda a
+  Telegram como **borrador normal** con [✅ Publicar] [🔁 Rehacer] [🗑 Descartar] y la registra para no repetirla
+  (`estado/control.json` → `externas`). **Nada sale sin que Beto toque «Publicar».**
+- Al aprobar, respeta `programar_para` si sigue libre y en el futuro; si no, toma el siguiente horario libre.
+  Se publica igual que lo demás: carrusel + Reel en Instagram y paquete de TikTok por Telegram.
+- «Rehacer» no aplica a estas piezas (no las generó el bot): los cambios se piden a Claude.
+- Mandar fotos o videos sueltos al chat del bot **no** sirve para aprobarlos: el bot responde «no sé a qué
+  borrador corresponde». Por eso existe esta carpeta.
 
 ### Carrusel educativo diario (sale SIEMPRE, haya o no noticias; desde el 2 dic)
 
@@ -171,6 +186,7 @@ La instalación (ffmpeg y Playwright) reintenta 3 veces.
 - Generar contenido:
   - `respaldo_hoy`: prepara ya el educativo del día.
   - `noticias_drive`.
+  - `importar_externas`: manda ya a Telegram las piezas nuevas de `externas/`.
   - `historia_emprendimiento`.
   - `muestra_voz`.
 - Otros:
@@ -184,7 +200,8 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Archivo | Qué hace |
 |---|---|
-| `bot/main.py` | Orquestación: ciclo, preparar/publicar, Drive, respaldo diario, acciones de Telegram, comandos |
+| `bot/main.py` | Orquestación: ciclo, preparar/publicar, Drive, piezas externas, respaldo diario, acciones de Telegram, comandos |
+| `externas/` | Piezas terminadas fuera del bot, pendientes de importar como borrador |
 | `bot/editor.py` | Prompts y llamadas a Claude: redactar noticia y respaldo, guion de video, calificar, consumo |
 | `bot/drive.py` | Leer la carpeta pública de Drive, separar noticias, deduplicar |
 | `bot/render.py` + `bot/plantillas/` | Imágenes del carrusel (HTML → Playwright), paletas por sección y día |
@@ -248,6 +265,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 3 dic | Regla de **aviso de costo alto** antes de proceder. Se creó este archivo de contexto. |
 | 4 dic | Videos de TikTok y Reels a **4 s por pantalla/imagen** (antes 2 s). **Diseño rotativo con control** para que no todos inicien con la misma pantalla oscura ni se vean iguales. |
 | 4 dic | **Estrategia «qué hago yo con esto»** (evaluada con Beto): formato fijo de noticia en 3 partes (qué cambió y cuándo, a quién le afecta, qué haces tú antes de la fecha), filtro de noticias sin acción para emprendedores (aviso, no descarte automático), pregunta directa al cierre de cada post y comentarios abiertos en todos los carruseles, respuesta sugerida para quien pide asesoría. Sello de la fuente en pantalla: muestra aprobada y activado el mismo día. **Pospuesto:** dividir público por plataforma (Instagram dueños/contadores, TikTok estudiantes): se revisa cuando haya datos de retención; por ahora un solo público (quien empieza un negocio) y solo cambia la leyenda en TikTok. Métrica principal: guardados, compartidos y comentarios, evaluados por bloques de 2-3 semanas. |
+| 4 dic | **Piezas externas:** el bot acepta carruseles y Reels hechos fuera (carpeta `externas/`), los manda como borrador con botones y respeta una hora sugerida. Primera pieza: «Error común: gastos deducibles y RESICO» (carrusel de 7 láminas + Reel con la voz de Beto), sugerida para el **sábado 5 dic a las 13:00** (la hora con más alcance medido; las 11:00 quedan para el Checklist del día). |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 
 ## 10. Pendientes y decisiones abiertas
