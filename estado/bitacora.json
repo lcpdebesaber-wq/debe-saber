@@ -1685,13 +1685,48 @@
     "x": "tts 20261204-120759"
   },
   {
-    "t": "2026-12-04T23:39-06:00",
+    "t": "2026-12-04T23:35-06:00",
     "d": "bot",
-    "x": "🎬 Reel de esta publicación"
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
   },
   {
-    "t": "2026-12-04T23:39-06:00",
+    "t": "2026-12-04T23:35-06:00",
     "d": "bot",
-    "x": "📝 BORRADOR · ERROR"
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:35-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:35-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:35-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:35-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:35-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-04T23:48-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-04T23:48-06:00",
+    "d": "tú",
+    "x": "pub 20261204-233936x"
   }
 ]
