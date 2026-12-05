@@ -449,6 +449,21 @@
       "ig_media_id": "18105637502561416",
       "permalink": "https://www.instagram.com/p/DgjDOh0lKhl/",
       "ig_reel_id": "18087747599555862"
+    },
+    {
+      "id": "20261204-233936x",
+      "fecha": "2026-12-05T08:00-06:00",
+      "tipo": "error",
+      "tema": "gastos deducibles del negocio: requisitos y RESICO",
+      "titulo": "Error común: que gastes no significa que deduzcas (gastos deducibles y RESICO)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 27, 147 y 113-E (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        }
+      ],
+      "ig_media_id": "18121839283797657",
+      "permalink": "https://www.instagram.com/p/Dgkcew8DWOR/"
     }
   ],
   "fuentes_vistas": [
@@ -554,7 +569,8 @@
     "trabajo en bipedestación",
     "seguros de gastos médicos mayores",
     "ley de servicios de salud imss-bienestar",
-    "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?"
+    "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?",
+    "gastos deducibles del negocio: requisitos y RESICO"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
