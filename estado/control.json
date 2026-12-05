@@ -14,13 +14,13 @@
   },
   "reporte_consumo": "2026-48",
   "lote": {
-    "fecha": "2026-12-04",
-    "id": "msgbatch_01Dqr5z5EWzVSKBidPoCrqqj",
-    "estado": "recogido",
+    "fecha": "2026-12-05",
+    "id": "msgbatch_01Gp7ZAoD7fANsQwS7FHQLgn",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?"
+        "tipo": "checklist",
+        "tema": "antes de vender tu primer producto"
       }
     }
   },
