@@ -421,6 +421,34 @@
       "permalink": "https://www.instagram.com/p/DgiyCuHIXaf/",
       "fuente_comentada": true,
       "ig_reel_id": "18289955188293124"
+    },
+    {
+      "id": "20261204-120759",
+      "fecha": "2026-12-04T19:01-06:00",
+      "tipo": "caso",
+      "tema": "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?",
+      "titulo": "Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en el SAT?",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT — Artículo 113-E, Quiénes pueden tributar (Portal de trámites y servicios)",
+          "url": "https://www.sat.gob.mx/articulo/58780/articulo-113-e"
+        },
+        {
+          "nombre": "SAT — Realiza tu inscripción en el RFC persona física",
+          "url": "https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+        }
+      ],
+      "ig_media_id": "18105637502561416",
+      "permalink": "https://www.instagram.com/p/DgjDOh0lKhl/",
+      "ig_reel_id": "18087747599555862"
     }
   ],
   "fuentes_vistas": [
@@ -525,7 +553,8 @@
     "vucem mantenimiento",
     "trabajo en bipedestación",
     "seguros de gastos médicos mayores",
-    "ley de servicios de salud imss-bienestar"
+    "ley de servicios de salud imss-bienestar",
+    "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
