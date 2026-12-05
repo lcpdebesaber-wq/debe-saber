@@ -1,27 +1,27 @@
 {
   "18027185138947327": {
-    "reach": 85,
+    "reach": 92,
     "saved": 0,
     "shares": 0,
-    "views": 252,
+    "views": 273,
     "total_interactions": 9,
     "pub": "20261127-6",
     "formato": "carrusel",
     "fecha": "2026-11-27T13:10-06:00",
     "titulo": "Acuerdo 177/2026 SHCP: gasolina y diésel y cobro de peajes como sectores donde el pago digital podrá ser la única forma de pago",
-    "medido": "2026-11-30T11:17-06:00"
+    "medido": "2026-12-05T07:03-06:00"
   },
   "18108237062637623": {
-    "reach": 42,
+    "reach": 45,
     "saved": 0,
     "shares": 0,
-    "views": 112,
+    "views": 126,
     "total_interactions": 5,
     "pub": "20261127-7",
     "formato": "carrusel",
     "fecha": "2026-11-27T13:26-06:00",
     "titulo": "Resuelve en 30 s: vendo ropa por redes sociales, ¿tengo que facturar?",
-    "medido": "2026-11-30T11:17-06:00"
+    "medido": "2026-12-05T07:03-06:00"
   },
   "18188260930373989": {
     "reach": 28,
@@ -202,5 +202,65 @@
     "fecha": "2026-12-02T19:01-06:00",
     "titulo": "Paso a paso: cómo darte de alta en el RFC por internet (personas físicas con CURP)",
     "medido": "2026-12-04T07:10-06:00"
+  },
+  "18145714354718340": {
+    "reach": 25,
+    "saved": 0,
+    "shares": 0,
+    "views": 105,
+    "total_interactions": 2,
+    "pub": "20261203-071832",
+    "formato": "carrusel",
+    "fecha": "2026-12-03T07:21-06:00",
+    "titulo": "CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma Electrónica SAR y cancelación en 4 días hábiles)",
+    "medido": "2026-12-05T07:03-06:00"
+  },
+  "17918162769564312": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "views": 29,
+    "total_interactions": 1,
+    "pub": "20261203-071832",
+    "formato": "reel",
+    "fecha": "2026-12-03T07:21-06:00",
+    "titulo": "CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma Electrónica SAR y cancelación en 4 días hábiles)",
+    "medido": "2026-12-05T07:03-06:00"
+  },
+  "18119906162036044": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "views": 72,
+    "total_interactions": 1,
+    "pub": "20261203-072229",
+    "formato": "carrusel",
+    "fecha": "2026-12-03T07:27-06:00",
+    "titulo": "TUA del AICM: actualización de 3.74% para 2027 (SHCP)",
+    "medido": "2026-12-05T07:03-06:00"
+  },
+  "17968186344237076": {
+    "reach": 26,
+    "saved": 0,
+    "shares": 0,
+    "views": 78,
+    "total_interactions": 2,
+    "pub": "20261203-121301",
+    "formato": "carrusel",
+    "fecha": "2026-12-03T13:01-06:00",
+    "titulo": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
+    "medido": "2026-12-05T07:03-06:00"
+  },
+  "17919656220555148": {
+    "reach": 17,
+    "saved": 0,
+    "shares": 0,
+    "views": 28,
+    "total_interactions": 0,
+    "pub": "20261203-121301",
+    "formato": "reel",
+    "fecha": "2026-12-03T13:01-06:00",
+    "titulo": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
+    "medido": "2026-12-05T07:03-06:00"
   }
 }
