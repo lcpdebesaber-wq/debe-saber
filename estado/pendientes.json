@@ -3666,5 +3666,58 @@
       "razon": "noticia de tu carpeta (2026-12-04-ley-imss-bienestar.md)"
     },
     "programado_para": "2026-12-05T11:00-06:00"
+  },
+  "20261204-233936x": {
+    "creado": "2026-12-04T23:39-06:00",
+    "estado": "esperando",
+    "mensaje_id": 599,
+    "publicacion": {
+      "id": "20261204-233936x",
+      "externa": "20261205-gastos-deducibles",
+      "tipo": "error",
+      "titulo_interno": "Error común: que gastes no significa que deduzcas (gastos deducibles y RESICO)",
+      "tema": "gastos deducibles del negocio: requisitos y RESICO",
+      "caption": "Que gastes no significa que deduzcas. 💸\n\nPara que un gasto de tu negocio cuente:\n• Que sea indispensable para tu actividad.\n• Que tenga factura (CFDI) a tu nombre y con tu RFC, con uso G03 «Gastos en general».\n• Si pasa de $2,000, págalo sin efectivo: transferencia, tarjeta o cheque nominativo. La gasolina, siempre sin efectivo.\n\n⚠️ Ojo: en RESICO (persona física) no hay deducciones; pagas el ISR sobre lo que cobras. Revisa tu régimen en tu Constancia de Situación Fiscal.\n\n📌 Guárdalo para tu próxima compra.\n\n💬 ¿En qué régimen estás tú? Cuéntanos en los comentarios.\n\n📌 Fuente: Ley del ISR, arts. 27, 147 y 113-E.\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberErrorComun",
+        "#Emprendedores",
+        "#SAT",
+        "#Facturas",
+        "#RESICO",
+        "#Impuestos",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 27, 147 y 113-E (Cámara de Diputados)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        }
+      ],
+      "slides": [],
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "textos_alt": [
+        "Error común: que gastes no significa que deduzcas. 3 requisitos para que el gasto de tu negocio sí cuente.",
+        "1. Que sea indispensable para tu actividad. Sí: laptop para trabajar. No: la cena del sábado.",
+        "2. Pide factura (CFDI) a tu nombre y con tu RFC. En Uso del CFDI elige G03, Gastos en general.",
+        "3. Si pasa de 2,000 pesos, págalo sin efectivo: transferencia, tarjeta o cheque nominativo. La gasolina, siempre sin efectivo.",
+        "Pero ojo: en RESICO persona física no deduces gastos. Pagas tu ISR sobre lo que cobras.",
+        "¿No sabes en qué régimen estás? Revísalo en tu Constancia de Situación Fiscal.",
+        "En corto: indispensable, factura con tu RFC y uso G03, más de 2,000 sin efectivo, gasolina sin efectivo, RESICO no deduce."
+      ],
+      "confianza": "pieza revisada fuera del bot",
+      "notas_para_revisor": "Pieza hecha con Claude en el chat (carrusel de 7 láminas + Reel con tu voz). Hora sugerida: hoy sábado 13:00, la hora con más alcance medido hasta ahora; deja libre las 11:00 para el Checklist del día. La sincronía voz-pantallas se hizo por pausas, sin transcripción: revisa el video antes de aprobar.",
+      "programar_para": "2026-12-05T13:00-06:00",
+      "caption_final": "Que gastes no significa que deduzcas. 💸\n\nPara que un gasto de tu negocio cuente:\n• Que sea indispensable para tu actividad.\n• Que tenga factura (CFDI) a tu nombre y con tu RFC, con uso G03 «Gastos en general».\n• Si pasa de $2,000, págalo sin efectivo: transferencia, tarjeta o cheque nominativo. La gasolina, siempre sin efectivo.\n\n⚠️ Ojo: en RESICO (persona física) no hay deducciones; pagas el ISR sobre lo que cobras. Revisa tu régimen en tu Constancia de Situación Fiscal.\n\n📌 Guárdalo para tu próxima compra.\n\n💬 ¿En qué régimen estás tú? Cuéntanos en los comentarios.\n\n📌 Fuente: Ley del ISR, arts. 27, 147 y 113-E.\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Emprendedores #SAT #Facturas #RESICO #Impuestos #DebeSaber",
+      "reel": "reel.mp4"
+    },
+    "candidato": null
   }
 }

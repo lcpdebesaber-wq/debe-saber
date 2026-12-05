@@ -25,5 +25,8 @@
     }
   },
   "metricas": "2026-12-04",
-  "aviso_evaluar": "2026-12-01"
+  "aviso_evaluar": "2026-12-01",
+  "externas": [
+    "20261205-gastos-deducibles"
+  ]
 }
