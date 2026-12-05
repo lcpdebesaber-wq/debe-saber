@@ -210,5 +210,15 @@
       "busquedas": 2,
       "usd": 0.1608
     }
+  },
+  "2026-12-05": {
+    "otra": {
+      "llamadas": 2,
+      "entrada": 3028,
+      "cache": 871,
+      "salida": 4010,
+      "busquedas": 0,
+      "usd": 0.0234
+    }
   }
 }

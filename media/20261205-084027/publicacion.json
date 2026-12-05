@@ -1,0 +1,172 @@
+{
+  "titulo_interno": "Checklist: documentos y pasos para inscribirte en el RFC antes de vender (persona física)",
+  "tema": "antes de vender tu primer producto",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Checklist: antes de vender tu primer producto",
+      "subtitulo": "Lo que el SAT pide para inscribirte en el **RFC** como persona física"
+    },
+    {
+      "layout": "lista",
+      "titulo": "Ten listo para tu **RFC**",
+      "items": [
+        "Ten tu CURP vigente a la mano",
+        "Separa una identificación oficial vigente",
+        "Consigue un comprobante de domicilio reciente",
+        "Ten un correo electrónico activo"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Cómo es la inscripción al RFC?",
+      "texto": "El SAT te permite **iniciar** tu inscripción por internet y terminarla en una oficina, con cita previa.\nEs un trámite gratuito y lo presenta la propia persona, ya mayor de edad.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC es tu registro ante el SAT. La preinscripción es el primer paso, y lo haces en línea."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Para inscribirte en el **RFC** el SAT pide CURP, identificación, comprobante de domicilio y un correo electrónico.",
+      "fuente": "SAT, trámite «Realiza tu inscripción en el RFC persona física» y comunicado de prensa 027-2024 (gob.mx/sat)"
+    }
+  ],
+  "caption": "Antes de tu primera venta, ten listo tu registro ante el SAT 🧾\n\nEste checklist reúne lo que el SAT pide para inscribirte en el RFC como persona física:\n• CURP vigente.\n• Identificación oficial vigente.\n• Comprobante de domicilio.\n• Correo electrónico activo.\n\nPuedes iniciar la preinscripción en línea y concluir el trámite en una oficina del SAT, con cita previa. El trámite es gratuito y lo presenta la propia persona mayor de edad.\n\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica y SAT, «SAT invita a inscribirse en el RFC a quienes están por iniciar su vida laboral» https://www.gob.mx/sat/prensa/sat-invita-a-inscribirse-en-el-rfc-a-quienes-estan-por-iniciar-su-vida-laboral-027-2024\n\n💬 ¿Ya tienes tu CURP vigente y un correo activo para tu RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberChecklist",
+    "#Contabilidad",
+    "#RFC",
+    "#Emprendimiento",
+    "#EducaciónFiscal",
+    "#PrimerNegocio",
+    "#Impuestos",
+    "#México",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT — Trámite «Realiza tu inscripción en el RFC persona física» (ficha 39/CFF, Anexo 1-A de la RMF)",
+      "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+    },
+    {
+      "nombre": "SAT — Comunicado 027-2024: «SAT invita a inscribirse en el RFC a quienes están por iniciar su vida laboral»",
+      "url": "https://www.gob.mx/sat/prensa/sat-invita-a-inscribirse-en-el-rfc-a-quienes-estan-por-iniciar-su-vida-laboral-027-2024"
+    },
+    {
+      "nombre": "SAT — Ficha 39/CFF «Solicitud de inscripción en el RFC de personas físicas»",
+      "url": "https://www.sat.gob.mx/gobmx/Paginas/ficha_39_cff.html"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Se necesita CURP vigente (preinscripción en línea)",
+      "respaldo": "Comunicado SAT 027-2024: la preinscripción en línea requiere «tener CURP vigente»; el trámite también lista CURP como requisito."
+    },
+    {
+      "afirmacion": "Se necesita identificación oficial vigente",
+      "respaldo": "Trámite SAT 82714 y comunicado 027-2024 piden identificación oficial vigente (INE, pasaporte, cédula profesional, entre otras)."
+    },
+    {
+      "afirmacion": "Se necesita comprobante de domicilio",
+      "respaldo": "Trámite SAT 82714 y comunicado 027-2024 piden comprobante de domicilio (p. ej. recibo de luz, gas, TV de paga o estado de cuenta)."
+    },
+    {
+      "afirmacion": "Se necesita un correo electrónico",
+      "respaldo": "Comunicado SAT 027-2024: «Además, deben contar con: Correo electrónico»."
+    },
+    {
+      "afirmacion": "Se puede preinscribir en línea y concluir en una oficina del SAT con cita",
+      "respaldo": "Trámite SAT 82714: se presenta en cualquier oficina del SAT, previa cita; «Puedes iniciarlo por internet y concluirlo en cualquier oficina del SAT»."
+    },
+    {
+      "afirmacion": "La cita se solicita en citas.sat.gob.mx",
+      "respaldo": "Comunicado SAT 027-2024: «es necesario solicitar una cita en citas.sat.gob.mx»."
+    },
+    {
+      "afirmacion": "El trámite es gratuito",
+      "respaldo": "Comunicado SAT 027-2024: «El trámite es gratuito y los requisitos son…»."
+    },
+    {
+      "afirmacion": "Lo presenta el propio contribuyente, mayor de edad",
+      "respaldo": "Trámite SAT 82714: «Esta solicitud la presenta el propio contribuyente con mayoría de edad cumplida»."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) Se agotó el límite de búsquedas/consultas y no se pudo abrir el texto del CFF (art. 27, RFC) ni de la LISR en diputados.gob.mx; por eso el contenido se limita a lo verificado en páginas del SAT y no se cita ningún artículo de ley. Conviene confirmarlo y, si se quiere, agregar el art. 27 del CFF con su URL. 2) El comunicado 027-2024 es de 2024; los requisitos coinciden con el trámite vigente del SAT, pero conviene revisar que la ficha 39/CFF no haya cambiado. 3) El trámite 82714 agrupa varios casos (p. ej. menores, extranjeros); el checklist describe el caso general de persona física mayor de edad con CURP. 4) Los datos del slide de lista (por ejemplo, antigüedad máxima del comprobante de domicilio) se dejaron fuera a propósito porque varían según el tipo de documento. 5) La USB para e.firma aparece en el comunicado, pero se omitió del checklist para no extenderlo. 6) El layout «lista» sugiere máx. 4 elementos; se usaron 6 por indicación del formato Checklist (5 a 7 puntos): confirmar que el diseño los soporta. 7) No se incluyó cifra en la portada porque no hay un dato numérico fuerte en la fuente. 8) No se afirma que inscribirse en el RFC sea obligatorio antes de la primera venta, porque no se pudo verificar en la ley.",
+  "pregunta_cierre": "¿Ya tienes tu CURP vigente y un correo activo para tu RFC?",
+  "sello_fuente": "SAT · Inscripción al RFC",
+  "tipo": "checklist",
+  "caption_final": "Antes de tu primera venta, ten listo tu registro ante el SAT 🧾\n\nEste checklist reúne lo que el SAT pide para inscribirte en el RFC como persona física:\n• CURP vigente.\n• Identificación oficial vigente.\n• Comprobante de domicilio.\n• Correo electrónico activo.\n\nPuedes iniciar la preinscripción en línea y concluir el trámite en una oficina del SAT, con cita previa. El trámite es gratuito y lo presenta la propia persona mayor de edad.\n\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica y SAT, «SAT invita a inscribirse en el RFC a quienes están por iniciar su vida laboral» https://www.gob.mx/sat/prensa/sat-invita-a-inscribirse-en-el-rfc-a-quienes-estan-por-iniciar-su-vida-laboral-027-2024\n\n💬 ¿Ya tienes tu CURP vigente y un correo activo para tu RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #Contabilidad #RFC #Emprendimiento #EducaciónFiscal #PrimerNegocio #Impuestos #México #DebeSaber",
+  "id": "20261205-084027",
+  "portada": {
+    "clase": "checklist",
+    "tag": "Checklist",
+    "num": "#01",
+    "hashtag": "#DebeSaberChecklist"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "oscuro",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vas a vender y NO tienes *RFC*?",
+      "etiqueta": "",
+      "voz": "¿Vas a vender tu primer producto y todavía no tienes RFC? Aquí va la checklist."
+    },
+    {
+      "texto": "Ten tu *CURP* vigente a la mano.",
+      "etiqueta": "CHECKLIST",
+      "voz": "Primero, ten tu CURP vigente a la mano."
+    },
+    {
+      "texto": "Separa una *identificación oficial* vigente.",
+      "etiqueta": "CHECKLIST",
+      "voz": "Separa también una identificación oficial vigente."
+    },
+    {
+      "texto": "Consigue un *comprobante de domicilio* reciente.",
+      "etiqueta": "CHECKLIST",
+      "voz": "Consigue un comprobante de domicilio reciente."
+    },
+    {
+      "texto": "Ten un *correo electrónico* activo.",
+      "etiqueta": "CHECKLIST",
+      "voz": "Y ten un correo electrónico activo."
+    },
+    {
+      "texto": "Puedes *iniciar* tu inscripción por internet.",
+      "etiqueta": "PASO 1",
+      "voz": "Puedes iniciar tu inscripción por internet."
+    },
+    {
+      "texto": "Termínala en una oficina, con *cita previa*.",
+      "etiqueta": "PASO 2",
+      "voz": "Después la terminas en una oficina, con cita previa."
+    },
+    {
+      "texto": "Es un trámite *gratuito* y lo presentas tú.",
+      "etiqueta": "DATO",
+      "voz": "Es un trámite gratuito, y lo presentas tú mismo."
+    },
+    {
+      "texto": "Guárdalo y *síguenos* para la parte 2.",
+      "etiqueta": "",
+      "voz": "Guárdalo y síguenos para la parte dos."
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Checklist: antes de vender tu primer producto · Lo que el SAT pide para inscribirte en el RFC como persona física",
+    "Ten listo para tu RFC · Ten tu CURP vigente a la mano · Separa una identificación oficial vigente · Consigue un comprobante de domicilio reciente · Ten un correo electrónico activo",
+    "01 · ¿Cómo es la inscripción al RFC? · El SAT te permite iniciar tu inscripción por internet y terminarla en una oficina, con cita previa.\nEs un trámite gratuito y lo presenta la propia persona, ya mayor de edad. · Tradúcelo · RFC es tu registro ante el SAT. La preinscripción es el primer paso, y lo haces en línea.",
+    "Para inscribirte en el RFC el SAT pide CURP, identificación, comprobante de domicilio y un correo electrónico. · SAT, trámite «Realiza tu inscripción en el RFC persona física» y comunicado de prensa 027-2024 (gob.mx/sat)"
+  ]
+}
