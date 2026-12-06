@@ -4062,7 +4062,7 @@
   },
   "20261206-084046r0846": {
     "creado": "2026-12-06T08:47-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 647,
     "publicacion": {
       "titulo_interno": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
@@ -4232,6 +4232,7 @@
         "El RFC te identifica, el régimen define tus reglas de impuestos y la e.firma es tu firma digital ante el SAT. · Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, art. 113-E. Texto vigente en diputados.gob.mx"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-06T12:00-06:00"
   }
 }
