@@ -24,16 +24,16 @@
     "medido": "2026-12-05T07:03-06:00"
   },
   "18188260930373989": {
-    "reach": 28,
+    "reach": 33,
     "saved": 0,
     "shares": 0,
-    "views": 120,
+    "views": 139,
     "total_interactions": 9,
     "pub": "20261128-100813",
     "formato": "carrusel",
     "fecha": "2026-11-28T10:26-06:00",
     "titulo": "La semana en un post — 28 nov 2026: pago digital como única forma de pago en gasolina, diésel y peajes + indicadores",
-    "medido": "2026-11-30T11:17-06:00"
+    "medido": "2026-12-06T07:02-06:00"
   },
   "18133931729490696": {
     "reach": 26,
@@ -262,5 +262,149 @@
     "fecha": "2026-12-03T13:01-06:00",
     "titulo": "Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corrección por sustitución)",
     "medido": "2026-12-05T07:03-06:00"
+  },
+  "18123024337769058": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "views": 30,
+    "total_interactions": 1,
+    "pub": "20261204-070642",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T07:11-06:00",
+    "titulo": "SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/2026)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "17946104238384691": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "views": 25,
+    "total_interactions": 2,
+    "pub": "20261204-070642",
+    "formato": "reel",
+    "fecha": "2026-12-04T07:11-06:00",
+    "titulo": "SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/2026)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "17955685929347986": {
+    "reach": 25,
+    "saved": 1,
+    "shares": 0,
+    "views": 101,
+    "total_interactions": 3,
+    "pub": "20261204-070803",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T07:13-06:00",
+    "titulo": "Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18048400208837316": {
+    "reach": 8,
+    "saved": 0,
+    "shares": 1,
+    "views": 12,
+    "total_interactions": 2,
+    "pub": "20261204-070803",
+    "formato": "reel",
+    "fecha": "2026-12-04T07:13-06:00",
+    "titulo": "Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "17970304827238377": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "views": 36,
+    "total_interactions": 2,
+    "pub": "20261204-092434",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T09:31-06:00",
+    "titulo": "STPS: nuevas disposiciones para que quienes trabajan de pie tengan sillas con respaldo (sustituyen a las de jul 2025)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "17921167989469524": {
+    "reach": 16,
+    "saved": 0,
+    "shares": 0,
+    "views": 19,
+    "total_interactions": 2,
+    "pub": "20261204-092434",
+    "formato": "reel",
+    "fecha": "2026-12-04T09:31-06:00",
+    "titulo": "STPS: nuevas disposiciones para que quienes trabajan de pie tengan sillas con respaldo (sustituyen a las de jul 2025)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "17982955464139338": {
+    "reach": 17,
+    "saved": 0,
+    "shares": 0,
+    "views": 52,
+    "total_interactions": 2,
+    "pub": "20261204-094316",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T13:01-06:00",
+    "titulo": "Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Senado)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18136669162706570": {
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "views": 10,
+    "total_interactions": 1,
+    "pub": "20261204-094316",
+    "formato": "reel",
+    "fecha": "2026-12-04T13:01-06:00",
+    "titulo": "Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Senado)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18461469919124329": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "views": 50,
+    "total_interactions": 2,
+    "pub": "20261204-162057",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T16:30-06:00",
+    "titulo": "Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Senado, aún no es ley)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18289955188293124": {
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "views": 15,
+    "total_interactions": 2,
+    "pub": "20261204-162057",
+    "formato": "reel",
+    "fecha": "2026-12-04T16:30-06:00",
+    "titulo": "Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Senado, aún no es ley)",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18105637502561416": {
+    "reach": 23,
+    "saved": 0,
+    "shares": 0,
+    "views": 72,
+    "total_interactions": 4,
+    "pub": "20261204-120759",
+    "formato": "carrusel",
+    "fecha": "2026-12-04T19:01-06:00",
+    "titulo": "Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en el SAT?",
+    "medido": "2026-12-06T07:02-06:00"
+  },
+  "18087747599555862": {
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "views": 15,
+    "total_interactions": 0,
+    "pub": "20261204-120759",
+    "formato": "reel",
+    "fecha": "2026-12-04T19:01-06:00",
+    "titulo": "Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en el SAT?",
+    "medido": "2026-12-06T07:02-06:00"
   }
 }
