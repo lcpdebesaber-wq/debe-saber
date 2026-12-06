@@ -94,15 +94,18 @@ def recoger() -> None:
             del resultados[viejo]
         estado.guardar("lote_resultados", resultados)
         lote["estado"] = "recogido"
-        lote["destino"] = destino
-        hist = estado.cargar("lotes", {})
-        hist[lote["fecha"]] = destino
-        estado.guardar("lotes", {k: hist[k] for k in sorted(hist)[-60:]})
     except Exception as e:
         print(f"[Lote] no se pudo recoger: {e}")
         return
     control["lote"] = lote
     estado.guardar("control", control)
+    try:  # constancia aparte: si falla, el lote ya quedó recogido y no se vuelve a procesar
+        hist = estado.cargar("lotes", {})
+        hist = hist if isinstance(hist, dict) else {}
+        hist[lote["fecha"]] = destino
+        estado.guardar("lotes", {k: hist[k] for k in sorted(hist)[-60:]})
+    except Exception as e:
+        print(f"[Lote] no se pudo guardar la constancia: {e}")
 
 
 def historia_de_hoy() -> dict | None:
