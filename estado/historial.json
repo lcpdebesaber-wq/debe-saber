@@ -483,6 +483,25 @@
       ],
       "ig_media_id": "18122280971054067",
       "permalink": "https://www.instagram.com/p/DgkxIp_D396/"
+    },
+    {
+      "id": "20261206-084046r0846",
+      "fecha": "2026-12-06T12:01-06:00",
+      "tipo": "en_corto",
+      "tema": "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma",
+      "titulo": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 17-D y 27 (texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        }
+      ],
+      "ig_media_id": "17994693620868750",
+      "permalink": "https://www.instagram.com/p/DgnczmND-Uf/"
     }
   ],
   "fuentes_vistas": [
@@ -590,7 +609,8 @@
     "ley de servicios de salud imss-bienestar",
     "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?",
     "gastos deducibles del negocio: requisitos y RESICO",
-    "antes de contratar a tu primer empleado"
+    "antes de contratar a tu primer empleado",
+    "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
