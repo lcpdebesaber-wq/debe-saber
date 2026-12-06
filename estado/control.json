@@ -14,13 +14,13 @@
   },
   "reporte_consumo": "2026-48",
   "lote": {
-    "fecha": "2026-12-05",
-    "id": "msgbatch_01Gp7ZAoD7fANsQwS7FHQLgn",
-    "estado": "recogido",
+    "fecha": "2026-12-06",
+    "id": "msgbatch_01NDgWYhA7b8q5waaTbdS57g",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "checklist",
-        "tema": "antes de vender tu primer producto"
+        "tipo": "en_corto",
+        "tema": "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma"
       }
     }
   },
