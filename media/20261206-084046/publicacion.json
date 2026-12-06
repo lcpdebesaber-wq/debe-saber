@@ -1,0 +1,154 @@
+{
+  "titulo_interno": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
+  "tema": "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Vas a emprender: **RFC**, régimen y e.firma",
+      "subtitulo": "Los tres primeros conceptos ante el SAT, explicados desde cero"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es el RFC?",
+      "texto": "Es la clave con la que el SAT te identifica como contribuyente. Si tu actividad te obliga a presentar declaraciones o a emitir facturas, debes inscribirte.\nLo establece el **Código Fiscal de la Federación**, art. 27.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC = Registro Federal de Contribuyentes. Es como tu matrícula fiscal."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué es el régimen fiscal?",
+      "texto": "Es el conjunto de reglas con las que se calcula y se paga el ISR, según cómo obtienes tus ingresos. La Ley del ISR prevé varios, como actividades empresariales y profesionales (art. 100) y **RESICO** para personas físicas (art. 113-E).",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "ISR = Impuesto Sobre la Renta, el que se paga por lo que ganas."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué es la e.firma?",
+      "texto": "Son archivos digitales (un certificado y una llave privada) que funcionan como tu firma en trámites por internet. El certificado lo emite el SAT.\nSe regula en el CFF, art. 17-D, que habla de la **firma electrónica avanzada**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "e.firma = tu firma de puño y letra, pero en versión digital."
+    },
+    {
+      "layout": "punto",
+      "numero": "04",
+      "pregunta": "Un ejemplo con números",
+      "texto": "Ana vende pasteles. En un mes cobra **$20,000** y gasta $8,000 en insumos.\nEn RESICO, el cálculo parte de lo cobrado: $20,000. En actividades empresariales, parte de la utilidad: ingresos menos deducciones autorizadas, unos $12,000.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Ejemplo ilustrativo con cifras redondas; no es un cálculo real de impuesto."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El RFC te identifica, el régimen define cómo se calcula tu ISR y la e.firma te permite firmar trámites en digital.",
+      "fuente": "Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, arts. 100 y 113-E (Cámara de Diputados)."
+    }
+  ],
+  "caption": "Vas a emprender y no sabes por dónde empezar con el SAT.\n\nTres conceptos básicos:\n• RFC: la clave que te identifica como contribuyente.\n• Régimen fiscal: las reglas con las que se calcula y paga el ISR según tu actividad.\n• e.firma: tu firma digital para trámites ante el SAT.\nEn el carrusel hay un ejemplo con cifras redondas para verlo claro.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-D y 27, https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf ; Ley del Impuesto sobre la Renta, arts. 100 y 113-E, https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberEnCorto",
+    "#Contabilidad",
+    "#SAT",
+    "#RFC",
+    "#Emprender",
+    "#Efirma",
+    "#RegimenFiscal",
+    "#EducacionFiscal",
+    "#Contaduria"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, arts. 17-D y 27 (texto vigente, Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "Ley del Impuesto sobre la Renta, arts. 100 y 113-E (texto vigente, Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El RFC es la clave de inscripción de quien debe declarar o emitir comprobantes fiscales",
+      "respaldo": "CFF art. 27, apartado A: obliga a solicitar la inscripción en el RFC a quienes deban presentar declaraciones periódicas o expedir comprobantes fiscales (pendiente de contrastar con el texto vigente)."
+    },
+    {
+      "afirmacion": "La e.firma se regula como firma electrónica avanzada con certificado emitido por el SAT",
+      "respaldo": "CFF art. 17-D: documentos digitales y firma electrónica avanzada con certificado emitido por el SAT (pendiente de contrastar con el texto vigente)."
+    },
+    {
+      "afirmacion": "La Ley del ISR prevé el régimen de actividades empresariales y profesionales (art. 100) y RESICO de personas físicas (art. 113-E)",
+      "respaldo": "LISR Título IV, Cap. II, Sección I (art. 100) y Sección IV (art. 113-E) (pendiente de contrastar con el texto vigente)."
+    },
+    {
+      "afirmacion": "En RESICO el cálculo parte de ingresos cobrados; en actividades empresariales, de ingresos menos deducciones",
+      "respaldo": "LISR art. 113-E (ingresos efectivamente cobrados) y art. 106 (utilidad fiscal con deducciones autorizadas) (pendiente de contrastar con el texto vigente)."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "En esta sesión no pude consultar web_search/web_fetch y la investigación previa llegó vacía, así que los artículos citados no se contrastaron con el texto vigente a dic 2026. Antes de aprobar: 1) confirmar numeración de CFF arts. 17-D y 27 y de LISR arts. 100, 106 y 113-E en los PDF de diputados.gob.mx; 2) confirmar que RESICO sigue vigente tal como se describe; 3) se omitieron a propósito tasas, topes de ingresos y vigencia de la e.firma por no estar verificados; 4) si es posible, añadir como fuente la página oficial del SAT sobre inscripción al RFC y e.firma con su URL exacta. El ejemplo de Ana es ilustrativo, con cifras redondas.",
+  "pregunta_cierre": "¿Ya tienes RFC o todavía vendes sin darte de alta?",
+  "sello_fuente": "CFF arts. 27 y 17-D",
+  "tipo": "en_corto",
+  "fecha_plan": "2026-12-06",
+  "caption_final": "Vas a emprender y no sabes por dónde empezar con el SAT.\n\nTres conceptos básicos:\n• RFC: la clave que te identifica como contribuyente.\n• Régimen fiscal: las reglas con las que se calcula y paga el ISR según tu actividad.\n• e.firma: tu firma digital para trámites ante el SAT.\nEn el carrusel hay un ejemplo con cifras redondas para verlo claro.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-D y 27, https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf ; Ley del Impuesto sobre la Renta, arts. 100 y 113-E, https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #SAT #RFC #Emprender #Efirma #RegimenFiscal #EducacionFiscal #Contaduria",
+  "id": "20261206-084046",
+  "portada": {
+    "clase": "encorto",
+    "tag": "En corto",
+    "num": "#03",
+    "hashtag": "#DebeSaberEnCorto"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "deslizar",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "Vas a emprender: **RFC**, régimen y e.firma",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué es el RFC?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué es el régimen fiscal?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué es la e.firma?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Un ejemplo con números",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El RFC te identifica, el régimen define cómo se calcula tu ISR y la e.firma te permite firmar trámites en digital.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Vas a emprender: RFC, régimen y e.firma · Los tres primeros conceptos ante el SAT, explicados desde cero",
+    "01 · ¿Qué es el RFC? · Es la clave con la que el SAT te identifica como contribuyente. Si tu actividad te obliga a presentar declaraciones o a emitir facturas, debes inscribirte.\nLo establece el Código Fiscal de la Federación, art. 27. · Tradúcelo · RFC = Registro Federal de Contribuyentes. Es como tu matrícula fiscal.",
+    "02 · ¿Qué es el régimen fiscal? · Es el conjunto de reglas con las que se calcula y se paga el ISR, según cómo obtienes tus ingresos. La Ley del ISR prevé varios, como actividades empresariales y profesionales (art. 100) y RESICO para personas físicas (art. 113-E). · Tradúcelo · ISR = Impuesto Sobre la Renta, el que se paga por lo que ganas.",
+    "03 · ¿Qué es la e.firma? · Son archivos digitales (un certificado y una llave privada) que funcionan como tu firma en trámites por internet. El certificado lo emite el SAT.\nSe regula en el CFF, art. 17-D, que habla de la firma electrónica avanzada. · Tradúcelo · e.firma = tu firma de puño y letra, pero en versión digital.",
+    "04 · Un ejemplo con números · Ana vende pasteles. En un mes cobra $20,000 y gasta $8,000 en insumos.\nEn RESICO, el cálculo parte de lo cobrado: $20,000. En actividades empresariales, parte de la utilidad: ingresos menos deducciones autorizadas, unos $12,000. · Ojo · Ejemplo ilustrativo con cifras redondas; no es un cálculo real de impuesto.",
+    "El RFC te identifica, el régimen define cómo se calcula tu ISR y la e.firma te permite firmar trámites en digital. · Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, arts. 100 y 113-E (Cámara de Diputados)."
+  ]
+}

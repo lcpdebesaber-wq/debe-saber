@@ -41,6 +41,13 @@
       "apertura": "blanco",
       "entrada": "pop",
       "ciclo": 1
+    },
+    {
+      "id": "20261206-084046",
+      "fecha": "2026-12-06 08:40",
+      "apertura": "lima",
+      "entrada": "deslizar",
+      "ciclo": 2
     }
   ]
 }
