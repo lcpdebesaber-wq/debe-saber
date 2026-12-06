@@ -130,7 +130,7 @@ def respaldo_de_reserva(tipo: str | None = None, tema: str | None = None) -> dic
     reserva = [p for p in reserva if p.get("tema") not in usados]
     for i, pub in enumerate(reserva):
         if (tema is None or pub.get("tema") == tema) and (tipo is None or pub.get("tipo") == tipo):
-            pub.setdefault("fecha_plan", estado.ahora().date().isoformat())
+            pub["fecha_plan"] = estado.ahora().date().isoformat()  # se publica hoy: es el educativo de hoy
             reserva.pop(i)
             estado.guardar("reserva_respaldo", reserva)
             return pub

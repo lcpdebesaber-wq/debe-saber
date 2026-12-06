@@ -82,8 +82,8 @@ def hueco_para(pub: dict) -> datetime:
                 return cand
         # ya pasaron los horarios de hoy: sale hoy mismo, para no recorrer el plan al día siguiente
         return ahora + timedelta(minutes=10)
-    if fp:  # educativo de otro día (aprobado tarde): siguiente libre, como siempre
-        return siguiente_hueco()
+    if fp:  # educativo de otro día (aprobado tarde): siguiente libre, sin quitarle su horario al de hoy
+        return siguiente_hueco(respetar_educativo=True)
     return siguiente_hueco(respetar_educativo=True)
 
 

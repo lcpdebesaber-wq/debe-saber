@@ -589,9 +589,25 @@ def probar_drive() -> None:
     print("\n".join(l))
 
 
+def _plan_ya_hecho() -> str | None:
+    """Si el tema del plan de hoy ya tiene borrador o ya salió, regresa el tema (para no pagar un duplicado)."""
+    from . import editor
+    plan = editor.plan_del_dia(estado.ahora().date())
+    if not plan:
+        return None
+    usados = set(estado.historial()["temas_usados"])
+    vivos = {(d.get("publicacion") or {}).get("tema") for d in estado.pendientes().values()
+             if d.get("estado") in ("esperando", "programado", "publicado")}
+    return plan["tema"] if plan["tema"] in usados | vivos else None
+
+
 def respaldo_ahora() -> None:
     """Prepara ya el carrusel educativo del día (mismo tipo que toca hoy) y lo manda a aprobar."""
-    from . import editor
+    from . import editor, telegram
+    hecho = _plan_ya_hecho()
+    if hecho:
+        telegram.aviso(f"✋ El educativo de hoy («{hecho}») ya tiene borrador o ya salió. Para cambiarlo usa «Rehacer».")
+        return
     preparar(editor.redactar_respaldo(), None)
     _guardar_en_repo()
 
@@ -682,6 +698,10 @@ def _atender_una(a: dict) -> None:
             telegram.aviso("📊 Publicados hoy: %d\n%s" % (estado.publicados_hoy(), "\n".join(p) or "Sin borradores"))
             return
         if a["accion"] == "respaldo":
+            hecho = _plan_ya_hecho()
+            if hecho:
+                telegram.aviso(f"✋ El educativo de hoy («{hecho}») ya tiene borrador o ya salió. Para cambiarlo usa «Rehacer».")
+                return
             preparar(editor.redactar_respaldo(), None)
             _guardar_en_repo()
             return
