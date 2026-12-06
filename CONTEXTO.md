@@ -21,7 +21,7 @@
 
 - **Debe Saber** (Instagram **@debesaber.mx**, TikTok de la misma marca) es una cuenta automatizada de
   **información fiscal y contable de fuentes oficiales** (SAT, DOF, SHCP, SCJN, IMSS, etc.).
-- **Dueño:** Beto. Trabaja en temas fiscales y da clases de derecho fiscal y contabilidad en la UdeG, en Guadalajara.
+- **Dueño:** Beto.
   Trabaja en español.
 - **Público objetivo (prioridad desde el 2 dic 2026):** personas que **empiezan un negocio o emprendimiento**,
   muchas veces por necesidad y sin saber lo fiscal (vender por redes, comida desde casa, servicios a domicilio…),
