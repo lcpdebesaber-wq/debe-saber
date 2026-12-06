@@ -3,6 +3,7 @@ Todo vive en archivos JSON dentro de /estado y se guarda en el repositorio despu
 from __future__ import annotations
 
 import json
+from pathlib import Path
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -200,7 +201,43 @@ def limpiar_pendientes() -> list[str]:
         if d["estado"] not in ("esperando", "programado") and ahora() - creado > timedelta(days=7):
             del p[pid]
     guardar("pendientes", p)
+    limpiar_textos_pdf(p)
     return caducados
+
+
+def limpiar_textos_pdf(p: dict | None = None) -> list[str]:
+    """Borra de estado/pdfs/ los textos de documentos del Drive o de Telegram que ya no hacen falta.
+
+    El repositorio es público: un texto solo se conserva mientras su borrador puede rehacerse o publicarse
+    (esperando, programado, caducado, rehecho, publicando) o mientras el documento sigue en espera.
+    Un texto sin borrador vivo espera 24 horas antes de borrarse, por si su borrador aún se está preparando.
+    Decisión de Beto (auditoría de la red de agentes, 5 dic 2026, opción A)."""
+    carpeta = config.DIR_ESTADO / "pdfs"
+    if not carpeta.exists():
+        return []
+    p = pendientes() if p is None else p
+    vivos = {"esperando", "programado", "caducado", "rehecho", "publicando"}
+    en_uso = {Path((d.get("candidato") or {}).get("texto_archivo", "")).name
+              for d in p.values() if d.get("estado") in vivos}
+    en_uso |= {Path((d.get("candidato") or {}).get("texto_archivo", "")).name
+               for d in cargar("pdfs_en_espera", {}).values()}
+    # Un texto sin borrador vivo se borra en la siguiente limpieza después de 24 horas de verlo así
+    # (la fecha del archivo no sirve: GitHub Actions la reinicia en cada checkout).
+    vistos = cargar("textos_pdf_sin_uso", {})
+    hoy = ahora()
+    borrados = []
+    for f in carpeta.glob("*.txt"):
+        if f.name in en_uso:
+            vistos.pop(f.name, None)
+            continue
+        desde = datetime.fromisoformat(vistos.setdefault(f.name, hoy.isoformat(timespec="minutes")))
+        if hoy - desde > timedelta(hours=24):
+            f.unlink()
+            vistos.pop(f.name, None)
+            borrados.append(f.name)
+    vistos = {k: v for k, v in vistos.items() if (carpeta / k).exists()}
+    guardar("textos_pdf_sin_uso", vistos)
+    return borrados
 
 
 # ---------- Publicaciones rutinarias (para el resumen del sábado) ----------
