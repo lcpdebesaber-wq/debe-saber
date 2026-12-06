@@ -48,6 +48,13 @@
       "apertura": "lima",
       "entrada": "deslizar",
       "ciclo": 2
+    },
+    {
+      "id": "20261206-084046r0846",
+      "fecha": "2026-12-06 08:46",
+      "apertura": "salviac",
+      "entrada": "subir",
+      "ciclo": 0
     }
   ]
 }

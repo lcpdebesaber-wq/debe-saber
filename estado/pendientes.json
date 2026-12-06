@@ -3902,7 +3902,7 @@
   },
   "20261206-084046": {
     "creado": "2026-12-06T08:42-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 637,
     "publicacion": {
       "titulo_interno": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
@@ -4056,6 +4056,180 @@
         "03 · ¿Qué es la e.firma? · Son archivos digitales (un certificado y una llave privada) que funcionan como tu firma en trámites por internet. El certificado lo emite el SAT.\nSe regula en el CFF, art. 17-D, que habla de la firma electrónica avanzada. · Tradúcelo · e.firma = tu firma de puño y letra, pero en versión digital.",
         "04 · Un ejemplo con números · Ana vende pasteles. En un mes cobra $20,000 y gasta $8,000 en insumos.\nEn RESICO, el cálculo parte de lo cobrado: $20,000. En actividades empresariales, parte de la utilidad: ingresos menos deducciones autorizadas, unos $12,000. · Ojo · Ejemplo ilustrativo con cifras redondas; no es un cálculo real de impuesto.",
         "El RFC te identifica, el régimen define cómo se calcula tu ISR y la e.firma te permite firmar trámites en digital. · Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, arts. 100 y 113-E (Cámara de Diputados)."
+      ]
+    },
+    "candidato": null
+  },
+  "20261206-084046r0846": {
+    "creado": "2026-12-06T08:47-06:00",
+    "estado": "esperando",
+    "mensaje_id": 647,
+    "publicacion": {
+      "titulo_interno": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
+      "tema": "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Vas a emprender: RFC, régimen y e.firma",
+          "subtitulo": "Tus primeros pasos ante el SAT, explicados desde cero"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es el RFC?",
+          "texto": "Es el registro donde el SAT te da tu **clave** como contribuyente. Si vas a presentar declaraciones periódicas o a expedir facturas electrónicas, el Código Fiscal te obliga a inscribirte.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Contribuyente: quien paga impuestos. CFDI: comprobante fiscal digital por Internet, o sea, la factura electrónica."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "Un ejemplo cotidiano",
+          "texto": "Ana vende 100 pasteles al mes a $200 cada uno: **$20,000** mensuales.\nSi por esa actividad debe facturar o hacer declaraciones periódicas, la ley la obliga a inscribirse en el RFC.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Declaración periódica: el reporte de tus ingresos e impuestos que se presenta cada cierto tiempo."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Cómo te inscribes?",
+          "texto": "La inscripción de una persona física no tiene costo. Puedes iniciar el trámite en el portal del SAT y concluirlo con cita. Al terminar ya cuentas con tu **clave de RFC**.",
+          "recuadro_titulo": "Qué suelen pedirte",
+          "recuadro": "Tu CURP, un correo vigente y los datos de tu domicilio y de la actividad que vas a realizar."
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "¿Y el régimen?",
+          "texto": "Al inscribirte informas qué actividad harás. Con eso queda registrado tu **régimen fiscal**: las reglas con las que calculas y pagas tus impuestos.\nLa Ley del ISR los agrupa según el tipo de ingreso.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "ISR: impuesto sobre la renta, el que se paga por tus ingresos. Un ejemplo de régimen es el RESICO (LISR, art. 113-E)."
+        },
+        {
+          "layout": "punto",
+          "numero": "05",
+          "pregunta": "¿Y la e.firma?",
+          "texto": "La **e.firma** es tu firma electrónica: archivos digitales que te identifican ante el SAT y valen como tu firma de puño y letra en documentos digitales.\nEl art. 27 del Código Fiscal habla de solicitarla junto con el RFC.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Antes se llamaba FIEL. No es lo mismo que la contraseña con la que entras al portal del SAT."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El RFC te identifica, el régimen define tus reglas de impuestos y la e.firma es tu firma digital ante el SAT.",
+          "fuente": "Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, art. 113-E. Texto vigente en diputados.gob.mx"
+        }
+      ],
+      "caption": "Vas a emprender: antes de vender, conoce tus primeros pasos ante el SAT.\n\n• RFC: tu clave como contribuyente. El Código Fiscal pide inscribirse a quien presenta declaraciones periódicas o expide facturas electrónicas.\n• Régimen fiscal: las reglas con las que calculas y pagas tus impuestos.\n• e.firma: tu firma electrónica, con el mismo valor que tu firma autógrafa en documentos digitales.\n• Ejemplo: Ana vende 100 pasteles a $200 y factura $20,000 al mes.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-D y 27, y Ley del Impuesto sobre la Renta, art. 113-E. https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberEnCorto",
+        "#Contabilidad",
+        "#Emprender",
+        "#RFC",
+        "#eFirma",
+        "#Impuestos",
+        "#Fiscal",
+        "#Contaduría",
+        "#México"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 17-D y 27 (texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Quien deba presentar declaraciones periódicas o expedir CFDI debe inscribirse en el RFC y solicitar su e.firma",
+          "respaldo": "CFF art. 27: las personas que deban presentar declaraciones periódicas o expedir comprobantes fiscales digitales por Internet deberán solicitar su inscripción en el RFC y su certificado de firma electrónica avanzada."
+        },
+        {
+          "afirmacion": "La e.firma vale como firma autógrafa en documentos digitales",
+          "respaldo": "CFF art. 17-D: la firma electrónica avanzada produce los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente."
+        },
+        {
+          "afirmacion": "El RESICO es un régimen para personas físicas con actividad empresarial, regulado en la LISR",
+          "respaldo": "LISR art. 113-E, Sección IV del Capítulo II del Título IV: régimen simplificado de confianza para personas físicas."
+        },
+        {
+          "afirmacion": "La inscripción de persona física no tiene costo y puede iniciarse en línea y concluirse con cita",
+          "respaldo": "Trámite de inscripción en el RFC publicado en sat.gob.mx (gratuito, con preinscripción en línea y cita). No está en la ley, sino en la ficha del trámite."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) Esta versión no lleva cifra en portada ni plazo de inscripción: no se pudo confirmar en esta revisión el plazo exacto para personas físicas (el borrador anterior decía un mes) ni el requisito de edad, así que se quitaron. 2) Antes de aprobar, confirma con el texto vigente el art. 27 y el art. 17-D del CFF y el art. 113-E de la LISR. 3) Los datos de trámite (sin costo, preinscripción en línea, cita y documentos que piden) vienen de las fichas del SAT, no de la ley. Conviene agregar la URL exacta de la ficha vigente en sat.gob.mx a «fuentes». 4) El ejemplo de Ana usa cifras redondas y es ilustrativo; no implica que ese nivel de ingresos obligue a inscribirse.",
+      "pregunta_cierre": "¿Ya tienes tu RFC o todavía vendes sin darte de alta?",
+      "sello_fuente": "CFF arts. 17-D y 27",
+      "tipo": "en_corto",
+      "fecha_plan": "2026-12-06",
+      "caption_final": "Vas a emprender: antes de vender, conoce tus primeros pasos ante el SAT.\n\n• RFC: tu clave como contribuyente. El Código Fiscal pide inscribirse a quien presenta declaraciones periódicas o expide facturas electrónicas.\n• Régimen fiscal: las reglas con las que calculas y pagas tus impuestos.\n• e.firma: tu firma electrónica, con el mismo valor que tu firma autógrafa en documentos digitales.\n• Ejemplo: Ana vende 100 pasteles a $200 y factura $20,000 al mes.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-D y 27, y Ley del Impuesto sobre la Renta, art. 113-E. https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #Emprender #RFC #eFirma #Impuestos #Fiscal #Contaduría #México",
+      "id": "20261206-084046r0846",
+      "portada": {
+        "clase": "encorto",
+        "tag": "En corto",
+        "num": "#03",
+        "hashtag": "#DebeSaberEnCorto"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "subir",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "Vas a emprender: RFC, régimen y e.firma",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué es el RFC?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Un ejemplo cotidiano",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Cómo te inscribes?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Y el régimen?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Y la e.firma?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "El RFC te identifica, el régimen define tus reglas de impuestos y la e.firma es tu firma digital ante el SAT.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Vas a emprender: RFC, régimen y e.firma · Tus primeros pasos ante el SAT, explicados desde cero",
+        "01 · ¿Qué es el RFC? · Es el registro donde el SAT te da tu clave como contribuyente. Si vas a presentar declaraciones periódicas o a expedir facturas electrónicas, el Código Fiscal te obliga a inscribirte. · Tradúcelo · Contribuyente: quien paga impuestos. CFDI: comprobante fiscal digital por Internet, o sea, la factura electrónica.",
+        "02 · Un ejemplo cotidiano · Ana vende 100 pasteles al mes a $200 cada uno: $20,000 mensuales.\nSi por esa actividad debe facturar o hacer declaraciones periódicas, la ley la obliga a inscribirse en el RFC. · Tradúcelo · Declaración periódica: el reporte de tus ingresos e impuestos que se presenta cada cierto tiempo.",
+        "03 · ¿Cómo te inscribes? · La inscripción de una persona física no tiene costo. Puedes iniciar el trámite en el portal del SAT y concluirlo con cita. Al terminar ya cuentas con tu clave de RFC. · Qué suelen pedirte · Tu CURP, un correo vigente y los datos de tu domicilio y de la actividad que vas a realizar.",
+        "04 · ¿Y el régimen? · Al inscribirte informas qué actividad harás. Con eso queda registrado tu régimen fiscal: las reglas con las que calculas y pagas tus impuestos.\nLa Ley del ISR los agrupa según el tipo de ingreso. · Tradúcelo · ISR: impuesto sobre la renta, el que se paga por tus ingresos. Un ejemplo de régimen es el RESICO (LISR, art. 113-E).",
+        "05 · ¿Y la e.firma? · La e.firma es tu firma electrónica: archivos digitales que te identifican ante el SAT y valen como tu firma de puño y letra en documentos digitales.\nEl art. 27 del Código Fiscal habla de solicitarla junto con el RFC. · Tradúcelo · Antes se llamaba FIEL. No es lo mismo que la contraseña con la que entras al portal del SAT.",
+        "El RFC te identifica, el régimen define tus reglas de impuestos y la e.firma es tu firma digital ante el SAT. · Código Fiscal de la Federación, arts. 17-D y 27; Ley del Impuesto sobre la Renta, art. 113-E. Texto vigente en diputados.gob.mx"
       ]
     },
     "candidato": null

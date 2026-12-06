@@ -239,20 +239,20 @@
   },
   "2026-12-06": {
     "redactar_respaldo": {
-      "llamadas": 2,
-      "entrada": 44707,
-      "cache": 58536,
-      "salida": 15372,
-      "busquedas": 2,
-      "usd": 0.2952
+      "llamadas": 4,
+      "entrada": 89692,
+      "cache": 153318,
+      "salida": 32328,
+      "busquedas": 4,
+      "usd": 0.6137
     },
     "guion_video": {
-      "llamadas": 2,
-      "entrada": 4006,
-      "cache": 871,
-      "salida": 7000,
+      "llamadas": 4,
+      "entrada": 8382,
+      "cache": 1742,
+      "salida": 14000,
       "busquedas": 0,
-      "usd": 0.0393
+      "usd": 0.079
     }
   }
 }
