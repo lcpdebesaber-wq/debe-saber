@@ -28,20 +28,63 @@ def _ocupados() -> set[str]:
     return {d.get("programado_para") for d in estado.pendientes().values() if d.get("estado") == "programado"}
 
 
-def siguiente_hueco(desde: datetime | None = None) -> datetime:
-    """Próximo horario libre (al menos 5 minutos en el futuro), saltando los ya ocupados."""
+def siguiente_hueco(desde: datetime | None = None, respetar_educativo: bool = False) -> datetime:
+    """Próximo horario libre (al menos 5 minutos en el futuro), saltando los ya ocupados.
+    Con respetar_educativo=True (noticias y demás) se salta el horario apartado del educativo de cada día."""
     ahora = desde or estado.ahora()
     ocupados = _ocupados()
     hs = actuales()
     for dias in range(0, 15):
         dia = (ahora + timedelta(days=dias)).date()
         base = datetime.combine(dia, datetime.min.time(), tzinfo=ahora.tzinfo)
-        for hhmm in sorted(hs[grupo(base)]):
+        apartado = _hora_educativo(dia) if respetar_educativo and not _educativo_resuelto(dia.isoformat()) else None
+        horas = sorted(hs[grupo(base)])
+        if apartado and len(horas) == 1:  # día con un solo horario (fin de semana): la noticia sale a la hora siguiente
+            despues = [c for c in CANDIDATAS[grupo(base)] if c > apartado]
+            horas = horas + despues[:1]
+        for hhmm in horas:
+            if hhmm == apartado:
+                continue
             h, m = map(int, hhmm.split(":"))
             cand = base.replace(hour=h, minute=m)
             if cand >= ahora + timedelta(minutes=5) and cand.isoformat(timespec="minutes") not in ocupados:
                 return cand
     return ahora + timedelta(minutes=10)
+
+
+def _hora_educativo(dia) -> str:
+    """Horario apartado cada día para el carrusel educativo: el primero del día."""
+    base = datetime.combine(dia, datetime.min.time())
+    return sorted(actuales()[grupo(base)])[0]
+
+
+def _educativo_resuelto(dia_iso: str) -> bool:
+    """True si el educativo de ese día ya salió o ya tiene horario: su espacio deja de estar apartado."""
+    for d in estado.pendientes().values():
+        pub = d.get("publicacion") or {}
+        if pub.get("fecha_plan") == dia_iso and d.get("estado") in ("programado", "publicado"):
+            return True
+    return False
+
+
+def hueco_para(pub: dict) -> datetime:
+    """Horario al aprobar. El educativo del día va primero a su horario apartado (o al siguiente libre del mismo
+    día); las noticias y demás piezas nunca usan el horario apartado de un día cuyo educativo sigue pendiente."""
+    ahora = estado.ahora()
+    fp = pub.get("fecha_plan")
+    if fp and fp == ahora.date().isoformat():
+        ocupados = _ocupados()
+        base = datetime.combine(ahora.date(), datetime.min.time(), tzinfo=ahora.tzinfo)
+        for hhmm in sorted(actuales()[grupo(base)]):
+            h, m = map(int, hhmm.split(":"))
+            cand = base.replace(hour=h, minute=m)
+            if cand >= ahora + timedelta(minutes=5) and cand.isoformat(timespec="minutes") not in ocupados:
+                return cand
+        # ya pasaron los horarios de hoy: sale hoy mismo, para no recorrer el plan al día siguiente
+        return ahora + timedelta(minutes=10)
+    if fp:  # educativo de otro día (aprobado tarde): siguiente libre, como siempre
+        return siguiente_hueco()
+    return siguiente_hueco(respetar_educativo=True)
 
 
 def texto(dt: datetime) -> str:

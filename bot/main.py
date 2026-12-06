@@ -613,8 +613,10 @@ def respaldo_si_toca() -> None:
     tipo = None  # sale todos los días, haya o no noticias (lo pidió Beto el 2 dic 2026)
     try:
         from . import lote
-        hoy_tipo = tipo or editor.TIPOS_RESPALDO[ahora.weekday()]
-        pub = lote.respaldo_de_reserva(hoy_tipo) if hoy_tipo not in ("semana", "calendario") else None
+        plan = editor.plan_del_dia(ahora.date())  # tema fijo del día (contenido/plan_educativo.yaml)
+        hoy_tipo = tipo or editor.tipo_del_dia(ahora.date())
+        pub = lote.respaldo_de_reserva(hoy_tipo, plan["tema"] if plan else None) \
+            if hoy_tipo not in ("semana", "calendario") else None
         preparar(pub or editor.redactar_respaldo(tipo), None)
     except Exception as e:
         telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {_corto(e)}")
@@ -784,7 +786,7 @@ def _atender_una(a: dict) -> None:
         elif a["accion"] == "pub":
             from datetime import datetime, timedelta
             from . import horarios
-            cuando = horarios.siguiente_hueco()
+            cuando = horarios.hueco_para(pub)
             fijo = pub.get("programar_para")  # pieza externa con hora elegida: se respeta si sigue libre y a tiempo
             if fijo:
                 try:
@@ -825,7 +827,12 @@ def _atender_una(a: dict) -> None:
                         texto = ""
                     nueva = editor.redactar_cambio(cand, texto, a.get("indicaciones", ""))
                 else:
-                    nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""))
+                    # Se conserva el tema y el día del educativo (el plan fijo no se recorre al rehacer)
+                    from datetime import date as _date
+                    fp = pub.get("fecha_plan")
+                    nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""),
+                                                     fecha=_date.fromisoformat(fp) if fp else None,
+                                                     tema=pub.get("tema"))
                 preparar(nueva, cand, pid=f"{a['id'].split('r')[0]}r{estado.ahora().strftime('%H%M')}")
                 _guardar_en_repo()  # así puedes publicar la nueva versión sin esperar
             except Exception as e:

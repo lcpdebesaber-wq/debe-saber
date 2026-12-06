@@ -349,12 +349,34 @@ def _cargar_yaml(nombre):
         return yaml.safe_load(f)
 
 
+def plan_del_dia(fecha: date) -> dict | None:
+    """Tema fijo del carrusel educativo para esa fecha (contenido/plan_educativo.yaml), o None si no hay plan."""
+    try:
+        plan = _cargar_yaml("plan_educativo.yaml") or {}
+    except FileNotFoundError:
+        return None
+    dia = plan.get(fecha.isoformat()) or plan.get(fecha)
+    if isinstance(dia, dict) and dia.get("tipo") and dia.get("tema"):
+        return {"tipo": str(dia["tipo"]), "tema": str(dia["tema"])}
+    return None
+
+
+def tipo_del_dia(fecha: date) -> str:
+    plan = plan_del_dia(fecha)
+    return plan["tipo"] if plan else TIPOS_RESPALDO[fecha.weekday()]
+
+
 def redactar_respaldo(tipo: str | None = None, indicaciones: str = "", fecha: date | None = None,
-                      solo_pedido: bool = False):
+                      solo_pedido: bool = False, tema: str | None = None):
     """Contenido para días sin novedades: siempre con respaldo en fuente oficial verificable.
-    Con solo_pedido=True devuelve (pedido, tipo, tema) para mandarlo por lote, sin llamar a la API."""
+    Con solo_pedido=True devuelve (pedido, tipo, tema) para mandarlo por lote, sin llamar a la API.
+    Si la fecha está en plan_educativo.yaml, usa su tipo y tema (salvo que se pida otro tema, p. ej. al rehacer)."""
     hoy = fecha or estado.ahora().date()
+    plan = plan_del_dia(hoy)
+    if plan and not tema and (tipo is None or tipo == plan["tipo"]):
+        tipo, tema = plan["tipo"], plan["tema"]
     tipo = tipo or TIPOS_RESPALDO[hoy.weekday()]
+    tema_fijo = tema
     usados = set(estado.historial()["temas_usados"]) | {
         d["publicacion"].get("tema") for d in estado.pendientes().values() if d.get("publicacion")}
     temas = _cargar_yaml("temas.yaml")
@@ -386,7 +408,7 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
         banco = {"mito": temas["mitos"], "en_corto": temas["conceptos"], "paso": temas["pasos"],
                  "error": temas["errores"], "checklist": temas["checklists"]}.get(tipo, temas["casos"])
         libres = [t for t in banco if t not in usados] or banco
-        tema = libres[0]
+        tema = tema_fijo or libres[0]
         guia = {
             "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
             "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
@@ -413,12 +435,14 @@ semana→«La semana». Fecha de portada: «{_fecha_larga(hoy)}».
     global TAREA
     TAREA = "redactar_respaldo"
     pub = _llamar_json(VOZ, pedido, _herramientas(usos=2))
-    return completar_respaldo(pub, tipo, tema)
+    return completar_respaldo(pub, tipo, tema, hoy)
 
 
-def completar_respaldo(pub: dict, tipo: str, tema: str) -> dict:
+def completar_respaldo(pub: dict, tipo: str, tema: str, fecha: date | str | None = None) -> dict:
     pub["tipo"] = tipo
     pub["tema"] = tema
+    if fecha:  # día al que pertenece el educativo: ese día tiene su horario apartado (horarios.py)
+        pub["fecha_plan"] = fecha.isoformat() if hasattr(fecha, "isoformat") else str(fecha)
     return validar(pub)
 
 
@@ -549,7 +573,7 @@ Reglas: no agregues datos que no estén en el borrador o en sus citas de verific
 nuevo, déjalo fuera y explícalo en notas_para_revisor. Conserva fuentes y datos_a_verificar.
 Devuelve SOLO el JSON completo del borrador con el mismo formato."""
     nuevo = _llamar_json(VOZ, pedido, None, max_tokens=8000)
-    for k in ("tipo", "origen", "fecha_fuente", "tema"):
+    for k in ("tipo", "origen", "fecha_fuente", "tema", "fecha_plan"):
         if k in pub:
             nuevo[k] = pub[k]
     return validar(nuevo)

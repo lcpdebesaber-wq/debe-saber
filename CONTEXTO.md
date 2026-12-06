@@ -88,8 +88,10 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
 |---|---|---|---|---|---|---|
 | Para quien va empezando (`caso`) | En corto (`en_corto`) | Paso a paso (`paso`) | Error común (`error`) | Para quien va empezando (`caso`) | Checklist (`checklist`) | En corto (`en_corto`) |
 
-- Los temas salen en orden de las listas de `contenido/temas.yaml` (`casos`, `conceptos`, `pasos`, `errores`,
-  `checklists`); la IA toma el primero que no se haya usado. **Para cambiar prioridades, reordena esas listas.**
+- **Plan fijo por fecha (desde el 6 dic):** `contenido/plan_educativo.yaml` dice qué formato y qué tema sale cada
+  día. Ese tema sale **ese día**, aunque lleguen noticias, y «Rehacer» conserva el tema. Plan vigente: 6 al 13 dic.
+- Sin fecha en el plan, regla anterior: el formato según el día (tabla de arriba) y el tema en orden de las listas
+  de `contenido/temas.yaml` (`casos`, `conceptos`, `pasos`, `errores`, `checklists`); la IA toma el primero sin usar.
 - De noche (desde las 21:00) se encarga por lotes (Message Batches API, 50 % más barato) un respaldo de reserva
   del tipo que toca al día siguiente.
 - **Eliminados (2 dic):** historias de «Verdadero o falso» y carrusel «Mito o realidad». También dejaron de
@@ -98,6 +100,10 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
 ### Horarios de publicación
 
 - Entre semana **13:00 y 19:00**, sábado **11:00**, domingo **12:00** (`bot/horarios.py`).
+- **Horario apartado para el educativo (desde el 6 dic):** el primer horario de cada día es del carrusel educativo
+  de ese día. Las noticias aprobadas usan los demás horarios; en fin de semana, la hora siguiente de la lista de
+  candidatas (sábado 12:00, domingo 13:00). Si el educativo se aprueba cuando ya pasaron los horarios del día, sale
+  ese mismo día a los 10 minutos. «⚡ Publicar ahora» no cambia.
 - **Ajuste automático:** cada domingo a las 20:00 se recalculan los horarios según el alcance medido (por hora, con
   mínimo 2 muestras) y una semana de cada tres se prueba una hora nueva. Beto pidió que se ajuste **sin preguntarle**.
 
@@ -260,6 +266,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 6 dic | **Plan fijo del carrusel educativo (pedido de Beto: «que se mantenga y se desarrolle por día sin importar que yo agregue más noticias»).** Nuevo `contenido/plan_educativo.yaml` (6 al 13 dic); el lote nocturno encarga el tema del plan; «Rehacer» ya no cambia el tema (antes tomaba el siguiente de la lista, como pasó con el Checklist del 5 dic); el primer horario de cada día queda apartado para el educativo y las noticias usan los otros. Probado con simulación sin costo. |
 | 5 dic | **Medición del consumo (propuestas de AG04, aprobadas por Beto):** el guion de video registra su gasto como `guion_video` y cada lote del post educativo deja constancia de qué pasó con cada pedido pagado (`estado/lotes.json`, últimas 60 noches con lote). En enero se decide si el lote sigue conviniendo: hoy cuesta unos 0.76 USD por pieza usada. |
 | 5 dic | **Lista del DOF para los manuales (eficiencia E5, autorizada por Beto):** cada ronda guarda las notas fiscales del DOF en `estado/dof_fiscal.json` (datos abiertos, sin IA ni costo; últimos 120 días; la primera vez recupera 40 días). La usará el vigía de vigencia de los manuales en lugar de revisar el DOF día por día, si supera su prueba. |
 | 5 dic | **Privacidad (auditoría H07):** el bot ya no guarda la línea interna «Guardada en Drive por indicación de…» de los documentos del Drive (`drive._sin_notas_personales`); se limpió de los archivos de estado. §11 aclara que la revisión semanal no sube código a `main`. |

@@ -1,0 +1,30 @@
+# Plan fijo del carrusel educativo (carrusel + Reel en Instagram + paquete de TikTok), aprobado por Beto el 6 dic 2026.
+# Cada fecha publica SU tema ese mismo día, aunque lleguen noticias: las noticias usan los otros horarios
+# y nunca le quitan al educativo su horario del día.
+# «Rehacer» conserva el tema del día. Si una fecha no está aquí, el bot vuelve a la regla anterior
+# (formato según el día de la semana y el primer tema sin usar de temas.yaml).
+# tipo: en_corto | caso | paso | error | checklist | mito
+"2026-12-06":
+  tipo: en_corto
+  tema: "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma"
+"2026-12-07":
+  tipo: caso
+  tema: "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?"
+"2026-12-08":
+  tipo: en_corto
+  tema: "qué régimen fiscal te conviene si empiezas un negocio"
+"2026-12-09":
+  tipo: paso
+  tema: "cómo emitir tu primera factura en el portal del SAT"
+"2026-12-10":
+  tipo: error
+  tema: "no activar el buzón tributario"
+"2026-12-11":
+  tipo: caso
+  tema: "vendo en Mercado Libre: ¿por qué me retienen impuestos?"
+"2026-12-12":
+  tipo: checklist
+  tema: "antes de vender tu primer producto"
+"2026-12-13":
+  tipo: en_corto
+  tema: "qué obligaciones fiscales tienes desde el primer mes de tu negocio"

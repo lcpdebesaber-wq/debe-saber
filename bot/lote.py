@@ -34,12 +34,16 @@ def encargar() -> None:
         peticiones.append({"custom_id": "historia", "params": _params(
             pedido, editor._herramientas(busqueda=True, lectura=True, usos=2), 3000)})
     reserva = estado.cargar("reserva_respaldo", [])
-    tipo_manana = editor.TIPOS_RESPALDO[manana.weekday()]
-    if not reserva:
-        tipo = tipo_manana if tipo_manana in TIPOS_LOTE else "en_corto"
-        pedido, tipo, tema = editor.redactar_respaldo(tipo, fecha=manana, solo_pedido=True)
+    plan = editor.plan_del_dia(manana)
+    tipo_manana = editor.tipo_del_dia(manana)
+    # Con plan fijo: se encarga el tema de mañana si la reserva no lo tiene ya. Sin plan: regla anterior.
+    falta = (not any(p.get("tema") == plan["tema"] for p in reserva)) if plan else not reserva
+    if falta and tipo_manana in TIPOS_LOTE + ("mito",):
+        pedido, tipo, tema = editor.redactar_respaldo(tipo_manana if plan else
+                                                      (tipo_manana if tipo_manana in TIPOS_LOTE else "en_corto"),
+                                                      fecha=manana, solo_pedido=True)
         peticiones.append({"custom_id": "respaldo", "params": _params(pedido, editor._herramientas(usos=2), 8000)})
-        meta["respaldo"] = {"tipo": tipo, "tema": tema}
+        meta["respaldo"] = {"tipo": tipo, "tema": tema, "fecha": manana.isoformat()}
     control["lote"] = {"fecha": manana.isoformat(), "estado": "sin_pedidos"}
     if peticiones:
         try:
@@ -82,7 +86,7 @@ def recoger() -> None:
                     resultados[lote["fecha"]] = {**resultados.get(lote["fecha"], {}), "historia": editor.validar_vf(obj)}
                 elif r.custom_id == "respaldo":
                     m = lote["meta"]["respaldo"]
-                    pub = editor.completar_respaldo(obj, m["tipo"], m["tema"])
+                    pub = editor.completar_respaldo(obj, m["tipo"], m["tema"], m.get("fecha"))
                     reserva = estado.cargar("reserva_respaldo", [])
                     reserva.append(pub)
                     estado.guardar("reserva_respaldo", reserva[-5:])
@@ -118,13 +122,15 @@ def historia_de_hoy() -> dict | None:
     return h
 
 
-def respaldo_de_reserva(tipo: str | None = None) -> dict | None:
-    """Saca de la reserva un respaldo del tipo que toca hoy (los de otro tipo se quedan guardados)."""
+def respaldo_de_reserva(tipo: str | None = None, tema: str | None = None) -> dict | None:
+    """Saca de la reserva un respaldo del tipo que toca hoy (los de otro tipo se quedan guardados).
+    Con plan fijo (tema dado) solo sirve el de ese tema."""
     reserva = estado.cargar("reserva_respaldo", [])
     usados = set(estado.historial()["temas_usados"])
     reserva = [p for p in reserva if p.get("tema") not in usados]
     for i, pub in enumerate(reserva):
-        if tipo is None or pub.get("tipo") == tipo:
+        if (tema is None or pub.get("tema") == tema) and (tipo is None or pub.get("tipo") == tipo):
+            pub.setdefault("fecha_plan", estado.ahora().date().isoformat())
             reserva.pop(i)
             estado.guardar("reserva_respaldo", reserva)
             return pub
