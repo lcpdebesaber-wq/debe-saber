@@ -580,6 +580,8 @@ Carrusel:
 {contenido}
 
 Devuelve solo JSON: [{{"texto": "…", "etiqueta": "", "voz": "…"}}, …]"""
+    global TAREA
+    TAREA = "guion_video"
     try:
         g = _llamar_json(VOZ, pedido, max_tokens=1500, modelo=config.MODELO_SIMPLE)
         g = [{"texto": str(x["texto"]).strip(), "etiqueta": str(x.get("etiqueta") or "")[:12].upper(),
