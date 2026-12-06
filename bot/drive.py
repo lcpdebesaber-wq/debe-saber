@@ -40,6 +40,17 @@ def listar() -> list[dict]:
 
 
 def descargar_texto(a: dict) -> str:
+    return _sin_notas_personales(_descargar(a))
+
+
+def _sin_notas_personales(texto: str) -> str:
+    """Quita las líneas internas de quién guardó el documento («Guardada en Drive por indicación de …»):
+    el repositorio es público y esa línea no aporta a la noticia (auditoría H07)."""
+    return "\n".join(l for l in texto.splitlines()
+                     if not re.match(r"^\W*guardad[oa] en drive por indicaci[oó]n", l.strip(), re.I))
+
+
+def _descargar(a: dict) -> str:
     if a["tipo"] == "doc":
         r = requests.get(f"https://docs.google.com/document/d/{a['id']}/export?format=txt", headers=UA, timeout=60)
         r.raise_for_status()

@@ -260,6 +260,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 5 dic | **Privacidad (auditoría H07):** el bot ya no guarda la línea interna «Guardada en Drive por indicación de…» de los documentos del Drive (`drive._sin_notas_personales`); se limpió de los archivos de estado. §11 aclara que la revisión semanal no sube código a `main`. |
 | 5 dic | **Revisión semanal (AG40), semana del 28 nov al 5 dic.** Sin runs fallidos desde el 2 dic (los 6 fallos de la semana fueron transitorios: red al instalar, Pages y una tarea manual de historias sin clave de la API, ya resuelta). Sin fallos claros de código, así que no hubo pull request. **Cambios de `bot/editor.py` en la semana (auditoría H21, para que AG01 los registre):** 11 commits del 28 nov al 4 dic (historia V/F, ahorro de IA, lotes nocturnos, evaluación en tandas, prioridad a emprendimiento, quitar V/F y Mito, formatos Paso a paso/Error común/Checklist, video llamativo, 4 s y diseño rotativo, noticias «qué haces tú» con sello de fuente, voz OpenAI): +264/−42 líneas. Dos publicaciones sobre el RFC contradicen fichas del repositorio privado de manuales (ver pendientes). Revisión de privacidad: sin tokens, claves ni ID de la carpeta de Drive; el correo de contacto de la marca en `docs/` es intencional; el nombre de pila del dueño aparece en notas internas de dos textos del Drive (`estado/pdfs/`) y en las notas para el revisor de un borrador. Se quitó de pendientes «activar la recarga automática y un límite mensual»: Beto decidió el 5 dic no activarlos (ver §7, Saldo). |
 | 5 dic | **Historial de `estado/pdfs/`**: no se purga. Beto confirmó que lo que sube al Drive es público y nunca de clientes; la purga es irreversible y no reduciría ningún riesgo. Los textos nuevos se siguen borrando solos. |
 | 5 dic | **Aviso de saldo de la API**: Beto deja el tope como está y pide que se le avise cuando el saldo no alcance para el día siguiente, para decidir él si recarga. Comando «saldo» en Telegram y aviso diario automático; nada se recarga solo. |
@@ -308,8 +309,11 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 ## 11. Cómo trabajar en el proyecto (para Claude)
 
-- **Repositorio local:** clonar `lcpdebesaber-wq/debe-saber`. Para subir cambios:
-  `git pull --rebase origin main` y luego `git -c push.negotiate=true push origin HEAD:main`.
+- **Repositorio local:** clonar `lcpdebesaber-wq/debe-saber`.
+- **Quién sube qué (auditoría H05, DEC-2026-004):** la revisión semanal automática (AG40) solo sube a `main` este
+  `CONTEXTO.md`; cualquier cambio de código lo deja en una rama `ag40/AAAA-MM-DD` con pull request para que Beto lo
+  apruebe. Solo el coordinador, en una conversación con Beto y con su autorización, sube código directo a `main`.
+  Para subir: `git pull --rebase origin main` y luego `git -c push.negotiate=true push origin HEAD:main`.
 - El bot guarda estado en el repo cada pocos minutos. **Para editar `estado/*.json` a mano**, hazlo justo después de
   que termine una ronda del bot. Si no, la ronda en curso puede pisar el cambio: los toques de Beto que procesa esa
   ronda ganan.
