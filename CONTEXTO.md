@@ -2,7 +2,7 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización manual: **4 de diciembre de 2026** (noche).
+> Última actualización manual: **5 de diciembre de 2026** (revisión semanal de AG40).
 >
 > **Documento vivo:** se mantiene al día de tres formas.
 > 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
@@ -200,6 +200,7 @@ La instalación (ffmpeg y Playwright) reintenta 3 veces.
   - `muestra_voz`.
 - Otros:
   - `fuentes_pendientes`: agrega el comentario con la fuente a noticias recientes que no lo tengan.
+  - `actualizar_contexto`: reescribe ya la sección «Estado actual (automático)» y manda la copia por Telegram.
   - `comentarios_videos`, `facebook_anteriores`, `sin_comentarios`, `refrescar_token`, `chat_id`, `demo`.
 
 Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
@@ -259,6 +260,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 5 dic | **Revisión semanal (AG40), semana del 28 nov al 5 dic.** Sin runs fallidos desde el 2 dic (los 6 fallos de la semana fueron transitorios: red al instalar, Pages y una tarea manual de historias sin clave de la API, ya resuelta). Sin fallos claros de código, así que no hubo pull request. **Cambios de `bot/editor.py` en la semana (auditoría H21, para que AG01 los registre):** 11 commits del 28 nov al 4 dic (historia V/F, ahorro de IA, lotes nocturnos, evaluación en tandas, prioridad a emprendimiento, quitar V/F y Mito, formatos Paso a paso/Error común/Checklist, video llamativo, 4 s y diseño rotativo, noticias «qué haces tú» con sello de fuente, voz OpenAI): +264/−42 líneas. Dos publicaciones sobre el RFC contradicen fichas del repositorio privado de manuales (ver pendientes). Revisión de privacidad: sin tokens, claves ni ID de la carpeta de Drive; el correo de contacto de la marca en `docs/` es intencional; el nombre de pila del dueño aparece en notas internas de dos textos del Drive (`estado/pdfs/`) y en las notas para el revisor de un borrador. Se quitó de pendientes «activar la recarga automática y un límite mensual»: Beto decidió el 5 dic no activarlos (ver §7, Saldo). |
 | 5 dic | **Historial de `estado/pdfs/`**: no se purga. Beto confirmó que lo que sube al Drive es público y nunca de clientes; la purga es irreversible y no reduciría ningún riesgo. Los textos nuevos se siguen borrando solos. |
 | 5 dic | **Aviso de saldo de la API**: Beto deja el tope como está y pide que se le avise cuando el saldo no alcance para el día siguiente, para decidir él si recarga. Comando «saldo» en Telegram y aviso diario automático; nada se recarga solo. |
 | 5 dic | **Textos de documentos del Drive y de Telegram (`estado/pdfs/`)**: Beto eligió la opción A. El bot los borra solo cuando ya ningún borrador vivo los necesita (esperando, programado, caducado, rehecho o publicando) ni hay documento en espera, 24 horas después de detectarlo (`estado.limpiar_textos_pdf`, registro `estado/textos_pdf_sin_uso.json`). Simulado sobre una copia: de 17 textos se conserva 1 (el de un borrador vivo). El historial de Git no se ha purgado (decisión pendiente). |
@@ -289,7 +291,9 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
-| 1 dic | Activar la recarga automática y un límite mensual en console.anthropic.com → Billing |
+| 5 dic | Dos publicaciones sobre el RFC contradicen fichas en curso del repositorio privado: «¿Qué es el RFC?» (29 nov) dice que las personas físicas sin actividad «pueden» inscribirse, y la ficha dice que todo mayor de edad está obligado (sin multa si no tiene actividad); «Paso a paso: alta en el RFC por internet» (2 dic) presenta un alta 100 % en línea con CURP (guía del SAT de 2021), y la ficha dice que hoy se hace con cita: Oficina Virtual sin actividad o solo con sueldo, oficina presencial con actividad propia. Decidir si se publica una aclaración o se dejan como están. |
+| 5 dic | El nombre de pila del dueño aparece en notas internas de las noticias guardadas en el Drive, y de ahí pasa a `estado/pdfs/` y a las notas del borrador en este repositorio público. Decidir si las notas del Drive dejan de llevar nombres (no se reescribe el historial). |
+| 5 dic | GitHub avisa que `actions/checkout@v4` y `actions/setup-python@v5` usan Node.js 20 (obsoleto, hoy se fuerzan a Node 24 sin fallar). Actualizarlos sería un cambio de código por pull request; no es urgente. |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
 
 **Esperando a terceros o a datos:**
