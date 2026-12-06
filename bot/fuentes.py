@@ -86,6 +86,27 @@ def notas_dof_recientes() -> list[dict]:
     return salida
 
 
+def archivar_dof(notas: list[dict], dias: int = 120) -> None:
+    """Guarda en estado/dof_fiscal.json las notas fiscales del DOF (datos públicos, sin IA ni costo).
+    Las lee el vigía de vigencia de los manuales (AG12) para no revisar el DOF día por día.
+    La primera vez recupera los 40 días anteriores. Conserva los últimos `dias` días."""
+    from . import estado
+    arch = estado.cargar("dof_fiscal", {})
+    if not arch:
+        hoy = date.today()
+        for k in range(40, 1, -1):
+            for n in notas_dof(hoy - timedelta(days=k)):
+                arch[n["id"]] = n
+    for n in notas:
+        arch[n["id"]] = n
+    limite = date.today() - timedelta(days=dias)
+    def fecha(n):
+        d, m, a = n["fecha"].split("/")
+        return date(int(a), int(m), int(d))
+    arch = {k: v for k, v in arch.items() if fecha(v) >= limite}
+    estado.guardar("dof_fiscal", dict(sorted(arch.items(), key=lambda kv: fecha(kv[1]))))
+
+
 def _texto_plano(valor: str) -> str:
     t = re.sub(r"(?is)<(script|style).*?</\1>", " ", valor)
     t = re.sub(r"(?s)<[^>]+>", " ", t)

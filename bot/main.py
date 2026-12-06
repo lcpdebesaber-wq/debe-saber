@@ -367,6 +367,10 @@ def generar(incluir_web: bool = True) -> int:
 
     estado.sembrar_vistos()
     dof = fuentes.notas_dof_recientes()
+    try:
+        fuentes.archivar_dof(dof)  # lista para el vigía de vigencia de los manuales (eficiencia E5)
+    except Exception as e:
+        print(f"[DOF] no se pudo archivar: {e}")
     rutinarias = [c for c in dof if c.get("rutinaria")]
     estado.guardar_rutinarias(rutinarias)  # van al resumen del sábado
     web = editor.buscar_novedades_oficiales() if incluir_web else []
