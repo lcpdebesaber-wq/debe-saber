@@ -698,6 +698,9 @@ def _atender_una(a: dict) -> None:
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
             return
+        if a["accion"] == "saldo":
+            telegram.aviso(registrar_saldo(a.get("valor", "")))
+            return
         if a["accion"] == "metricas":
             from . import metricas
             try:
@@ -1226,6 +1229,77 @@ def resumen_consumo(dias: int = 7) -> str:
     return "\n".join(lineas)
 
 
+def _gastado_desde(marca: dict) -> float:
+    """USD estimados desde que Beto registró su saldo (el consumo se guarda por día)."""
+    c = estado.cargar("consumo", {})
+    total = 0.0
+    for dia, ts in c.items():
+        if dia >= marca["dia"]:
+            total += sum(v.get("usd", 0) for v in ts.values())
+    return total - marca.get("base_dia", 0.0)
+
+
+def _peor_dia(dias: int = 7) -> float:
+    from datetime import timedelta
+    c = estado.cargar("consumo", {})
+    desde = (estado.ahora().date() - timedelta(days=dias)).isoformat()
+    hoy = estado.ahora().date().isoformat()
+    vals = [sum(v.get("usd", 0) for v in ts.values()) for dia, ts in c.items() if desde <= dia < hoy]
+    return max(vals + [1.5])  # nunca menos de 1.5 USD por si la semana fue tranquila
+
+
+def saldo_estimado() -> float | None:
+    marca = estado.cargar("saldo_api", {})
+    if not marca.get("usd") and marca.get("usd") != 0:
+        return None
+    return round(marca["usd"] - _gastado_desde(marca), 2)
+
+
+def registrar_saldo(valor: str) -> str:
+    """Beto escribe «saldo 23.50» con lo que ve en console.anthropic.com → Billing.
+    La API de Claude no informa el saldo, así que el bot lo estima restando lo que gasta desde entonces."""
+    valor = (valor or "").replace("$", "").replace("usd", "").replace("USD", "").replace(",", ".").strip()
+    if valor:
+        try:
+            usd = float(valor)
+        except ValueError:
+            return "No entendí la cantidad. Escribe, por ejemplo: saldo 23.50"
+        c = estado.cargar("consumo", {})
+        hoy = estado.ahora().date().isoformat()
+        base = sum(v.get("usd", 0) for v in c.get(hoy, {}).values())
+        estado.guardar("saldo_api", {"usd": usd, "dia": hoy, "base_dia": round(base, 4),
+                                     "registrado": estado.ahora().isoformat(timespec="minutes")})
+        control = estado.cargar("control", {})
+        control.pop("aviso_saldo", None)
+        estado.guardar("control", control)
+        return (f"✅ Saldo registrado: {usd:.2f} USD. Te aviso cuando el estimado ya no alcance para un día "
+                f"de gasto fuerte (hoy ≈ {_peor_dia():.2f} USD).")
+    est = saldo_estimado()
+    if est is None:
+        return ("Aún no tengo tu saldo. Míralo en console.anthropic.com → Billing y escríbeme, por ejemplo: saldo 23.50")
+    marca = estado.cargar("saldo_api", {})
+    return (f"💳 Saldo estimado de la API: {est:.2f} USD (registraste {marca['usd']:.2f} el {marca['registrado'][:10]}). "
+            f"Un día de gasto fuerte cuesta ≈ {_peor_dia():.2f} USD. Es un cálculo del bot; el dato exacto está en la consola.")
+
+
+def aviso_saldo_si_toca() -> None:
+    """Avisa una vez al día si el saldo estimado ya no alcanza para el día siguiente. No recarga nada:
+    la decisión de recargar es de Beto (acuerdo del 5 dic 2026)."""
+    from . import telegram
+    est = saldo_estimado()
+    if est is None:
+        return
+    necesario = _peor_dia()
+    control = estado.cargar("control", {})
+    hoy = estado.ahora().date().isoformat()
+    if est < necesario and control.get("aviso_saldo") != hoy:
+        control["aviso_saldo"] = hoy
+        estado.guardar("control", control)
+        telegram.aviso(f"⚠️ Saldo de la API de Claude: quedan ≈ {est:.2f} USD y un día de gasto fuerte cuesta "
+                       f"≈ {necesario:.2f} USD, así que puede no alcanzar para mañana. Si decides recargar: "
+                       "console.anthropic.com → Billing, y luego escríbeme el nuevo monto, por ejemplo «saldo 30».")
+
+
 def reporte_consumo_si_toca() -> None:
     """Domingo 20:00: resumen semanal del gasto en IA."""
     from . import telegram
@@ -1343,6 +1417,7 @@ def ciclo() -> None:
         metricas_si_toca()
         contexto_mensual_si_toca()
         reporte_consumo_si_toca()
+        aviso_saldo_si_toca()
         respaldo_si_toca()
         try:
             historia_si_toca()

@@ -157,6 +157,7 @@ AYUDA = ("ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde.\n"
          "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
          "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra) · "
          "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana) · "
+         "«saldo 25» (registrar el saldo de la API; «saldo» solo da el estimado) · "
          "«tiktok» (conectar TikTok) · «métricas» (estadísticas de la semana).")
 
 
@@ -245,6 +246,10 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 acciones.append({"accion": "metricas"})
             elif texto.lower() in ("/consumo", "consumo", "gasto"):
                 acciones.append({"accion": "consumo"})
+            elif texto.lower().lstrip("/").split(" ")[0] == "saldo":
+                # «saldo 23.50» registra el saldo que ves en console.anthropic.com; «saldo» solo pide el estimado
+                partes = texto.split(None, 1)
+                acciones.append({"accion": "saldo", "valor": partes[1] if len(partes) > 1 else ""})
             elif texto.lower() in ("/historia", "historia"):
                 _responder("📱 Preparo la historia «¿Verdadero o falso?»… llega en 2 a 4 minutos.", m.get("message_id"))
                 acciones.append({"accion": "historia"})

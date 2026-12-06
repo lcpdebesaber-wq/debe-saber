@@ -241,7 +241,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
   - revisar Drive;
   - el guion del video: menos de un centavo, con el modelo barato.
 - **Reporte:** llega a Telegram cada domingo a las 20:00, junto con las estadísticas.
-- **Pendiente de Beto:** activar la **recarga automática** y un **límite mensual** en console.anthropic.com → Billing.
+- **Saldo (acuerdo del 5 dic):** sin recarga automática ni límite nuevo; Beto decide cada recarga. La API no informa el saldo, así que Beto lo registra con «saldo 25» en Telegram y el bot lo estima restando lo que gasta (`main.registrar_saldo`). Si el estimado queda por debajo del día más caro de la última semana (mínimo 1.5 USD), avisa una vez al día que puede no alcanzar para mañana (`main.aviso_saldo_si_toca`). «saldo» solo da el estimado.
 - **Regla acordada (3 dic):** antes de hacer algo que genere un costo alto, Claude avisa con el costo estimado y
   espera confirmación.
 
@@ -259,6 +259,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 5 dic | **Aviso de saldo de la API**: Beto deja el tope como está y pide que se le avise cuando el saldo no alcance para el día siguiente, para decidir él si recarga. Comando «saldo» en Telegram y aviso diario automático; nada se recarga solo. |
 | 5 dic | **Textos de documentos del Drive y de Telegram (`estado/pdfs/`)**: Beto eligió la opción A. El bot los borra solo cuando ya ningún borrador vivo los necesita (esperando, programado, caducado, rehecho o publicando) ni hay documento en espera, 24 horas después de detectarlo (`estado.limpiar_textos_pdf`, registro `estado/textos_pdf_sin_uso.json`). Simulado sobre una copia: de 17 textos se conserva 1 (el de un borrador vivo). El historial de Git no se ha purgado (decisión pendiente). |
 | 5 dic | **Auditoría de la red de agentes de Debe Saber** (en el repositorio privado de manuales): este bot queda registrado como AG41 (editor con API) y su revisión semanal como AG40. Desde hoy AG40 **propone las correcciones de código por pull request** para que Beto las apruebe; solo sube directo este CONTEXTO.md. Se quitó de aquí la línea con datos personales del dueño. Pendientes de Beto: tope mensual de gasto (Claude + OpenAI) y qué hacer con los textos de `estado/pdfs/` (extractos del Drive) que hoy quedan públicos. El canal de noticias y aprobaciones por Telegram **no cambia**. |
 | ≤ 29 nov | Bot de Instagram con aprobación por Telegram. Facebook en pausa. TikTok integrado y auditoría enviada (30 nov 10:00). Música original. Batch API. |
