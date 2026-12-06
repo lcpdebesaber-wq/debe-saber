@@ -259,6 +259,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 5 dic | **Auditoría de la red de agentes de Debe Saber** (en el repositorio privado de manuales): este bot queda registrado como AG41 (editor con API) y su revisión semanal como AG40. Desde hoy AG40 **propone las correcciones de código por pull request** para que Beto las apruebe; solo sube directo este CONTEXTO.md. Se quitó de aquí la línea con datos personales del dueño. Pendientes de Beto: tope mensual de gasto (Claude + OpenAI) y qué hacer con los textos de `estado/pdfs/` (extractos del Drive) que hoy quedan públicos. El canal de noticias y aprobaciones por Telegram **no cambia**. |
 | ≤ 29 nov | Bot de Instagram con aprobación por Telegram. Facebook en pausa. TikTok integrado y auditoría enviada (30 nov 10:00). Música original. Batch API. |
 | 30 nov | Comentarios y estadísticas de Meta activados. Publicar también sábado y domingo. Horarios que se ajustan solos sin preguntar. Lunes y sábado: «Para quien va empezando»; viernes: mito. Se quitó el resumen semanal y el calendario de los lunes. |
 | 30 nov | Bitácora del bot en el repo. Revisión semanal automática de Claude cada lunes a las 10:37 (tarea programada). GitHub conectado con permiso de escritura. |
