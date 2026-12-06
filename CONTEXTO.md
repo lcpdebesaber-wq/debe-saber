@@ -293,7 +293,6 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | Desde | Pendiente |
 |---|---|
 | 5 dic | Dos publicaciones sobre el RFC contradicen fichas en curso del repositorio privado: «¿Qué es el RFC?» (29 nov) dice que las personas físicas sin actividad «pueden» inscribirse, y la ficha dice que todo mayor de edad está obligado (sin multa si no tiene actividad); «Paso a paso: alta en el RFC por internet» (2 dic) presenta un alta 100 % en línea con CURP (guía del SAT de 2021), y la ficha dice que hoy se hace con cita: Oficina Virtual sin actividad o solo con sueldo, oficina presencial con actividad propia. Decidir si se publica una aclaración o se dejan como están. |
-| 5 dic | El nombre de pila del dueño aparece en notas internas de las noticias guardadas en el Drive, y de ahí pasa a `estado/pdfs/` y a las notas del borrador en este repositorio público. Decidir si las notas del Drive dejan de llevar nombres (no se reescribe el historial). |
 | 5 dic | GitHub avisa que `actions/checkout@v4` y `actions/setup-python@v5` usan Node.js 20 (obsoleto, hoy se fuerzan a Node 24 sin fallar). Actualizarlos sería un cambio de código por pull request; no es urgente. |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
 
