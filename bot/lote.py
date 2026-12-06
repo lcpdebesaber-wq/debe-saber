@@ -63,14 +63,17 @@ def recoger() -> None:
         if b.processing_status != "ended":
             return
         resultados = estado.cargar("lote_resultados", {})
+        destino = {}  # qué pasó con cada pedido pagado (eficiencia: medir lotes descartados)
         for r in editor.cliente().messages.batches.results(lote["id"]):
             if r.result.type != "succeeded":
                 print(f"[Lote] {r.custom_id}: {r.result.type}")
+                destino[r.custom_id] = r.result.type
                 continue
             msg = r.result.message
             editor.TAREA = f"{r.custom_id}_lote"
             editor._registrar_consumo(config.MODELO, msg.usage, factor=0.5)
             if msg.stop_reason == "pause_turn":
+                destino[r.custom_id] = "descartado_pausa"
                 continue  # quedó a medias: se hará en vivo
             texto = "".join(getattr(b2, "text", "") for b2 in msg.content if getattr(b2, "type", "") == "text")
             try:
@@ -83,8 +86,10 @@ def recoger() -> None:
                     reserva = estado.cargar("reserva_respaldo", [])
                     reserva.append(pub)
                     estado.guardar("reserva_respaldo", reserva[-5:])
+                destino[r.custom_id] = "guardado"
             except Exception as e:
                 print(f"[Lote] {r.custom_id} no sirvió: {e}")
+                destino[r.custom_id] = f"descartado: {str(e)[:80]}"
         for viejo in sorted(resultados)[:-7]:
             del resultados[viejo]
         estado.guardar("lote_resultados", resultados)
@@ -94,6 +99,13 @@ def recoger() -> None:
         return
     control["lote"] = lote
     estado.guardar("control", control)
+    try:  # constancia aparte: si falla, el lote ya quedó recogido y no se vuelve a procesar
+        hist = estado.cargar("lotes", {})
+        hist = hist if isinstance(hist, dict) else {}
+        hist[lote["fecha"]] = destino
+        estado.guardar("lotes", {k: hist[k] for k in sorted(hist)[-60:]})
+    except Exception as e:
+        print(f"[Lote] no se pudo guardar la constancia: {e}")
 
 
 def historia_de_hoy() -> dict | None:
