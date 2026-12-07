@@ -1,30 +1,5 @@
 [
   {
-    "t": "2026-12-01T08:13-06:00",
-    "d": "bot",
-    "x": "📄 Recibí «ultimo_boletin.pdf». Primero reviso si ya publicamos algo de este documento; luego preparo el carrusel. Te aviso en 2 a 4 minutos."
-  },
-  {
-    "t": "2026-12-01T08:13-06:00",
-    "d": "tú",
-    "x": "pdf  ultimo_boletin.pdf"
-  },
-  {
-    "t": "2026-12-01T08:13-06:00",
-    "d": "bot",
-    "x": "✅ No encontré publicaciones previas de «Comunicado No. 97 – Finanzas públicas y deuda pública a octubre de 2026». Preparo el carrusel…"
-  },
-  {
-    "t": "2026-12-01T08:14-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-01T08:14-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (documento enviado por ti)"
-  },
-  {
     "t": "2026-12-01T08:15-06:00",
     "d": "bot",
     "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
@@ -1998,5 +1973,30 @@
     "t": "2026-12-07T09:39-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)»"
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "bot",
+    "x": "🚀 Publicando ahora… te confirmo en un momento."
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "tú",
+    "x": "ya 20261207-093634"
+  },
+  {
+    "t": "2026-12-07T09:40-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-07T09:40-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-07T09:40-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)»"
   }
 ]

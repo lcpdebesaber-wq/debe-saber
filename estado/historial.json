@@ -502,6 +502,21 @@
       ],
       "ig_media_id": "17994693620868750",
       "permalink": "https://www.instagram.com/p/DgnczmND-Uf/"
+    },
+    {
+      "id": "20261207-093634",
+      "fecha": "2026-12-07T09:40-06:00",
+      "tipo": "cambio",
+      "tema": "salario mínimo 2027",
+      "titulo": "Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)",
+      "fuentes": [
+        {
+          "nombre": "Anuncio del 07/12/2026 — Salarios mínimos vigentes 2027",
+          "url": ""
+        }
+      ],
+      "ig_media_id": "18113237852343785",
+      "permalink": "https://www.instagram.com/p/DgpxbiIGlGS/"
     }
   ],
   "fuentes_vistas": [
@@ -611,7 +626,8 @@
     "hago uñas, pestañas o cortes a domicilio: ¿tengo que estar en el SAT?",
     "gastos deducibles del negocio: requisitos y RESICO",
     "antes de contratar a tu primer empleado",
-    "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma"
+    "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma",
+    "salario mínimo 2027"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
