@@ -687,6 +687,23 @@ def rehacer_sin_voz() -> None:
     _guardar_en_repo()
 
 
+def diagnostico_telegram() -> None:
+    """Por qué el bot no recibe clics: ¿hay un webhook puesto (que desvía los clics a otro lugar)?
+    No lee mensajes (no compite con el turno en curso); manda el resultado a Telegram."""
+    from urllib.parse import urlparse
+    from . import telegram
+    info = telegram._api("getWebhookInfo", {})
+    url = info.get("url") or ""
+    lineas = ["🩺 Diagnóstico de Telegram",
+              f"Webhook: {'SÍ, a ' + (urlparse(url).hostname or '?') if url else 'no hay (correcto)'}",
+              f"Clics/mensajes en cola: {info.get('pending_update_count', 0)}"]
+    if info.get("last_error_message"):
+        lineas.append(f"Último error del webhook: {info['last_error_message'][:200]}")
+    texto = "\n".join(lineas)
+    print(texto)
+    telegram.aviso(texto)
+
+
 def revisar() -> None:
     """Escucha Telegram durante unos minutos y atiende cada clic o respuesta en cuanto llega."""
     import time
@@ -698,6 +715,7 @@ def revisar() -> None:
         print(f"[Rehacer sin voz] {e}")
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
+    fallos_lectura = 0
     proxima_moderacion = 0.0
     proxima_comentarios = 0.0
     while True:
@@ -728,8 +746,16 @@ def revisar() -> None:
             acciones = telegram.leer_acciones(espera=min(30, restante))
         except Exception as e:  # un corte de red no debe tumbar el turno ni perder el estado
             print(f"[Telegram] fallo al leer, reintento: {e}")
+            fallos_lectura += 1
+            if fallos_lectura == 3:  # avisa una vez por turno: sin lectura, los botones no hacen nada
+                try:
+                    telegram.aviso("⚠️ No puedo leer tus clics de Telegram (los botones no responderán por ahora). "
+                                   f"Detalle: {str(e)[:300]}")
+                except Exception:
+                    pass
             time.sleep(5)
             continue
+        fallos_lectura = 0
         if acciones:
             _atender(acciones)
 
@@ -1615,7 +1641,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "rehacer_sin_voz": rehacer_sin_voz, "muestras_voz": muestras_voz, "enviar_historias": enviar_historias,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "diagnostico_telegram": diagnostico_telegram, "rehacer_sin_voz": rehacer_sin_voz, "muestras_voz": muestras_voz, "enviar_historias": enviar_historias,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
