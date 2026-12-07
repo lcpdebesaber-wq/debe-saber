@@ -4076,7 +4076,7 @@
   },
   "20261207-093634": {
     "creado": "2026-12-07T09:37-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 674,
     "publicacion": {
       "titulo_interno": "Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)",
@@ -4225,6 +4225,7 @@
       "texto_archivo": "estado/pdfs/drv3e7741aa9bd9.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-07-salario-minimo-2027.md)"
-    }
+    },
+    "programado_para": "2026-12-07T13:00-06:00"
   }
 }

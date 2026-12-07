@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T08:11-06:00",
-    "d": "bot",
-    "x": "📱 HISTORIA DEL DÍA (h20261201-081117)"
-  },
-  {
-    "t": "2026-12-01T08:12-06:00",
-    "d": "bot",
-    "x": "✅ Historia aprobada."
-  },
-  {
-    "t": "2026-12-01T08:12-06:00",
-    "d": "tú",
-    "x": "hok h20261201-081117"
-  },
-  {
-    "t": "2026-12-01T08:12-06:00",
-    "d": "bot",
-    "x": "✅ Aprobada. Sale hoy a las 19:00."
-  },
-  {
     "t": "2026-12-01T08:13-06:00",
     "d": "bot",
     "x": "📄 Recibí «ultimo_boletin.pdf». Primero reviso si ya publicamos algo de este documento; luego preparo el carrusel. Te aviso en 2 a 4 minutos."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-07T09:37-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-07-salario-minimo-2027.md))"
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "tú",
+    "x": "pub 20261207-093634"
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-07T09:39-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)»"
   }
 ]
