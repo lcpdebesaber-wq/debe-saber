@@ -1160,6 +1160,34 @@ def muestras_voz() -> None:
             telegram.aviso(f"❌ Muestra de voz {letra} ({voz}): {_corto(e)}")
 
 
+def enviar_historias() -> None:
+    """Manda a Telegram, como archivos sin comprimir, las historias que Beto sube a mano desde la app
+    (externas/historias-<nombre>/: grupos por prefijo «grupo-NN.jpg», más un instrucciones.txt opcional).
+    No publica nada."""
+    import json as _json
+    from . import telegram
+    raiz = config.RAIZ / "externas"
+    for carpeta in sorted(c for c in raiz.glob("historias-*") if c.is_dir()):
+        notas = carpeta / "instrucciones.txt"
+        if notas.exists():
+            telegram.aviso(notas.read_text(encoding="utf-8"))
+        grupos: dict[str, list[Path]] = {}
+        for img in sorted(carpeta.glob("*.jpg")):
+            grupos.setdefault(img.stem.split("-")[0], []).append(img)
+        for nombre, imagenes in grupos.items():
+            medios, archivos = [], {}
+            for i, ruta in enumerate(imagenes[:10]):
+                clave = f"doc{i}"
+                archivos[clave] = (ruta.name, ruta.read_bytes(), "image/jpeg")
+                medios.append({"type": "document", "media": f"attach://{clave}"})
+            medios[-1]["caption"] = f"📲 Destacada «{nombre.capitalize()}»: {len(imagenes) - 1} historias + portada (00)."
+            try:
+                telegram._api("sendMediaGroup", {"chat_id": config.TELEGRAM_CHAT_ID, "media": _json.dumps(medios)},
+                              archivos)
+            except Exception as e:
+                telegram.aviso(f"❌ Historias «{nombre}»: {_corto(e)}")
+
+
 def sin_comentarios() -> None:
     """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
     from . import instagram, telegram
@@ -1549,7 +1577,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "muestras_voz": muestras_voz,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "muestras_voz": muestras_voz, "enviar_historias": enviar_historias,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)

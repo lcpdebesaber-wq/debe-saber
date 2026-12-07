@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       comando:
-        description: "probar_videos, sin_comentarios, facebook_anteriores, probar_facebook o muestras_voz"
+        description: "probar_videos, sin_comentarios, facebook_anteriores, probar_facebook, muestras_voz o enviar_historias"
         default: facebook_anteriores
 permissions:
   contents: write
