@@ -300,6 +300,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 6 dic | Venta en redes (DEC-2026-064): la palabra clave «FACTURA» en comentarios pide el enlace a los manuales. El filtro ya no oculta esos comentarios por pedir contacto («mándame DM», «escríbeme»); enlaces, teléfonos, estafas e insultos se siguen ocultando. El aviso de Telegram marca 🛒 para mandarle el enlace a mano. |
 | 7 dic | Piezas externas con `slides` + `guion_video`: el bot las dibuja y les hace el Reel con voz (para la pieza de lanzamiento de los manuales, «¿Te pidieron factura?», programada a las 19:00 con aprobación de Beto). |
 | 7 dic | Voz de los videos: Beto eligió la muestra C (voz `marin` de OpenAI con indicaciones nuevas, tono conversado). Comando `muestras_voz` para comparar voces. |
+| 7 dic | Comando `enviar_historias`: manda a Telegram, como archivos, las historias de `externas/historias-*/` (por grupo según el prefijo del nombre) con su `instrucciones.txt`, para que Beto las suba desde la app. Lanzamiento de los manuales adelantado a las 18:00. Regla de Beto: sin precios en publicaciones; a quien se interese se le manda el enlace de la tienda. |
 
 ## 10. Pendientes y decisiones abiertas
 
