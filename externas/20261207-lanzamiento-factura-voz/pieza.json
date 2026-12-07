@@ -3,7 +3,7 @@
   "titulo_interno": "Lanzamiento · ¿Te pidieron factura? (Nivel 1) · voz nueva",
   "tema": "lanzamiento de los manuales: alta, régimen y primera factura",
   "programar_para": "2026-12-07T19:00-06:00",
-  "caption": "¿Te pidieron factura y aún no te das de alta en el SAT? Pasa mucho y tiene salida.\n\nEl orden es este:\n1. Te das de alta. El trámite es gratuito.\n2. Eliges bien tu régimen.\n3. Emites tu primera factura, que puedes hacer con la herramienta gratuita del SAT.\n\nEn el Nivel 1 te explicamos los tres pasos desde cero, en tres manuales en PDF: Tu alta en el SAT, Elige bien tu régimen y Factura sin miedo. $299 con IVA incluido y descarga inmediata.\n\n💬 Comenta FACTURA y te mando el enlace.",
+  "caption": "¿Te pidieron factura y aún no te das de alta en el SAT? Pasa mucho y tiene salida.\n\nEl orden es este:\n1. Te das de alta. El trámite es gratuito.\n2. Eliges bien tu régimen.\n3. Emites tu primera factura, que puedes hacer con la herramienta gratuita del SAT.\n\nEn el Nivel 1 te explicamos los tres pasos desde cero, en tres manuales en PDF: Tu alta en el SAT, Elige bien tu régimen y Factura sin miedo. Los descargas al instante.\n\n💬 Comenta FACTURA y te mando el enlace.",
   "hashtags": [
     "#SAT",
     "#Emprendedores",
@@ -43,12 +43,12 @@
     },
     {
       "layout": "lista",
-      "titulo": "Nivel 1 · Para empezar · **$299**",
+      "titulo": "Nivel 1 · Para **empezar**",
       "items": [
         "Tu alta en el SAT",
         "Elige bien tu régimen",
         "Factura sin miedo",
-        "3 manuales en PDF, desde cero, con IVA incluido"
+        "3 manuales en PDF, explicados desde cero"
       ]
     },
     {
@@ -89,9 +89,9 @@
       "voz": "La puedes hacer con la herramienta gratuita del SAT."
     },
     {
-      "texto": "Nivel 1: 3 manuales, desde cero. *$299* con IVA.",
+      "texto": "Nivel 1: 3 *manuales*, desde cero.",
       "etiqueta": "NIVEL 1",
-      "voz": "Todo esto viene en el Nivel 1: tres manuales, desde cero, por doscientos noventa y nueve pesos."
+      "voz": "Todo esto viene en el Nivel 1: tres manuales, explicados desde cero."
     },
     {
       "texto": "Comenta *FACTURA* y te mando el enlace.",
@@ -99,5 +99,5 @@
       "voz": "Comenta «factura» y te mando el enlace."
     }
   ],
-  "notas_para_revisor": "VERSIÓN CON LA VOZ NUEVA (muestra C, marin). Descarta en Telegram el borrador anterior de esta misma pieza. Pieza de lanzamiento de los manuales (paquete aprobado por Beto, DEC-2026-064; revisado por el revisor conjunto). Programada para hoy 19:00. Antes de aprobar: la tienda debe estar abierta (sin contraseña). Al publicar, responder a mano por mensaje directo a quien comente FACTURA con el enlace https://debesaber.com.mx/pages/lo-que-debes-saber?utm_source=instagram&utm_medium=reel&utm_campaign=lanzamiento&utm_content=reel-factura"
+  "notas_para_revisor": "VERSIÓN CON LA VOZ NUEVA (muestra C, marin) Y SIN PRECIOS (Beto, 10:17). Descarta en Telegram el borrador anterior de esta misma pieza. Pieza de lanzamiento de los manuales (paquete aprobado por Beto, DEC-2026-064; revisado por el revisor conjunto). Programada para hoy 19:00. Antes de aprobar: la tienda debe estar abierta (sin contraseña). Al publicar, responder a mano por mensaje directo a quien comente FACTURA con el enlace https://debesaber.com.mx/pages/lo-que-debes-saber?utm_source=instagram&utm_medium=reel&utm_campaign=lanzamiento&utm_content=reel-factura"
 }
