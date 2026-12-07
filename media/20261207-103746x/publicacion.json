@@ -1,0 +1,136 @@
+{
+  "tipo": "paso",
+  "titulo_interno": "Lanzamiento · ¿Te pidieron factura? (Nivel 1) · versión final",
+  "tema": "lanzamiento de los manuales: alta, régimen y primera factura",
+  "caption": "¿Te pidieron factura y aún no te das de alta en el SAT? Pasa mucho y tiene salida.\n\nEl orden es este:\n1. Te das de alta. El trámite es gratuito.\n2. Eliges bien tu régimen.\n3. Emites tu primera factura, que puedes hacer con la herramienta gratuita del SAT.\n\nEn el Nivel 1 te explicamos los tres pasos desde cero, en tres manuales en PDF: Tu alta en el SAT, Elige bien tu régimen y Factura sin miedo. Los descargas al instante.\n\n💬 Comenta FACTURA y te mando el enlace.",
+  "hashtags": [
+    "#DebeSaberPasoAPaso",
+    "#SAT",
+    "#Emprendedores",
+    "#Facturación",
+    "#EmprenderEnMéxico",
+    "#ImpuestosMéxico"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT: inscripción al RFC y servicio gratuito de factura electrónica",
+      "url": "https://www.sat.gob.mx"
+    }
+  ],
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "¿Te pidieron **factura** y aún no te das de alta?",
+      "subtitulo": "Calma: tiene salida. Son 3 pasos."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "Tu alta en el SAT",
+      "texto": "Primero te das de alta. El trámite es **gratuito**."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Elige bien tu régimen",
+      "texto": "Después eliges bien tu **régimen**."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "Tu primera factura",
+      "texto": "Al final emites tu primera factura. La puedes hacer con la **herramienta gratuita** del SAT."
+    },
+    {
+      "layout": "lista",
+      "titulo": "Nivel 1 · Para **empezar**",
+      "items": [
+        "Tu alta en el SAT",
+        "Elige bien tu régimen",
+        "Factura sin miedo",
+        "3 manuales en PDF, explicados desde cero"
+      ]
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Comenta **FACTURA** y te mando el enlace a los manuales.",
+      "fuente": "SAT: inscripción al RFC y servicio gratuito de factura electrónica (sat.gob.mx)"
+    }
+  ],
+  "guion_video": [
+    {
+      "texto": "¿Te pidieron *factura* y aún no te das de alta?",
+      "etiqueta": "",
+      "voz": "¿Te pidieron factura y aún no te das de alta?"
+    },
+    {
+      "texto": "Calma: tiene *salida*.",
+      "etiqueta": "",
+      "voz": "Calma, tiene salida."
+    },
+    {
+      "texto": "Paso 1: tu *alta* en el SAT. Es gratuita.",
+      "etiqueta": "PASO 1",
+      "voz": "Primero, tu alta en el SAT. Es un trámite gratuito."
+    },
+    {
+      "texto": "Paso 2: elige bien tu *régimen*.",
+      "etiqueta": "PASO 2",
+      "voz": "Después, eliges bien tu régimen."
+    },
+    {
+      "texto": "Paso 3: tu primera *factura*.",
+      "etiqueta": "PASO 3",
+      "voz": "Y al final, tu primera factura."
+    },
+    {
+      "texto": "Con la herramienta *gratuita* del SAT.",
+      "etiqueta": "",
+      "voz": "La puedes hacer con la herramienta gratuita del SAT."
+    },
+    {
+      "texto": "Nivel 1: 3 *manuales*, desde cero.",
+      "etiqueta": "NIVEL 1",
+      "voz": "Todo esto viene en el Nivel 1: tres manuales, explicados desde cero."
+    },
+    {
+      "texto": "Comenta *FACTURA* y te mando el enlace.",
+      "etiqueta": "",
+      "voz": "Comenta «factura» y te mando el enlace."
+    }
+  ],
+  "notas_para_revisor": "VERSIÓN CON LA VOZ NUEVA (muestra C, marin) Y SIN PRECIOS (Beto, 10:17). Descarta en Telegram cualquier borrador anterior de esta pieza. Pieza de lanzamiento de los manuales (paquete aprobado por Beto, DEC-2026-064; revisado por el revisor conjunto). Programada para hoy 19:00. Antes de aprobar: la tienda debe estar abierta (sin contraseña). Al publicar, responder a mano por mensaje directo a quien comente FACTURA con el enlace https://debesaber.com.mx/pages/lo-que-debes-saber?utm_source=instagram&utm_medium=reel&utm_campaign=lanzamiento&utm_content=reel-factura",
+  "programar_para": "2026-12-07T19:00-06:00",
+  "externa": "20261207-lanzamiento-final",
+  "confianza": "pieza revisada fuera del bot",
+  "id": "20261207-103746x",
+  "portada": {
+    "clase": "paso",
+    "tag": "Paso a paso",
+    "num": "#02",
+    "hashtag": "#DebeSaberPasoAPaso"
+  },
+  "caption_final": "¿Te pidieron factura y aún no te das de alta en el SAT? Pasa mucho y tiene salida.\n\nEl orden es este:\n1. Te das de alta. El trámite es gratuito.\n2. Eliges bien tu régimen.\n3. Emites tu primera factura, que puedes hacer con la herramienta gratuita del SAT.\n\nEn el Nivel 1 te explicamos los tres pasos desde cero, en tres manuales en PDF: Tu alta en el SAT, Elige bien tu régimen y Factura sin miedo. Los descargas al instante.\n\n💬 Comenta FACTURA y te mando el enlace.\n\n#DebeSaberPasoAPaso #SAT #Emprendedores #Facturación #EmprenderEnMéxico #ImpuestosMéxico",
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "pop",
+    "ciclo": 0
+  },
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "¿Te pidieron factura y aún no te das de alta? · Calma: tiene salida. Son 3 pasos.",
+    "01 · Tu alta en el SAT · Primero te das de alta. El trámite es gratuito.",
+    "02 · Elige bien tu régimen · Después eliges bien tu régimen.",
+    "03 · Tu primera factura · Al final emites tu primera factura. La puedes hacer con la herramienta gratuita del SAT.",
+    "Nivel 1 · Para empezar · Tu alta en el SAT · Elige bien tu régimen · Factura sin miedo · 3 manuales en PDF, explicados desde cero",
+    "Comenta FACTURA y te mando el enlace a los manuales. · SAT: inscripción al RFC y servicio gratuito de factura electrónica (sat.gob.mx)"
+  ]
+}
