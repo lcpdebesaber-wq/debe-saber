@@ -294,6 +294,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 4 dic | **Piezas externas:** el bot acepta carruseles y Reels hechos fuera (carpeta `externas/`), los manda como borrador con botones y respeta una hora sugerida. Primera pieza: «Error común: gastos deducibles y RESICO» (carrusel de 7 láminas + Reel con la voz de Beto), sugerida para el **sábado 5 dic a las 13:00** (la hora con más alcance medido; las 11:00 quedan para el Checklist del día). |
 | 4 dic | **Voz en todos los videos** (Reel y TikTok) con **OpenAI TTS**, elegida por Beto (~1 USD al mes; ElevenLabs con voz clonada costaba 22 USD). Una pista por pantalla y la pantalla dura lo que su frase: sincronía exacta. La pieza «gastos deducibles» llevó la voz que Beto hizo con muse. |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
+| 6 dic | Venta en redes (DEC-2026-064): la palabra clave «FACTURA» en comentarios pide el enlace a los manuales. El filtro ya no oculta esos comentarios por pedir contacto («mándame DM», «escríbeme»); enlaces, teléfonos, estafas e insultos se siguen ocultando. El aviso de Telegram marca 🛒 para mandarle el enlace a mano. |
 
 ## 10. Pendientes y decisiones abiertas
 

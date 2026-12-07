@@ -20,8 +20,20 @@ PATRONES = [
 ]
 _RX = re.compile("|".join(PATRONES), re.I)
 
+# Palabras clave de venta (DEC-2026-064): quien comenta «FACTURA» pide el enlace a los manuales. Esos comentarios
+# no se ocultan aunque digan «mándame DM» o «escríbeme»; enlaces, teléfonos, estafas e insultos sí se ocultan.
+PALABRAS_CLAVE_VENTA = ["factura"]
+_RX_CLAVE = re.compile(r"\b(" + "|".join(PALABRAS_CLAVE_VENTA) + r")\b", re.I)
+_RX_SIN_CONTACTO = re.compile("|".join(p for i, p in enumerate(PATRONES) if i != 2), re.I)
+
+
+def tiene_palabra_clave(texto: str) -> bool:
+    return bool(_RX_CLAVE.search(texto or ""))
+
 
 def es_spam(texto: str) -> bool:
+    if tiene_palabra_clave(texto):
+        return bool(_RX_SIN_CONTACTO.search(texto or ""))
     return bool(_RX.search(texto or ""))
 
 
@@ -73,7 +85,9 @@ def moderar() -> list[str]:
                     print(f"[Comentarios] no pude ocultar {c['id']}: {e}")
                 continue
             aviso = f"💬 @{c.get('username', '?')} en «{(p.get('titulo') or '')[:50]}»:\n{c.get('text', '')[:300]}"
-            if pide_asesoria(c.get("text", "")):
+            if tiene_palabra_clave(c.get("text", "")):
+                aviso += "\n\n🛒 Pide el enlace de los manuales: mándale por mensaje directo la respuesta tipo del lanzamiento."
+            elif pide_asesoria(c.get("text", "")):
                 aviso += f"\n\n✍️ Parece pedir asesoría. Respuesta sugerida:\n{RESPUESTA_ASESORIA}"
             nuevos.append(aviso)
     estado.guardar("comentarios_vistos", sorted(vistos)[-5000:])
