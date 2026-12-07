@@ -76,6 +76,13 @@
       "apertura": "blanco",
       "entrada": "pop",
       "ciclo": 0
+    },
+    {
+      "id": "20261207-120258",
+      "fecha": "2026-12-07 12:03",
+      "apertura": "lima",
+      "entrada": "deslizar",
+      "ciclo": 2
     }
   ]
 }
