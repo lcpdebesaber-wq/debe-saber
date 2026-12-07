@@ -45,7 +45,8 @@ def _openai(texto: str, salida: Path) -> None:
     cab = {"Authorization": f"Bearer {config.OPENAI_API_KEY}"}
     ultimo = None
     for modelo in dict.fromkeys([config.OPENAI_TTS_MODELO, "tts-1"]):  # si el modelo principal se retira, tts-1
-        cuerpo = {"model": modelo, "voice": config.OPENAI_VOZ, "input": texto, "response_format": "wav"}
+        voz = "coral" if modelo.startswith("tts-1") else config.OPENAI_VOZ  # tts-1 no tiene las voces nuevas
+        cuerpo = {"model": modelo, "voice": voz, "input": texto, "response_format": "wav"}
         if not modelo.startswith("tts-1"):
             cuerpo["instructions"] = INSTRUCCIONES
         r = requests.post(url, headers=cab, json=cuerpo, timeout=120)
