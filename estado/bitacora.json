@@ -2,16 +2,6 @@
   {
     "t": "2026-12-01T08:15-06:00",
     "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-01T08:15-06:00",
-    "d": "tú",
-    "x": "pub 20261201-081436"
-  },
-  {
-    "t": "2026-12-01T08:15-06:00",
-    "d": "bot",
     "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
   },
   {
@@ -1998,5 +1988,15 @@
     "t": "2026-12-07T09:40-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)»"
+  },
+  {
+    "t": "2026-12-07T10:15-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-07T10:15-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · PASO"
   }
 ]
