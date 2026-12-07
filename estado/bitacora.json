@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T08:17-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T09:20-06:00",
-    "d": "bot",
-    "x": "📂 Carpeta de noticias: 1 archivo(s)"
-  },
-  {
-    "t": "2026-12-01T09:35-06:00",
-    "d": "bot",
-    "x": "🔁 «SHCP: finanzas públicas a octubre de 2026» (de 2026-12-01-0700-revision.md) ya se había publicado; no la repito."
-  },
-  {
-    "t": "2026-12-01T09:36-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-01T09:36-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-01-0700-revision.md))"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-07T12:29-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CASO"
+  },
+  {
+    "t": "2026-12-07T14:37-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-07T14:37-06:00",
+    "d": "tú",
+    "x": "pub 20261207-120258r1228"
+  },
+  {
+    "t": "2026-12-07T14:37-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 14:47, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-07T14:37-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)»"
   }
 ]

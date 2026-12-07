@@ -4548,7 +4548,7 @@
   },
   "20261207-120258r1228": {
     "creado": "2026-12-07T12:29-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 736,
     "publicacion": {
       "titulo_interno": "Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)",
@@ -4705,6 +4705,7 @@
         "Si vendes por catálogo y cobras por ello, la ley pide pagar ISR. RESICO es una opción con tasas desde 1% sobre lo cobrado. · LISR arts. 1 y 113-E a 113-G, Cámara de Diputados (texto vigente, última reforma DOF 13-11-2026)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-07T14:47-06:00"
   }
 }
