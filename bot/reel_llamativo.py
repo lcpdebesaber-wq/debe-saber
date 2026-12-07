@@ -1,7 +1,8 @@
 """Video vertical «llamativo» para Reel y TikTok (formato aprobado por Beto el 3 dic 2026).
 
 Gancho en el primer segundo, una idea por pantalla, las palabras entran una por una, todo dentro de la zona segura
-de TikTok. Con voz (desde el 4 dic, bot/narracion.py) cada pantalla dura lo que dura su frase; sin voz, 4 s.
+de TikTok. Sin voz por omisión desde el 7 dic (4 s por pantalla); con voz, solo si Beto la pide (bot/narracion.py),
+cada pantalla dura lo que dura su frase.
 El color de apertura, la forma de entrada de las palabras y el ciclo de colores los elige bot/diseno_video.py
 para que no todos los videos se vean iguales ni empiecen con la misma pantalla.
 """
@@ -177,13 +178,17 @@ def escenas(guion: list[dict], clase: str, variante: int = 0, diseno: dict | Non
 
 
 def renderizar(guion: list[dict], clase: str, destino: Path, variante: int = 0, diseno: dict | None = None,
-               sello: str = "") -> Path:
+               sello: str = "", con_voz: bool = False) -> Path:
+    """Desde el 7 dic de 2026 (regla de Beto) los videos salen SIN voz, solo con música y texto. La voz en off
+    solo se pone cuando Beto la pide para una pieza concreta (con_voz=True; en la pieza, "con_voz": true)."""
     escs = escenas(guion, clase, variante, diseno, sello)
     musica = config.RAIZ / "bot" / "audio" / "fondo.m4a"
     destino.parent.mkdir(parents=True, exist_ok=True)
     tmp = destino.parent / "_voz"
     audio = None
-    try:  # voz en off: cada pantalla dura lo que su frase
+    try:  # voz en off (solo si se pidió): cada pantalla dura lo que su frase
+        if not con_voz:
+            raise RuntimeError("sin voz por regla (solo cuando Beto la pide)")
         from . import narracion
         rutas, durs, motor = narracion.pistas(escs, tmp)
         audio = narracion.mezcla(rutas, durs, musica, tmp / "mezcla.wav")

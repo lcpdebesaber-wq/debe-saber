@@ -95,7 +95,8 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
             pub["diseno_video"] = diseno_video.elegir(pub["id"])  # control para no repetir siempre el mismo diseño
             pub["guion_video"] = pub.get("guion_video") or editor.guion_video(pub)
             reel_llamativo.renderizar(pub["guion_video"], pub["portada"].get("clase", "novedad"),
-                                      carpeta / "reel.mp4", _variante(pub), pub["diseno_video"], sello_de(pub))
+                                      carpeta / "reel.mp4", _variante(pub), pub["diseno_video"], sello_de(pub),
+                                      con_voz=bool(pub.get("con_voz")))
             pub["reel"] = "reel.mp4"
         except Exception as e:
             print(f"[Reel llamativo] {e}; uso el formato clásico")
@@ -131,10 +132,10 @@ def importar_externas() -> int:
         datos = json.loads((carpeta / "pieza.json").read_text(encoding="utf-8"))
         if datos.get("slides") and not any(carpeta.glob("[0-9][0-9].jpg")):
             # Pieza con contenido (slides y, opcional, guion_video): el bot la dibuja con su propio diseño,
-            # arma el Reel con voz y la manda a Telegram como cualquier borrador.
+            # arma el Reel (sin voz, salvo "con_voz": true) y lo manda a Telegram como cualquier borrador.
             pub = {k: datos[k] for k in ("tipo", "titulo_interno", "tema", "caption", "hashtags", "fuentes",
                                          "slides", "guion_video", "sello_fuente", "notas_para_revisor",
-                                         "programar_para") if datos.get(k)}
+                                         "programar_para", "con_voz") if datos.get(k)}
             pub.setdefault("tipo", "paso")
             pub["externa"] = carpeta.name
             pub["confianza"] = "pieza revisada fuera del bot"
@@ -655,10 +656,46 @@ def respaldo_si_toca() -> None:
         telegram.aviso(f"⚠️ Falló el contenido de respaldo de hoy: {_corto(e)}")
 
 
+def rehacer_sin_voz() -> None:
+    """Borradores en espera que Beto pidió rehacer sin voz (cola `rehacer_sin_voz` de estado/control.json).
+    Se vuelven a dibujar con el mismo contenido y el mismo guion (sin llamar a la IA, sin costo) y se mandan
+    a Telegram como borrador nuevo para aprobar; el anterior queda como «rehecho»."""
+    from . import telegram
+    control = estado.cargar("control", {})
+    cola = control.get("rehacer_sin_voz") or []
+    if not cola:
+        return
+    pend = estado.pendientes()
+    for pid in list(cola):
+        d = pend.get(pid)
+        if d and d.get("estado") == "esperando":
+            try:
+                pub = {k: v for k, v in d["publicacion"].items()
+                       if k not in ("id", "portada", "imagenes", "reel", "diseno_video", "textos_alt", "caption_final",
+                                    "con_voz")}
+                pub["hashtags"] = [h for h in pub.get("hashtags", [])
+                                   if h.lower() != ((d["publicacion"].get("portada") or {}).get("hashtag") or "").lower()]
+                estado.actualizar_pendiente(pid, estado="rehecho")
+                if d.get("mensaje_id"):
+                    telegram.cerrar_ficha(d["mensaje_id"], "🔁 Rehecho sin voz: te mando la versión nueva para aprobar.")
+                preparar(pub, d.get("candidato"), f"{pid}r{estado.ahora():%H%M}")
+            except Exception as e:
+                telegram.aviso(f"⚠️ No pude rehacer sin voz el borrador {pid}: {_corto(e)}")
+        cola.remove(pid)
+    control["rehacer_sin_voz"] = cola
+    estado.guardar("control", control)
+    _guardar_en_repo()
+
+
 def revisar() -> None:
     """Escucha Telegram durante unos minutos y atiende cada clic o respuesta en cuanto llega."""
     import time
     from . import telegram
+
+    try:
+        rehacer_sin_voz()
+    except Exception as e:
+        print(f"[Rehacer sin voz] {e}")
 
     fin = time.time() + config.MINUTOS_ESCUCHA * 60
     proxima_moderacion = 0.0
@@ -1110,7 +1147,8 @@ def probar_voz() -> None:
     ]
     destino = Path("/tmp/prueba_voz.mp4")
     try:
-        reel_llamativo.renderizar(guion, "error", destino, 0, {"apertura": "lima", "entrada": "pop", "ciclo": 0})
+        reel_llamativo.renderizar(guion, "error", destino, 0, {"apertura": "lima", "entrada": "pop", "ciclo": 0},
+                                  con_voz=True)
         with open(destino, "rb") as v:
             telegram._api("sendVideo", {"chat_id": config.TELEGRAM_CHAT_ID, "supports_streaming": "true",
                                         "width": 1080, "height": 1920,
@@ -1577,7 +1615,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "muestras_voz": muestras_voz, "enviar_historias": enviar_historias,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "rehacer_sin_voz": rehacer_sin_voz, "muestras_voz": muestras_voz, "enviar_historias": enviar_historias,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
