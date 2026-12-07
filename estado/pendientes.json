@@ -4230,7 +4230,7 @@
   },
   "20261207-101409x": {
     "creado": "2026-12-07T10:15-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 695,
     "publicacion": {
       "tipo": "paso",
