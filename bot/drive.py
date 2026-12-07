@@ -70,19 +70,27 @@ def _descargar(a: dict) -> str:
     return datos.decode("utf-8-sig", errors="replace")
 
 
-def separar_noticias(texto: str) -> list[dict]:
-    """Divide el archivo en noticias. Reconoce encabezados «## 1. Título», «1. Título» o «1) Título».
-    Si no hay numeración, todo el archivo es una sola noticia."""
+def separar_noticias(texto: str, solo_encabezados: bool = False) -> list[dict]:
+    """Divide el archivo en noticias. Reconoce encabezados «## 1. Título», «1. Título» o «1) Título»;
+    si no hay numeración pero hay 2 o más encabezados «## Título», corta en ellos.
+    Con solo_encabezados (PDF y Word) solo cuentan los encabezados con «#»: así las fracciones numeradas
+    de un documento del DOF («1. Correo electrónico, en su caso.») no se vuelven noticias sueltas.
+    Si no hay cortes, todo el archivo es una sola noticia."""
     lineas = texto.replace("\r", "").split("\n")
-    patron = re.compile(r"^\s*(?:#{1,4}\s*)?(\d{1,2})[.)]\s+(\S.{5,})$")
+    patron = re.compile(r"^\s*#{1,4}\s*(\d{1,2})[.)]\s+(\S.{5,})$" if solo_encabezados
+                        else r"^\s*(?:#{1,4}\s*)?(\d{1,2})[.)]\s+(\S.{5,})$")
     cortes = [i for i, l in enumerate(lineas) if patron.match(l)]
+    if not cortes:
+        sin_numero = re.compile(r"^##\s+(\S.{5,})$")
+        if sum(1 for l in lineas if sin_numero.match(l)) >= 2:
+            patron, cortes = sin_numero, [i for i, l in enumerate(lineas) if sin_numero.match(l)]
     if not cortes:
         titulo = next((l.lstrip("# ").strip() for l in lineas if l.strip()), "Noticia")
         return [_noticia(titulo, texto)]
     noticias = []
     for n, i in enumerate(cortes):
         fin = cortes[n + 1] if n + 1 < len(cortes) else len(lineas)
-        titulo = patron.match(lineas[i]).group(2).strip().strip("*")
+        titulo = patron.match(lineas[i]).groups()[-1].strip().strip("*")
         cuerpo = "\n".join(lineas[i + 1:fin]).strip()
         if len(cuerpo) >= 80:
             noticias.append(_noticia(titulo, cuerpo))
@@ -129,7 +137,8 @@ def nuevas() -> list[tuple[dict, dict]]:
         except Exception as e:
             print(f"[Drive] no pude descargar {a['nombre']}: {e}")
             continue
-        for n in separar_noticias(texto):
+        binario = a["tipo"] == "archivo" and a["nombre"].lower().endswith((".pdf", ".docx"))
+        for n in separar_noticias(texto, solo_encabezados=binario):
             if n["clave"] not in hechas:
                 salida.append((a, n))
         if not reg:
