@@ -11,7 +11,12 @@
     "#EmprenderEnMéxico",
     "#ImpuestosMéxico"
   ],
-  "fuentes": [],
+  "fuentes": [
+    {
+      "nombre": "SAT: inscripción al RFC y servicio gratuito de factura electrónica",
+      "url": "https://www.sat.gob.mx"
+    }
+  ],
   "slides": [
     {
       "layout": "portada",
@@ -84,7 +89,7 @@
       "voz": "La puedes hacer con la herramienta gratuita del SAT."
     },
     {
-      "texto": "Nivel 1: 3 manuales, desde cero. *$299*.",
+      "texto": "Nivel 1: 3 manuales, desde cero. *$299* con IVA.",
       "etiqueta": "NIVEL 1",
       "voz": "Todo esto viene en el Nivel 1: tres manuales, desde cero, por doscientos noventa y nueve pesos."
     },
