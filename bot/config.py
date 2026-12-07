@@ -13,7 +13,7 @@ USUARIO_IG = os.environ.get("USUARIO_IG") or "@debesaber.mx"
 VOZ_VIDEOS = (os.environ.get("VOZ_VIDEOS") or "openai").strip().lower()
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
 OPENAI_TTS_MODELO = os.environ.get("OPENAI_TTS_MODELO") or "gpt-4o-mini-tts"
-OPENAI_VOZ = os.environ.get("OPENAI_VOZ") or "coral"
+OPENAI_VOZ = os.environ.get("OPENAI_VOZ") or "marin"  # elegida por Beto el 7 dic (muestra C)
 
 # --- Claude (redacción) ---
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()

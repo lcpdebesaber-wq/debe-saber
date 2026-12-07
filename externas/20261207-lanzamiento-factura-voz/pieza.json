@@ -1,0 +1,103 @@
+{
+  "tipo": "paso",
+  "titulo_interno": "Lanzamiento · ¿Te pidieron factura? (Nivel 1) · voz nueva",
+  "tema": "lanzamiento de los manuales: alta, régimen y primera factura",
+  "programar_para": "2026-12-07T19:00-06:00",
+  "caption": "¿Te pidieron factura y aún no te das de alta en el SAT? Pasa mucho y tiene salida.\n\nEl orden es este:\n1. Te das de alta. El trámite es gratuito.\n2. Eliges bien tu régimen.\n3. Emites tu primera factura, que puedes hacer con la herramienta gratuita del SAT.\n\nEn el Nivel 1 te explicamos los tres pasos desde cero, en tres manuales en PDF: Tu alta en el SAT, Elige bien tu régimen y Factura sin miedo. $299 con IVA incluido y descarga inmediata.\n\n💬 Comenta FACTURA y te mando el enlace.",
+  "hashtags": [
+    "#SAT",
+    "#Emprendedores",
+    "#Facturación",
+    "#EmprenderEnMéxico",
+    "#ImpuestosMéxico"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT: inscripción al RFC y servicio gratuito de factura electrónica",
+      "url": "https://www.sat.gob.mx"
+    }
+  ],
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "¿Te pidieron **factura** y aún no te das de alta?",
+      "subtitulo": "Calma: tiene salida. Son 3 pasos."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "Tu alta en el SAT",
+      "texto": "Primero te das de alta. El trámite es **gratuito**."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Elige bien tu régimen",
+      "texto": "Después eliges bien tu **régimen**."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "Tu primera factura",
+      "texto": "Al final emites tu primera factura. La puedes hacer con la **herramienta gratuita** del SAT."
+    },
+    {
+      "layout": "lista",
+      "titulo": "Nivel 1 · Para empezar · **$299**",
+      "items": [
+        "Tu alta en el SAT",
+        "Elige bien tu régimen",
+        "Factura sin miedo",
+        "3 manuales en PDF, desde cero, con IVA incluido"
+      ]
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Comenta **FACTURA** y te mando el enlace a los manuales.",
+      "fuente": "SAT: inscripción al RFC y servicio gratuito de factura electrónica (sat.gob.mx)"
+    }
+  ],
+  "guion_video": [
+    {
+      "texto": "¿Te pidieron *factura* y aún no te das de alta?",
+      "etiqueta": "",
+      "voz": "¿Te pidieron factura y aún no te das de alta?"
+    },
+    {
+      "texto": "Calma: tiene *salida*.",
+      "etiqueta": "",
+      "voz": "Calma, tiene salida."
+    },
+    {
+      "texto": "Paso 1: tu *alta* en el SAT. Es gratuita.",
+      "etiqueta": "PASO 1",
+      "voz": "Primero, tu alta en el SAT. Es un trámite gratuito."
+    },
+    {
+      "texto": "Paso 2: elige bien tu *régimen*.",
+      "etiqueta": "PASO 2",
+      "voz": "Después, eliges bien tu régimen."
+    },
+    {
+      "texto": "Paso 3: tu primera *factura*.",
+      "etiqueta": "PASO 3",
+      "voz": "Y al final, tu primera factura."
+    },
+    {
+      "texto": "Con la herramienta *gratuita* del SAT.",
+      "etiqueta": "",
+      "voz": "La puedes hacer con la herramienta gratuita del SAT."
+    },
+    {
+      "texto": "Nivel 1: 3 manuales, desde cero. *$299* con IVA.",
+      "etiqueta": "NIVEL 1",
+      "voz": "Todo esto viene en el Nivel 1: tres manuales, desde cero, por doscientos noventa y nueve pesos."
+    },
+    {
+      "texto": "Comenta *FACTURA* y te mando el enlace.",
+      "etiqueta": "",
+      "voz": "Comenta «factura» y te mando el enlace."
+    }
+  ],
+  "notas_para_revisor": "VERSIÓN CON LA VOZ NUEVA (muestra C, marin). Descarta en Telegram el borrador anterior de esta misma pieza. Pieza de lanzamiento de los manuales (paquete aprobado por Beto, DEC-2026-064; revisado por el revisor conjunto). Programada para hoy 19:00. Antes de aprobar: la tienda debe estar abierta (sin contraseña). Al publicar, responder a mano por mensaje directo a quien comente FACTURA con el enlace https://debesaber.com.mx/pages/lo-que-debes-saber?utm_source=instagram&utm_medium=reel&utm_campaign=lanzamiento&utm_content=reel-factura"
+}

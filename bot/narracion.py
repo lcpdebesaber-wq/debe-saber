@@ -15,10 +15,13 @@ import requests
 
 from . import config, estado
 
-INSTRUCCIONES = ("Habla en español de México, con tono cercano, claro y con energía, como quien le explica algo útil "
-                 "a un amigo que está empezando su negocio. Ritmo ágil, sin sonar a anuncio. Pronuncia SAT como «sat», "
-                 "RFC letra por letra, CFDI letra por letra, ISR letra por letra y RESICO como «resico».")
-RESPIRO = 0.45      # segundos de silencio después de cada frase
+INSTRUCCIONES = ("Eres una persona mexicana de unos treinta años platicando con un amigo que acaba de empezar su negocio. "
+                 "Acento neutro del centro de México, natural y cálido, con sonrisa en la voz. Habla como en una "
+                 "conversación real, no como locutor ni como anuncio: frases con pausas naturales, sin exagerar la "
+                 "entonación ni alargar las vocales. Ritmo un poco ágil. Pronuncia SAT como «sat», RFC letra por letra, "
+                 "CFDI letra por letra, ISR letra por letra y RESICO como «resico».")  # muestra C, 7 dic 2026
+RESPIRO = 0.25      # segundos de silencio después de cada frase (antes 0.45: se sentía lento)
+VELOCIDAD = 1.12    # la voz se acelera un poco sin cambiar el tono (Beto, 7 dic: «muy lenta»)
 MINIMO = 2.0        # ninguna pantalla dura menos que esto
 
 
@@ -43,7 +46,8 @@ def _openai(texto: str, salida: Path) -> None:
     cab = {"Authorization": f"Bearer {config.OPENAI_API_KEY}"}
     ultimo = None
     for modelo in dict.fromkeys([config.OPENAI_TTS_MODELO, "tts-1"]):  # si el modelo principal se retira, tts-1
-        cuerpo = {"model": modelo, "voice": config.OPENAI_VOZ, "input": texto, "response_format": "wav"}
+        voz = "coral" if modelo.startswith("tts-1") else config.OPENAI_VOZ  # tts-1 no tiene las voces nuevas
+        cuerpo = {"model": modelo, "voice": voz, "input": texto, "response_format": "wav"}
         if not modelo.startswith("tts-1"):
             cuerpo["instructions"] = INSTRUCCIONES
         r = requests.post(url, headers=cab, json=cuerpo, timeout=120)
@@ -92,6 +96,11 @@ def pistas(escenas: list[dict], carpeta: Path) -> tuple[list[Path], list[float],
                 texto = texto_hablado(esc)
                 if texto:
                     motor(texto, ruta)
+                    if VELOCIDAD != 1:
+                        rapida = ruta.with_name(ruta.stem + "_r.wav")
+                        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ruta),
+                                        "-filter:a", f"atempo={VELOCIDAD}", str(rapida)], check=True)
+                        rapida.replace(ruta)
                     d = duracion(ruta)
                 else:
                     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-t", "1",
