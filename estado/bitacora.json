@@ -1938,5 +1938,50 @@
     "t": "2026-12-07T07:52-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (….pdf):"
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "tú",
+    "x": "drvsi a484c37d3d34"
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "bot",
+    "x": "❌ No pude redactar «Revisión de las 06:30 — 2026-12-07» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para reintentar."
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "tú",
+    "x": "drvsi c5b502924cdf"
+  },
+  {
+    "t": "2026-12-07T07:53-06:00",
+    "d": "bot",
+    "x": "❌ No pude redactar «En su caso, la clave en el RFC del destinatario o consignatario, la CURP tratándose de personas físicas» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing)"
+  },
+  {
+    "t": "2026-12-07T07:54-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-07T07:54-06:00",
+    "d": "tú",
+    "x": "drvsi 153307da6de9"
+  },
+  {
+    "t": "2026-12-07T07:54-06:00",
+    "d": "bot",
+    "x": "❌ No pude redactar «Correo electrónico, en su caso.» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para reintentar."
   }
 ]
