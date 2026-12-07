@@ -10,10 +10,12 @@ from datetime import timedelta
 
 from . import estado, instagram
 
+# Pedir contacto (se permite si el comentario trae la palabra clave de venta).
+PATRON_CONTACTO = r"whats ?app|telegram|escr[ií]beme|mand(a|e)me (un )?(dm|mensaje)|\bdm\b"
 PATRONES = [
-    r"https?://|www\.|\.com\b|\.mx\b|bit\.ly",
+    r"https?://|www\.|\.com\b|\.mx\b|bit\.ly|wa\.me",
     r"\+?\d[\d\s\-]{8,}\d",                         # teléfonos
-    r"whats ?app|telegram|wa\.me|escr[ií]beme|mand(a|e)me (un )?(dm|mensaje)|\bdm\b",
+    PATRON_CONTACTO,
     r"inversi[oó]n|criptomoneda|bitcoin|forex|gana dinero|ganancias diarias|trading|duplica",
     r"pendej|idiota|imb[eé]cil|est[uú]pid|chinga|puto|puta|verga|culer",
     r"hackeo|recupera(r)? (tu )?cuenta|pr[eé]stamo inmediato",
@@ -22,9 +24,9 @@ _RX = re.compile("|".join(PATRONES), re.I)
 
 # Palabras clave de venta (DEC-2026-064): quien comenta «FACTURA» pide el enlace a los manuales. Esos comentarios
 # no se ocultan aunque digan «mándame DM» o «escríbeme»; enlaces, teléfonos, estafas e insultos sí se ocultan.
-PALABRAS_CLAVE_VENTA = ["factura"]
+PALABRAS_CLAVE_VENTA = ["facturas?"]
 _RX_CLAVE = re.compile(r"\b(" + "|".join(PALABRAS_CLAVE_VENTA) + r")\b", re.I)
-_RX_SIN_CONTACTO = re.compile("|".join(p for i, p in enumerate(PATRONES) if i != 2), re.I)
+_RX_SIN_CONTACTO = re.compile("|".join(p for p in PATRONES if p is not PATRON_CONTACTO), re.I)
 
 
 def tiene_palabra_clave(texto: str) -> bool:
