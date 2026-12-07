@@ -2,16 +2,6 @@
   {
     "t": "2026-12-01T08:11-06:00",
     "d": "bot",
-    "x": "⚠️ No pude evaluar novedades nuevas (¿saldo de la API de Claude?): Expecting value: line 1 column 1 (char 0). Las reviso en la siguiente revisión."
-  },
-  {
-    "t": "2026-12-01T08:11-06:00",
-    "d": "bot",
-    "x": "📱 HISTORIA · ¿Verdadero o falso? · se publica a las 19:00"
-  },
-  {
-    "t": "2026-12-01T08:11-06:00",
-    "d": "bot",
     "x": "📱 HISTORIA DEL DÍA (h20261201-081117)"
   },
   {
@@ -1988,5 +1978,25 @@
     "t": "2026-12-07T09:35-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-07-salario-minimo-2027.md):"
+  },
+  {
+    "t": "2026-12-07T09:35-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-07T09:35-06:00",
+    "d": "tú",
+    "x": "drvsi 3e7741aa9bd9"
+  },
+  {
+    "t": "2026-12-07T09:37-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-07T09:37-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-07-salario-minimo-2027.md))"
   }
 ]

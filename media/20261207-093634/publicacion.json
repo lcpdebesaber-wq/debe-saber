@@ -1,0 +1,137 @@
+{
+  "titulo_interno": "Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)",
+  "tema": "salario mínimo 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "El salario mínimo **sube** para 2027",
+      "subtitulo": "Dos zonas, dos aumentos: 10.5% en la general y 5.0% en la Frontera Norte."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "En la zona general, el salario mínimo diario pasa de $315.04 a **$348.12** (10.5% más). En la Zona Libre de la Frontera Norte pasa de $440.87 a **$462.91** (5.0% más).\nAl mes: $10,588.65 y $14,080.18.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Salario mínimo: la cantidad más baja que se puede pagar por un día de trabajo."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien va a contratar a su **primer empleado** y le pagaría el salario mínimo.",
+        "Negocios con personal en la zona general: la cifra diaria pasa a $348.12.",
+        "Negocios en la Zona Libre de la Frontera Norte: la cifra diaria pasa a $462.91.",
+        "Personas trabajadoras que hoy ganan el salario mínimo."
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "Si tienes o vas a tener personal, lo que se revisa es en cuál de las **dos zonas** queda el centro de trabajo y si el sueldo diario actual llega a la cifra de 2027.\nLos detalles se consultan en la resolución oficial.",
+      "recuadro_titulo": "Para ubicarte",
+      "recuadro": "Zona general: $348.12 al día. Zona Libre de la Frontera Norte: $462.91 al día."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El salario mínimo 2027 sube **10.5%** en la zona general y 5.0% en la Zona Libre de la Frontera Norte.",
+      "fuente": "Salarios mínimos vigentes 2027 · anuncio del 07/12/2026"
+    }
+  ],
+  "caption": "El salario mínimo de 2027 ya tiene cifras nuevas.\n\nZona general: de $315.04 a $348.12 diarios (10.5% más).\nZona Libre de la Frontera Norte: de $440.87 a $462.91 diarios (5.0% más).\nAl mes: $10,588.65 en la zona general y $14,080.18 en la Frontera Norte.\nSi tienes o vas a tener personal, revisa en qué zona queda tu centro de trabajo.\n\n📌 Fuente: Salarios mínimos vigentes 2027, anuncio del 7 de diciembre de 2026. URL: [URL oficial por completar]\n\n💬 ¿Sabes en qué zona salarial queda tu negocio o tu lugar de trabajo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#SalarioMinimo",
+    "#Salarios2027",
+    "#DerechoLaboral",
+    "#Contabilidad",
+    "#Nomina",
+    "#Emprendedores",
+    "#Administracion",
+    "#Mexico"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Anuncio del 07/12/2026 — Salarios mínimos vigentes 2027",
+      "url": ""
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Zona general: de $315.04 a $348.12 diarios, aumento de 10.5%",
+      "respaldo": "2026: $315.04 pesos diarios; 2027: $348.12 pesos diarios; Aumento: 10.5%"
+    },
+    {
+      "afirmacion": "Zona Libre de la Frontera Norte: de $440.87 a $462.91 diarios, aumento de 5.0%",
+      "respaldo": "2026: $440.87 pesos diarios; 2027: $462.91 pesos diarios; Aumento: 5.0%"
+    },
+    {
+      "afirmacion": "Montos mensuales 2027: $10,588.65 (general) y $14,080.18 (Frontera Norte)",
+      "respaldo": "Mensual 2027: $10,588.65 pesos / Mensual 2027: $14,080.18 pesos"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "NO APROBAR sin verificar. (1) La propia nota de la fuente indica que, a las 09:09-09:16 del 07/12/2026, la resolución no aparecía en CONASAMI, STPS ni en el DOF con liga oficial verificable. (2) El contenido salió de una lámina compartida por una persona (Beto), no de una publicación oficial: incumple la regla de usar solo fuentes primarias. (3) No hay URL oficial: el campo «fuentes.url» y el pie del caption («[URL oficial por completar]») deben llenarse con la liga real del DOF/CONASAMI antes de publicar. (4) Confirmar contra la resolución oficial todas las cifras, incluidos los montos mensuales. Los porcentajes son coherentes con las cifras diarias. (5) La fuente no trae fecha de entrada en vigor, así que la portada va sin cifra y el slide 2 usa «¿Qué cambió?». Agregar la fecha si la resolución oficial la trae. (6) La fuente no define a quién aplica ni qué acción se pide. Los perfiles del slide 3 y la revisión del slide 4 se infirieron de las dos zonas y del concepto de salario mínimo. Validar con la resolución. (7) El sello usa «Anuncio · 07 dic 2026» y no «DOF» porque no hay publicación verificada. Cambiarlo cuando exista.",
+  "pregunta_cierre": "¿Sabes en qué zona salarial queda tu negocio o tu lugar de trabajo?",
+  "sello_fuente": "Anuncio · 07 dic 2026",
+  "accion_para_quien_empieza": "si",
+  "razon_accion": "Cambia el sueldo mínimo diario que debe revisar quien contrata personal.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "07/12/2026",
+  "caption_final": "El salario mínimo de 2027 ya tiene cifras nuevas.\n\nZona general: de $315.04 a $348.12 diarios (10.5% más).\nZona Libre de la Frontera Norte: de $440.87 a $462.91 diarios (5.0% más).\nAl mes: $10,588.65 en la zona general y $14,080.18 en la Frontera Norte.\nSi tienes o vas a tener personal, revisa en qué zona queda tu centro de trabajo.\n\n📌 Fuente: Salarios mínimos vigentes 2027, anuncio del 7 de diciembre de 2026. URL: [URL oficial por completar]\n\n💬 ¿Sabes en qué zona salarial queda tu negocio o tu lugar de trabajo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #SalarioMinimo #Salarios2027 #DerechoLaboral #Contabilidad #Nomina #Emprendedores #Administracion #Mexico",
+  "id": "20261207-093634",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "7 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "oscuro",
+    "entrada": "pop",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "El salario mínimo **sube** para 2027",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué cambió?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿A quién le afecta?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué haces tú?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El salario mínimo 2027 sube **10.5%** en la zona general y 5.0% en la Zona Libre de la Frontera Norte.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "El salario mínimo sube para 2027 · Dos zonas, dos aumentos: 10.5% en la general y 5.0% en la Frontera Norte.",
+    "01 · ¿Qué cambió? · En la zona general, el salario mínimo diario pasa de $315.04 a $348.12 (10.5% más). En la Zona Libre de la Frontera Norte pasa de $440.87 a $462.91 (5.0% más).\nAl mes: $10,588.65 y $14,080.18. · Tradúcelo · Salario mínimo: la cantidad más baja que se puede pagar por un día de trabajo.",
+    "¿A quién le afecta? · Quien va a contratar a su primer empleado y le pagaría el salario mínimo. · Negocios con personal en la zona general: la cifra diaria pasa a $348.12. · Negocios en la Zona Libre de la Frontera Norte: la cifra diaria pasa a $462.91. · Personas trabajadoras que hoy ganan el salario mínimo.",
+    "02 · ¿Qué haces tú? · Si tienes o vas a tener personal, lo que se revisa es en cuál de las dos zonas queda el centro de trabajo y si el sueldo diario actual llega a la cifra de 2027.\nLos detalles se consultan en la resolución oficial. · Para ubicarte · Zona general: $348.12 al día. Zona Libre de la Frontera Norte: $462.91 al día.",
+    "El salario mínimo 2027 sube 10.5% en la zona general y 5.0% en la Zona Libre de la Frontera Norte. · Salarios mínimos vigentes 2027 · anuncio del 07/12/2026"
+  ]
+}
