@@ -1122,6 +1122,44 @@ def probar_voz() -> None:
     _guardar_en_repo()
 
 
+def muestras_voz() -> None:
+    """Muestras de voz para elegir (no publica nada): el guion del Reel de lanzamiento leído por varias voces de
+    OpenAI con indicaciones nuevas. Llegan a Telegram como audios para escucharlos y comparar."""
+    import subprocess
+    from pathlib import Path
+    import requests
+    from . import narracion, telegram
+    texto = ("¿Te pidieron factura y aún no te das de alta? Calma, tiene salida. Primero, tu alta en el SAT. "
+             "Es un trámite gratuito. Después, eliges bien tu régimen. Y al final, tu primera factura. La puedes hacer "
+             "con la herramienta gratuita del SAT. Todo esto viene en el Nivel 1: tres manuales, desde cero, por "
+             "doscientos noventa y nueve pesos. Comenta «factura» y te mando el enlace.")
+    nuevas = ("Eres una persona mexicana de unos treinta años platicando con un amigo que acaba de empezar su negocio. "
+              "Acento neutro del centro de México, natural y cálido, con sonrisa en la voz. Habla como en una "
+              "conversación real, no como locutor ni como anuncio: frases con pausas naturales, sin exagerar la "
+              "entonación ni alargar las vocales. Ritmo un poco ágil. Pronuncia SAT como «sat» y RFC letra por letra.")
+    opciones = [("A", "coral", narracion.INSTRUCCIONES, "la voz de hoy, para comparar"),
+                ("B", "coral", nuevas, "misma voz, mejor dirigida"),
+                ("C", "marin", nuevas, "voz femenina nueva"),
+                ("D", "cedar", nuevas, "voz masculina nueva"),
+                ("E", "sage", nuevas, "voz femenina tranquila"),
+                ("F", "ash", nuevas, "voz masculina con energía")]
+    cab = {"Authorization": f"Bearer {config.OPENAI_API_KEY}"}
+    for letra, voz, instr, nota in opciones:
+        try:
+            r = requests.post("https://api.openai.com/v1/audio/speech", headers=cab, timeout=120,
+                              json={"model": "gpt-4o-mini-tts", "voice": voz, "input": texto,
+                                    "instructions": instr, "response_format": "wav"})
+            r.raise_for_status()
+            wav, mp3 = Path(f"/tmp/muestra_{letra}.wav"), Path(f"/tmp/Opcion_{letra}_{voz}.mp3")
+            wav.write_bytes(r.content)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "128k", str(mp3)], check=True)
+            with open(mp3, "rb") as a:
+                telegram._api("sendAudio", {"chat_id": config.TELEGRAM_CHAT_ID, "title": f"Opción {letra} · {voz}",
+                                            "caption": f"🎙️ Opción {letra} · voz «{voz}» · {nota}"}, {"audio": a})
+        except Exception as e:
+            telegram.aviso(f"❌ Muestra de voz {letra} ({voz}): {_corto(e)}")
+
+
 def sin_comentarios() -> None:
     """Apaga los comentarios de todas las publicaciones ya hechas en Instagram."""
     from . import instagram, telegram
@@ -1511,7 +1549,7 @@ if __name__ == "__main__":
                 "comentarios_videos": comentarios_videos, "probar_metricas": probar_metricas, "probar_drive": probar_drive, "actualizar_contexto": lambda: (__import__("bot.contexto", fromlist=["x"]).actualizar(), __import__("bot.contexto", fromlist=["x"]).enviar_copia()), "muestra_voz": lambda: __import__("bot.voz", fromlist=["x"]).muestra_voz(), "respaldo_hoy": lambda: respaldo_ahora(), "historia_emprendimiento": lambda: preparar_historia(
                     "Tema para quien empieza un negocio o emprendimiento: primeros pasos ante el SAT (alta en el RFC, "
                     "régimen, e.firma, primeras facturas u obligaciones del primer mes). No uses aguinaldo."), "diagnostico_tokens": diagnostico_tokens, "fuentes_pendientes": fuentes_pendientes,
-                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz,
+                "noticias_drive": noticias_drive, "importar_externas": importar_externas, "probar_voz": probar_voz, "muestras_voz": muestras_voz,
                 "diagnostico_meta": diagnostico_meta}
     if len(sys.argv) < 2 or sys.argv[1] not in comandos:
         print(__doc__)
