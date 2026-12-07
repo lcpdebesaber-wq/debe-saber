@@ -1,5 +1,0 @@
-- **Publicación oficial:** Atento Aviso No. 06, Ventanilla Única de Trámites de Comercio Exterior, 3 de diciembre de 2026 (ventanillaunica.gob.mx).
-- **Qué cambió:** ventana de mantenimiento en la infraestructura tecnológica de los sistemas del SAT: la plataforma VUCEM estará fuera de operación de 0:00 a 16:30 h y la plataforma VUCEM migrada (VUTCE) de 0:00 a 11:00 h. Durante esos periodos no se podrá acceder a los servicios ni registrar o gestionar trámites.
-- **Por qué importa para un contador:** hay que anticipar los trámites de comercio exterior al viernes o fuera de esos horarios. Además, a partir del 5 de diciembre los trámites nuevos de la Secretaría de Economía se inician en la nueva plataforma VUTCE (Atento Aviso No. 04).
-- **Fuente oficial:** https://www.ventanillaunica.gob.mx/vucem/hojasinformativas.html
-- **Documento oficial:** `2026-12-04-mantenimiento-vucem-05-dic.pdf` (Atento Aviso No. 06, 1 pág.).
