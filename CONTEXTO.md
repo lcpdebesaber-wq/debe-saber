@@ -76,6 +76,7 @@ Estado: carpeta estado/ (JSON) y media/ (imágenes y videos) dentro del propio r
   (`estado/control.json` → `externas`). **Nada sale sin que Beto toque «Publicar».**
 - Al aprobar, respeta `programar_para` si sigue libre y en el futuro; si no, toma el siguiente horario libre.
   Se publica igual que lo demás: carrusel + Reel en Instagram y paquete de TikTok por Telegram.
+- **Desde el 7 dic:** si `pieza.json` trae `slides` (mismo formato que el editor) y no trae `01.jpg`, el bot la dibuja con su propio diseño, arma el Reel llamativo con voz a partir de `guion_video` (lista de `texto`, `etiqueta`, `voz`) y la manda a Telegram como borrador normal (sección según `tipo`).
 - «Rehacer» no aplica a estas piezas (no las generó el bot): los cambios se piden a Claude.
 - Mandar fotos o videos sueltos al chat del bot **no** sirve para aprobarlos: el bot responde «no sé a qué
   borrador corresponde». Por eso existe esta carpeta.
@@ -295,6 +296,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 4 dic | **Voz en todos los videos** (Reel y TikTok) con **OpenAI TTS**, elegida por Beto (~1 USD al mes; ElevenLabs con voz clonada costaba 22 USD). Una pista por pantalla y la pantalla dura lo que su frase: sincronía exacta. La pieza «gastos deducibles» llevó la voz que Beto hizo con muse. |
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 | 6 dic | Venta en redes (DEC-2026-064): la palabra clave «FACTURA» en comentarios pide el enlace a los manuales. El filtro ya no oculta esos comentarios por pedir contacto («mándame DM», «escríbeme»); enlaces, teléfonos, estafas e insultos se siguen ocultando. El aviso de Telegram marca 🛒 para mandarle el enlace a mano. |
+| 7 dic | Piezas externas con `slides` + `guion_video`: el bot las dibuja y les hace el Reel con voz (para la pieza de lanzamiento de los manuales, «¿Te pidieron factura?», programada a las 19:00 con aprobación de Beto). |
 
 ## 10. Pendientes y decisiones abiertas
 

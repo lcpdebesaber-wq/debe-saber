@@ -129,6 +129,23 @@ def importar_externas() -> int:
         if carpeta.name in hechas:
             continue
         datos = json.loads((carpeta / "pieza.json").read_text(encoding="utf-8"))
+        if datos.get("slides") and not any(carpeta.glob("[0-9][0-9].jpg")):
+            # Pieza con contenido (slides y, opcional, guion_video): el bot la dibuja con su propio diseño,
+            # arma el Reel con voz y la manda a Telegram como cualquier borrador.
+            pub = {k: datos[k] for k in ("tipo", "titulo_interno", "tema", "caption", "hashtags", "fuentes",
+                                         "slides", "guion_video", "sello_fuente", "notas_para_revisor",
+                                         "programar_para") if datos.get(k)}
+            pub.setdefault("tipo", "paso")
+            pub["externa"] = carpeta.name
+            pub["confianza"] = "pieza revisada fuera del bot"
+            try:
+                preparar(pub, None, _nuevo_id("x"))
+                n += 1
+                print(f"Pieza externa {carpeta.name} → borrador {pub['id']} (dibujada por el bot)")
+            except Exception as e:
+                telegram.aviso(f"⚠️ No pude dibujar la pieza externa «{carpeta.name}»: {str(e)[:200]}")
+            hechas.add(carpeta.name)
+            continue
         pid = _nuevo_id("x")
         destino = config.DIR_MEDIA / pid
         destino.mkdir(parents=True, exist_ok=True)
