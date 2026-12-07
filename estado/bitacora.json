@@ -1983,5 +1983,10 @@
     "t": "2026-12-07T07:54-06:00",
     "d": "bot",
     "x": "❌ No pude redactar «Correo electrónico, en su caso.» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para reintentar."
+  },
+  {
+    "t": "2026-12-07T09:35-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-07-salario-minimo-2027.md):"
   }
 ]
