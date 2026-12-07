@@ -2,7 +2,7 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización manual: **5 de diciembre de 2026** (revisión semanal de AG40).
+> Última actualización manual: **7 de diciembre de 2026** (revisión semanal de AG40).
 >
 > **Documento vivo:** se mantiene al día de tres formas.
 > 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
@@ -100,7 +100,8 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
 
 ### Horarios de publicación
 
-- Entre semana **13:00 y 19:00**, sábado **11:00**, domingo **12:00** (`bot/horarios.py`).
+- Base: entre semana **13:00 y 19:00**, sábado **11:00**, domingo **12:00** (`bot/horarios.py`). Los vigentes los
+  fija el ajuste automático en `estado/horarios.json` (desde el 6 dic: entre semana **09:00 y 13:00**).
 - **Horario apartado para el educativo (desde el 6 dic):** el primer horario de cada día es del carrusel educativo
   de ese día. Las noticias aprobadas usan los demás horarios; en fin de semana, la hora siguiente de la lista de
   candidatas (sábado 12:00, domingo 13:00). Si el educativo se aprueba cuando ya pasaron los horarios del día, sale
@@ -267,6 +268,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Fecha | Decisión / acuerdo |
 |---|---|
+| 7 dic | **Revisión semanal (AG40), semana del 30 nov al 7 dic.** Sin runs fallidos desde el 2 dic (79 rondas del bot, todas bien). El 7 dic a las 07:53 el bot se quedó **SIN SALDO** en la API de Claude (3 borradores de Drive no se redactaron); a las 09:35 ya funcionaba. El aviso de saldo no saltó porque **nunca se ha registrado un saldo** («saldo N» en Telegram). Fallo de código: los PDF del DOF se partían en fracciones numeradas como si fueran noticias («Correo electrónico, en su caso.»): corrección propuesta en el **PR #7** (solo `bot/drive.py`, sin costo). El PR #6 (historias de lanzamiento) sigue abierto. Privacidad: sin tokens ni ID de la carpeta de Drive; correos de `estado/` son institucionales del DOF y el de `docs/` es el de la marca. No se pudo leer el repositorio privado de manuales (la tarea programada no tiene acceso), así que no se revisaron los pendientes del RFC contra las fichas. |
 | 6 dic | **Plan fijo del carrusel educativo (pedido de Beto: «que se mantenga y se desarrolle por día sin importar que yo agregue más noticias»).** Nuevo `contenido/plan_educativo.yaml` (6 al 13 dic); el lote nocturno encarga el tema del plan; «Rehacer» ya no cambia el tema (antes tomaba el siguiente de la lista, como pasó con el Checklist del 5 dic); el primer horario de cada día queda apartado para el educativo y las noticias usan los otros. Probado con simulación sin costo. Revisado por otro agente (AG02): aprobado con 3 correcciones, aplicadas (el educativo aprobado tarde no le quita el horario al del día; la reserva toma la fecha del día en que se usa; el comando «respaldo» no paga un duplicado si el tema del plan ya salió). Beto decidió que **después del 13 dic el bot vuelva a elegir solo** con la regla anterior. |
 | 5 dic | **Medición del consumo (propuestas de AG04, aprobadas por Beto):** el guion de video registra su gasto como `guion_video` y cada lote del post educativo deja constancia de qué pasó con cada pedido pagado (`estado/lotes.json`, últimas 60 noches con lote). En enero se decide si el lote sigue conviniendo: hoy cuesta unos 0.76 USD por pieza usada. |
 | 5 dic | **Lista del DOF para los manuales (eficiencia E5, autorizada por Beto):** cada ronda guarda las notas fiscales del DOF en `estado/dof_fiscal.json` (datos abiertos, sin IA ni costo; últimos 120 días; la primera vez recupera 40 días). La usará el vigía de vigencia de los manuales en lugar de revisar el DOF día por día, si supera su prueba. |
@@ -305,6 +307,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
+| 7 dic | Revisar y aprobar el **PR #7** (Drive: no partir los PDF del DOF en fracciones). Registrar el saldo de la API con «saldo N» en Telegram para que funcione el aviso de saldo bajo (el 7 dic se agotó sin aviso). |
 | 5 dic | Dos publicaciones sobre el RFC contradicen fichas en curso del repositorio privado: «¿Qué es el RFC?» (29 nov) dice que las personas físicas sin actividad «pueden» inscribirse, y la ficha dice que todo mayor de edad está obligado (sin multa si no tiene actividad); «Paso a paso: alta en el RFC por internet» (2 dic) presenta un alta 100 % en línea con CURP (guía del SAT de 2021), y la ficha dice que hoy se hace con cita: Oficina Virtual sin actividad o solo con sueldo, oficina presencial con actividad propia. Decidir si se publica una aclaración o se dejan como están. |
 | 5 dic | GitHub avisa que `actions/checkout@v4` y `actions/setup-python@v5` usan Node.js 20 (obsoleto, hoy se fuerzan a Node 24 sin fallar). Actualizarlos sería un cambio de código por pull request; no es urgente. |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
