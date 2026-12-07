@@ -1,1 +1,101 @@
-[]
+[
+  {
+    "titulo_interno": "Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)",
+    "tema": "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?",
+    "slides": [
+      {
+        "layout": "portada",
+        "titulo": "Vendo por catálogo, ¿tengo que pagar impuestos?",
+        "subtitulo": "Resuélvelo en 30 segundos, sin tecnicismos y sin regaños",
+        "cifra": "1%",
+        "unidad": "tasa mínima en RESICO"
+      },
+      {
+        "layout": "punto",
+        "numero": "01",
+        "pregunta": "¿Te toca pagar?",
+        "texto": "En general, **sí**. La ley obliga a quienes residen en México a pagar ISR por todos sus ingresos. Hay un régimen simplificado para empezar, el RESICO: pagas un porcentaje de lo que cobras, desde 1%.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "ISR: impuesto sobre la renta, el que se paga por lo que ingresas. RESICO: Régimen Simplificado de Confianza."
+      },
+      {
+        "layout": "dato",
+        "etiqueta": "Ejemplo ilustrativo",
+        "cifra": "$100",
+        "unidad": "de ISR al mes",
+        "texto": "Si estás en RESICO y cobraras $10,000 en un mes con factura, el 1% sería $100 de ISR. Cálculo ilustrativo, solo ISR."
+      },
+      {
+        "layout": "punto",
+        "numero": "02",
+        "pregunta": "Un primer paso para hoy",
+        "texto": "Un primer paso es **inscribirte en el RFC**, el registro de contribuyentes del SAT. En RESICO, la ley lo pide como primera obligación; después vienen la e.firma y el Buzón Tributario activo.\nEl trámite se inicia en el portal del SAT.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "RFC: tu clave como contribuyente. e.firma: tu firma electrónica. Buzón Tributario: tu buzón electrónico en el SAT."
+      },
+      {
+        "layout": "punto",
+        "numero": "03",
+        "pregunta": "El error más común",
+        "texto": "Calcular el impuesto sobre tu **ganancia**. En RESICO el pago mensual se calcula sobre lo que cobras con factura, sin IVA y sin restar gastos, como lo que pagas por el producto.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "Cobrado con factura: dinero que ya recibiste y que quedó amparado por un CFDI (factura electrónica)."
+      },
+      {
+        "layout": "cierre",
+        "en_corto": "Si vendes por catálogo y cobras por ello, la ley pide pagar ISR. RESICO es una opción con tasas desde 1% sobre lo cobrado.",
+        "fuente": "LISR arts. 1 y 113-E a 113-G, Cámara de Diputados (texto vigente, última reforma DOF 13-11-2026)"
+      }
+    ],
+    "caption": "¿Vendes por catálogo y no sabes si tienes que pagar impuestos? Aquí va la respuesta corta.\n\n• En general, sí: la ley obliga a quienes residen en México a pagar ISR (impuesto sobre la renta) por todos sus ingresos.\n• Existe un régimen simplificado, el RESICO, con tasas desde 1% sobre lo que cobras con factura.\n• Ejemplo ilustrativo: si cobraras $10,000 en un mes, el 1% sería $100 de ISR (solo ISR).\n• Un primer paso: inscribirte en el RFC, el registro de contribuyentes del SAT.\n• Error común: pensar que el impuesto se calcula sobre tu ganancia; en RESICO se calcula sobre lo cobrado, sin restar gastos.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 1, 113-E, 113-F y 113-G (Cámara de Diputados): http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin registro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+    "hashtags": [
+      "#Contabilidad",
+      "#Impuestos",
+      "#RESICO",
+      "#Emprendedores",
+      "#VentaPorCatalogo",
+      "#EducacionFiscal",
+      "#SAT",
+      "#DebeSaber"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Ley del Impuesto sobre la Renta (texto vigente, última reforma DOF 13-11-2026), arts. 1, 113-E, 113-F y 113-G",
+        "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+      },
+      {
+        "nombre": "SAT — Portal de trámites: inscripción y aviso al RFC de personas físicas (referido en el Anexo 2 de la RMF 2026, DOF 28/12/2025)",
+        "url": "https://www.sat.gob.mx/portal/public/tramites/inscripcion-y-aviso-al-rfc"
+      }
+    ],
+    "verificacion": [
+      {
+        "afirmacion": "Las personas residentes en México deben pagar ISR por todos sus ingresos.",
+        "respaldo": "LISR art. 1, fr. I: las residentes en México pagan ISR «respecto de todos sus ingresos»."
+      },
+      {
+        "afirmacion": "RESICO: pago mensual con tasa desde 1% sobre ingresos cobrados con factura, sin deducciones.",
+        "respaldo": "LISR art. 113-E, tabla mensual: «Hasta 25,000.00 | 1.00%», con ingresos amparados por CFDI efectivamente cobrados, sin IVA y «sin aplicar deducción alguna»."
+      },
+      {
+        "afirmacion": "Ejemplo: $10,000 cobrados en un mes × 1% = $100.",
+        "respaldo": "Cálculo ilustrativo con el primer tramo de la tabla mensual del art. 113-E (hasta $25,000 mensuales: 1.00%)."
+      },
+      {
+        "afirmacion": "En RESICO, la primera obligación es inscribirse en el RFC; después e.firma y Buzón Tributario activo.",
+        "respaldo": "LISR art. 113-G: fr. I «Solicitar su inscripción en el Registro Federal de Contribuyentes»; fr. II firma electrónica avanzada y buzón tributario activo."
+      },
+      {
+        "afirmacion": "El trámite de inscripción se inicia en el portal del SAT.",
+        "respaldo": "Anexo 2 de la RMF 2026 (SAT): «¿Dónde puedo presentarlo? En el Portal del SAT» con la liga de inscripción y aviso al RFC de personas físicas."
+      }
+    ],
+    "confianza": "media",
+    "notas_para_revisor": "1) No pude verificar con fuente oficial (CFF art. 16 y Ley del IVA) que revender producto de catálogo sea «actividad empresarial» ni lo relativo al IVA; por eso los slides solo afirman la obligación general de ISR (LISR art. 1) y presentan RESICO como opción «si cumples los requisitos». Conviene confirmar ese encuadre (revendedor que compra y revende vs. quien solo gana comisión) con el CFF art. 16 y los criterios del SAT antes de publicar. 2) El IVA no se aborda en los slides; es otro impuesto que puede aplicar. 3) La reforma a la LISR publicada el 13-11-2026 sube el límite de ingresos de RESICO de 3.5 a 5 millones de pesos y entra en vigor el 1 de enero de 2027; los slides no mencionan el límite. La tasa de 1% en el primer tramo ($25,000 mensuales) no cambia. 4) El texto vigente que muestra la Cámara de Diputados ya incorpora la reforma de 2026; confirmar que el art. 113-E que se cita para 2026 conserva esa tasa inicial. 5) La liga del trámite de RFC proviene del Anexo 2 de la RMF 2026 y no la abrí directamente; revisar que siga activa. 6) Las definiciones de «Tradúcelo» para RFC, e.firma y Buzón Tributario son explicaciones propias; revisar que sean acordes con el CFF. 7) La cifra de portada (1%) es la tasa del primer tramo de RESICO, no una tasa general; el subtítulo y el slide 3 aclaran que es ilustrativo.",
+    "pregunta_cierre": "¿Ya tienes tu RFC o todavía vendes sin registro?",
+    "sello_fuente": "LISR arts. 1 y 113-E",
+    "tipo": "caso",
+    "fecha_plan": "2026-12-07",
+    "caption_final": "¿Vendes por catálogo y no sabes si tienes que pagar impuestos? Aquí va la respuesta corta.\n\n• En general, sí: la ley obliga a quienes residen en México a pagar ISR (impuesto sobre la renta) por todos sus ingresos.\n• Existe un régimen simplificado, el RESICO, con tasas desde 1% sobre lo que cobras con factura.\n• Ejemplo ilustrativo: si cobraras $10,000 en un mes, el 1% sería $100 de ISR (solo ISR).\n• Un primer paso: inscribirte en el RFC, el registro de contribuyentes del SAT.\n• Error común: pensar que el impuesto se calcula sobre tu ganancia; en RESICO se calcula sobre lo cobrado, sin restar gastos.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 1, 113-E, 113-F y 113-G (Cámara de Diputados): http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin registro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #Impuestos #RESICO #Emprendedores #VentaPorCatalogo #EducacionFiscal #SAT #DebeSaber"
+  }
+]
