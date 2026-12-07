@@ -20,7 +20,8 @@ INSTRUCCIONES = ("Eres una persona mexicana de unos treinta años platicando con
                  "conversación real, no como locutor ni como anuncio: frases con pausas naturales, sin exagerar la "
                  "entonación ni alargar las vocales. Ritmo un poco ágil. Pronuncia SAT como «sat», RFC letra por letra, "
                  "CFDI letra por letra, ISR letra por letra y RESICO como «resico».")  # muestra C, 7 dic 2026
-RESPIRO = 0.45      # segundos de silencio después de cada frase
+RESPIRO = 0.25      # segundos de silencio después de cada frase (antes 0.45: se sentía lento)
+VELOCIDAD = 1.12    # la voz se acelera un poco sin cambiar el tono (Beto, 7 dic: «muy lenta»)
 MINIMO = 2.0        # ninguna pantalla dura menos que esto
 
 
@@ -95,6 +96,11 @@ def pistas(escenas: list[dict], carpeta: Path) -> tuple[list[Path], list[float],
                 texto = texto_hablado(esc)
                 if texto:
                     motor(texto, ruta)
+                    if VELOCIDAD != 1:
+                        rapida = ruta.with_name(ruta.stem + "_r.wav")
+                        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ruta),
+                                        "-filter:a", f"atempo={VELOCIDAD}", str(rapida)], check=True)
+                        rapida.replace(ruta)
                     d = duracion(ruta)
                 else:
                     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-t", "1",
