@@ -133,7 +133,7 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   - El guion lo escribe `editor.guion_video()` con el modelo barato, usando solo datos del carrusel.
   - Si falla, se usa el reel clásico (`bot/reel.py`), también a **4 s por lámina** y con la apertura del control.
   - **Voz en off (desde el 4 dic, `bot/narracion.py`):** todos los videos (Reel = TikTok) llevan voz de **OpenAI TTS**
-    (modelo `gpt-4o-mini-tts`, voz `coral`, español de México; si el modelo se retira usa `tts-1`). El guion trae un
+    (modelo `gpt-4o-mini-tts`, voz `marin` desde el 7 dic (antes `coral`), indicaciones de tono conversado, español de México; si el modelo se retira usa `tts-1`). El guion trae un
     campo `voz` por pantalla (frase hablada con los mismos datos) y **cada pantalla dura lo que dura su frase** + 0.45 s
     (mínimo 2 s): la sincronía es exacta, sin transcribir. La música queda de fondo muy baja.
   - Respaldo: si OpenAI falla (con la clave puesta), Piper; si también falla, el video sale con música como antes.
@@ -297,6 +297,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 3 dic | CONTEXTO.md pasa a **documento vivo**. Se creó el proyecto «Debe Saber» en Claude, con este archivo y MARCA.md como fuentes. El repo **sigue público**: Instagram lee las imágenes y videos desde URLs públicas del repo, y GitHub Pages aloja términos, privacidad y la autorización de TikTok. Por eso aquí no va nada sensible. |
 | 6 dic | Venta en redes (DEC-2026-064): la palabra clave «FACTURA» en comentarios pide el enlace a los manuales. El filtro ya no oculta esos comentarios por pedir contacto («mándame DM», «escríbeme»); enlaces, teléfonos, estafas e insultos se siguen ocultando. El aviso de Telegram marca 🛒 para mandarle el enlace a mano. |
 | 7 dic | Piezas externas con `slides` + `guion_video`: el bot las dibuja y les hace el Reel con voz (para la pieza de lanzamiento de los manuales, «¿Te pidieron factura?», programada a las 19:00 con aprobación de Beto). |
+| 7 dic | Voz de los videos: Beto eligió la muestra C (voz `marin` de OpenAI con indicaciones nuevas, tono conversado). Comando `muestras_voz` para comparar voces. |
 
 ## 10. Pendientes y decisiones abiertas
 

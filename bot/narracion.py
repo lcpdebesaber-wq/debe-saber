@@ -15,9 +15,11 @@ import requests
 
 from . import config, estado
 
-INSTRUCCIONES = ("Habla en español de México, con tono cercano, claro y con energía, como quien le explica algo útil "
-                 "a un amigo que está empezando su negocio. Ritmo ágil, sin sonar a anuncio. Pronuncia SAT como «sat», "
-                 "RFC letra por letra, CFDI letra por letra, ISR letra por letra y RESICO como «resico».")
+INSTRUCCIONES = ("Eres una persona mexicana de unos treinta años platicando con un amigo que acaba de empezar su negocio. "
+                 "Acento neutro del centro de México, natural y cálido, con sonrisa en la voz. Habla como en una "
+                 "conversación real, no como locutor ni como anuncio: frases con pausas naturales, sin exagerar la "
+                 "entonación ni alargar las vocales. Ritmo un poco ágil. Pronuncia SAT como «sat», RFC letra por letra, "
+                 "CFDI letra por letra, ISR letra por letra y RESICO como «resico».")  # muestra C, 7 dic 2026
 RESPIRO = 0.45      # segundos de silencio después de cada frase
 MINIMO = 2.0        # ninguna pantalla dura menos que esto
 
