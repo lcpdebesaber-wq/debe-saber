@@ -1,40 +1,5 @@
 [
   {
-    "t": "2026-12-01T12:07-06:00",
-    "d": "tú",
-    "x": "drvno 88efd08bce8a"
-  },
-  {
-    "t": "2026-12-01T12:09-06:00",
-    "d": "bot",
-    "x": "👀 Vista previa para TikTok"
-  },
-  {
-    "t": "2026-12-01T12:09-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T12:09-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)»"
-  },
-  {
-    "t": "2026-12-01T12:09-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-01T12:12-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-01T12:12-06:00",
-    "d": "tú",
-    "x": "reh 20261201-120720 Una palabra no se ve"
-  },
-  {
     "t": "2026-12-01T12:12-06:00",
     "d": "bot",
     "x": "El borrador 20261201-120720 ya estaba en estado «publicado»."
@@ -1996,6 +1961,41 @@
   },
   {
     "t": "2026-12-08T12:11-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
+  },
+  {
+    "t": "2026-12-08T12:12-06:00",
+    "d": "bot",
+    "x": "🗑 Descartando…"
+  },
+  {
+    "t": "2026-12-08T12:12-06:00",
+    "d": "tú",
+    "x": "des 20261208-120823"
+  },
+  {
+    "t": "2026-12-08T12:12-06:00",
+    "d": "bot",
+    "x": "🗑 Descartado. No se publicará."
+  },
+  {
+    "t": "2026-12-08T12:12-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-08T12:12-06:00",
+    "d": "tú",
+    "x": "reh 20261208-121048 El video nuevamente tiene *"
+  },
+  {
+    "t": "2026-12-08T12:13-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-08T12:13-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
   }
