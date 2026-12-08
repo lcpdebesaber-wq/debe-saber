@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T09:42-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T10:05-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-01-0930-revision.md):"
-  },
-  {
-    "t": "2026-12-01T10:05-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-01-0930-revision.md):"
-  },
-  {
-    "t": "2026-12-01T10:05-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-01-oficinas-moviles-sat.pdf):"
-  },
-  {
     "t": "2026-12-01T10:09-06:00",
     "d": "bot",
     "x": "👍 Ok, esa no se publica."
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-08T08:24-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
+  },
+  {
+    "t": "2026-12-08T08:24-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261208-071518r0823»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-08T08:24-06:00",
+    "d": "tú",
+    "x": "reh 20261208-071518r0823 El video ymtiene * que no vuelva a pasar"
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
   }

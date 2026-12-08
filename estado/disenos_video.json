@@ -111,6 +111,13 @@
       "apertura": "lima",
       "entrada": "pop",
       "ciclo": 3
+    },
+    {
+      "id": "20261208-071518r0825",
+      "fecha": "2026-12-08 08:25",
+      "apertura": "blanco",
+      "entrada": "subir",
+      "ciclo": 2
     }
   ]
 }
