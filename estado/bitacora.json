@@ -1,10 +1,5 @@
 [
   {
-    "t": "2026-12-01T11:30-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
     "t": "2026-12-01T12:06-06:00",
     "d": "bot",
     "x": "📰 Va: la redacto y la publico… te aviso en 2 a 5 minutos."
@@ -1998,5 +1993,10 @@
     "t": "2026-12-08T08:28-06:00",
     "d": "tú",
     "x": "tts 20261208-071518r0825"
+  },
+  {
+    "t": "2026-12-08T12:06-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (….md):"
   }
 ]
