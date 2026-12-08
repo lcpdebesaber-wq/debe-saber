@@ -118,6 +118,13 @@
       "apertura": "blanco",
       "entrada": "subir",
       "ciclo": 2
+    },
+    {
+      "id": "20261208-120823",
+      "fecha": "2026-12-08 12:08",
+      "apertura": "salviac",
+      "entrada": "deslizar",
+      "ciclo": 3
     }
   ]
 }

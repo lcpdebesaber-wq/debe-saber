@@ -5001,5 +5001,202 @@
       "razon": "noticia de tu carpeta (2026-12-07-scjn-contradiccion-criterios-8-2025.md)"
     },
     "programado_para": "2026-12-08T13:00-06:00"
+  },
+  "20261208-120823": {
+    "creado": "2026-12-08T12:09-06:00",
+    "estado": "esperando",
+    "mensaje_id": 805,
+    "publicacion": {
+      "titulo_interno": "Educativo: qué es un régimen fiscal (RESICO vs. esquema general) con ejemplo y ubicación en la LISR",
+      "tema": "qué régimen fiscal te conviene si empiezas un negocio",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Régimen fiscal: las **reglas** para pagar tu ISR",
+          "subtitulo": "Qué es, para qué sirve y dónde está en la ley, con un ejemplo de $20,000",
+          "cifra": "5 mill",
+          "unidad": "pesos: tope RESICO 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es un régimen fiscal?",
+          "texto": "Es el conjunto de reglas que dice **cómo** calculas y pagas tu impuesto, según lo que haces.\nEn la Ley del ISR, una persona física con negocio puede pagar por el esquema general o, si cumple requisitos, optar por el RESICO.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "RESICO = Régimen Simplificado de Confianza, un esquema pensado para que cumplir sea más sencillo."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Para qué sirve?",
+          "texto": "Sirve para saber **cuánto** pagas de ISR y cómo se calcula.\nEn RESICO, la tasa se aplica a tus ingresos sin restar gastos. En el esquema general sí existen deducciones.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "ISR es el impuesto sobre tus ingresos. Deducción es un gasto que la ley deja restar antes de calcularlo."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Desde el 1 de enero de 2027",
+          "cifra": "$5 mill",
+          "unidad": "al año",
+          "texto": "Para personas físicas, el tope de ingresos del año anterior para optar por RESICO sube de 3.5 a 5 millones de pesos."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "Ejemplo cotidiano",
+          "texto": "Ana vende pasteles y en un mes cobra **$20,000**. En RESICO, ese tramo (hasta $25,000) paga una tasa de 1%.\n1% de $20,000 = $200 de ISR. Es solo un ejemplo de ISR, con cifras redondas.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Tasa = porcentaje que se aplica a tus ingresos para calcular el impuesto."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿Dónde está en la ley?",
+          "items": [
+            "Esquema general de personas físicas con negocio: LISR, Título IV, Cap. II, Sección I",
+            "RESICO de personas físicas: LISR, art. 113-E y siguientes",
+            "RESICO de personas morales (empresas): LISR, Título VII, Capítulo XII",
+            "Según el SAT, RESICO pide RFC activo, e.firma y Buzón Tributario activo"
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Un régimen fiscal son las **reglas** para pagar impuestos. En 2027, el RESICO de personas físicas sube su tope a 5 millones.",
+          "fuente": "LISR, art. 113-E (última reforma DOF 13/11/2026) · SAT: requisitos y obligaciones para permanecer en el RESICO"
+        }
+      ],
+      "caption": "Antes de elegir cómo pagar impuestos, hay que entender qué es un régimen fiscal.\n\nUn régimen fiscal es el conjunto de reglas que define cómo calculas y pagas tu impuesto.\nUna persona física con negocio puede pagar por el esquema general o, si cumple requisitos, optar por el RESICO.\nEn RESICO la tasa de ISR va de 1% a 2.5% sobre los ingresos, sin restar gastos.\nDesde el 1 de enero de 2027, el tope anual de ingresos para personas físicas en RESICO es de 5 millones de pesos.\nEjemplo con cifras redondas: $20,000 al mes en el tramo de 1% = $200 de ISR.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-E (última reforma DOF 13/11/2026): http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya sabes en qué régimen está dado de alta tu RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberEnCorto",
+        "#Contabilidad",
+        "#RegimenFiscal",
+        "#RESICO",
+        "#ISR",
+        "#Emprender",
+        "#Contaduria",
+        "#EducacionFiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (última reforma DOF 13-11-2026)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803758&fecha=13%2F11%2F2026"
+        },
+        {
+          "nombre": "Cámara de Diputados — Reforma 9 de la LISR, DOF 13-11-2026 (entrada en vigor 1 de enero de 2027)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
+        },
+        {
+          "nombre": "SAT — Requisitos y obligaciones para personas físicas que busquen permanecer en el RESICO",
+          "url": "https://www.gob.mx/sat/prensa/requisitos-y-obligaciones-para-personas-fisicas-que-busquen-permanecer-en-el-resico-003-2024"
+        },
+        {
+          "nombre": "SAT — ¿Sabes a quién beneficiará el nuevo Régimen Simplificado de Confianza?",
+          "url": "https://www.gob.mx/sat/articulos/sabes-a-quien-beneficiara-el-nuevo-regimen-simplificado-de-confianza?idiom=es"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El tope de ingresos del año anterior para optar por RESICO (personas físicas) es de 5 millones de pesos",
+          "respaldo": "LISR art. 113-E: ingresos del ejercicio inmediato anterior «no hubieran excedido de la cantidad de cinco millones de pesos» (párrafo reformado DOF 13-11-2026)."
+        },
+        {
+          "afirmacion": "El cambio de 3.5 a 5 millones aplica desde el 1 de enero de 2027",
+          "respaldo": "Decreto DOF 13-11-2026: «El presente Decreto entrará en vigor el 1 de enero de 2027»."
+        },
+        {
+          "afirmacion": "En RESICO la tasa de ISR va de 1% a 2.5%",
+          "respaldo": "Tabla del art. 113-E: hasta 25,000 → 1.00%; 50,000 → 1.10%; 83,333.33 → 1.50%; 208,333.33 → 2.00%; hasta 5,000,000 → 2.50%. SAT: tasas de 1 a 2.5 por ciento."
+        },
+        {
+          "afirmacion": "Ingresos mensuales de hasta $25,000 en RESICO pagan una tasa de 1% (base del ejemplo de $20,000 = $200)",
+          "respaldo": "Tabla del art. 113-E: ingresos mensuales hasta 25,000.00 → tasa de 1.00%. Cálculo del ejemplo: 20,000 × 1% = 200."
+        },
+        {
+          "afirmacion": "En RESICO la tasa se aplica a los ingresos cobrados sin restar gastos",
+          "respaldo": "SAT: el impuesto se determina aplicando la tasa a los ingresos efectivamente cobrados, sin deducciones."
+        },
+        {
+          "afirmacion": "El SAT pide RFC activo, e.firma y Buzón Tributario activo para permanecer en RESICO",
+          "respaldo": "SAT, comunicado «Requisitos y obligaciones para personas físicas que busquen permanecer en el RESICO»: contar con RFC activo, e.firma vigente y Buzón Tributario activo."
+        },
+        {
+          "afirmacion": "El esquema general de personas físicas con negocio y el RESICO de personas físicas están en el Título IV de la LISR; el RESICO de personas morales, en su Título VII, Capítulo XII",
+          "respaldo": "Estructura de la LISR vigente en diputados.gob.mx: Título IV, Cap. II, Sección I (actividades empresariales y profesionales); art. 113-E (RESICO personas físicas); Título VII, Cap. XII (RESICO personas morales)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "Contenido educativo sin novedad oficial del día. Confirmar contra el texto vigente de la LISR en diputados.gob.mx: (1) la numeración exacta de Título y Capítulo del RESICO de personas morales (Título VII, Cap. XII) y de la Sección I del esquema general; (2) que la reforma DOF 13/11/2026 mantenga la tabla de tasas mensuales de 1% a 2.5% y el tope de 5 millones desde el 1/ene/2027. El ejemplo de $20,000 solo ilustra ISR y no incluye IVA ni IMSS. Los requisitos de RFC, e.firma y Buzón provienen de un comunicado del SAT de 2024; conviene verificar que sigan vigentes.",
+      "pregunta_cierre": "¿Ya sabes en qué régimen está dado de alta tu RFC?",
+      "sello_fuente": "LISR art. 113-E",
+      "tipo": "en_corto",
+      "fecha_plan": "2026-12-08",
+      "caption_final": "Antes de elegir cómo pagar impuestos, hay que entender qué es un régimen fiscal.\n\nUn régimen fiscal es el conjunto de reglas que define cómo calculas y pagas tu impuesto.\nUna persona física con negocio puede pagar por el esquema general o, si cumple requisitos, optar por el RESICO.\nEn RESICO la tasa de ISR va de 1% a 2.5% sobre los ingresos, sin restar gastos.\nDesde el 1 de enero de 2027, el tope anual de ingresos para personas físicas en RESICO es de 5 millones de pesos.\nEjemplo con cifras redondas: $20,000 al mes en el tramo de 1% = $200 de ISR.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-E (última reforma DOF 13/11/2026): http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya sabes en qué régimen está dado de alta tu RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #RegimenFiscal #RESICO #ISR #Emprender #Contaduria #EducacionFiscal #DebeSaber",
+      "id": "20261208-120823",
+      "portada": {
+        "clase": "encorto",
+        "tag": "En corto",
+        "num": "#04",
+        "hashtag": "#DebeSaberEnCorto"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "deslizar",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "Régimen fiscal: las **reglas** para pagar tu ISR",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué es un régimen fiscal?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Para qué sirve?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Ejemplo cotidiano",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Dónde está en la ley?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Un régimen fiscal son las **reglas** para pagar impuestos. En 2027, el RESICO de personas físicas sube su tope a 5 millones.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Régimen fiscal: las reglas para pagar tu ISR · Qué es, para qué sirve y dónde está en la ley, con un ejemplo de $20,000 · 5 mill · pesos: tope RESICO 2027",
+        "01 · ¿Qué es un régimen fiscal? · Es el conjunto de reglas que dice cómo calculas y pagas tu impuesto, según lo que haces.\nEn la Ley del ISR, una persona física con negocio puede pagar por el esquema general o, si cumple requisitos, optar por el RESICO. · Tradúcelo · RESICO = Régimen Simplificado de Confianza, un esquema pensado para que cumplir sea más sencillo.",
+        "02 · ¿Para qué sirve? · Sirve para saber cuánto pagas de ISR y cómo se calcula.\nEn RESICO, la tasa se aplica a tus ingresos sin restar gastos. En el esquema general sí existen deducciones. · Tradúcelo · ISR es el impuesto sobre tus ingresos. Deducción es un gasto que la ley deja restar antes de calcularlo.",
+        "Desde el 1 de enero de 2027 · $5 mill · al año · Para personas físicas, el tope de ingresos del año anterior para optar por RESICO sube de 3.5 a 5 millones de pesos.",
+        "03 · Ejemplo cotidiano · Ana vende pasteles y en un mes cobra $20,000. En RESICO, ese tramo (hasta $25,000) paga una tasa de 1%.\n1% de $20,000 = $200 de ISR. Es solo un ejemplo de ISR, con cifras redondas. · Tradúcelo · Tasa = porcentaje que se aplica a tus ingresos para calcular el impuesto.",
+        "¿Dónde está en la ley? · Esquema general de personas físicas con negocio: LISR, Título IV, Cap. II, Sección I · RESICO de personas físicas: LISR, art. 113-E y siguientes · RESICO de personas morales (empresas): LISR, Título VII, Capítulo XII · Según el SAT, RESICO pide RFC activo, e.firma y Buzón Tributario activo",
+        "Un régimen fiscal son las reglas para pagar impuestos. En 2027, el RESICO de personas físicas sube su tope a 5 millones. · LISR, art. 113-E (última reforma DOF 13/11/2026) · SAT: requisitos y obligaciones para permanecer en el RESICO"
+      ]
+    },
+    "candidato": null
   }
 }
