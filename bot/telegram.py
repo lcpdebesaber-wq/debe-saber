@@ -153,12 +153,22 @@ def escribiendo() -> None:
         pass
 
 
-AYUDA = ("ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde.\n"
+AYUDA = ("ℹ️ Recibí tu mensaje, pero no hay ningún borrador en espera al que aplicarlo.\n"
          "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
          "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra) · "
          "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana) · "
          "«saldo 25» (registrar el saldo de la API; «saldo» solo da el estimado) · "
          "«tiktok» (conectar TikTok) · «métricas» (estadísticas de la semana).")
+
+
+def _borrador_reciente(pendientes: dict) -> str | None:
+    """El borrador en espera más reciente de las últimas 48 h (al que se aplica un mensaje suelto de Beto)."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    limite = (datetime.now(ZoneInfo(config.ZONA_HORARIA)) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M")
+    en_espera = [(d.get("creado", ""), pid) for pid, d in pendientes.items()
+                 if d.get("estado") == "esperando" and d.get("creado", "") >= limite]
+    return max(en_espera)[1] if en_espera else None
 
 
 def _ficha_de(respuesta_a: int | None, pendientes: dict) -> str | None:
@@ -264,7 +274,16 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 acciones.append({"accion": "respaldo"})
             elif texto.lower() in ("/start", "start"):
                 continue
+            elif texto and (reciente := _borrador_reciente(pend)):
+                # Mensaje suelto (sin «Responder»): va al borrador en espera más reciente, p. ej. el que salió de un
+                # documento que Beto guardó en Drive (regla de Beto del 8 dic de 2026: que se atiendan sus solicitudes).
+                titulo = (pend[reciente].get("publicacion") or {}).get("titulo") or reciente
+                _responder(f"✅ Recibido. Lo aplico al borrador más reciente («{titulo[:80]}»); la nueva versión "
+                           "llega en 1 a 3 minutos. Si era para otro, responde a su ficha.", m.get("message_id"))
+                acciones.append({"accion": "reh", "id": reciente, "indicaciones": texto})
             else:
+                if texto:
+                    _bitacora("tú", f"(mensaje sin borrador) {texto}")
                 _responder(AYUDA, m.get("message_id"))
     estado.guardar("telegram", tg)
     for a in acciones:
