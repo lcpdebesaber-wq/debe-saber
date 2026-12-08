@@ -5377,7 +5377,7 @@
   },
   "20261208-121048r1213": {
     "creado": "2026-12-08T12:13-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 824,
     "publicacion": {
       "titulo_interno": "Iniciativa en el Senado: penas para contadores y profesionales afines en hechos de corrupción (arts. 39, 40 y 41)",
@@ -5549,6 +5549,7 @@
       "texto_archivo": "estado/pdfs/drvc3b5ad2f32ef.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-08-iniciativa-ley-general-delitos-corrupcion-contadores.md)"
-    }
+    },
+    "programado_para": "2026-12-08T13:00-06:00"
   }
 }

@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T12:12-06:00",
-    "d": "bot",
-    "x": "El borrador 20261201-120720 ya estaba en estado «publicado»."
-  },
-  {
-    "t": "2026-12-01T12:14-06:00",
-    "d": "tú",
-    "x": "tt 20261201-120720|priv|SELF_ONLY"
-  },
-  {
-    "t": "2026-12-01T12:14-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T12:14-06:00",
-    "d": "tú",
-    "x": "tt 20261201-120720|publicar"
-  },
-  {
     "t": "2026-12-01T12:14-06:00",
     "d": "bot",
     "x": "🎵 PUBLICAR EN TIKTOK"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-08T12:13-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
+  },
+  {
+    "t": "2026-12-08T12:14-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-08T12:14-06:00",
+    "d": "tú",
+    "x": "pub 20261208-121048r1213"
+  },
+  {
+    "t": "2026-12-08T12:14-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-08T12:14-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Iniciativa en el Senado: penas para contadores y profesionales afines en hechos de corrupción (arts. 39, 40 y 41)»"
   }
 ]
