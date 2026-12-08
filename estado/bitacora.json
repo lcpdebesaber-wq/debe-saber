@@ -2,11 +2,6 @@
   {
     "t": "2026-12-01T09:37-06:00",
     "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-01-0930-revision.md))"
-  },
-  {
-    "t": "2026-12-01T09:37-06:00",
-    "d": "bot",
     "x": "📰 Noticia de tu carpeta: «SAT: Oficina Móvil, 44 módulos en 43 municipios (30 nov - 6 dic 2026)». Se publica sola, sin aprobación, hoy a las 10:06."
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-08T00:32-06:00",
     "d": "tú",
     "x": "tts 20261207-120258r1228"
+  },
+  {
+    "t": "2026-12-08T00:40-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261207-103746x lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]
