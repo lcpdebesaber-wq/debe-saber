@@ -2,16 +2,6 @@
   {
     "t": "2026-12-01T11:30-06:00",
     "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-01T11:30-06:00",
-    "d": "tú",
-    "x": "drvno c24852b2ebc5"
-  },
-  {
-    "t": "2026-12-01T11:30-06:00",
-    "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
   },
   {
@@ -1998,5 +1988,15 @@
     "t": "2026-12-08T08:27-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo»"
+  },
+  {
+    "t": "2026-12-08T08:28-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-08T08:28-06:00",
+    "d": "tú",
+    "x": "tts 20261208-071518r0825"
   }
 ]
