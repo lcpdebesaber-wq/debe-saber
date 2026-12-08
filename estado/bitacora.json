@@ -2,26 +2,6 @@
   {
     "t": "2026-12-01T09:41-06:00",
     "d": "bot",
-    "x": "🗑 Descartando…"
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "tú",
-    "x": "des 20261201-093714"
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "tú",
-    "x": "reh 20261201-093714 En la última hoja una palabra no se ve"
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "bot",
     "x": "El borrador 20261201-093714 ya estaba en estado «programado»."
   },
   {
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-08T07:16-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
+  },
+  {
+    "t": "2026-12-08T07:17-06:00",
+    "d": "bot",
+    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-08T07:17-06:00",
+    "d": "tú",
+    "x": "reh 20261208-071518"
+  },
+  {
+    "t": "2026-12-08T07:19-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-08T07:19-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
   }
