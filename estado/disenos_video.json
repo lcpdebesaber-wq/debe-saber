@@ -90,6 +90,13 @@
       "apertura": "oscuro",
       "entrada": "pop",
       "ciclo": 0
+    },
+    {
+      "id": "20261208-071518",
+      "fecha": "2026-12-08 07:15",
+      "apertura": "salviac",
+      "entrada": "deslizar",
+      "ciclo": 1
     }
   ]
 }
