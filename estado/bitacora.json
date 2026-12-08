@@ -1,11 +1,6 @@
 [
   {
     "t": "2026-12-01T09:41-06:00",
-    "d": "bot",
-    "x": "El borrador 20261201-093714 ya estaba en estado «programado»."
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
     "d": "tú",
     "x": "tt 20261201-093626|priv|SELF_ONLY"
   },
@@ -1996,6 +1991,11 @@
   },
   {
     "t": "2026-12-08T07:51-06:00",
+    "d": "bot",
+    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-08T08:00-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
   }
