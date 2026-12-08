@@ -4245,7 +4245,7 @@
   },
   "20261207-103746x": {
     "creado": "2026-12-07T10:38-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 705,
     "publicacion": {
       "tipo": "paso",
