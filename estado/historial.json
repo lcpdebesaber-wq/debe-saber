@@ -537,6 +537,27 @@
       "ig_media_id": "17954292312344354",
       "permalink": "https://www.instagram.com/p/DgqTjZmCRxQ/",
       "ig_reel_id": "18134583034911208"
+    },
+    {
+      "id": "20261208-071518r0825",
+      "fecha": "2026-12-08T08:27-06:00",
+      "tipo": "cambio",
+      "tema": "iva immex retorno virtual",
+      "titulo": "SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo",
+      "fuentes": [
+        {
+          "nombre": "SAT, 07/12/2026 — Tarjeta informativa 14 (SCJN, Contradicción de criterios 8/2025, maquiladoras/IMMEX e IVA)",
+          "url": "https://www.gob.mx/sat/prensa/tarjeta-informativa-442584"
+        },
+        {
+          "nombre": "SCJN, 07/12/2026 — Comunicado No. 171/2026",
+          "url": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8595"
+        }
+      ],
+      "ig_media_id": "18124004825276007",
+      "permalink": "https://www.instagram.com/p/DgsN2apDUS5/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18118773824334155"
     }
   ],
   "fuentes_vistas": [
@@ -649,7 +670,8 @@
     "antes de contratar a tu primer empleado",
     "primeros pasos ante el SAT si vas a emprender: RFC, régimen y e.firma",
     "salario mínimo 2027",
-    "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?"
+    "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?",
+    "iva immex retorno virtual"
   ],
   "urls_vistas": [
     "canaldelcongreso.gob.mx/noticias/10384",
