@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "tú",
-    "x": "tt 20261201-093626|priv|SELF_ONLY"
-  },
-  {
-    "t": "2026-12-01T09:41-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T09:42-06:00",
-    "d": "tú",
-    "x": "tt 20261201-093626|publicar"
-  },
-  {
-    "t": "2026-12-01T09:42-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
     "t": "2026-12-01T09:42-06:00",
     "d": "bot",
     "x": "🎵 PUBLICAR EN TIKTOK"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-08T08:00-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
+  },
+  {
+    "t": "2026-12-08T08:22-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261208-071518r0718»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-08T08:22-06:00",
+    "d": "tú",
+    "x": "reh 20261208-071518r0718 General de nuevo y explicalo mas"
+  },
+  {
+    "t": "2026-12-08T08:24-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-08T08:24-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
   }
 ]

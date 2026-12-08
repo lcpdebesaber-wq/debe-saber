@@ -104,6 +104,13 @@
       "apertura": "salvia",
       "entrada": "subir",
       "ciclo": 0
+    },
+    {
+      "id": "20261208-071518r0823",
+      "fecha": "2026-12-08 08:23",
+      "apertura": "lima",
+      "entrada": "pop",
+      "ciclo": 3
     }
   ]
 }

@@ -4738,7 +4738,7 @@
   },
   "20261208-071518r0718": {
     "creado": "2026-12-08T07:19-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 763,
     "publicacion": {
       "titulo_interno": "SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo",
@@ -4894,6 +4894,191 @@
         "02 · ¿Qué haces tú? · Si tu empresa opera con programa IMMEX y hace retorno virtual de mercancías, lo que se revisa es el criterio de la Corte y la Tarjeta informativa 14 del SAT.\nLa sentencia es la única versión oficial. · Dónde revisarlo · Comunicado 171/2026 (SCJN) y Tarjeta informativa 14 (SAT), en sus portales oficiales.",
         "La Corte fijó criterio sobre IVA en el retorno virtual; el SAT dice que no es impuesto nuevo ni aplica hacia atrás. · SCJN, Comunicado 171/2026 (7 dic 2026) y SAT, Tarjeta informativa 14 (7 dic 2026): Contradicción de criterios 8/2025"
       ]
+    },
+    "candidato": {
+      "id": "drv6c047baa95d7",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "SCJN, Contradicción de criterios 8/2025, maquiladoras/IMMEX e IVA",
+      "fecha": "08/12/2026",
+      "url": "https://www.gob.mx/sat/prensa/tarjeta-informativa-442584",
+      "texto_archivo": "estado/pdfs/drv6c047baa95d7.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-07-scjn-contradiccion-criterios-8-2025.md)"
+    }
+  },
+  "20261208-071518r0823": {
+    "creado": "2026-12-08T08:24-06:00",
+    "estado": "esperando",
+    "mensaje_id": 777,
+    "publicacion": {
+      "titulo_interno": "SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo",
+      "tema": "iva immex retorno virtual",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "La Corte fijó criterio de **IVA** para maquiladoras",
+          "subtitulo": "Retorno virtual de mercancías e IVA: lo que resolvió la SCJN y lo que aclaró el SAT"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "La Corte fijó criterio sobre la **retención** del IVA en el retorno virtual de mercancías.\nTradúcelo: retención es descontar el IVA al pagar y entregarlo al SAT.\nLa Corte dijo que ese retorno al extranjero también cuenta como introducción a México para efectos de esa retención.",
+          "recuadro_titulo": "En palabras simples",
+          "recuadro": "Para la retención del IVA, el retorno virtual de mercancías al extranjero se considera también una introducción a México."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué aclaró el SAT?",
+          "texto": "Ese mismo día, el SAT publicó su Tarjeta informativa 14.\nAhí aclara que **no es un impuesto nuevo**: se trata del criterio de la Corte sobre la retención del IVA.",
+          "recuadro_titulo": "Tradúcelo: retroactivo",
+          "recuadro": "Retroactivo es hacia atrás en el tiempo. La regla miscelánea de 2012 a 2018 ya no está vigente, así que no puede aplicarse de esa forma."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "**Maquiladoras** y empresas con programa IMMEX: el criterio se refiere a su operación",
+            "Quien hace retorno virtual de mercancías al extranjero: es la operación sobre la que la Corte fijó criterio",
+            "Quien interviene en la retención del IVA de esas operaciones"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Si tu empresa opera con programa IMMEX y hace retorno virtual de mercancías, lo que se revisa es el **criterio** de la Corte y la Tarjeta informativa 14 del SAT.\nEl comunicado de la Corte es un documento de divulgación: la sentencia es la única versión oficial.",
+          "recuadro_titulo": "Dónde revisarlo",
+          "recuadro": "Comunicado 171/2026 (SCJN) y Tarjeta informativa 14 (SAT), en sus portales oficiales."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La Corte fijó criterio sobre IVA en el retorno virtual; el SAT dice que no es impuesto nuevo ni aplica hacia atrás.",
+          "fuente": "SCJN, Comunicado 171/2026 (7 dic 2026) y SAT, Tarjeta informativa 14 (7 dic 2026): Contradicción de criterios 8/2025"
+        }
+      ],
+      "caption": "La Corte fijó criterio sobre el IVA en el retorno virtual de mercancías. Te lo explicamos paso a paso.\n\n▪️ Qué resolvió: la SCJN resolvió la Contradicción de criterios 8/2025 el 7 de diciembre de 2026.\n▪️ Su criterio: el retorno virtual de mercancías al extranjero también implica su introducción a México para efectos de la retención del IVA. Tradúcelo: la retención es descontar el IVA al pagar y entregarlo al SAT.\n▪️ Qué dijo el SAT: ese mismo día publicó su Tarjeta informativa 14 y aclaró que no es un impuesto nuevo.\n▪️ Qué significa «no hacia atrás»: la regla miscelánea de 2012 a 2018 ya no está vigente, por lo que no puede aplicarse de forma retroactiva (hacia atrás en el tiempo).\n▪️ A quién se refiere: a maquiladoras y empresas con programa IMMEX, y a quien interviene en la retención del IVA de esas operaciones.\n▪️ Ojo: el comunicado de la SCJN es un documento de divulgación; la sentencia es la única versión oficial.\n\n📌 Fuente: SAT, Tarjeta informativa 14 (SCJN, Contradicción de criterios 8/2025, maquiladoras/IMMEX e IVA): https://www.gob.mx/sat/prensa/tarjeta-informativa-442584\n📌 Fuente: SCJN, Comunicado No. 171/2026: https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8595\n\n💬 ¿Tu empresa opera con programa IMMEX o con retorno virtual de mercancías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#IVA",
+        "#SCJN",
+        "#IMMEX",
+        "#Maquiladoras",
+        "#ComercioExterior",
+        "#Fiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "SAT, 07/12/2026 — Tarjeta informativa 14 (SCJN, Contradicción de criterios 8/2025, maquiladoras/IMMEX e IVA)",
+          "url": "https://www.gob.mx/sat/prensa/tarjeta-informativa-442584"
+        },
+        {
+          "nombre": "SCJN, 07/12/2026 — Comunicado No. 171/2026",
+          "url": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8595"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La Corte fijó criterio sobre la retención del IVA en operaciones de retorno virtual de mercancías",
+          "respaldo": "La Corte fijó criterio sobre la retención del IVA en operaciones de retorno virtual de mercancías."
+        },
+        {
+          "afirmacion": "El retorno virtual al extranjero también cuenta como introducción a México para la retención del IVA",
+          "respaldo": "El retorno virtual de mercancías al extranjero también implica su introducción a México para efectos de la retención del IVA."
+        },
+        {
+          "afirmacion": "El SAT aclara que no es un impuesto nuevo",
+          "respaldo": "Aclara que no es un impuesto nuevo"
+        },
+        {
+          "afirmacion": "La regla miscelánea de 2012 a 2018 ya no está vigente y no se aplica hacia atrás",
+          "respaldo": "la regla miscelánea de 2012 a 2018 ya no está vigente, por lo que no puede aplicarse retroactivamente."
+        },
+        {
+          "afirmacion": "Resuelto por el Pleno el 7 de diciembre de 2026; el SAT publicó su tarjeta el mismo día",
+          "respaldo": "Resuelta en sesión de Pleno el 7 de diciembre de 2026. / El SAT publicó el mismo 7 de diciembre de 2026 su Tarjeta informativa 14"
+        },
+        {
+          "afirmacion": "La sentencia es la única versión oficial",
+          "respaldo": "el comunicado de la SCJN es documento de divulgación; la sentencia es la única versión oficial."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) La fecha de publicación del encabezado (08/12/2026) difiere de la fecha de resolución y de la tarjeta del SAT (07/12/2026); en los slides se usa 7 dic. 2) La fuente no trae fecha de entrada en vigor ni fecha límite, por eso la portada va sin cifra y no se pidió ninguna acción con plazo. 3) La fuente no define 'retorno virtual', 'IMMEX', 'contradicción de criterios' ni quién retiene el IVA; no se explicaron para no inventar. Conviene consultar la sentencia. 4) La traducción de 'retención' (slide 1 y caption) es una definición general, no viene de la fuente; confirmar o quitar. 5) La traducción de 'retroactivo' como 'hacia atrás en el tiempo' es un significado general del término que sí usa la fuente; no se agregó ningún alcance concreto (periodos u operaciones afectadas). 6) Para explicar más se agregó un slide (¿Qué aclaró el SAT?) separando lo que resolvió la Corte de lo que aclaró el SAT, solo con datos del borrador y sus citas de verificación; la frase 'se trata del criterio de la Corte sobre la retención del IVA' es una lectura del contexto de la tarjeta, verificar contra el texto. 7) Los perfiles del slide de 'A quién le afecta' se derivan del título (maquiladoras/IMMEX) y del tema del criterio; la fuente no justifica perfiles como RESICO o vendedores por redes. 8) El comunicado de la SCJN es documento de divulgación; verificar contra la sentencia antes de aprobar. 9) El último slide no lleva 'Antes del' porque no hay fecha ni trámite.",
+      "pregunta_cierre": "¿Tu empresa opera con programa IMMEX o con retorno virtual de mercancías?",
+      "sello_fuente": "SCJN · 07 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Criterio sobre operaciones IMMEX; no cambia trámites de quien empieza un negocio.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "08/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Criterio sobre operaciones IMMEX; no cambia trámites de quien empieza un negocio.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "La Corte fijó criterio de **IVA** para maquiladoras",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué cambió?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué aclaró el SAT?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿A quién le afecta?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué haces tú?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "La Corte fijó criterio sobre IVA en el retorno virtual; el SAT dice que no es impuesto nuevo ni aplica hacia atrás.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+          "etiqueta": ""
+        }
+      ],
+      "textos_alt": [
+        "La Corte fijó criterio de IVA para maquiladoras · Retorno virtual de mercancías e IVA: lo que resolvió la SCJN y lo que aclaró el SAT",
+        "01 · ¿Qué cambió? · La Corte fijó criterio sobre la retención del IVA en el retorno virtual de mercancías.\nTradúcelo: retención es descontar el IVA al pagar y entregarlo al SAT.\nLa Corte dijo que ese retorno al extranjero también cuenta como introducción a México para efectos de esa retención. · En palabras simples · Para la retención del IVA, el retorno virtual de mercancías al extranjero se considera también una introducción a México.",
+        "02 · ¿Qué aclaró el SAT? · Ese mismo día, el SAT publicó su Tarjeta informativa 14.\nAhí aclara que no es un impuesto nuevo: se trata del criterio de la Corte sobre la retención del IVA. · Tradúcelo: retroactivo · Retroactivo es hacia atrás en el tiempo. La regla miscelánea de 2012 a 2018 ya no está vigente, así que no puede aplicarse de esa forma.",
+        "¿A quién le afecta? · Maquiladoras y empresas con programa IMMEX: el criterio se refiere a su operación · Quien hace retorno virtual de mercancías al extranjero: es la operación sobre la que la Corte fijó criterio · Quien interviene en la retención del IVA de esas operaciones",
+        "03 · ¿Qué haces tú? · Si tu empresa opera con programa IMMEX y hace retorno virtual de mercancías, lo que se revisa es el criterio de la Corte y la Tarjeta informativa 14 del SAT.\nEl comunicado de la Corte es un documento de divulgación: la sentencia es la única versión oficial. · Dónde revisarlo · Comunicado 171/2026 (SCJN) y Tarjeta informativa 14 (SAT), en sus portales oficiales.",
+        "La Corte fijó criterio sobre IVA en el retorno virtual; el SAT dice que no es impuesto nuevo ni aplica hacia atrás. · SCJN, Comunicado 171/2026 (7 dic 2026) y SAT, Tarjeta informativa 14 (7 dic 2026): Contradicción de criterios 8/2025"
+      ],
+      "caption_final": "La Corte fijó criterio sobre el IVA en el retorno virtual de mercancías. Te lo explicamos paso a paso.\n\n▪️ Qué resolvió: la SCJN resolvió la Contradicción de criterios 8/2025 el 7 de diciembre de 2026.\n▪️ Su criterio: el retorno virtual de mercancías al extranjero también implica su introducción a México para efectos de la retención del IVA. Tradúcelo: la retención es descontar el IVA al pagar y entregarlo al SAT.\n▪️ Qué dijo el SAT: ese mismo día publicó su Tarjeta informativa 14 y aclaró que no es un impuesto nuevo.\n▪️ Qué significa «no hacia atrás»: la regla miscelánea de 2012 a 2018 ya no está vigente, por lo que no puede aplicarse de forma retroactiva (hacia atrás en el tiempo).\n▪️ A quién se refiere: a maquiladoras y empresas con programa IMMEX, y a quien interviene en la retención del IVA de esas operaciones.\n▪️ Ojo: el comunicado de la SCJN es un documento de divulgación; la sentencia es la única versión oficial.\n\n📌 Fuente: SAT, Tarjeta informativa 14 (SCJN, Contradicción de criterios 8/2025, maquiladoras/IMMEX e IVA): https://www.gob.mx/sat/prensa/tarjeta-informativa-442584\n📌 Fuente: SCJN, Comunicado No. 171/2026: https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8595\n\n💬 ¿Tu empresa opera con programa IMMEX o con retorno virtual de mercancías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #IVA #SCJN #IMMEX #Maquiladoras #ComercioExterior #Fiscal #DebeSaber",
+      "id": "20261208-071518r0823",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "8 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "reel": "reel.mp4"
     },
     "candidato": {
       "id": "drv6c047baa95d7",
