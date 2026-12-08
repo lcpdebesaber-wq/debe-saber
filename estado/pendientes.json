@@ -5094,7 +5094,7 @@
   },
   "20261208-071518r0825": {
     "creado": "2026-12-08T08:26-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 787,
     "publicacion": {
       "titulo_interno": "SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo",
@@ -5275,6 +5275,7 @@
       "texto_archivo": "estado/pdfs/drv6c047baa95d7.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-07-scjn-contradiccion-criterios-8-2025.md)"
-    }
+    },
+    "programado_para": "2026-12-08T13:00-06:00"
   }
 }

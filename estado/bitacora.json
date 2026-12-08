@@ -7,26 +7,6 @@
   {
     "t": "2026-12-01T10:09-06:00",
     "d": "tú",
-    "x": "drvno 518eaf4480ab"
-  },
-  {
-    "t": "2026-12-01T10:09-06:00",
-    "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-01T10:09-06:00",
-    "d": "tú",
-    "x": "drvno daf9a7b70fc0"
-  },
-  {
-    "t": "2026-12-01T10:09-06:00",
-    "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-01T10:09-06:00",
-    "d": "tú",
     "x": "drvno 108fefe785d6"
   },
   {
@@ -1998,5 +1978,25 @@
     "t": "2026-12-08T08:26-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
+    "d": "tú",
+    "x": "pub 20261208-071518r0825"
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-08T08:26-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclara que no es impuesto nuevo»"
   }
 ]
