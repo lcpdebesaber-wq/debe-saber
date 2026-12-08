@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-49",
   "lote": {
-    "fecha": "2026-12-07",
-    "id": "msgbatch_01PLLQPgejQF47EohDmjdZoQ",
-    "estado": "recogido",
+    "fecha": "2026-12-08",
+    "id": "msgbatch_01KayeCxwE5kEcpKbxCyLRjF",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?",
-        "fecha": "2026-12-07"
+        "tipo": "en_corto",
+        "tema": "qué régimen fiscal te conviene si empiezas un negocio",
+        "fecha": "2026-12-08"
       }
     }
   },
