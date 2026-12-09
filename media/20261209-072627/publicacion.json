@@ -1,0 +1,166 @@
+{
+  "titulo_interno": "IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 31/12/2026",
+  "tema": "marcanet 2.0",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Marcanet 2.0: un **solo buscador** de marcas del IMPI",
+      "subtitulo": "Marcanet, Marcia y ClasNiza se unen en una plataforma con inteligencia artificial",
+      "cifra": "31",
+      "unidad": "de diciembre"
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Fecha límite",
+      "cifra": "31",
+      "unidad": "de diciembre",
+      "texto": "Hasta esa fecha conviven la versión anterior y **Marcanet 2.0**; el 1 de enero de 2027 se prevé la migración definitiva."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien va a elegir nombre o **marca** para su negocio: cambia el buscador del IMPI",
+        "Quien usa Marcanet, Marcia o ClasNiza: dejan de estar disponibles el 31 de dic. de 2026",
+        "Quien guarda enlaces anteriores: la dirección definitiva prevista es marcanet.impi.gob.mx"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "Si te aplica, tienes hasta el **31 de diciembre de 2026** para usar la versión actual de Marcanet, Marcia y ClasNiza.\nMarcanet 2.0 ya está disponible en marcanet2.impi.gob.mx y convive con la versión anterior.",
+      "recuadro_titulo": "Antes del",
+      "recuadro": "31 de diciembre de 2026 · marcanet2.impi.gob.mx. Migración definitiva prevista: 1 de enero de 2027."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "La versión actual del buscador funciona hasta el 31 de diciembre de 2026; desde el 1 de enero de 2027 se prevé usar solo Marcanet 2.0.",
+      "fuente": "IMPI (Gobierno de México), presentación del 17/11/2026: «IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial»"
+    }
+  ],
+  "caption": "Tres buscadores de marcas del IMPI se convierten en uno solo.\n\nEl IMPI presentó Marcanet 2.0, un buscador de marcas con inteligencia artificial.\nReúne en una sola plataforma las búsquedas de Marcanet, Marcia y ClasNiza.\nYa está disponible en marcanet2.impi.gob.mx y convive con la versión anterior hasta el 31 de diciembre de 2026.\nPara el 1 de enero de 2027 se prevé la migración definitiva a marcanet.impi.gob.mx.\nTradúcelo: «migración» es el paso del sistema anterior al nuevo.\n\n📌 Fuente: IMPI, «IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial» https://www.gob.mx/impi/prensa/impi-presenta-marcanet-2-0-nuevo-buscador-de-marcas-con-inteligencia-artificial?state=published\n\n💬 ¿Ya buscaste si el nombre de tu negocio ya existe como marca? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#PropiedadIndustrial",
+    "#Marcas",
+    "#Emprendedores",
+    "#InteligenciaArtificial",
+    "#NuevosNegocios",
+    "#Mexico",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "IMPI, 17/11/2026 — IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial",
+      "url": "https://www.gob.mx/impi/prensa/impi-presenta-marcanet-2-0-nuevo-buscador-de-marcas-con-inteligencia-artificial?state=published"
+    },
+    {
+      "nombre": "IMPI, 09/12/2026 — Aviso en el sistema actual: Marcanet, Marcia y ClasNiza",
+      "url": "https://acervomarcas.impi.gob.mx:8181/"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Marcanet 2.0 reúne las búsquedas de Marcanet, Marcia y ClasNiza en una sola plataforma",
+      "respaldo": "El nuevo buscador de marcas homologa las búsquedas de los sistemas de Marcanet, Marcia y ClassNiza en una sola plataforma."
+    },
+    {
+      "afirmacion": "La versión actual se puede usar hasta el 31 de diciembre de 2026",
+      "respaldo": "Fecha límite de uso de la versión actual: 31 de diciembre de 2026."
+    },
+    {
+      "afirmacion": "Marcanet 2.0 ya está disponible y convive con la versión anterior hasta el 31/12/2026",
+      "respaldo": "La nueva plataforma está disponible en https://marcanet2.impi.gob.mx/ y convivirá con la versión anterior hasta el 31 de diciembre de 2026."
+    },
+    {
+      "afirmacion": "Se prevé la migración definitiva el 1 de enero de 2027 a marcanet.impi.gob.mx",
+      "respaldo": "A partir del 1 de enero de 2027, se prevé la migración definitiva a https://marcanet.impi.gob.mx/."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) La fuente escribe «ClassNiza» en el comunicado y «ClasNiza» en el aviso; en los slides se usó «ClasNiza» (confirmar grafía oficial). 2) El aviso dice que los sistemas «dejarán de estar disponibles a partir del 31 de diciembre de 2026» y a la vez que esa es la fecha límite de uso; los slides usan el 31 de diciembre como último día de uso. Confirmar el día exacto. 3) La fuente no define quién usa estos buscadores ni pide un trámite; los perfiles del slide 3 se infieren de que es un buscador de marcas (quien elige nombre/marca) y de quienes ya usan los sistemas actuales. 4) La URL oficial recibida lleva puerto (:8181) y la fecha de publicación (09/12/2026) difiere de la de presentación (17/11/2026); verificar ambas ligas. 5) El texto trae una línea interna («Verificado el 8 de diciembre… a petición de Beto») que no se usó en el contenido. 6) La migración definitiva se describe como «prevista», no confirmada.",
+  "pregunta_cierre": "¿Ya buscaste si el nombre de tu negocio ya existe como marca?",
+  "sello_fuente": "IMPI · 17 nov 2026",
+  "accion_para_quien_empieza": "si",
+  "razon_accion": "Cambia la plataforma para buscar marcas; la versión actual termina el 31 de diciembre.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "09/12/2026",
+  "caption_final": "Tres buscadores de marcas del IMPI se convierten en uno solo.\n\nEl IMPI presentó Marcanet 2.0, un buscador de marcas con inteligencia artificial.\nReúne en una sola plataforma las búsquedas de Marcanet, Marcia y ClasNiza.\nYa está disponible en marcanet2.impi.gob.mx y convive con la versión anterior hasta el 31 de diciembre de 2026.\nPara el 1 de enero de 2027 se prevé la migración definitiva a marcanet.impi.gob.mx.\nTradúcelo: «migración» es el paso del sistema anterior al nuevo.\n\n📌 Fuente: IMPI, «IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial» https://www.gob.mx/impi/prensa/impi-presenta-marcanet-2-0-nuevo-buscador-de-marcas-con-inteligencia-artificial?state=published\n\n💬 ¿Ya buscaste si el nombre de tu negocio ya existe como marca? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #PropiedadIndustrial #Marcas #Emprendedores #InteligenciaArtificial #NuevosNegocios #Mexico #DebeSaber",
+  "id": "20261209-072627",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "9 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vas a registrar una *marca*?",
+      "etiqueta": "",
+      "voz": "¿Vas a registrar una marca? Ojo, el buscador del IMPI está cambiando."
+    },
+    {
+      "texto": "El IMPI lanza Marcanet 2.0: un *solo buscador* de marcas.",
+      "etiqueta": "NOVEDAD",
+      "voz": "El IMPI presenta Marcanet 2.0, un solo buscador de marcas con inteligencia artificial."
+    },
+    {
+      "texto": "Une Marcanet, Marcia y ClasNiza en *una plataforma*.",
+      "etiqueta": "DATO",
+      "voz": "Marcanet, Marcia y ClasNiza se unen en una sola plataforma."
+    },
+    {
+      "texto": "Hasta el *31 de diciembre de 2026* conviven ambas versiones.",
+      "etiqueta": "FECHA",
+      "voz": "Hasta el treinta y uno de diciembre de dos mil veintiséis convive la versión anterior con Marcanet 2.0."
+    },
+    {
+      "texto": "Si vas a elegir *nombre o marca*, cambia el buscador del IMPI.",
+      "etiqueta": "OJO",
+      "voz": "Si vas a elegir nombre o marca para tu negocio, cambia el buscador del IMPI."
+    },
+    {
+      "texto": "Migración prevista: desde el 1 de enero de 2027, *solo Marcanet 2.0*.",
+      "etiqueta": "CAMBIO",
+      "voz": "Migración prevista: desde el primero de enero de dos mil veintisiete, solo Marcanet 2.0."
+    },
+    {
+      "texto": "Si te aplica: versión actual hasta el *31 de diciembre de 2026*.",
+      "etiqueta": "PASO 1",
+      "voz": "Si te aplica, la versión actual sirve hasta el treinta y uno de diciembre de dos mil veintiséis."
+    },
+    {
+      "texto": "Marcanet 2.0 ya está *disponible* y convive con la anterior.",
+      "etiqueta": "LISTO",
+      "voz": "Marcanet 2.0 ya está disponible y convive con la versión anterior."
+    },
+    {
+      "texto": "Guárdalo y síguenos para la *parte 2*.",
+      "etiqueta": "",
+      "voz": "Guárdalo y síguenos para la parte 2, nos vemos ahí."
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Marcanet 2.0: un solo buscador de marcas del IMPI · Marcanet, Marcia y ClasNiza se unen en una plataforma con inteligencia artificial · 31 · de diciembre",
+    "Fecha límite · 31 · de diciembre · Hasta esa fecha conviven la versión anterior y Marcanet 2.0; el 1 de enero de 2027 se prevé la migración definitiva.",
+    "¿A quién le afecta? · Quien va a elegir nombre o marca para su negocio: cambia el buscador del IMPI · Quien usa Marcanet, Marcia o ClasNiza: dejan de estar disponibles el 31 de dic. de 2026 · Quien guarda enlaces anteriores: la dirección definitiva prevista es marcanet.impi.gob.mx",
+    "01 · ¿Qué haces tú? · Si te aplica, tienes hasta el 31 de diciembre de 2026 para usar la versión actual de Marcanet, Marcia y ClasNiza.\nMarcanet 2.0 ya está disponible en marcanet2.impi.gob.mx y convive con la versión anterior. · Antes del · 31 de diciembre de 2026 · marcanet2.impi.gob.mx. Migración definitiva prevista: 1 de enero de 2027.",
+    "La versión actual del buscador funciona hasta el 31 de diciembre de 2026; desde el 1 de enero de 2027 se prevé usar solo Marcanet 2.0. · IMPI (Gobierno de México), presentación del 17/11/2026: «IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial»"
+  ]
+}

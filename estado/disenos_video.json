@@ -139,6 +139,13 @@
       "apertura": "oscuro",
       "entrada": "deslizar",
       "ciclo": 2
+    },
+    {
+      "id": "20261209-072627",
+      "fecha": "2026-12-09 07:26",
+      "apertura": "lima",
+      "entrada": "subir",
+      "ciclo": 1
     }
   ]
 }

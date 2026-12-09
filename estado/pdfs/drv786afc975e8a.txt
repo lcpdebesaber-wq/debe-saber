@@ -1,0 +1,16 @@
+# IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial
+
+Fuente oficial: Instituto Mexicano de la Propiedad Industrial (IMPI), Gobierno de México
+Liga oficial: https://www.gob.mx/impi/prensa/impi-presenta-marcanet-2-0-nuevo-buscador-de-marcas-con-inteligencia-artificial?state=published
+
+Fecha de presentación: 17 de noviembre de 2026
+
+- El nuevo buscador de marcas homologa las búsquedas de los sistemas de Marcanet, Marcia y ClassNiza en una sola plataforma.
+- La migración definitiva al nuevo buscador de marcas está prevista para el 1 de enero de 2027.
+- La nueva plataforma está disponible en https://marcanet2.impi.gob.mx/ y convivirá con la versión anterior hasta el 31 de diciembre de 2026.
+- A partir del 1 de enero de 2027, se prevé la migración definitiva a https://marcanet.impi.gob.mx/.
+
+Aviso en el sistema actual del IMPI: Marcanet, Marcia y ClasNiza dejarán de estar disponibles a partir del 31 de diciembre de 2026. Fecha límite de uso de la versión actual: 31 de diciembre de 2026.
+Liga del aviso: https://acervomarcas.impi.gob.mx:8181/
+
+Verificado el 8 de diciembre de 2026 a petición de Beto.
