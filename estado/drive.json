@@ -103,6 +103,10 @@
     "1kWEhV9s7brBE-cXzfU8BMP1tWym8GhlD": {
       "nombre": "2026-12-08-impi-marcanet-2-0.md",
       "visto": "2026-12-08T17:21-06:00"
+    },
+    "1_u7LHTwND_jIzeAg5llOKpbAxZVO0hy0": {
+      "nombre": "2026-12-09-0630-revision.md",
+      "visto": "2026-12-09T07:24-06:00"
     }
   },
   "noticias": [
@@ -139,7 +143,9 @@
     "3e7741aa9bd9",
     "6c047baa95d7",
     "c3b5ad2f32ef",
-    "786afc975e8a"
+    "786afc975e8a",
+    "8f51bd183d30",
+    "d627fdf99830"
   ],
   "ultima_hora": "2026-12-01T12:07-06:00"
 }
