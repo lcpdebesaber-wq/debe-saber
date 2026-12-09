@@ -633,6 +633,30 @@
       "ig_media_id": "18071570666623239",
       "permalink": "https://www.instagram.com/p/Dgus9Qejl-7/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261209-120605",
+      "fecha": "2026-12-09T13:01-06:00",
+      "tipo": "paso",
+      "tema": "cómo emitir tu primera factura en el portal del SAT",
+      "titulo": "Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CFDI 4.0)",
+      "fuentes": [
+        {
+          "nombre": "SAT — Servicio de facturación CFDI versión 4.0 (Portal de trámites y servicios)",
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/75169/servicio-de-facturacion-cfdi-version-4.0-(vigente-a-partir-del-1-de-enero-de-2022)"
+        },
+        {
+          "nombre": "SAT — Servicio gratuito Genera tu factura, Versión 4.0, Manual de usuario (abril 2022)",
+          "url": "https://www.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461175192578&ssbinary=true"
+        },
+        {
+          "nombre": "SAT — Dónde puedo emitir una factura (minisitio Factura)",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/emite_dondepuedoemitarunafactura.htm"
+        }
+      ],
+      "ig_media_id": "17950935954365487",
+      "permalink": "https://www.instagram.com/p/DgvSBmzoCWU/",
+      "ig_reel_id": "17921123313557950"
     }
   ],
   "fuentes_vistas": [
@@ -754,7 +778,8 @@
     "ley anticorrupción contadores",
     "marcanet 2.0",
     "transparencia de precios en plataformas digitales",
-    "ley de servicios de salud imss-bienestar"
+    "ley de servicios de salud imss-bienestar",
+    "cómo emitir tu primera factura en el portal del SAT"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
