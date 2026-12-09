@@ -5478,5 +5478,187 @@
       "razon": "noticia de tu carpeta (2026-12-09-0630-revision.md)"
     },
     "programado_para": "2026-12-10T13:00-06:00"
+  },
+  "20261209-073350": {
+    "creado": "2026-12-09T07:34-06:00",
+    "estado": "esperando",
+    "mensaje_id": 874,
+    "publicacion": {
+      "titulo_interno": "Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)",
+      "tema": "ley de servicios de salud imss-bienestar",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "El Senado aprobó la ley de salud del **IMSS-Bienestar**",
+          "subtitulo": "Ya la aprobaron Diputados y Senado, pero todavía no es ley vigente."
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "El 8 de diciembre de 2026 el Senado **aprobó** la Ley de Servicios de Salud del IMSS-Bienestar. Antes solo la había aprobado Diputados.\nSe envió al Ejecutivo Federal. Aún no es ley vigente: falta que se promulgue y se publique.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Promulgar: que el Ejecutivo la firme y ordene su publicación para que pueda aplicarse."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien tiene o empieza un negocio: hoy nada cambia, la ley aún no está vigente",
+            "Estudiantes de derecho: caso real del paso de una ley por Diputados, Senado y Ejecutivo",
+            "Quien sigue el tema de servicios de salud del IMSS-Bienestar: es la materia de esta ley"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Por ahora es un proyecto aprobado, **no una ley vigente**.\nSi quieres saber si te aplica, lo que conviene revisar es si se promulga y se publica, y qué dice el texto final en la fuente oficial."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Aprobada en el Senado, pero **aún no es ley vigente**: falta promulgación y publicación.",
+          "fuente": "Senado de la República, 09/12/2026 — «Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar»"
+        }
+      ],
+      "caption": "El Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar, pero todavía no es ley vigente.\n\n• Se aprobó el 8 de diciembre de 2026.\n• En lo general, la votación fue de 76 a 36; en lo particular, de 75 a 36.\n• Antes solo estaba aprobada en Diputados.\n• Ya se envió al Ejecutivo Federal.\n• Para que sea vigente falta su promulgación y publicación.\n\n📌 Fuente: Senado de la República, 09/12/2026 — «Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar». https://www.senado.gob.mx/66/gaceta_del_senado/documento/165536\n\n💬 ¿Ya sabes en qué paso del proceso está una ley antes de que te toque cumplirla? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Senado",
+        "#ProcesoLegislativo",
+        "#SaludPublica",
+        "#Derecho",
+        "#Legislacion",
+        "#Mexico",
+        "#Estudiantes",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Senado de la República, 09/12/2026 — Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar",
+          "url": "https://www.senado.gob.mx/66/gaceta_del_senado/documento/165536"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El Senado aprobó la ley el 8 de diciembre de 2026",
+          "respaldo": "Aprobación en el Senado el 8 de diciembre de 2026"
+        },
+        {
+          "afirmacion": "Votación 76-36 en lo general y 75-36 en lo particular",
+          "respaldo": "en lo general 76-36 y en lo particular de los artículos reservados 75-36"
+        },
+        {
+          "afirmacion": "Se envió al Ejecutivo Federal",
+          "respaldo": "Remitida al Ejecutivo Federal para efectos del artículo 72 constitucional"
+        },
+        {
+          "afirmacion": "Antes solo la había aprobado Diputados",
+          "respaldo": "antes solo estaba aprobada en Diputados"
+        },
+        {
+          "afirmacion": "Aún no es ley vigente: falta promulgación y publicación",
+          "respaldo": "aún no es ley vigente, falta promulgación y publicación"
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "La fuente no trae fecha de entrada en vigor ni contenido de la ley; por eso la portada no lleva cifra y el slide 2 usa layout «punto». El Senado no aparece en la lista de fuentes autorizadas del sistema; confirmar que se acepta como fuente oficial. La notación «76-36» se interpretó como votos a favor y en contra; confirmar en la Gaceta. El slide 3 evita atribuir efectos concretos a negocios o empleadores porque la fuente no los describe. La traducción de «promulgar» es explicación general, no viene de la fuente. Verificar en el DOF si ya se publicó antes de aprobar.",
+      "pregunta_cierre": "¿Ya sabes en qué paso del proceso está una ley antes de que te toque cumplirla?",
+      "sello_fuente": "Senado · 09 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Aún no es ley vigente y no cambia trámites de un negocio.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "09/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Aún no es ley vigente y no cambia trámites de un negocio.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+      ],
+      "caption_final": "El Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar, pero todavía no es ley vigente.\n\n• Se aprobó el 8 de diciembre de 2026.\n• En lo general, la votación fue de 76 a 36; en lo particular, de 75 a 36.\n• Antes solo estaba aprobada en Diputados.\n• Ya se envió al Ejecutivo Federal.\n• Para que sea vigente falta su promulgación y publicación.\n\n📌 Fuente: Senado de la República, 09/12/2026 — «Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar». https://www.senado.gob.mx/66/gaceta_del_senado/documento/165536\n\n💬 ¿Ya sabes en qué paso del proceso está una ley antes de que te toque cumplirla? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Senado #ProcesoLegislativo #SaludPublica #Derecho #Legislacion #Mexico #Estudiantes #DebeSaber",
+      "id": "20261209-073350",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "9 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salvia",
+        "entrada": "subir",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Ya es ley la salud del *IMSS-Bienestar*?",
+          "etiqueta": "",
+          "voz": "¿Ya es ley la salud del IMSS-Bienestar? Aquí te lo explicamos."
+        },
+        {
+          "texto": "El Senado *aprobó* la Ley de Servicios de Salud del IMSS-Bienestar.",
+          "etiqueta": "DATO",
+          "voz": "El Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar."
+        },
+        {
+          "texto": "Antes, solo la había aprobado *Diputados*.",
+          "etiqueta": "OJO",
+          "voz": "Antes de eso, solo la había aprobado la Cámara de Diputados."
+        },
+        {
+          "texto": "Ahora se envió al *Ejecutivo Federal*.",
+          "etiqueta": "PASO 2",
+          "voz": "Ahora se envió al Ejecutivo Federal para su promulgación."
+        },
+        {
+          "texto": "*Promulgar*: que el Ejecutivo la firme y ordene su publicación.",
+          "etiqueta": "TRADÚCELO",
+          "voz": "Promulgar significa que el Ejecutivo la firme y ordene su publicación."
+        },
+        {
+          "texto": "Aún no es *ley vigente*: falta promulgarla y publicarla.",
+          "etiqueta": "CLAVE",
+          "voz": "Aún no es ley vigente. Falta que se promulgue y se publique."
+        },
+        {
+          "texto": "Si tienes o empiezas un negocio: *hoy nada cambia*.",
+          "etiqueta": "AFECTA",
+          "voz": "Si tienes o empiezas un negocio, hoy nada cambia."
+        },
+        {
+          "texto": "Para estudiantes de derecho: el *paso de una ley* por tres etapas.",
+          "etiqueta": "EJEMPLO",
+          "voz": "Para estudiantes de derecho, es un caso real del paso de una ley por tres etapas."
+        },
+        {
+          "texto": "Guárdalo y síguenos. Consulta la *fuente oficial*.",
+          "etiqueta": "",
+          "voz": "Guárdalo y síguenos. Y consulta siempre la fuente oficial."
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "El Senado aprobó la ley de salud del IMSS-Bienestar · Ya la aprobaron Diputados y Senado, pero todavía no es ley vigente.",
+        "01 · ¿Qué cambió? · El 8 de diciembre de 2026 el Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar. Antes solo la había aprobado Diputados.\nSe envió al Ejecutivo Federal. Aún no es ley vigente: falta que se promulgue y se publique. · Tradúcelo · Promulgar: que el Ejecutivo la firme y ordene su publicación para que pueda aplicarse.",
+        "¿A quién le afecta? · Quien tiene o empieza un negocio: hoy nada cambia, la ley aún no está vigente · Estudiantes de derecho: caso real del paso de una ley por Diputados, Senado y Ejecutivo · Quien sigue el tema de servicios de salud del IMSS-Bienestar: es la materia de esta ley",
+        "02 · ¿Qué haces tú? · Por ahora es un proyecto aprobado, no una ley vigente.\nSi quieres saber si te aplica, lo que conviene revisar es si se promulga y se publica, y qué dice el texto final en la fuente oficial.",
+        "Aprobada en el Senado, pero aún no es ley vigente: falta promulgación y publicación. · Senado de la República, 09/12/2026 — «Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar»"
+      ]
+    },
+    "candidato": {
+      "id": "drv8f51bd183d30",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar",
+      "fecha": "09/12/2026",
+      "url": "https://www.senado.gob.mx/66/gaceta_del_senado/documento/165536",
+      "texto_archivo": "estado/pdfs/drv8f51bd183d30.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-09-0630-revision.md)"
+    }
   }
 }

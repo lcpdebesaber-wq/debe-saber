@@ -153,6 +153,13 @@
       "apertura": "blanco",
       "entrada": "deslizar",
       "ciclo": 3
+    },
+    {
+      "id": "20261209-073350",
+      "fecha": "2026-12-09 07:33",
+      "apertura": "salvia",
+      "entrada": "subir",
+      "ciclo": 0
     }
   ]
 }
