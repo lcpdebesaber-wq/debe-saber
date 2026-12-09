@@ -1,26 +1,6 @@
 [
   {
     "t": "2026-12-02T07:28-06:00",
-    "d": "tú",
-    "x": "tt 20261202-072458|priv|SELF_ONLY"
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
-    "d": "tú",
-    "x": "tt 20261202-072458|publicar"
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
     "d": "bot",
     "x": "🎵 PUBLICAR EN TIKTOK"
   },
@@ -1998,5 +1978,25 @@
     "t": "2026-12-09T12:07-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · PASO"
+  },
+  {
+    "t": "2026-12-09T12:49-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-09T12:49-06:00",
+    "d": "tú",
+    "x": "pub 20261209-120605"
+  },
+  {
+    "t": "2026-12-09T12:49-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-09T12:49-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CFDI 4.0)»"
   }
 ]

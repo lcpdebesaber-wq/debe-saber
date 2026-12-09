@@ -5206,7 +5206,7 @@
   },
   "20261209-120605": {
     "creado": "2026-12-09T12:07-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 894,
     "publicacion": {
       "titulo_interno": "Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CFDI 4.0)",
@@ -5421,6 +5421,7 @@
         "Con el servicio gratuito del SAT obtienes tu factura electrónica sellada: un archivo XML y su versión impresa. · SAT, Servicio de facturación CFDI versión 4.0, Portal de trámites y servicios (sat.gob.mx)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-09T13:00-06:00"
   }
 }
