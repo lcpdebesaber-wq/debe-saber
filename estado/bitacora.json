@@ -1,16 +1,6 @@
 [
   {
     "t": "2026-12-02T07:28-06:00",
-    "d": "bot",
-    "x": "Esa noticia ya no está en espera (quizá ya la respondiste)."
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
-    "d": "bot",
-    "x": "🗑 Descartado. No se publicará."
-  },
-  {
-    "t": "2026-12-02T07:28-06:00",
     "d": "tú",
     "x": "tt 20261202-072458|priv|SELF_ONLY"
   },
@@ -1998,5 +1988,15 @@
     "t": "2026-12-09T07:38-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)»"
+  },
+  {
+    "t": "2026-12-09T07:44-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-09T07:44-06:00",
+    "d": "tú",
+    "x": "tts 20261209-073350"
   }
 ]
