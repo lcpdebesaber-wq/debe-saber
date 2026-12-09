@@ -72,76 +72,76 @@
     "medido": "2026-12-08T07:06-06:00"
   },
   "18082704401757641": {
-    "reach": 19,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
-    "views": 78,
+    "views": 87,
     "total_interactions": 2,
     "pub": "20261201-081436",
     "formato": "carrusel",
     "fecha": "2026-12-01T08:16-06:00",
     "titulo": "SHCP: finanzas públicas y deuda pública a octubre de 2026 (Comunicado 97)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "17877977046650402": {
-    "reach": 20,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
-    "views": 65,
+    "views": 71,
     "total_interactions": 0,
     "pub": "20261201-093626",
     "formato": "carrusel",
     "fecha": "2026-12-01T09:40-06:00",
     "titulo": "SCJN: el SAT puede presumir ingresos por depósitos bancarios que no coincidan con la contabilidad (RA 2/2026)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "18351846019248222": {
-    "reach": 19,
+    "reach": 20,
     "saved": 0,
     "shares": 0,
-    "views": 24,
+    "views": 30,
     "total_interactions": 0,
     "pub": "20261201-093626",
     "formato": "reel",
     "fecha": "2026-12-01T09:40-06:00",
     "titulo": "SCJN: el SAT puede presumir ingresos por depósitos bancarios que no coincidan con la contabilidad (RA 2/2026)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "18127342427472596": {
-    "reach": 20,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
-    "views": 68,
+    "views": 75,
     "total_interactions": 2,
     "pub": "20261201-120720",
     "formato": "carrusel",
     "fecha": "2026-12-01T12:09-06:00",
     "titulo": "SHCP: séptima operación de refinanciamiento de deuda pública en el mercado local 2026 (Comunicado 98)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "18111094121578831": {
-    "reach": 28,
+    "reach": 32,
     "saved": 0,
     "shares": 0,
-    "views": 111,
+    "views": 124,
     "total_interactions": 3,
     "pub": "20261201-125219",
     "formato": "carrusel",
     "fecha": "2026-12-01T12:54-06:00",
     "titulo": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "18116634329129553": {
-    "reach": 19,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
-    "views": 33,
+    "views": 36,
     "total_interactions": 1,
     "pub": "20261201-125219",
     "formato": "reel",
     "fecha": "2026-12-01T12:54-06:00",
     "titulo": "SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)",
-    "medido": "2026-12-03T07:02-06:00"
+    "medido": "2026-12-09T07:07-06:00"
   },
   "18139315243669114": {
     "reach": 28,
@@ -442,5 +442,41 @@
     "fecha": "2026-12-06T12:01-06:00",
     "titulo": "Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)",
     "medido": "2026-12-08T07:06-06:00"
+  },
+  "18113237852343785": {
+    "reach": 21,
+    "saved": 0,
+    "shares": 0,
+    "views": 75,
+    "total_interactions": 0,
+    "pub": "20261207-093634",
+    "formato": "carrusel",
+    "fecha": "2026-12-07T09:40-06:00",
+    "titulo": "Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+5.0%)",
+    "medido": "2026-12-09T07:07-06:00"
+  },
+  "17954292312344354": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "views": 50,
+    "total_interactions": 0,
+    "pub": "20261207-120258r1228",
+    "formato": "carrusel",
+    "fecha": "2026-12-07T14:38-06:00",
+    "titulo": "Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)",
+    "medido": "2026-12-09T07:07-06:00"
+  },
+  "18134583034911208": {
+    "reach": 63,
+    "saved": 0,
+    "shares": 0,
+    "views": 116,
+    "total_interactions": 0,
+    "pub": "20261207-120258r1228",
+    "formato": "reel",
+    "fecha": "2026-12-07T14:38-06:00",
+    "titulo": "Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)",
+    "medido": "2026-12-09T07:07-06:00"
   }
 }
