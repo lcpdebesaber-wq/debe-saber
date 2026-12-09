@@ -5138,7 +5138,7 @@
   },
   "20261209-072627": {
     "creado": "2026-12-09T07:27-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 843,
     "publicacion": {
       "titulo_interno": "IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 31/12/2026",
@@ -5316,7 +5316,8 @@
       "texto_archivo": "estado/pdfs/drv786afc975e8a.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-08-impi-marcanet-2-0.md)"
-    }
+    },
+    "programado_para": "2026-12-09T13:00-06:00"
   },
   "20261209-072825": {
     "creado": "2026-12-09T07:29-06:00",

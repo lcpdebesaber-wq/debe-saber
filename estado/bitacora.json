@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T12:57-06:00",
-    "d": "tú",
-    "x": "tt 20261201-125219|publicar"
-  },
-  {
-    "t": "2026-12-01T12:57-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T12:57-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T23:38-06:00",
-    "d": "bot",
-    "x": "⌛ El borrador 20261201-093714 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
-  },
-  {
     "t": "2026-12-02T07:16-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-02-0630-revision.md):"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-09T07:29-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-09-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "tú",
+    "x": "pub 20261209-072627"
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 31/12/2026»"
   }
 ]
