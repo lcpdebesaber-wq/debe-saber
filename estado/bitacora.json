@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-01T12:54-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-01T12:54-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «SAT habilita simulador de la Declaración Anual 2026 para personas morales (1-31 dic 2026)»"
-  },
-  {
-    "t": "2026-12-01T12:57-06:00",
-    "d": "tú",
-    "x": "tt 20261201-125219|priv|SELF_ONLY"
-  },
-  {
-    "t": "2026-12-01T12:57-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
     "t": "2026-12-01T12:57-06:00",
     "d": "tú",
     "x": "tt 20261201-125219|publicar"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-09T07:27-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-08-impi-marcanet-2-0.md))"
+  },
+  {
+    "t": "2026-12-09T07:27-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-09T07:27-06:00",
+    "d": "tú",
+    "x": "drvsi d627fdf99830"
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-09T07:29-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-09-0630-revision.md))"
   }
 ]
