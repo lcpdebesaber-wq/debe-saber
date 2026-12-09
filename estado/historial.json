@@ -579,6 +579,27 @@
       "permalink": "https://www.instagram.com/p/DgsoCoejStk/",
       "fuente_comentada": true,
       "ig_reel_id": "17876570457644399"
+    },
+    {
+      "id": "20261209-072627",
+      "fecha": "2026-12-09T07:31-06:00",
+      "tipo": "cambio",
+      "tema": "marcanet 2.0",
+      "titulo": "IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 31/12/2026",
+      "fuentes": [
+        {
+          "nombre": "IMPI, 17/11/2026 — IMPI presenta Marcanet 2.0, nuevo buscador de marcas con inteligencia artificial",
+          "url": "https://www.gob.mx/impi/prensa/impi-presenta-marcanet-2-0-nuevo-buscador-de-marcas-con-inteligencia-artificial?state=published"
+        },
+        {
+          "nombre": "IMPI, 09/12/2026 — Aviso en el sistema actual: Marcanet, Marcia y ClasNiza",
+          "url": "https://acervomarcas.impi.gob.mx:8181/"
+        }
+      ],
+      "ig_media_id": "18381927454246415",
+      "permalink": "https://www.instagram.com/p/DgusOKvocti/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17886537954536315"
     }
   ],
   "fuentes_vistas": [
@@ -696,7 +717,8 @@
     "salario mínimo 2027",
     "vendo por catálogo (Avon, Jafra, Betterware…): ¿pago impuestos?",
     "iva immex retorno virtual",
-    "ley anticorrupción contadores"
+    "ley anticorrupción contadores",
+    "marcanet 2.0"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
