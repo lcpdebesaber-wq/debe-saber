@@ -1,9 +1,0 @@
-Comunicado del SAT, 30 de noviembre de 2026.
-
-El SAT desplegará 44 módulos de su programa Oficina Móvil en 43 municipios de 23 estados, del 30 de noviembre al 6 de diciembre, para atender a 7,050 personas y realizar 15,191 trámites sin cita: inscripción al RFC, generación y renovación de la e.firma, Constancia de Situación Fiscal y orientación fiscal. Horario general: lunes a jueves de 9:00 a 17:00 horas y viernes de 9:00 a 15:00 horas; las ubicaciones y horarios de cada sede se consultan en el Portal del SAT.
-
-Por qué importa para un contador: útil para avisar a clientes que necesitan RFC, e.firma o Constancia de Situación Fiscal sin cita esta semana.
-
-Fuente oficial: https://www.gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios
-
-Documento oficial: ~/workspace/goals/noticias-fiscales-y-contables-diarias/files/2026-12-01-oficinas-moviles-sat.pdf (PDF del comunicado del SAT, 5 páginas)
