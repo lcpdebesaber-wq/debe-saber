@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T07:16-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-02-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-02T07:16-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-02-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-02T07:16-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (….pdf):"
-  },
-  {
-    "t": "2026-12-02T07:16-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (….pdf):"
-  },
-  {
     "t": "2026-12-02T07:20-06:00",
     "d": "bot",
     "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-09T07:29-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 31/12/2026»"
+  },
+  {
+    "t": "2026-12-09T07:30-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-09T07:30-06:00",
+    "d": "tú",
+    "x": "pub 20261209-072825"
+  },
+  {
+    "t": "2026-12-09T07:30-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-09T07:30-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Diputados aprueba adición al art. 76 Bis de la LFPC (transparencia de precios en plataformas digitales) y la turna al Senado»"
   }
 ]
