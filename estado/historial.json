@@ -617,6 +617,22 @@
       "permalink": "https://www.instagram.com/p/DgusYEnIb2I/",
       "fuente_comentada": true,
       "ig_reel_id": "17932276044441502"
+    },
+    {
+      "id": "20261209-073350",
+      "fecha": "2026-12-09T07:37-06:00",
+      "tipo": "cambio",
+      "tema": "ley de servicios de salud imss-bienestar",
+      "titulo": "Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)",
+      "fuentes": [
+        {
+          "nombre": "Senado de la República, 09/12/2026 — Senado aprobó la Ley de Servicios de Salud del IMSS-Bienestar",
+          "url": "https://www.senado.gob.mx/66/gaceta_del_senado/documento/165536"
+        }
+      ],
+      "ig_media_id": "18071570666623239",
+      "permalink": "https://www.instagram.com/p/Dgus9Qejl-7/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -737,7 +753,8 @@
     "iva immex retorno virtual",
     "ley anticorrupción contadores",
     "marcanet 2.0",
-    "transparencia de precios en plataformas digitales"
+    "transparencia de precios en plataformas digitales",
+    "ley de servicios de salud imss-bienestar"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
