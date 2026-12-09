@@ -1,51 +1,6 @@
 [
   {
     "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "👀 Vista previa para TikTok"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "🎵 PUBLICAR EN TIKTOK"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «DOF 02/12/2026 – Disposiciones sobre redes de medios de disposición: topes a cuotas de intercambio»"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "bot",
-    "x": "🗑 Descartando…"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "tú",
-    "x": "drvsi 39bc93ce2daa"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
-    "d": "tú",
-    "x": "drvno 3498034b88dc"
-  },
-  {
-    "t": "2026-12-02T07:27-06:00",
     "d": "tú",
     "x": "drvno 3498034b88dc"
   },
@@ -1998,5 +1953,50 @@
     "t": "2026-12-09T07:34-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-09-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-09T07:35-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-09T07:35-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-09T07:35-06:00",
+    "d": "tú",
+    "x": "tts 20261209-072627"
+  },
+  {
+    "t": "2026-12-09T07:35-06:00",
+    "d": "tú",
+    "x": "reh 20261209-072825 Haz el video de nuevo, no explica nada"
+  },
+  {
+    "t": "2026-12-09T07:35-06:00",
+    "d": "bot",
+    "x": "El borrador 20261209-072825 ya estaba en estado «publicado»."
+  },
+  {
+    "t": "2026-12-09T07:36-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-09T07:36-06:00",
+    "d": "tú",
+    "x": "pub 20261209-073350"
+  },
+  {
+    "t": "2026-12-09T07:36-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-09T07:36-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)»"
   }
 ]

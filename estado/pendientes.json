@@ -5481,7 +5481,7 @@
   },
   "20261209-073350": {
     "creado": "2026-12-09T07:34-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 874,
     "publicacion": {
       "titulo_interno": "Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)",
@@ -5659,6 +5659,7 @@
       "texto_archivo": "estado/pdfs/drv8f51bd183d30.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-09-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-09T13:00-06:00"
   }
 }
