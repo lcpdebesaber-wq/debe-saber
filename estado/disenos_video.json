@@ -160,6 +160,13 @@
       "apertura": "salvia",
       "entrada": "subir",
       "ciclo": 0
+    },
+    {
+      "id": "20261209-120605",
+      "fecha": "2026-12-09 12:06",
+      "apertura": "oscuro",
+      "entrada": "pop",
+      "ciclo": 1
     }
   ]
 }
