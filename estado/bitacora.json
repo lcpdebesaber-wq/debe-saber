@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T11:14-06:00",
-    "d": "tú",
-    "x": "drvno eaf3994cf81a"
-  },
-  {
-    "t": "2026-12-02T12:01-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-02T12:01-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · EN_CORTO"
-  },
-  {
-    "t": "2026-12-02T12:07-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-02T12:07-06:00",
     "d": "tú",
     "x": "pub 20261202-120039"
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-10T07:24-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-10T07:26-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-10T07:26-06:00",
+    "d": "tú",
+    "x": "reh 20261210-072028r0723 Vuelve a hacer l noticia en en que cambio y a quien le afecta muestra una postura no te centres en los grupos que pones sin cambios la noticia puede afectar la inversión y eso"
+  },
+  {
+    "t": "2026-12-10T07:28-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-10T07:28-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
   }
