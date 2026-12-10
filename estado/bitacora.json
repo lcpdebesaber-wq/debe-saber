@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-02T09:30-06:00",
-    "d": "bot",
-    "x": "👍 Ok, esa no se publica."
-  },
-  {
-    "t": "2026-12-02T09:30-06:00",
-    "d": "tú",
-    "x": "drvno f6631682e944"
-  },
-  {
     "t": "2026-12-02T09:31-06:00",
     "d": "bot",
     "x": "✅ Historia aprobada."
@@ -1996,6 +1986,16 @@
   },
   {
     "t": "2026-12-10T07:20-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-10T07:21-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-10T07:21-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
   }

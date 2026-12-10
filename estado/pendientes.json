@@ -5291,5 +5291,185 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-10-0630-revision.md)"
     }
+  },
+  "20261210-072028": {
+    "creado": "2026-12-10T07:21-06:00",
+    "estado": "esperando",
+    "mensaje_id": 918,
+    "publicacion": {
+      "titulo_interno": "SHCP: S&P ratifica la calificación crediticia de México (Comunicado 101)",
+      "tema": "calificación crediticia",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "S&P ratificó la calificación crediticia de México",
+          "subtitulo": "Sin cambio de obligaciones para contribuyentes"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "La calificadora S&P **ratificó** la calificación crediticia de México: la confirmó tal como estaba.\nAdemás, mejoró sus perspectivas de crecimiento económico del país.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Calificación crediticia: nota que indica qué tan probable es que un gobierno pague sus deudas."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien vende por redes o tiene un negocio: sus obligaciones fiscales **siguen igual**",
+            "Personas físicas con actividad empresarial y RESICO: no hay cambio de obligaciones",
+            "Quien contrata a su primer empleado: esta noticia no cambia sus obligaciones"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Esta noticia no implica ningún trámite ni pago nuevo: las obligaciones de los contribuyentes **no cambian**.\nQuien quiera más detalle puede leer el comunicado completo en el sitio de la SHCP.",
+          "recuadro_titulo": "Dónde leerlo",
+          "recuadro": "gob.mx/shcp, Comunicado No. 101"
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "No hay trámite nuevo: **S&P** ratificó la calificación de México y las obligaciones siguen igual.",
+          "fuente": "SHCP, Comunicado No. 101, 9 dic 2026: «SHCP: S&P ratificó la calificación crediticia de México»"
+        }
+      ],
+      "caption": "S&P ratificó la calificación crediticia de México, y tus obligaciones no cambian.\n\nLo esencial:\n• La SHCP informó que S&P confirmó la calificación crediticia del país.\n• También mejoró sus perspectivas de crecimiento económico.\n• Calificación crediticia = nota sobre qué tan probable es que un gobierno pague sus deudas.\n• No hay cambio de obligaciones para contribuyentes.\n\n📌 Fuente: SHCP, Comunicado No. 101 (9 de diciembre de 2026), «SHCP: S&P ratificó la calificación crediticia de México». https://www.gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico\n\n💬 ¿Ya sabes qué obligaciones fiscales tiene tu negocio hoy? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberSHCP",
+        "#Contabilidad",
+        "#FinanzasPublicas",
+        "#Economia",
+        "#Mexico",
+        "#CalificacionCrediticia",
+        "#NoticiasFiscales",
+        "#Contaduria",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "SHCP, 09/12/2026 — Comunicado No. 101: «SHCP: S&P ratificó la calificación crediticia de México»",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "S&P ratificó la calificación crediticia de México",
+          "respaldo": "S&P ratifica la calificación crediticia de México"
+        },
+        {
+          "afirmacion": "S&P mejoró sus perspectivas de crecimiento económico",
+          "respaldo": "mejora sus perspectivas de crecimiento económico"
+        },
+        {
+          "afirmacion": "Las obligaciones de los contribuyentes no cambian",
+          "respaldo": "Sin cambio de obligaciones para contribuyentes."
+        },
+        {
+          "afirmacion": "Comunicado No. 101 de la SHCP, 9 de diciembre de 2026",
+          "respaldo": "Comunicado No. 101 de la SHCP, 9 de diciembre de 2026."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "La ficha indica publicación el 10/12/2026 y el comunicado está fechado el 9 de diciembre de 2026; en el sello y la fuente se usó la fecha del comunicado. La fuente no trae el nivel de la calificación ni la perspectiva de la deuda, así que no se incluyeron. Se explicó 'calificación crediticia' como definición general, no tomada de la fuente. Los perfiles del slide 3 se basan solo en 'sin cambio de obligaciones para contribuyentes'.",
+      "pregunta_cierre": "¿Ya sabes qué obligaciones fiscales tiene tu negocio hoy?",
+      "sello_fuente": "SHCP · 09 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es una noticia de calificación crediticia y no cambia obligaciones de contribuyentes.",
+      "tipo": "cambio",
+      "origen": "SHCP",
+      "fecha_fuente": "10/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es una noticia de calificación crediticia y no cambia obligaciones de contribuyentes.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+      ],
+      "caption_final": "S&P ratificó la calificación crediticia de México, y tus obligaciones no cambian.\n\nLo esencial:\n• La SHCP informó que S&P confirmó la calificación crediticia del país.\n• También mejoró sus perspectivas de crecimiento económico.\n• Calificación crediticia = nota sobre qué tan probable es que un gobierno pague sus deudas.\n• No hay cambio de obligaciones para contribuyentes.\n\n📌 Fuente: SHCP, Comunicado No. 101 (9 de diciembre de 2026), «SHCP: S&P ratificó la calificación crediticia de México». https://www.gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico\n\n💬 ¿Ya sabes qué obligaciones fiscales tiene tu negocio hoy? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #FinanzasPublicas #Economia #Mexico #CalificacionCrediticia #NoticiasFiscales #Contaduria #DebeSaber",
+      "id": "20261210-072028",
+      "portada": {
+        "clase": "novedad",
+        "tag": "SHCP",
+        "num": "10 dic",
+        "hashtag": "#DebeSaberSHCP"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "pop",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tu negocio *cambia* con esta *noticia*?",
+          "etiqueta": "",
+          "voz": "¿Tu negocio cambia con esta noticia fiscal? Te lo explico en menos de un minuto."
+        },
+        {
+          "texto": "S&P *ratificó* la calificación de México.",
+          "etiqueta": "QUÉ PASÓ",
+          "voz": "La calificadora S&P ratificó la calificación crediticia de México: la confirmó tal como estaba."
+        },
+        {
+          "texto": "*Calificación crediticia*: qué tan probable es que un gobierno pague sus deudas.",
+          "etiqueta": "TRADÚCELO",
+          "voz": "La calificación crediticia es una nota que indica qué tan probable es que un gobierno pague sus deudas."
+        },
+        {
+          "texto": "Además, mejoró sus perspectivas de *crecimiento económico*.",
+          "etiqueta": "MEJORA",
+          "voz": "Además, la calificadora mejoró sus perspectivas de crecimiento económico del país."
+        },
+        {
+          "texto": "Quien vende por redes: sus obligaciones *siguen igual*.",
+          "etiqueta": "¿A QUIÉN?",
+          "voz": "Si vendes por redes sociales, tus obligaciones fiscales siguen igual."
+        },
+        {
+          "texto": "Personas físicas con actividad empresarial y RESICO: *sin cambios*.",
+          "etiqueta": "RESICO",
+          "voz": "Si tienes actividad empresarial en el régimen RESICO, tampoco hay cambios en tus obligaciones."
+        },
+        {
+          "texto": "No hay *trámite nuevo* ni pago adicional.",
+          "etiqueta": "OJO",
+          "voz": "No hay ningún trámite nuevo ni pago adicional por esta noticia."
+        },
+        {
+          "texto": "Lee el *Comunicado No. 101* de la SHCP.",
+          "etiqueta": "FUENTE",
+          "voz": "El comunicado completo está en el sitio de la SHCP, con el número 101."
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para la parte 2.",
+          "etiqueta": "LISTO",
+          "voz": "Guárdalo y síguenos para la parte dos, en la que seguiremos con más novedades."
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "S&P ratificó la calificación crediticia de México · Sin cambio de obligaciones para contribuyentes",
+        "01 · ¿Qué cambió? · La calificadora S&P ratificó la calificación crediticia de México: la confirmó tal como estaba.\nAdemás, mejoró sus perspectivas de crecimiento económico del país. · Tradúcelo · Calificación crediticia: nota que indica qué tan probable es que un gobierno pague sus deudas.",
+        "¿A quién le afecta? · Quien vende por redes o tiene un negocio: sus obligaciones fiscales siguen igual · Personas físicas con actividad empresarial y RESICO: no hay cambio de obligaciones · Quien contrata a su primer empleado: esta noticia no cambia sus obligaciones",
+        "02 · ¿Qué haces tú? · Esta noticia no implica ningún trámite ni pago nuevo: las obligaciones de los contribuyentes no cambian.\nQuien quiera más detalle puede leer el comunicado completo en el sitio de la SHCP. · Dónde leerlo · gob.mx/shcp, Comunicado No. 101",
+        "No hay trámite nuevo: S&P ratificó la calificación de México y las obligaciones siguen igual. · SHCP, Comunicado No. 101, 9 dic 2026: «SHCP: S&P ratificó la calificación crediticia de México»"
+      ]
+    },
+    "candidato": {
+      "id": "drv2d1afa55a79c",
+      "origen": "SHCP",
+      "organismo": "",
+      "titulo": "SHCP: S&P ratificó la calificación crediticia de México",
+      "fecha": "10/12/2026",
+      "url": "https://www.gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico",
+      "texto_archivo": "estado/pdfs/drv2d1afa55a79c.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-10-0630-revision.md)"
+    }
   }
 }
