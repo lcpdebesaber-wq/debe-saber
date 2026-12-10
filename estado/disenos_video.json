@@ -181,6 +181,13 @@
       "apertura": "blanco",
       "entrada": "pop",
       "ciclo": 0
+    },
+    {
+      "id": "20261210-071859r0722",
+      "fecha": "2026-12-10 07:22",
+      "apertura": "salviac",
+      "entrada": "subir",
+      "ciclo": 3
     }
   ]
 }

@@ -373,6 +373,14 @@
       "salida": 11839,
       "busquedas": 0,
       "usd": 0.0656
+    },
+    "ajustar": {
+      "llamadas": 1,
+      "entrada": 3576,
+      "cache": 871,
+      "salida": 3691,
+      "busquedas": 0,
+      "usd": 0.0442
     }
   }
 }

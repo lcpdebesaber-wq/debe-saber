@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T09:31-06:00",
-    "d": "bot",
-    "x": "✅ Historia aprobada."
-  },
-  {
-    "t": "2026-12-02T09:31-06:00",
-    "d": "tú",
-    "x": "hok h20261202-093004"
-  },
-  {
-    "t": "2026-12-02T09:31-06:00",
-    "d": "bot",
-    "x": "✅ Aprobada. Sale hoy a las 19:00."
-  },
-  {
-    "t": "2026-12-02T09:44-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-02-0930-revision.md):"
-  },
-  {
     "t": "2026-12-02T09:45-06:00",
     "d": "bot",
     "x": "👍 Ok, esa no se publica."
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-10T07:21-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-10T07:22-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-10T07:22-06:00",
+    "d": "tú",
+    "x": "reh 20261210-071859 Quita los *"
+  },
+  {
+    "t": "2026-12-10T07:23-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-10T07:23-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
   }
