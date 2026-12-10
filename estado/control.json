@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-49",
   "lote": {
-    "fecha": "2026-12-09",
-    "id": "msgbatch_015SXKyFbLX1ofbPzHV9Af46",
-    "estado": "recogido",
+    "fecha": "2026-12-10",
+    "id": "msgbatch_01XBfV7yENEE5qqSTnqpo5gA",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "paso",
-        "tema": "cómo emitir tu primera factura en el portal del SAT",
-        "fecha": "2026-12-09"
+        "tipo": "error",
+        "tema": "no activar el buzón tributario",
+        "fecha": "2026-12-10"
       }
     }
   },
