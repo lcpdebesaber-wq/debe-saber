@@ -5474,7 +5474,7 @@
   },
   "20261210-071859r0722": {
     "creado": "2026-12-10T07:23-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 927,
     "publicacion": {
       "titulo_interno": "Senado aprueba con cambios la reforma de seguros de gastos médicos y la devuelve a Diputados",
@@ -6002,7 +6002,7 @@
   },
   "20261210-072028r0729": {
     "creado": "2026-12-10T07:30-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 952,
     "publicacion": {
       "titulo_interno": "SHCP: S&P ratifica la calificación crediticia de México (Comunicado No. 101)",
