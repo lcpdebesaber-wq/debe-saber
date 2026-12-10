@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-02T12:40-06:00",
-    "d": "tú",
-    "x": "pdf  …,_adicionan_y_derogan_diversas.pdf"
-  },
-  {
-    "t": "2026-12-02T12:41-06:00",
-    "d": "bot",
-    "x": "✅ No encontré publicaciones previas de «DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento Interior del Instituto Mexicano del Seguro Social.». Preparo el carrus"
-  },
-  {
     "t": "2026-12-02T12:42-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-10T07:32-06:00",
     "d": "bot",
     "x": "🗑 Descartado. No se publicará."
+  },
+  {
+    "t": "2026-12-10T12:10-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-10T12:10-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · ERROR"
   }
 ]

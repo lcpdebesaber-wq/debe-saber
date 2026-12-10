@@ -5860,5 +5860,204 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-10-0630-revision.md)"
     }
+  },
+  "20261210-120938": {
+    "creado": "2026-12-10T12:10-06:00",
+    "estado": "esperando",
+    "mensaje_id": 965,
+    "publicacion": {
+      "titulo_interno": "Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)",
+      "tema": "no activar el buzón tributario",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "«Ya luego activo mi **buzón tributario**»",
+          "subtitulo": "Es una obligación del RFC y activarlo no cuesta nada",
+          "cifra": "$3,850",
+          "unidad": "de multa mínima"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Por qué pasa?",
+          "texto": "Suena igual «tener» el buzón que «activarlo», pero son cosas distintas. El Código dice que las personas físicas y morales inscritas en el RFC tienen un buzón **asignado**, y que deben habilitarlo y registrar sus medios de contacto.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Asignado: ya existe a tu nombre. Habilitado: ya lo activaste y registraste cómo avisarte."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué multa hay?",
+          "texto": "El Código considera infracción no habilitar el buzón o no mantener al día tus medios de contacto (art. 86-C). La **multa** va de $3,850 a $11,540 (art. 86-D).",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Infracción: incumplir una obligación fiscal. Medios de contacto: tu correo y tu celular."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Y mis notificaciones?",
+          "texto": "Si no lo habilitas o tus datos no sirven, el Código entiende que te opones a la notificación (art. 17-K). La autoridad puede entonces notificarte por **estrados** (art. 134, fracc. III).",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Estrados: publicar el documento en la página de las autoridades fiscales para darte por notificado."
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "¿Cómo se activa?",
+          "texto": "El SAT indica: entra a sat.gob.mx, elige Buzón Tributario e inicia sesión con Contraseña o e.firma. Llena el formulario con correo y celular, y **confírmalos** dentro de las 72 horas siguientes.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "e.firma: tu firma electrónica del SAT. Confirmar: dar clic al enlace del correo y capturar el código SMS."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Ya activado, ¿cuánto tiempo hay?",
+          "cifra": "3",
+          "unidad": "días",
+          "texto": "Tras el aviso a tu correo o celular, el Código da **3 días** para abrir el buzón; si no, se da por notificado al cuarto día (arts. 17-K y 134)."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Habilitar el buzón tributario es obligación del Código Fiscal; omitirlo es infracción con multa de $3,850 a $11,540.",
+          "fuente": "Código Fiscal de la Federación, arts. 17-K, 86-C, 86-D y 134 (texto vigente, última reforma DOF 09-04-2026)"
+        }
+      ],
+      "caption": "Activar el buzón tributario no es opcional 📬\n\nError común: dejarlo «para luego».\n• El Código Fiscal dice que las personas físicas y morales inscritas en el RFC tienen un buzón asignado y deben habilitarlo y registrar sus medios de contacto (art. 17-K).\n• No hacerlo es una infracción (art. 86-C) con multa de $3,850 a $11,540 (art. 86-D).\n• Si no lo habilitas, se entiende que te opones a la notificación y pueden notificarte por estrados (arts. 17-K y 134, fracc. III).\n• El SAT explica cómo activarlo en su minisitio de Buzón Tributario.\n\nTradúcelo: estrados = publicar el documento en la página de las autoridades fiscales para darte por notificado.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-K, 86-C, 86-D y 134 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | SAT, «Habilita o actualiza tu Buzón Tributario» — https://www.sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html\n\n💬 ¿Ya activaste tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberErrorComun",
+        "#Contabilidad",
+        "#BuzonTributario",
+        "#CodigoFiscal",
+        "#EducacionFiscal",
+        "#Emprendedores",
+        "#Contaduria",
+        "#ImpuestosMexico",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación (texto vigente, última reforma DOF 09-04-2026), arts. 17-K, 86-C, 86-D, 134 y 139",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Habilita o actualiza tu Buzón Tributario",
+          "url": "https://www.sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html"
+        },
+        {
+          "nombre": "SAT — Buzón Tributario: ¿quiénes deben habilitarlo? (preguntas frecuentes: multa, confirmación en 72 horas)",
+          "url": "http://omawww.sat.gob.mx/buzontributario/paginas/quienes_deben_habilitarlo.html?s=2025"
+        },
+        {
+          "nombre": "SAT — Ficha de trámite 245/CFF, Habilitación del buzón tributario y registro de mecanismos de comunicación como medios de contacto (trámite gratuito)",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/850580/Ficha_245_CFF.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Las personas físicas y morales inscritas en el RFC tienen un buzón tributario asignado",
+          "respaldo": "CFF art. 17-K: «Las personas físicas y morales inscritas en el registro federal de contribuyentes tendrán asignado un buzón tributario»"
+        },
+        {
+          "afirmacion": "Deben habilitar el buzón y registrar y mantener actualizados los medios de contacto",
+          "respaldo": "CFF art. 17-K, tercer párrafo: «los contribuyentes deberán habilitar el buzón tributario, registrar y mantener actualizados los medios de contacto»"
+        },
+        {
+          "afirmacion": "No habilitarlo o no mantener actualizados los medios de contacto es infracción",
+          "respaldo": "CFF art. 86-C: infracción el no habilitar el buzón tributario, no registrar o no mantener actualizados los medios de contacto"
+        },
+        {
+          "afirmacion": "Multa de $3,850 a $11,540",
+          "respaldo": "CFF art. 86-D: «se impondrá una multa de $3,850.00 a $11,540.00» (actualizada por RMF, compilada DOF 28-12-2025)"
+        },
+        {
+          "afirmacion": "Si no se habilita o los medios son erróneos, se entiende oposición a la notificación y puede notificarse por estrados",
+          "respaldo": "CFF art. 17-K, cuarto párrafo: se entenderá que se opone a la notificación y la autoridad podrá notificar conforme al art. 134, fracc. III; art. 134, fracc. III: notificación por estrados cuando la persona se oponga a la diligencia"
+        },
+        {
+          "afirmacion": "Tres días para abrir el buzón tras el aviso; si no, notificación realizada al cuarto día",
+          "respaldo": "CFF art. 17-K, segundo párrafo: consultarlo dentro de los tres días siguientes al aviso; art. 134, fracc. I: se tendrá por realizada al cuarto día"
+        },
+        {
+          "afirmacion": "Pasos: sat.gob.mx > Buzón Tributario > iniciar sesión con Contraseña o e.firma > formulario de medios de contacto (correo y celular)",
+          "respaldo": "SAT, minisitio Buzón Tributario: ingresa a sat.gob.mx, Buzón Tributario, Iniciar sesión, accede con Contraseña o e.firma; llena el formulario de medios de contacto"
+        },
+        {
+          "afirmacion": "Confirmar medios de contacto dentro de 72 horas",
+          "respaldo": "SAT, preguntas frecuentes y ficha 245/CFF: confirmar el medio de contacto en un lapso no mayor a 72 horas posteriores al registro"
+        },
+        {
+          "afirmacion": "Activarlo es gratuito",
+          "respaldo": "SAT, ficha 245/CFF: el trámite aparece como «Gratuito»"
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) La multa de $3,850–$11,540 viene del texto vigente del CFF en diputados.gob.mx (última reforma DOF 09-04-2026; la multa aparece actualizada y compilada hasta DOF 28-12-2025). Confirma que la RMF o el Anexo 5 de 2026 no la modifiquen. 2) El SAT (Comunicado 074-2024) dio prórroga hasta el 31-dic-2025 para habilitar el buzón y señaló excepciones a la obligación. No se mencionan en los slides. Conviene buscar si hay un comunicado posterior. 3) El art. 17-H Bis, fracc. VIII (restricción temporal del CSD por medios de contacto incorrectos o no auténticos) no se incluyó porque no equivale a «no activar». Si se quiere ligar con facturación, revisar el alcance. 4) Los pasos y las 72 horas vienen de páginas del SAT (omawww y ficha 245/CFF). Verifica que el minisitio siga igual. 5) La portada no sigue el patrón «Facturar con…» porque el tema no es de facturación.",
+      "pregunta_cierre": "¿Ya activaste tu Buzón Tributario?",
+      "sello_fuente": "CFF arts. 17-K y 86-D",
+      "tipo": "error",
+      "fecha_plan": "2026-12-10",
+      "caption_final": "Activar el buzón tributario no es opcional 📬\n\nError común: dejarlo «para luego».\n• El Código Fiscal dice que las personas físicas y morales inscritas en el RFC tienen un buzón asignado y deben habilitarlo y registrar sus medios de contacto (art. 17-K).\n• No hacerlo es una infracción (art. 86-C) con multa de $3,850 a $11,540 (art. 86-D).\n• Si no lo habilitas, se entiende que te opones a la notificación y pueden notificarte por estrados (arts. 17-K y 134, fracc. III).\n• El SAT explica cómo activarlo en su minisitio de Buzón Tributario.\n\nTradúcelo: estrados = publicar el documento en la página de las autoridades fiscales para darte por notificado.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-K, 86-C, 86-D y 134 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | SAT, «Habilita o actualiza tu Buzón Tributario» — https://www.sat.gob.mx/minisitio/BuzonTributario/habilita_actualiza.html\n\n💬 ¿Ya activaste tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Contabilidad #BuzonTributario #CodigoFiscal #EducacionFiscal #Emprendedores #Contaduria #ImpuestosMexico #DebeSaber",
+      "id": "20261210-120938",
+      "portada": {
+        "clase": "error",
+        "tag": "Error común",
+        "num": "#03",
+        "hashtag": "#DebeSaberErrorComun"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "«Ya luego activo mi **buzón tributario**»",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Por qué pasa?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Qué multa hay?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Y mis notificaciones?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "¿Cómo se activa?",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Habilitar el buzón tributario es obligación del Código Fiscal; omitirlo es infracción con multa de $3,850 a $11,540.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+          "etiqueta": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "«Ya luego activo mi buzón tributario» · Es una obligación del RFC y activarlo no cuesta nada · $3,850 · de multa mínima",
+        "01 · ¿Por qué pasa? · Suena igual «tener» el buzón que «activarlo», pero son cosas distintas. El Código dice que las personas físicas y morales inscritas en el RFC tienen un buzón asignado, y que deben habilitarlo y registrar sus medios de contacto. · Tradúcelo · Asignado: ya existe a tu nombre. Habilitado: ya lo activaste y registraste cómo avisarte.",
+        "02 · ¿Qué multa hay? · El Código considera infracción no habilitar el buzón o no mantener al día tus medios de contacto (art. 86-C). La multa va de $3,850 a $11,540 (art. 86-D). · Tradúcelo · Infracción: incumplir una obligación fiscal. Medios de contacto: tu correo y tu celular.",
+        "03 · ¿Y mis notificaciones? · Si no lo habilitas o tus datos no sirven, el Código entiende que te opones a la notificación (art. 17-K). La autoridad puede entonces notificarte por estrados (art. 134, fracc. III). · Tradúcelo · Estrados: publicar el documento en la página de las autoridades fiscales para darte por notificado.",
+        "04 · ¿Cómo se activa? · El SAT indica: entra a sat.gob.mx, elige Buzón Tributario e inicia sesión con Contraseña o e.firma. Llena el formulario con correo y celular, y confírmalos dentro de las 72 horas siguientes. · Tradúcelo · e.firma: tu firma electrónica del SAT. Confirmar: dar clic al enlace del correo y capturar el código SMS.",
+        "Ya activado, ¿cuánto tiempo hay? · 3 · días · Tras el aviso a tu correo o celular, el Código da 3 días para abrir el buzón; si no, se da por notificado al cuarto día (arts. 17-K y 134).",
+        "Habilitar el buzón tributario es obligación del Código Fiscal; omitirlo es infracción con multa de $3,850 a $11,540. · Código Fiscal de la Federación, arts. 17-K, 86-C, 86-D y 134 (texto vigente, última reforma DOF 09-04-2026)"
+      ]
+    },
+    "candidato": null
   }
 }
