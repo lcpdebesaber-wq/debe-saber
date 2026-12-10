@@ -167,6 +167,13 @@
       "apertura": "oscuro",
       "entrada": "pop",
       "ciclo": 1
+    },
+    {
+      "id": "20261210-071859",
+      "fecha": "2026-12-10 07:19",
+      "apertura": "lima",
+      "entrada": "deslizar",
+      "ciclo": 2
     }
   ]
 }

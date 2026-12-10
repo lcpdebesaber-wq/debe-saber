@@ -1,0 +1,147 @@
+{
+  "titulo_interno": "Senado aprueba con cambios la reforma de seguros de gastos médicos y la devuelve a Diputados",
+  "tema": "seguros de gastos médicos",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "**Senado** aprobó con cambios la reforma de seguros médicos",
+      "subtitulo": "Volvió a Diputados para revisar los cambios. Todavía no es ley."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "El **Senado** aprobó el 9 de diciembre de 2026, con cambios, un dictamen que reforma cinco leyes sobre seguros de gastos médicos.\nComo hubo cambios, volvió a Diputados para revisarlos. Todavía no es ley.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "En lo general: se vota el dictamen completo. En lo particular: se votan sus artículos y cambios."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien tiene o empieza un negocio y contrata gastos médicos: podría verse tocado",
+        "Quien tiene o contratará gastos médicos: se reforma la ley del contrato de seguro",
+        "Aseguradoras: se reforma la ley que regula a las instituciones de seguros"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "El dictamen está pendiente en Diputados y aún no es ley.\nSi te aplica, lo que corresponde revisar es el documento original y su **avance** en la Gaceta Parlamentaria.",
+      "recuadro_titulo": "Dónde revisar",
+      "recuadro": "Gaceta Parlamentaria de la Cámara de Diputados, número 7185-I-1."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Aún no es ley: el dictamen está pendiente en Diputados y su avance se consulta en la Gaceta Parlamentaria.",
+      "fuente": "Cámara de Diputados, Gaceta Parlamentaria, 10/12/2026: «Senado aprobó, con cambios, la reforma de seguros de gastos médicos»."
+    }
+  ],
+  "caption": "El Senado aprobó, con cambios, la reforma de seguros de gastos médicos, pero todavía no es ley.\n\nEl 9 de diciembre de 2026 aprobó el dictamen: 120 votos a favor en lo general; 80 a favor y 34 en contra en lo particular.\nReforma cinco leyes: Protección al Consumidor, Contrato de Seguro, Instituciones de Seguros y de Fianzas, Protección y Defensa al Usuario de Servicios Financieros y General de Salud.\nComo hubo cambios, regresó a la Cámara de Diputados esa misma noche (23:30 h) para que los revise.\nEstatus: pendiente en Diputados.\nTradúcelo: «en lo general» es votar el dictamen completo; «en lo particular», votar sus artículos.\n\n📌 Fuente: Cámara de Diputados, Gaceta Parlamentaria, 10/12/2026, «Senado aprobó, con cambios, la reforma de seguros de gastos médicos». https://gaceta.diputados.gob.mx/PDF/66/2026/dic/20261210-I-1.pdf\n\n💬 ¿Tienes ya un seguro de gastos médicos para ti o tu equipo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#SegurosMedicos",
+    "#GastosMedicos",
+    "#Seguros",
+    "#Senado",
+    "#Diputados",
+    "#Derecho",
+    "#Contabilidad",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Cámara de Diputados, Gaceta Parlamentaria 7185-I-1, 10/12/2026 — Senado aprobó, con cambios, la reforma de seguros de gastos médicos",
+      "url": "https://gaceta.diputados.gob.mx/PDF/66/2026/dic/20261210-I-1.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El Senado aprobó el dictamen el 9 de diciembre de 2026, con cambios",
+      "respaldo": "Aprobada en el Senado el 9 de diciembre de 2026"
+    },
+    {
+      "afirmacion": "Votación: 120 a favor en lo general; 80 a favor y 34 en contra en lo particular",
+      "respaldo": "en lo general 120 votos a favor; en lo particular 80 a favor y 34 en contra"
+    },
+    {
+      "afirmacion": "Se reforman cinco leyes (consumidor, contrato de seguro, instituciones de seguros y fianzas, usuario de servicios financieros, salud)",
+      "respaldo": "El dictamen reforma la Ley Federal de Protección al Consumidor, la Ley sobre el Contrato de Seguro, la Ley de Instituciones de Seguros y de Fianzas, la Ley de Protección y Defensa al Usuario de Servicios Financieros y la Ley General de Salud"
+    },
+    {
+      "afirmacion": "Volvió a Diputados el 9 de diciembre a las 23:30 h para revisar los cambios",
+      "respaldo": "Devuelta a la Cámara de Diputados el 9 de diciembre de 2026 a las 23:30 hrs, para revisión de los cambios"
+    },
+    {
+      "afirmacion": "Aún no es ley; está pendiente en Diputados",
+      "respaldo": "Estatus: pendiente en Diputados; aún no es ley"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) La fuente no detalla el contenido de las reformas ni fecha de entrada en vigor, por eso no hay cifra en portada ni acciones concretas; la slide 4 solo remite a la Gaceta. 2) Los perfiles de la slide 3 son una inferencia a partir de las leyes que se reforman y del título (la fuente no enumera sujetos afectados); validar que el tono condicional sea suficiente o ajustar. 3) El texto lista comunicados y la Gaceta del Senado (senado.gob.mx) como fuentes, pero el Senado no está en la lista de fuentes permitidas; en «fuentes» solo se incluyó la Gaceta de la Cámara de Diputados. Decidir si se agregan los enlaces del Senado. 4) La fecha de publicación es 10/12/2026 y la aprobación fue el 9/12/2026. 5) El campo «Origen» llegó incompleto («Oficial ·»).",
+  "pregunta_cierre": "¿Tienes ya un seguro de gastos médicos para ti o tu equipo?",
+  "sello_fuente": "Diputados · 10 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Aún no es ley; está pendiente en Diputados y no pide trámite ni plazo.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "10/12/2026",
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Aún no es ley; está pendiente en Diputados y no pide trámite ni plazo.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+  ],
+  "caption_final": "El Senado aprobó, con cambios, la reforma de seguros de gastos médicos, pero todavía no es ley.\n\nEl 9 de diciembre de 2026 aprobó el dictamen: 120 votos a favor en lo general; 80 a favor y 34 en contra en lo particular.\nReforma cinco leyes: Protección al Consumidor, Contrato de Seguro, Instituciones de Seguros y de Fianzas, Protección y Defensa al Usuario de Servicios Financieros y General de Salud.\nComo hubo cambios, regresó a la Cámara de Diputados esa misma noche (23:30 h) para que los revise.\nEstatus: pendiente en Diputados.\nTradúcelo: «en lo general» es votar el dictamen completo; «en lo particular», votar sus artículos.\n\n📌 Fuente: Cámara de Diputados, Gaceta Parlamentaria, 10/12/2026, «Senado aprobó, con cambios, la reforma de seguros de gastos médicos». https://gaceta.diputados.gob.mx/PDF/66/2026/dic/20261210-I-1.pdf\n\n💬 ¿Tienes ya un seguro de gastos médicos para ti o tu equipo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #SegurosMedicos #GastosMedicos #Seguros #Senado #Diputados #Derecho #Contabilidad #DebeSaber",
+  "id": "20261210-071859",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "10 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "deslizar",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "**Senado** aprobó con cambios la reforma de seguros médicos",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué cambió?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿A quién le afecta?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué haces tú?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Aún no es ley: el dictamen está pendiente en Diputados y su avance se consulta en la Gaceta Parlamentaria.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Senado aprobó con cambios la reforma de seguros médicos · Volvió a Diputados para revisar los cambios. Todavía no es ley.",
+    "01 · ¿Qué cambió? · El Senado aprobó el 9 de diciembre de 2026, con cambios, un dictamen que reforma cinco leyes sobre seguros de gastos médicos.\nComo hubo cambios, volvió a Diputados para revisarlos. Todavía no es ley. · Tradúcelo · En lo general: se vota el dictamen completo. En lo particular: se votan sus artículos y cambios.",
+    "¿A quién le afecta? · Quien tiene o empieza un negocio y contrata gastos médicos: podría verse tocado · Quien tiene o contratará gastos médicos: se reforma la ley del contrato de seguro · Aseguradoras: se reforma la ley que regula a las instituciones de seguros",
+    "02 · ¿Qué haces tú? · El dictamen está pendiente en Diputados y aún no es ley.\nSi te aplica, lo que corresponde revisar es el documento original y su avance en la Gaceta Parlamentaria. · Dónde revisar · Gaceta Parlamentaria de la Cámara de Diputados, número 7185-I-1.",
+    "Aún no es ley: el dictamen está pendiente en Diputados y su avance se consulta en la Gaceta Parlamentaria. · Cámara de Diputados, Gaceta Parlamentaria, 10/12/2026: «Senado aprobó, con cambios, la reforma de seguros de gastos médicos»."
+  ]
+}
