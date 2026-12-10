@@ -202,6 +202,13 @@
       "apertura": "lima",
       "entrada": "pop",
       "ciclo": 1
+    },
+    {
+      "id": "20261210-072028r0729",
+      "fecha": "2026-12-10 07:29",
+      "apertura": "oscuro",
+      "entrada": "subir",
+      "ciclo": 2
     }
   ]
 }

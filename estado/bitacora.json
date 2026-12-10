@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T12:07-06:00",
-    "d": "tú",
-    "x": "pub 20261202-120039"
-  },
-  {
-    "t": "2026-12-02T12:07-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-02T12:07-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Educativo: ¿Qué es una factura electrónica (CFDI)? — 1 dic 2026»"
-  },
-  {
-    "t": "2026-12-02T12:08-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
     "t": "2026-12-02T12:08-06:00",
     "d": "tú",
     "x": "ya 20261202-120039"
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-10T07:28-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-10T07:29-06:00",
+    "d": "bot",
+    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-10T07:29-06:00",
+    "d": "tú",
+    "x": "reh 20261210-072028r0727"
+  },
+  {
+    "t": "2026-12-10T07:30-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-10T07:30-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
   }
