@@ -359,20 +359,20 @@
   },
   "2026-12-10": {
     "redactar_novedad": {
-      "llamadas": 2,
-      "entrada": 6670,
-      "cache": 871,
-      "salida": 10089,
+      "llamadas": 3,
+      "entrada": 9417,
+      "cache": 1742,
+      "salida": 14935,
       "busquedas": 0,
-      "usd": 0.1148
+      "usd": 0.1689
     },
     "guion_video": {
-      "llamadas": 4,
-      "entrada": 5945,
-      "cache": 2613,
-      "salida": 11839,
+      "llamadas": 6,
+      "entrada": 8464,
+      "cache": 4355,
+      "salida": 16896,
       "busquedas": 0,
-      "usd": 0.0656
+      "usd": 0.0936
     },
     "ajustar": {
       "llamadas": 1,
