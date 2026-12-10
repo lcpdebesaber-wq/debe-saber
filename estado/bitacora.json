@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-02T07:29-06:00",
-    "d": "bot",
-    "x": "🗑 Descartado. No se publicará."
-  },
-  {
-    "t": "2026-12-02T08:07-06:00",
-    "d": "bot",
-    "x": "📱 HISTORIA · ¿Verdadero o falso? · se publica a las 19:00"
-  },
-  {
     "t": "2026-12-02T08:07-06:00",
     "d": "bot",
     "x": "📱 HISTORIA DEL DÍA (h20261202-080559)"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-09T13:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CFDI 4.0)»"
+  },
+  {
+    "t": "2026-12-10T07:18-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-10-0630-revision.md):"
+  },
+  {
+    "t": "2026-12-10T07:18-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-10-0630-revision.md):"
   }
 ]
