@@ -1,10 +1,5 @@
 [
   {
-    "t": "2026-12-02T12:47-06:00",
-    "d": "bot",
-    "x": "🔑 Diagnóstico de tokens de Meta:"
-  },
-  {
     "t": "2026-12-02T12:50-06:00",
     "d": "bot",
     "x": "🔑 Diagnóstico de tokens de Meta:"
@@ -1998,5 +1993,10 @@
     "t": "2026-12-11T07:16-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)»"
+  },
+  {
+    "t": "2026-12-11T08:08-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-11-0630-revision.md):"
   }
 ]
