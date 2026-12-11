@@ -657,6 +657,23 @@
       "ig_media_id": "17950935954365487",
       "permalink": "https://www.instagram.com/p/DgvSBmzoCWU/",
       "ig_reel_id": "17921123313557950"
+    },
+    {
+      "id": "20261211-081142",
+      "fecha": "2026-12-11T08:26-06:00",
+      "tipo": "cambio",
+      "tema": "calendario de gasto 2027",
+      "titulo": "DOF 11/12/2026 — Calendarios de presupuesto autorizados para 2027 (SHCP)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 11/12/2026 — Calendarios de presupuesto autorizados para el ejercicio fiscal 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026"
+        }
+      ],
+      "ig_media_id": "18358182523267773",
+      "permalink": "https://www.instagram.com/p/Dgz8LrUDKOJ/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18004453233029573"
     }
   ],
   "fuentes_vistas": [
@@ -782,7 +799,8 @@
     "marcanet 2.0",
     "transparencia de precios en plataformas digitales",
     "ley de servicios de salud imss-bienestar",
-    "cómo emitir tu primera factura en el portal del SAT"
+    "cómo emitir tu primera factura en el portal del SAT",
+    "calendario de gasto 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
