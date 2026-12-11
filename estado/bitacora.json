@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T13:07-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-02T13:07-06:00",
-    "d": "tú",
-    "x": "tts 20261202-120039"
-  },
-  {
-    "t": "2026-12-02T16:52-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-02T16:52-06:00",
-    "d": "tú",
-    "x": "pub 20261202-165131"
-  },
-  {
     "t": "2026-12-02T16:52-06:00",
     "d": "bot",
     "x": "No encontré el borrador 20261202-165131: caducó hace más de 7 días o se perdió en un fallo del bot. Escribe «respaldo» o reenvía el PDF para generarlo de nuevo."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-11T08:12-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-11-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-11T08:25-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-11T08:25-06:00",
+    "d": "tú",
+    "x": "pub 20261211-081142"
+  },
+  {
+    "t": "2026-12-11T08:25-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica mañana a las 12:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-11T08:25-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «DOF 11/12/2026 — Calendarios de presupuesto autorizados para 2027 (SHCP)»"
   }
 ]
