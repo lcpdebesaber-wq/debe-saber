@@ -13,5 +13,8 @@
   },
   "2026-12-10": {
     "respaldo": "guardado"
+  },
+  "2026-12-11": {
+    "respaldo": "descartado: Expecting ',' delimiter: line 47 column 6 (char 2458)"
   }
 }
