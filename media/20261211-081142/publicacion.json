@@ -1,0 +1,147 @@
+{
+  "titulo_interno": "DOF 11/12/2026 — Calendarios de presupuesto autorizados para 2027 (SHCP)",
+  "tema": "calendario de gasto 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Ya está el **calendario** del gasto público 2027",
+      "subtitulo": "La SHCP publicó en el DOF cuánto se prevé gastar cada mes, de enero a diciembre."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué cambió?",
+      "texto": "La SHCP publicó en el DOF los calendarios del presupuesto autorizado para **2027**: el gasto mes a mes, de enero a diciembre.\nEl gasto neto total anual es de **$10,636,488,100,000**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Calendario de gasto: el plan de cuánto dinero público se podrá gastar en cada mes del año."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "**Ramos autónomos, administrativos y generales**: gasto de 2027 repartido por mes",
+        "Entidades con control presupuestario directo y empresas públicas del Estado",
+        "INE (ramo 22): montos mensuales como “n.d.” porque faltaba su información definitiva"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "Lo que se puede revisar: si el ramo o la entidad que te interesa aparece en el **calendario** y cuánto gasto tiene cada mes.\nCon el ramo 22 (INE) en “n.d.”, las sumas pueden no coincidir.",
+      "recuadro_titulo": "Dónde consultarlo",
+      "recuadro": "DOF, 11 de diciembre de 2026, nota con código 5807405."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Es el calendario mensual del gasto público de 2027; las tablas completas están en el DOF.",
+      "fuente": "DOF, 11 de diciembre de 2026 — Calendarios de presupuesto autorizados para el ejercicio fiscal 2027 (SHCP)"
+    }
+  ],
+  "caption": "Ya se publicó el calendario del gasto público de 2027.\n\nLa SHCP dio a conocer en el DOF cuánto gasto se prevé mes a mes, de enero a diciembre.\nIncluye ramos autónomos, administrativos y generales, entidades con control presupuestario directo y empresas públicas del Estado.\nEl gasto neto total anual es de $10,636,488,100,000.\nLos montos mensuales del ramo 22 (INE) aparecen como “n.d.”, por eso las sumas pueden no coincidir.\n\n📌 Fuente: DOF, 11 de diciembre de 2026 — «Calendarios de presupuesto autorizados para el ejercicio fiscal 2027». https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026\n\n💬 ¿Ya sabes dónde consultar el DOF para enterarte de lo que cambia en tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#FinanzasPublicas",
+    "#Presupuesto2027",
+    "#GastoPublico",
+    "#Contaduria",
+    "#Administracion",
+    "#Mexico",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 11/12/2026 — Calendarios de presupuesto autorizados para el ejercicio fiscal 2027",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La SHCP publicó en el DOF los calendarios del presupuesto autorizado para 2027, con distribución mensual de enero a diciembre",
+      "respaldo": "Da a conocer el calendario de gasto neto total 2027, con distribución mensual de enero a diciembre"
+    },
+    {
+      "afirmacion": "El gasto neto total anual es de $10,636,488,100,000",
+      "respaldo": "Gasto neto total anual: $10,636,488,100,000."
+    },
+    {
+      "afirmacion": "Incluye ramos autónomos, administrativos y generales, entidades de control presupuestario directo y empresas públicas del Estado",
+      "respaldo": "por ramos autónomos, administrativos y generales, entidades sujetas a control presupuestario directo y empresas públicas del Estado"
+    },
+    {
+      "afirmacion": "Los montos mensuales del ramo 22 (INE) aparecen como “n.d.” y las sumas pueden no coincidir",
+      "respaldo": "al 9 de diciembre de 2026 no se había recibido la información definitiva del ramo 22, INE, por lo que sus montos mensuales aparecen como “n.d.” y las sumas pueden no coincidir"
+    },
+    {
+      "afirmacion": "Publicado en el DOF el 11 de diciembre de 2026 por la SHCP",
+      "respaldo": "Publicado en el DOF el 11 de diciembre de 2026, código 5807405, firmado el 9 de diciembre de 2026."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) La fuente es una «Revisión fiscal» con varias noticias; se usó solo la nota 2 (calendarios de presupuesto 2027), la marcada como elegida. 2) Sin fecha de entrada en vigor, por lo que la portada va solo con titular y el slide 2 usa layout «punto». 3) La fuente no pide ninguna acción a personas ni negocios; el slide 4 solo orienta sobre qué revisar y dónde, con «Dónde consultarlo» en lugar de «Antes del» porque no hay fecha. 4) En «¿A quién le afecta?» se listan perfiles institucionales porque la fuente no justifica incluir a quien empieza un negocio ni a estudiantes. 5) Filtro: «no» (informe de finanzas públicas). 6) Cifra de $10,636,488,100,000 copiada tal cual; verificar contra el DOF. 7) Pendiente en la fuente: montos mensuales del ramo 22 (INE) como «n.d.».",
+  "pregunta_cierre": "¿Ya sabes dónde consultar el DOF para enterarte de lo que cambia en tu negocio?",
+  "sello_fuente": "DOF · 11 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Es un calendario de gasto público; no cambia trámites ni obligaciones de un negocio.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "11/12/2026",
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Es un calendario de gasto público; no cambia trámites ni obligaciones de un negocio.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+  ],
+  "caption_final": "Ya se publicó el calendario del gasto público de 2027.\n\nLa SHCP dio a conocer en el DOF cuánto gasto se prevé mes a mes, de enero a diciembre.\nIncluye ramos autónomos, administrativos y generales, entidades con control presupuestario directo y empresas públicas del Estado.\nEl gasto neto total anual es de $10,636,488,100,000.\nLos montos mensuales del ramo 22 (INE) aparecen como “n.d.”, por eso las sumas pueden no coincidir.\n\n📌 Fuente: DOF, 11 de diciembre de 2026 — «Calendarios de presupuesto autorizados para el ejercicio fiscal 2027». https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026\n\n💬 ¿Ya sabes dónde consultar el DOF para enterarte de lo que cambia en tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #FinanzasPublicas #Presupuesto2027 #GastoPublico #Contaduria #Administracion #Mexico #DebeSaber",
+  "id": "20261211-081142",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "11 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "Ya está el **calendario** del gasto público 2027",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué cambió?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿A quién le afecta?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué haces tú?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Es el calendario mensual del gasto público de 2027; las tablas completas están en el DOF.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Ya está el calendario del gasto público 2027 · La SHCP publicó en el DOF cuánto se prevé gastar cada mes, de enero a diciembre.",
+    "01 · ¿Qué cambió? · La SHCP publicó en el DOF los calendarios del presupuesto autorizado para 2027: el gasto mes a mes, de enero a diciembre.\nEl gasto neto total anual es de $10,636,488,100,000. · Tradúcelo · Calendario de gasto: el plan de cuánto dinero público se podrá gastar en cada mes del año.",
+    "¿A quién le afecta? · Ramos autónomos, administrativos y generales: gasto de 2027 repartido por mes · Entidades con control presupuestario directo y empresas públicas del Estado · INE (ramo 22): montos mensuales como “n.d.” porque faltaba su información definitiva",
+    "02 · ¿Qué haces tú? · Lo que se puede revisar: si el ramo o la entidad que te interesa aparece en el calendario y cuánto gasto tiene cada mes.\nCon el ramo 22 (INE) en “n.d.”, las sumas pueden no coincidir. · Dónde consultarlo · DOF, 11 de diciembre de 2026, nota con código 5807405.",
+    "Es el calendario mensual del gasto público de 2027; las tablas completas están en el DOF. · DOF, 11 de diciembre de 2026 — Calendarios de presupuesto autorizados para el ejercicio fiscal 2027 (SHCP)"
+  ]
+}

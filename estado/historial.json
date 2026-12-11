@@ -722,6 +722,7 @@
     "drv39bc93ce2daa",
     "drv3e7741aa9bd9",
     "drv47169b8e941f",
+    "drv512e5aab47e7",
     "drv6a29b2ae0b38",
     "drv6c047baa95d7",
     "drv6fb0f1b8b385",
@@ -813,6 +814,7 @@
     "dof:5806355",
     "dof:5806451",
     "dof:5806624",
+    "dof:5807405",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
@@ -862,7 +864,8 @@
     "diputados aprobo y turno al senado la adicion al articulo 76 bis de la ley federal de proteccion al consumidor",
     "senado aprobo la ley de servicios de salud del imss bienestar",
     "senado aprobo con cambios la reforma de seguros de gastos medicos",
-    "shcp s p ratifico la calificacion crediticia de mexico"
+    "shcp s p ratifico la calificacion crediticia de mexico",
+    "revision fiscal 11 de diciembre de 2026 06 30"
   ],
   "vistos_sembrados": true
 }
