@@ -2,11 +2,6 @@
   {
     "t": "2026-12-02T12:45-06:00",
     "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 19:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-02T12:45-06:00",
-    "d": "bot",
     "x": "¿Lo quieres antes? «Decreto que reforma el Reglamento Interior del IMSS (DOF 02/12/2026)»"
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-10T12:48-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · ERROR"
+  },
+  {
+    "t": "2026-12-11T02:51-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261210-120938r1247 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]
