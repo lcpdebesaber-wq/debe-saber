@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-02T12:45-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Decreto que reforma el Reglamento Interior del IMSS (DOF 02/12/2026)»"
-  },
-  {
-    "t": "2026-12-02T12:45-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-02T12:45-06:00",
-    "d": "tú",
-    "x": "ya 20261202-124140"
-  },
-  {
-    "t": "2026-12-02T12:45-06:00",
-    "d": "bot",
-    "x": "🔒 Meta bloqueó temporalmente la cuenta de desarrollador (actividad inusual), así que no pudo publicarse 20261202-124140. No es una falla del bot."
-  },
-  {
     "t": "2026-12-02T12:47-06:00",
     "d": "bot",
     "x": "🔑 Diagnóstico de tokens de Meta:"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-11T02:51-06:00",
     "d": "bot",
     "x": "⌛ El borrador 20261210-120938r1247 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
+  },
+  {
+    "t": "2026-12-11T07:16-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-11T07:16-06:00",
+    "d": "tú",
+    "x": "pub 20261210-120938r1247"
+  },
+  {
+    "t": "2026-12-11T07:16-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-11T07:16-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)»"
   }
 ]
