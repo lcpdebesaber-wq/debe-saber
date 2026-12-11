@@ -230,6 +230,13 @@
       "apertura": "blanco",
       "entrada": "subir",
       "ciclo": 1
+    },
+    {
+      "id": "20261211-121530",
+      "fecha": "2026-12-11 12:15",
+      "apertura": "lima",
+      "entrada": "pop",
+      "ciclo": 0
     }
   ]
 }

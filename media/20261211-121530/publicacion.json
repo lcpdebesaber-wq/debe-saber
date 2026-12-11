@@ -1,0 +1,171 @@
+{
+  "titulo_interno": "Resuelve en 30 s: por qué me retienen impuestos si vendo por internet (plataformas, LISR 113-A a 113-C)",
+  "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Vendo en línea y me **retienen** impuestos. ¿Por qué?",
+      "subtitulo": "Resuelve en 30 segundos qué es esa retención y qué sigue.",
+      "cifra": "1%",
+      "unidad": "de tus ventas, sin IVA"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Me toca que me retengan?",
+      "texto": "**Sí**: si eres persona física y vendes bienes por internet en una plataforma de intermediación, la ley obliga a la plataforma a retenerte el ISR.\nEs un pago provisional: un adelanto que ella entrega al SAT por ti.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "ISR: impuesto sobre la renta, el que se paga por ganar dinero. Retención: te lo descuentan antes de pagarte."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Ejemplo ilustrativo",
+      "cifra": "$100",
+      "unidad": "de ISR retenido",
+      "texto": "Si en un mes cobras $10,000 (sin IVA), el 1% son $100. Cifras redondas, solo para ilustrar."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "El primer paso",
+      "texto": "El paso base es tener **RFC** (tu clave ante el SAT) y dárselo a la plataforma. Con RFC, la retención de ISR es 1% y la de IVA, 50%. Sin RFC: 20% de ISR y 100% del IVA.\nEl RFC se tramita en el portal del SAT.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: tu clave de contribuyente. Con ella el SAT sabe quién eres y qué ingresos tienes."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "El error más común",
+      "texto": "Creer que la retención ya cerró todo. Por ley es un pago **provisional**. Pasa a definitivo solo si se ejerce una opción: ingresos del año anterior hasta $300,000 y un aviso al SAT en los 30 días tras tu primer ingreso.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Provisional: un adelanto, no el cierre. Definitivo: ese ISR ya queda cubierto."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "La plataforma retiene ISR por ley: 1% en venta de bienes con RFC, 20% sin él. Es un pago provisional, no siempre el cierre.",
+      "fuente": "LISR arts. 113-A, 113-B y 113-C (Cámara de Diputados, texto vigente, última reforma DOF 13-11-2026)"
+    }
+  ],
+  "caption": "¿Vendes por internet y ves que te descuentan impuestos? Aquí va el porqué en 30 segundos.\n\nLa ley obliga a las plataformas de venta a retener el ISR a las personas físicas que venden bienes por internet.\nLa tasa es de 1% sobre lo que cobras, sin contar el IVA, cuando das tu RFC.\nSin RFC, la retención de ISR sube a 20%.\nEs un pago provisional: un adelanto. Solo es definitivo si se ejerce la opción que prevé la ley (hasta $300,000 de ingresos del año anterior y aviso al SAT).\nEl ejemplo de los slides es ilustrativo y usa cifras redondas.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya diste tu RFC a la plataforma donde vendes o todavía no? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#ISR",
+    "#RFC",
+    "#VentasEnLinea",
+    "#Emprender",
+    "#EducacionFiscal",
+    "#FinanzasPersonales",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C (texto vigente, última reforma DOF 13-11-2026) — Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "SAT — Preguntas frecuentes para personas físicas con actividad empresarial que enajenan bienes a través de plataformas tecnológicas (retención de IVA, pregunta 4)",
+      "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/PreguntasFrecuentes_pf_con_act_emp.pdf"
+    },
+    {
+      "nombre": "Prodecon — Plataformas digitales (retención de IVA del 8%, es decir 50% del 16%)",
+      "url": "https://www.gob.mx/prodecon/articulos/plataformas-digitales-243429"
+    },
+    {
+      "nombre": "SAT — Primera Modificación al Anexo 2 de la RMF 2026, DOF 17/07/2026 (trámites de inscripción en el RFC)",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Primera-Modificacion-Anexo-2-DOF-17072026.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La plataforma retiene el ISR a personas físicas que venden por internet; la retención se hace sobre los ingresos sin IVA y es pago provisional",
+      "respaldo": "LISR 113-A: el impuesto se paga mediante retención; se efectúa sobre los ingresos sin incluir el IVA y «tendrá el carácter de pago provisional»."
+    },
+    {
+      "afirmacion": "La tasa de retención de ISR por enajenación de bienes es 1%",
+      "respaldo": "LISR 113-A, fracc. III: «la retención se hará por el 1%» en enajenación de bienes y prestación de servicios."
+    },
+    {
+      "afirmacion": "Sin RFC la retención de ISR es 20%",
+      "respaldo": "LISR 113-C, fracc. IV: si no proporcionan su RFC, se retiene «aplicando la tasa del 20%» sobre los ingresos."
+    },
+    {
+      "afirmacion": "Con RFC se retiene 50% del IVA cobrado; sin RFC, 100%",
+      "respaldo": "SAT, preguntas frecuentes, punto 4: con RFC «se retendrá 50% del IVA cobrado»; en caso contrario, 100%. Prodecon lo expresa como 8% (50% del 16%)."
+    },
+    {
+      "afirmacion": "La retención pasa a ser definitiva solo si se ejerce la opción: ingresos del año anterior de hasta $300,000 y aviso al SAT dentro de 30 días tras el primer ingreso",
+      "respaldo": "LISR 113-B, fracc. I e inciso d): ingresos que no hayan excedido $300,000 y aviso dentro de los 30 días siguientes al primer ingreso."
+    },
+    {
+      "afirmacion": "El RFC se tramita en el portal del SAT",
+      "respaldo": "Anexo 2 RMF 2026 (ficha de inscripción de personas físicas): se presenta en el Portal del SAT o en oficina virtual con cita."
+    },
+    {
+      "afirmacion": "Ejemplo: $10,000 al mes × 1% = $100",
+      "respaldo": "Cálculo aritmético ilustrativo con la tasa de 1% del art. 113-A, fracc. III, LISR."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El tema original nombraba una marca de marketplace; por la regla 5 (sin nombres comerciales) se usó «plataforma» / «vendo en línea» en portada y slides. 2) La tasa de retención del IVA (50% con RFC, 100% sin RFC) se respalda en las preguntas frecuentes del SAT y en Prodecon; no pude abrir el texto vigente de la LIVA (art. 18-J) para confirmarlo, así que conviene verificarlo antes de aprobar. Si no se confirma, quitar la mención al IVA del slide 4 y de la verificación. 3) El art. 113-A aplica a personas físicas «con actividades empresariales»; el contenido no distingue ventas ocasionales de habituales. 4) La Ley de Ingresos 2026 y la de 2027 fijan 2.5% solo para personas morales, no para personas físicas. 5) El ejemplo de $100 es ilustrativo. 6) Los dos pasos (RFC y aviso de pago definitivo) se describen de forma informativa, sin recomendación personalizada.",
+  "pregunta_cierre": "¿Ya diste tu RFC a la plataforma donde vendes o todavía no?",
+  "sello_fuente": "LISR arts. 113-A a 113-C",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-11",
+  "caption_final": "¿Vendes por internet y ves que te descuentan impuestos? Aquí va el porqué en 30 segundos.\n\nLa ley obliga a las plataformas de venta a retener el ISR a las personas físicas que venden bienes por internet.\nLa tasa es de 1% sobre lo que cobras, sin contar el IVA, cuando das tu RFC.\nSin RFC, la retención de ISR sube a 20%.\nEs un pago provisional: un adelanto. Solo es definitivo si se ejerce la opción que prevé la ley (hasta $300,000 de ingresos del año anterior y aviso al SAT).\nEl ejemplo de los slides es ilustrativo y usa cifras redondas.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya diste tu RFC a la plataforma donde vendes o todavía no? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #ISR #RFC #VentasEnLinea #Emprender #EducacionFiscal #FinanzasPersonales #DebeSaber",
+  "id": "20261211-121530",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#05",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "pop",
+    "ciclo": 0
+  },
+  "guion_video": [
+    {
+      "texto": "Vendo en línea y me **retienen** impuestos. ¿Por qué?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Me toca que me retengan?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El primer paso",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El error más común",
+      "etiqueta": ""
+    },
+    {
+      "texto": "La plataforma retiene ISR por ley: 1% en venta de bienes con RFC, 20% sin él. Es un pago provisional, no siempre el cierre.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Vendo en línea y me retienen impuestos. ¿Por qué? · Resuelve en 30 segundos qué es esa retención y qué sigue. · 1% · de tus ventas, sin IVA",
+    "01 · ¿Me toca que me retengan? · Sí: si eres persona física y vendes bienes por internet en una plataforma de intermediación, la ley obliga a la plataforma a retenerte el ISR.\nEs un pago provisional: un adelanto que ella entrega al SAT por ti. · Tradúcelo · ISR: impuesto sobre la renta, el que se paga por ganar dinero. Retención: te lo descuentan antes de pagarte.",
+    "Ejemplo ilustrativo · $100 · de ISR retenido · Si en un mes cobras $10,000 (sin IVA), el 1% son $100. Cifras redondas, solo para ilustrar.",
+    "02 · El primer paso · El paso base es tener RFC (tu clave ante el SAT) y dárselo a la plataforma. Con RFC, la retención de ISR es 1% y la de IVA, 50%. Sin RFC: 20% de ISR y 100% del IVA.\nEl RFC se tramita en el portal del SAT. · Tradúcelo · RFC: tu clave de contribuyente. Con ella el SAT sabe quién eres y qué ingresos tienes.",
+    "03 · El error más común · Creer que la retención ya cerró todo. Por ley es un pago provisional. Pasa a definitivo solo si se ejerce una opción: ingresos del año anterior hasta $300,000 y un aviso al SAT en los 30 días tras tu primer ingreso. · Tradúcelo · Provisional: un adelanto, no el cierre. Definitivo: ese ISR ya queda cubierto.",
+    "La plataforma retiene ISR por ley: 1% en venta de bienes con RFC, 20% sin él. Es un pago provisional, no siempre el cierre. · LISR arts. 113-A, 113-B y 113-C (Cámara de Diputados, texto vigente, última reforma DOF 13-11-2026)"
+  ]
+}
