@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-49",
   "lote": {
-    "fecha": "2026-12-10",
-    "id": "msgbatch_01XBfV7yENEE5qqSTnqpo5gA",
-    "estado": "recogido",
+    "fecha": "2026-12-11",
+    "id": "msgbatch_018pbQiWfZfV5g8XNAW25QiW",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "error",
-        "tema": "no activar el buzón tributario",
-        "fecha": "2026-12-10"
+        "tipo": "caso",
+        "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+        "fecha": "2026-12-11"
       }
     }
   },
