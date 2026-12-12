@@ -4892,7 +4892,7 @@
   },
   "20261212-083537": {
     "creado": "2026-12-12T08:36-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1014,
     "publicacion": {
       "titulo_interno": "Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)",
@@ -5061,6 +5061,7 @@
         "Antes de vender, el primer paso es tu RFC: es gratuito y tiene un plazo. Guarda esta publicación para tenerla a la mano. · SAT, trámite «Realiza tu inscripción en el RFC persona física»; CFF, art. 27 (texto vigente, última reforma DOF 09-04-2026)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-12T11:00-06:00"
   }
 }
