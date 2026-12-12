@@ -237,6 +237,13 @@
       "apertura": "lima",
       "entrada": "pop",
       "ciclo": 0
+    },
+    {
+      "id": "20261212-083537",
+      "fecha": "2026-12-12 08:35",
+      "apertura": "oscuro",
+      "entrada": "deslizar",
+      "ciclo": 3
     }
   ]
 }

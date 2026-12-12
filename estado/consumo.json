@@ -424,5 +424,15 @@
       "busquedas": 2,
       "usd": 0.1651
     }
+  },
+  "2026-12-12": {
+    "guion_video": {
+      "llamadas": 2,
+      "entrada": 3182,
+      "cache": 871,
+      "salida": 4318,
+      "busquedas": 0,
+      "usd": 0.0251
+    }
   }
 }
