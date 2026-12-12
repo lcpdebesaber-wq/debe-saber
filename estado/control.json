@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-49",
   "lote": {
-    "fecha": "2026-12-11",
-    "id": "msgbatch_018pbQiWfZfV5g8XNAW25QiW",
-    "estado": "recogido",
+    "fecha": "2026-12-12",
+    "id": "msgbatch_01Ka3Sdsz6oSUuhYJTThSZ41",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
-        "fecha": "2026-12-11"
+        "tipo": "checklist",
+        "tema": "antes de vender tu primer producto",
+        "fecha": "2026-12-12"
       }
     }
   },
