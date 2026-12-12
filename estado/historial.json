@@ -702,6 +702,30 @@
       "ig_media_id": "18087630266561733",
       "permalink": "https://www.instagram.com/p/Dg0butyjMfz/",
       "ig_reel_id": "18141555343724953"
+    },
+    {
+      "id": "20261212-083537",
+      "fecha": "2026-12-12T11:01-06:00",
+      "tipo": "checklist",
+      "tema": "antes de vender tu primer producto",
+      "titulo": "Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (texto vigente, última reforma DOF 09-04-2026) — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf"
+        },
+        {
+          "nombre": "SAT — Trámites del RFC: «Realiza tu inscripción en el RFC persona física»",
+          "url": "https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+        },
+        {
+          "nombre": "SAT — Compilado de la Primera Modificación al Anexo 2 de la RMF 2026 (17/07/2026): fichas 1/CFF (inscripción en el RFC), e.firma y Buzón Tributario",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_PrimeraModificacion_Anexo2_RMF2026-17072026.pdf"
+        }
+      ],
+      "ig_media_id": "18119432681156294",
+      "permalink": "https://www.instagram.com/p/Dg2ysOAjUX8/",
+      "ig_reel_id": "18139196914787474"
     }
   ],
   "fuentes_vistas": [
@@ -829,7 +853,8 @@
     "ley de servicios de salud imss-bienestar",
     "cómo emitir tu primera factura en el portal del SAT",
     "calendario de gasto 2027",
-    "no activar el buzón tributario"
+    "no activar el buzón tributario",
+    "antes de vender tu primer producto"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
