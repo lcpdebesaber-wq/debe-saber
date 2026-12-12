@@ -1,11 +1,6 @@
 [
   {
     "t": "2026-12-03T07:17-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-03T07:17-06:00",
     "d": "tú",
     "x": "drvsi 47169b8e941f"
   },
@@ -1998,5 +1993,10 @@
     "t": "2026-12-11T13:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)»"
+  },
+  {
+    "t": "2026-12-12T02:23-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261211-121530 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]

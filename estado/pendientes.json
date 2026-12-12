@@ -5063,7 +5063,7 @@
   },
   "20261211-121530": {
     "creado": "2026-12-11T12:16-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 1004,
     "publicacion": {
       "titulo_interno": "Resuelve en 30 s: por qué me retienen impuestos si vendo por internet (plataformas, LISR 113-A a 113-C)",
