@@ -726,6 +726,33 @@
       "ig_media_id": "18119432681156294",
       "permalink": "https://www.instagram.com/p/Dg2ysOAjUX8/",
       "ig_reel_id": "18139196914787474"
+    },
+    {
+      "id": "20261213-084015r0925",
+      "fecha": "2026-12-13T09:27-06:00",
+      "tipo": "en_corto",
+      "tema": "qué obligaciones fiscales tienes desde el primer mes de tu negocio",
+      "titulo": "Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 27 (Registro Federal de Contribuyentes) y 29 (comprobantes fiscales digitales por Internet)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Reglamento del Código Fiscal de la Federación, art. 22 (solicitud de inscripción dentro del mes siguiente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Realiza tu inscripción en el RFC persona física (trámite)",
+          "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica?classId=6519d3a2-5f66-4683-ac7f-dd6c4a97d63c&assignmentId=4d62620a-7773-4174-b320-16ebcd5d8cce&submissionId=6a2d36da-2bb5-fd5d-d9f3-fb3e077a20e0"
+        },
+        {
+          "nombre": "SAT — Artículo 29 del CFF, Expedición de comprobantes fiscales (Portal de trámites y servicios)",
+          "url": "https://wwwmat.sat.gob.mx/articulo/86201/articulo-29"
+        }
+      ],
+      "ig_media_id": "18474058132138034",
+      "permalink": "https://www.instagram.com/p/Dg5Ms73DFsk/"
     }
   ],
   "fuentes_vistas": [
@@ -854,7 +881,8 @@
     "cómo emitir tu primera factura en el portal del SAT",
     "calendario de gasto 2027",
     "no activar el buzón tributario",
-    "antes de vender tu primer producto"
+    "antes de vender tu primer producto",
+    "qué obligaciones fiscales tienes desde el primer mes de tu negocio"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
