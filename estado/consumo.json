@@ -442,5 +442,23 @@
       "busquedas": 2,
       "usd": 0.2076
     }
+  },
+  "2026-12-13": {
+    "redactar_respaldo": {
+      "llamadas": 1,
+      "entrada": 47244,
+      "cache": 64132,
+      "salida": 8967,
+      "busquedas": 2,
+      "usd": 0.2396
+    },
+    "guion_video": {
+      "llamadas": 2,
+      "entrada": 4336,
+      "cache": 871,
+      "salida": 5231,
+      "busquedas": 0,
+      "usd": 0.0308
+    }
   }
 }
