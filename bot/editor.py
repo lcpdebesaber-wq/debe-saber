@@ -43,6 +43,10 @@ REGLAS LEGALES Y DE ORIGINALIDAD (obligatorias):
    documentos o frases de 15 palabras o menos del texto legal, entre comillas.
 4. Nunca das asesoría ni recomendaciones personalizadas («te conviene…», «deberías…»). Informas
    y remites a la fuente y a un profesional.
+4 bis. ENFOQUE DE LA MARCA: Debe Saber no publica guías exactas ni promete que el lector resolverá
+   su caso solo. Explica, desde cero, lo que una persona debe saber para iniciar, y nunca se
+   presenta como sustituto de un contador, abogado u otro profesional. Transmítelo con el tono y
+   con la forma del cierre; NO lo escribas como frase fija ni lo repitas textual en cada post.
 5. No usas logotipos, nombres comerciales ni imágenes de terceros; no te presentas como
    autoridad ni como vocero de ninguna dependencia.
 6. Las Normas de Información Financiera (NIF) son obra protegida del CINIF: solo informas que se
@@ -412,10 +416,10 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
         guia = {
             "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
             "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
-            "paso": "Formato «Paso a paso» para quien va empezando: portada con el trámite («Cómo… paso a paso»), luego un slide por paso (layout punto, numerados 01, 02…; 4 a 6 pasos) con qué hacer exactamente en el portal oficial y qué necesitas tener a la mano; cierre con el resultado que obtienes. Usa los nombres reales de las opciones del portal solo si los verificas en la fuente oficial; si no, descríbelas de forma general.",
+            "paso": "Formato «Paso a paso» para quien va empezando: portada con el trámite («Cómo… paso a paso»), luego un slide por paso (layout punto, numerados 01, 02…; 4 a 6 pasos) con lo que debes saber de cada paso: en qué consiste, qué necesitas tener a la mano y en qué fijarte; cierre con el resultado que obtienes. Es una orientación para entender el trámite, no un instructivo exacto: si el trámite cambia según el caso, dilo con naturalidad. Usa los nombres reales de las opciones del portal solo si los verificas en la fuente oficial; si no, descríbelas de forma general.",
             "error": "Formato «Error común» para quien va empezando: portada con el error dicho como lo hace la gente («Facturar con…»), slide de por qué pasa, slide de qué consecuencia tiene (multa, rechazo, recargos: solo lo que esté en la ley, con artículo), slide de cómo evitarlo o corregirlo hoy, cierre. Tono directo y sin regaños, de tú.",
             "checklist": "Formato «Checklist» para quien va empezando: portada «Checklist: …», un slide layout lista con 5 a 7 puntos cortos y accionables (máx. 60 caracteres cada uno), 1 slide que explique el punto más importante, cierre invitando a guardar la publicación.",
-            "caso": "Formato «Resuelve en 30 segundos», pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca (sí/no y por qué), el primer paso concreto que puede dar hoy, y el error más común que debe evitar. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
+            "caso": "Formato «Resuelve en 30 segundos», pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca en términos generales (y por qué), lo primero que debe saber para empezar y el error más común que debe evitar. No prometas resolver su caso: la publicación orienta; el caso particular lo ve un profesional, y eso se nota en el tono, sin repetirlo como frase fija. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
         }[tipo]
         extra = f"Tema: «{tema}». {guia}"
 
