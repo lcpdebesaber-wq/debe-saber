@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-03T07:31-06:00",
-    "d": "tú",
-    "x": "tts 20261203-072229"
-  },
-  {
-    "t": "2026-12-03T12:13-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-03T12:13-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · ERROR"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-13T09:27-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)»"
+  },
+  {
+    "t": "2026-12-13T09:30-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-13T09:30-06:00",
+    "d": "tú",
+    "x": "tts 20261213-084015r0925"
   }
 ]
