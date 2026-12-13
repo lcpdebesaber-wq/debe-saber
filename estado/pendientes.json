@@ -4731,7 +4731,7 @@
   },
   "20261213-084015": {
     "creado": "2026-12-13T08:41-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1029,
     "publicacion": {
       "titulo_interno": "Educativo: obligaciones fiscales del primer mes de tu negocio (RFC y CFDI)",
@@ -4910,6 +4910,211 @@
         "04 · Ejemplo: Ana y sus pasteles · Ana empieza a vender pasteles el 1 de marzo. Una cafetería le compra 20 por $1,000 y le pide factura.\nAna cuenta con un mes desde que arrancó para pedir su RFC y, si su actividad la obliga, emite el CFDI por esos $1,000.",
         "Puedo empezar a vender y dejar lo del RFC para cuando me vaya bien · MITO · Si tu actividad te obliga a declarar o facturar, el RFC es obligatorio, y el SAT da un mes desde que inicias operaciones para pedirlo.",
         "En tu primer mes: inscríbete al RFC y emite CFDI si tu actividad lo exige. El detalle depende de cada caso. · CFF, arts. 27, 29 y 29-A (Cámara de Diputados); SAT, Anexo 2 de la RMF para 2026, ficha 1/CFF (DOF dic 2025)"
+      ]
+    },
+    "candidato": null
+  },
+  "20261213-084015r0921": {
+    "creado": "2026-12-13T09:22-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1039,
+    "publicacion": {
+      "titulo_interno": "Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)",
+      "tema": "qué obligaciones fiscales tienes desde el primer mes de tu negocio",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Abres un **negocio**: tus primeras obligaciones",
+          "subtitulo": "RFC y facturas: dos obligaciones que arrancan desde el primer mes",
+          "cifra": "1",
+          "unidad": "mes para inscribirte"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es el RFC y para qué sirve?",
+          "texto": "El **RFC** es el registro donde el SAT te identifica con una clave como contribuyente.\nLa ley te pide inscribirte si debes presentar declaraciones periódicas o expedir facturas por tu actividad.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Contribuyente: quien tiene obligaciones fiscales por su actividad. RFC: su clave de identificación ante el SAT."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Plazo para inscribirte",
+          "cifra": "1 mes",
+          "unidad": "desde que nace la obligación",
+          "texto": "El mes se cuenta desde el día en que surge la obligación de declarar o de facturar por tu actividad."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Y las facturas?",
+          "texto": "Cuando la ley obliga a expedir comprobantes, se hacen en formato digital (**CFDI**) desde la página del SAT. Quien compra o recibe un servicio debe pedirlo.\nPara emitirlos se requiere e.firma vigente y certificado de sello digital.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "CFDI: factura electrónica. e.firma: tu firma digital ante el SAT. Sello digital: acredita que la factura es tuya."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "Un ejemplo con cifras redondas",
+          "texto": "Ana, persona física, abre una pastelería el 10 de enero. Ese mes vende 20 pasteles de $500: **$10,000** en total.\nDesde que empieza a vender cuenta con un mes para su inscripción en el RFC, y sus ventas se facturan en formato digital.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Ejemplo ilustrativo: las cifras son redondas y no calculan ningún impuesto."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿Dónde está en la ley?",
+          "items": [
+            "CFF art. 27: quién debe inscribirse en el RFC",
+            "Reglamento del CFF art. 22: plazo de un mes para la solicitud",
+            "CFF art. 29: comprobantes fiscales digitales por Internet",
+            "Cada actividad tiene más reglas: revisa la fuente y consulta a un contador"
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Al abrir un negocio, lo primero es **inscribirte** en el RFC y saber cómo se emiten las facturas digitales.",
+          "fuente": "Código Fiscal de la Federación, arts. 27 y 29; Reglamento del CFF, art. 22; trámite de inscripción en el RFC, SAT"
+        }
+      ],
+      "caption": "Abriste un negocio: ¿qué te toca hacer en el primer mes?\n\nHoy no hay novedades oficiales, así que toca clase desde cero.\n• El RFC es el registro donde el SAT te identifica como contribuyente.\n• Debes inscribirte cuando tengas que presentar declaraciones periódicas o expedir facturas por tu actividad.\n• El plazo es de un mes, contado desde que nace esa obligación.\n• Las facturas se emiten en formato digital (CFDI) desde la página del SAT, con e.firma vigente y certificado de sello digital.\n• Quien compra o recibe un servicio debe pedir su comprobante.\n\nCada negocio tiene reglas propias. Aquí solo empiezas a entender el mapa; lo demás se revisa en la fuente y con un profesional.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 27 y 29 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Reglamento del Código Fiscal de la Federación, art. 22 — https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf\n\n💬 ¿Ya sabes si tu actividad te obliga a estar en el RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberEnCorto",
+        "#Contabilidad",
+        "#RFC",
+        "#CFDI",
+        "#Emprender",
+        "#EducacionFiscal",
+        "#Impuestos",
+        "#Facturacion",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 27 (Registro Federal de Contribuyentes) y 29 (comprobantes fiscales digitales por Internet)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "Reglamento del Código Fiscal de la Federación, art. 22 (solicitud de inscripción dentro del mes siguiente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Realiza tu inscripción en el RFC persona física (trámite)",
+          "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica?classId=6519d3a2-5f66-4683-ac7f-dd6c4a97d63c&assignmentId=4d62620a-7773-4174-b320-16ebcd5d8cce&submissionId=6a2d36da-2bb5-fd5d-d9f3-fb3e077a20e0"
+        },
+        {
+          "nombre": "SAT — Artículo 29 del CFF, Expedición de comprobantes fiscales (Portal de trámites y servicios)",
+          "url": "https://wwwmat.sat.gob.mx/articulo/86201/articulo-29"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Debes inscribirte en el RFC si debes presentar declaraciones periódicas o expedir comprobantes fiscales digitales",
+          "respaldo": "CFF art. 27, apartado A, fr. I: obligados si «a) Deban presentar declaraciones periódicas, o b) Estén obligadas a expedir comprobantes fiscales digitales por Internet»."
+        },
+        {
+          "afirmacion": "El plazo para solicitar la inscripción es de un mes contado desde que se actualiza el hecho que genera declaraciones periódicas",
+          "respaldo": "Reglamento del CFF art. 22: la solicitud se presenta «dentro del mes siguiente al día en que» se actualice el supuesto que dé lugar a declaraciones periódicas, de pago o informativas."
+        },
+        {
+          "afirmacion": "El mes también aplica cuando surge la obligación de expedir comprobantes por la actividad",
+          "respaldo": "SAT, trámite de inscripción PF: «Dentro del mes siguiente al día en que tengas la obligación de inscribirte en el RFC… o expedir comprobantes fiscales por las actividades que realices»."
+        },
+        {
+          "afirmacion": "Los comprobantes fiscales se emiten en formato digital a través de la página del SAT",
+          "respaldo": "CFF art. 29: los contribuyentes «deberán emitirlos mediante documentos digitales a través de la página de Internet del Servicio de Administración Tributaria»."
+        },
+        {
+          "afirmacion": "Quien compra o recibe un servicio debe solicitar el comprobante",
+          "respaldo": "CFF art. 29: quienes adquieran bienes, usen bienes o reciban servicios «deberán solicitar el comprobante fiscal digital por Internet respectivo»."
+        },
+        {
+          "afirmacion": "Para emitir CFDI se requiere e.firma vigente y certificado de sello digital",
+          "respaldo": "Art. 29 (SAT, Portal de trámites): contar con certificado de firma electrónica avanzada vigente; tramitar ante el SAT el certificado para el uso de sellos digitales."
+        },
+        {
+          "afirmacion": "El sello digital sirve para acreditar la autoría de los comprobantes",
+          "respaldo": "CFF art. 29: el sello digital «permitirá acreditar la autoría de los comprobantes fiscales digitales por Internet»."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "Por límite de consultas no pude verificar en la fuente primaria otras obligaciones típicas del primer mes (contabilidad, CFF art. 28; Buzón Tributario, CFF art. 17-K; declaraciones mensuales de ISR e IVA y sus fechas; alta patronal en IMSS si hay empleados). Las omití a propósito, así que el post cubre solo RFC y CFDI; el tema «obligaciones» queda parcial y conviene una segunda entrega verificada. Revisar: (1) que el texto del Reglamento del CFF art. 22 en diputados.gob.mx sea la versión vigente (el fragmento consultado es de esa fuente, pero no pude abrir el documento completo; coincide con la ficha de trámite del SAT); (2) que la fracción del art. 29 que exige e.firma y sello digital siga igual tras la reforma al CFF publicada el 07/11/2025 (el dato salió del portal del SAT; por eso no cito número de fracción); (3) la interpretación «mes contado desde el día en que nace la obligación» del ejemplo de Ana; (4) que se acepte citar la ficha del SAT para personas físicas como apoyo del plazo cuando la obligación es de facturar. El ejemplo no calcula impuestos ni asume régimen fiscal.",
+      "pregunta_cierre": "¿Ya sabes si tu actividad te obliga a estar en el RFC?",
+      "sello_fuente": "CFF arts. 27 y 29",
+      "tipo": "en_corto",
+      "fecha_plan": "2026-12-13",
+      "caption_final": "Abriste un negocio: ¿qué te toca hacer en el primer mes?\n\nHoy no hay novedades oficiales, así que toca clase desde cero.\n• El RFC es el registro donde el SAT te identifica como contribuyente.\n• Debes inscribirte cuando tengas que presentar declaraciones periódicas o expedir facturas por tu actividad.\n• El plazo es de un mes, contado desde que nace esa obligación.\n• Las facturas se emiten en formato digital (CFDI) desde la página del SAT, con e.firma vigente y certificado de sello digital.\n• Quien compra o recibe un servicio debe pedir su comprobante.\n\nCada negocio tiene reglas propias. Aquí solo empiezas a entender el mapa; lo demás se revisa en la fuente y con un profesional.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 27 y 29 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf | Reglamento del Código Fiscal de la Federación, art. 22 — https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf\n\n💬 ¿Ya sabes si tu actividad te obliga a estar en el RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #RFC #CFDI #Emprender #EducacionFiscal #Impuestos #Facturacion #DebeSaber",
+      "id": "20261213-084015r0921",
+      "portada": {
+        "clase": "encorto",
+        "tag": "En corto",
+        "num": "#04",
+        "hashtag": "#DebeSaberEnCorto"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "deslizar",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Abres un *negocio*? Tienes un *mes*.",
+          "etiqueta": "",
+          "voz": "¿Vas a abrir un negocio? Tienes un mes para inscribirte en el RFC."
+        },
+        {
+          "texto": "Inscríbete en el *RFC*: la clave que te identifica ante el SAT.",
+          "etiqueta": "PASO 1",
+          "voz": "El RFC es el registro donde el SAT te identifica con una clave como contribuyente."
+        },
+        {
+          "texto": "Debes inscribirte si presentas *declaraciones periódicas* o expides facturas.",
+          "etiqueta": "QUIÉN",
+          "voz": "La ley pide inscribirte si debes presentar declaraciones periódicas o expedir facturas por tu actividad."
+        },
+        {
+          "texto": "Tienes *un mes* desde que nace la obligación.",
+          "etiqueta": "PLAZO",
+          "voz": "El plazo es de un mes, contado desde el día en que surge la obligación de declarar o facturar."
+        },
+        {
+          "texto": "Las facturas se hacen en formato *digital*: *CFDI*.",
+          "etiqueta": "PASO 2",
+          "voz": "Cuando la ley obliga a facturar, se hace en formato digital, llamado CFDI, desde la página del SAT."
+        },
+        {
+          "texto": "Para facturar necesitas *e.firma* vigente y *sello digital*.",
+          "etiqueta": "OJO",
+          "voz": "Para emitir facturas se requiere una e.firma vigente y un certificado de sello digital."
+        },
+        {
+          "texto": "Ana vende 20 pasteles de $500: *$10,000* ese mes.",
+          "etiqueta": "EJEMPLO",
+          "voz": "Es un ejemplo ilustrativo: Ana vende veinte pasteles de quinientos pesos, diez mil pesos en total."
+        },
+        {
+          "texto": "*Guárdalo* y *síguenos* para la parte 2.",
+          "etiqueta": "",
+          "voz": "Guárdalo y síguenos para la parte dos. Cada actividad tiene más reglas, así que revisa la fuente oficial."
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Abres un negocio: tus primeras obligaciones · RFC y facturas: dos obligaciones que arrancan desde el primer mes · 1 · mes para inscribirte",
+        "01 · ¿Qué es el RFC y para qué sirve? · El RFC es el registro donde el SAT te identifica con una clave como contribuyente.\nLa ley te pide inscribirte si debes presentar declaraciones periódicas o expedir facturas por tu actividad. · Tradúcelo · Contribuyente: quien tiene obligaciones fiscales por su actividad. RFC: su clave de identificación ante el SAT.",
+        "Plazo para inscribirte · 1 mes · desde que nace la obligación · El mes se cuenta desde el día en que surge la obligación de declarar o de facturar por tu actividad.",
+        "02 · ¿Y las facturas? · Cuando la ley obliga a expedir comprobantes, se hacen en formato digital (CFDI) desde la página del SAT. Quien compra o recibe un servicio debe pedirlo.\nPara emitirlos se requiere e.firma vigente y certificado de sello digital. · Tradúcelo · CFDI: factura electrónica. e.firma: tu firma digital ante el SAT. Sello digital: acredita que la factura es tuya.",
+        "03 · Un ejemplo con cifras redondas · Ana, persona física, abre una pastelería el 10 de enero. Ese mes vende 20 pasteles de $500: $10,000 en total.\nDesde que empieza a vender cuenta con un mes para su inscripción en el RFC, y sus ventas se facturan en formato digital. · Ojo · Ejemplo ilustrativo: las cifras son redondas y no calculan ningún impuesto.",
+        "¿Dónde está en la ley? · CFF art. 27: quién debe inscribirse en el RFC · Reglamento del CFF art. 22: plazo de un mes para la solicitud · CFF art. 29: comprobantes fiscales digitales por Internet · Cada actividad tiene más reglas: revisa la fuente y consulta a un contador",
+        "Al abrir un negocio, lo primero es inscribirte en el RFC y saber cómo se emiten las facturas digitales. · Código Fiscal de la Federación, arts. 27 y 29; Reglamento del CFF, art. 22; trámite de inscripción en el RFC, SAT"
       ]
     },
     "candidato": null
