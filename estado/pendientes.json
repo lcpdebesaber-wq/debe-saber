@@ -5121,7 +5121,7 @@
   },
   "20261213-084015r0925": {
     "creado": "2026-12-13T09:25-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1050,
     "publicacion": {
       "titulo_interno": "Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)",
@@ -5322,6 +5322,7 @@
       ],
       "reel": "reel.mp4"
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-13T12:00-06:00"
   }
 }
