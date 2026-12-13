@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-03T07:22-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-03-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-03T07:25-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-03T07:25-06:00",
-    "d": "tú",
-    "x": "tts 20261203-071832"
-  },
-  {
-    "t": "2026-12-03T07:26-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-03T07:26-06:00",
     "d": "tú",
     "x": "pub 20261203-072229"
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-13T09:22-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · EN_CORTO"
+  },
+  {
+    "t": "2026-12-13T09:24-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261213-084015r0921»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-13T09:24-06:00",
+    "d": "tú",
+    "x": "reh 20261213-084015r0921 No me gusta la portada eso de \"1 mes\" cambialo"
+  },
+  {
+    "t": "2026-12-13T09:25-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-13T09:25-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
   }
