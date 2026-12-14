@@ -1,0 +1,170 @@
+{
+  "titulo_interno": "Resuelve en 30 s: doy clases particulares o asesorías, ¿cómo me doy de alta?",
+  "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Doy asesorías por mi cuenta, ¿cómo me doy de alta?",
+      "subtitulo": "Resuelve en 30 segundos lo básico para empezar, sin tecnicismos",
+      "cifra": "$0",
+      "unidad": "cuesta tu inscripción"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué te toca, en general?",
+      "texto": "Dar clases por tu cuenta es trabajo independiente, y lo que cobras es ingreso. Por eso hay **ISR** (impuesto sobre tus ingresos) y, en general, IVA de 16% por dar un servicio.\nEl RESICO (régimen simplificado) cobra de 1% a 2.5%.",
+      "recuadro_titulo": "Ejemplo ilustrativo",
+      "recuadro": "Ilustrativo: si cobras $10,000 en un mes y aplica la tasa de 1%, el ISR sería de $100 (sin contar el IVA)."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué es lo primero?",
+      "texto": "Lo primero: inscribirte en el **RFC**, tu registro ante el SAT. No cuesta, es para mayores de 18 años y se hace con tu CURP. El plazo es dentro del mes siguiente al día en que debas inscribirte.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Si eliges RESICO, también necesitas e.firma (tu firma digital) y buzón tributario activo (donde el SAT te avisa)."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué error es el más común?",
+      "texto": "Cobrar sin dar **factura**. En RESICO se debe emitir CFDI por todo lo que cobras. Si la autoridad detecta ingresos sin comprobante, dejas de tributar en ese régimen.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "CFDI: la factura electrónica que respalda cada cobro."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Dar clases por tu cuenta lleva RFC, facturas y pagos al SAT; el régimen y los montos los define tu caso con un profesional.",
+      "fuente": "LISR arts. 113-E a 113-G; LIVA arts. 1, 14 y 15; SAT, trámite de inscripción en el RFC de personas físicas"
+    }
+  ],
+  "caption": "Das clases o asesorías por tu cuenta y no sabes por dónde empezar.\nCobrar por enseñar es un ingreso independiente: por eso entran el RFC, el ISR y, en general, el IVA.\nInscribirte en el RFC no cuesta y es para mayores de 18 años.\nEl RESICO es un régimen para personas físicas con tasas de 1% a 2.5% sobre lo que cobras.\nEn ese régimen se factura todo lo cobrado, se tiene e.firma y buzón tributario activo, y el pago es mensual.\nQué régimen y cuánto pagar depende de cada caso: ahí entra un contador.\n📌 Fuente: Ley del ISR, arts. 113-E a 113-G: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Ley del IVA, arts. 1, 14 y 15: https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf | SAT, Realiza tu inscripción en el RFC persona física: https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n💬 ¿Ya sabes en qué régimen darías de alta tus clases o asesorías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#RFC",
+    "#RESICO",
+    "#EmprendeDesdeCero",
+    "#FinanzasPersonales",
+    "#Impuestos",
+    "#TrabajoIndependiente",
+    "#EducacionFiscal"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-F y 113-G (Régimen Simplificado de Confianza)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "Ley del Impuesto al Valor Agregado, arts. 1, 14 y 15, fracción IV",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
+    },
+    {
+      "nombre": "SAT — Realiza tu inscripción en el RFC persona física (trámite, fundamento en CFF art. 27 y RMF 2026, ficha 1/CFF)",
+      "url": "https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Inscribirse en el RFC no cuesta",
+      "respaldo": "SAT, trámite de inscripción en el RFC persona física: Costo «Gratuito»."
+    },
+    {
+      "afirmacion": "El trámite es para mayores de 18 años",
+      "respaldo": "SAT: «Personas Físicas a partir de los 18 años». Los menores de 16 a 17 años solo pueden inscribirse para salarios."
+    },
+    {
+      "afirmacion": "Plazo: dentro del mes siguiente al día en que surge la obligación",
+      "respaldo": "SAT: se presenta dentro del mes siguiente al día en que tengas la obligación de inscribirte en el RFC."
+    },
+    {
+      "afirmacion": "Se pide CURP",
+      "respaldo": "SAT, requisitos: contar con CURP o, en su defecto, acta de nacimiento u otro documento listado."
+    },
+    {
+      "afirmacion": "IVA de 16% por prestar servicios independientes",
+      "respaldo": "LIVA art. 1: están obligadas al pago las personas físicas y morales que presten servicios independientes; se aplica la tasa del 16%. Art. 14: define servicios independientes (obligación de hacer a favor de otra persona)."
+    },
+    {
+      "afirmacion": "El RESICO es para personas físicas con actividades empresariales o profesionales y cobra de 1% a 2.5%",
+      "respaldo": "LISR art. 113-E: personas físicas que realicen únicamente actividades empresariales, profesionales u otorguen uso o goce temporal de bienes; tabla mensual de 1.00% a 2.50%."
+    },
+    {
+      "afirmacion": "Ejemplo: $10,000 al mes con tasa 1% = $100 de ISR",
+      "respaldo": "LISR art. 113-E, tabla mensual: ingresos sin IVA efectivamente cobrados y amparados por CFDI, hasta $25,000 con tasa de 1.00%."
+    },
+    {
+      "afirmacion": "En RESICO se requiere e.firma, buzón activo y CFDI por todo lo cobrado",
+      "respaldo": "LISR art. 113-G, fracciones II, III y V: contar con firma electrónica avanzada y buzón tributario activo; contar con CFDI por la totalidad de ingresos efectivamente cobrados; expedirlos a sus clientes."
+    },
+    {
+      "afirmacion": "Si la autoridad detecta ingresos sin comprobantes, se deja de tributar en RESICO",
+      "respaldo": "LISR art. 113-G, fracción VI, párrafo segundo: si la autoridad detecta que percibió ingresos sin emitir los comprobantes, dejará de tributar en términos de esta Sección."
+    },
+    {
+      "afirmacion": "El pago es mensual",
+      "respaldo": "LISR art. 113-E: el impuesto se calcula y paga en forma mensual a más tardar el día 17 del mes inmediato posterior."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) La versión de la LISR en diputados.gob.mx ya incluye la reforma del DOF 13-11-2026, que entra en vigor el 1 de enero de 2027 (cambia el tope anual de ingresos y la tabla del RESICO). Por eso los slides NO citan el tope de ingresos. La tasa de 1% para el primer tramo (hasta $25,000 mensuales) y el rango de 1% a 2.5% aparecen en el texto consultado; confirma que coinciden con el texto vigente en 2026 antes de publicar. 2) No pude abrir el CFF (arts. 27 y 29) por límite de consultas. Los datos de inscripción salen de la ficha del SAT, que cita el art. 27 del CFF. Conviene verificar el artículo directamente. 3) La exención de IVA para enseñanza (LIVA art. 15, fracc. IV) se lee en la copia de diputados, cuyo encabezado indica 'Última Reforma DOF 12-11-2021'; es posible que esa copia esté desactualizada y conviene confirmar. Por eso el slide solo dice 'en general, IVA de 16%' y no entra a si las clases particulares están exentas o no; eso queda para el profesional. 4) Si las asesorías califican como actividad profesional para el RESICO depende de cada caso; el slide lo plantea como régimen disponible, no como obligación. 5) Menores de 16 a 17 años solo pueden inscribirse en el RFC para salarios; no se incluyó para no alargar el slide. 6) No verifiqué que la inscripción pueda iniciarse en línea con preinscripción en el portal del SAT desde la fuente consultada, así que no se menciona la vía de trámite.",
+  "pregunta_cierre": "¿Ya sabes en qué régimen darías de alta tus clases o asesorías?",
+  "sello_fuente": "LISR art. 113-G",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-14",
+  "caption_final": "Das clases o asesorías por tu cuenta y no sabes por dónde empezar.\nCobrar por enseñar es un ingreso independiente: por eso entran el RFC, el ISR y, en general, el IVA.\nInscribirte en el RFC no cuesta y es para mayores de 18 años.\nEl RESICO es un régimen para personas físicas con tasas de 1% a 2.5% sobre lo que cobras.\nEn ese régimen se factura todo lo cobrado, se tiene e.firma y buzón tributario activo, y el pago es mensual.\nQué régimen y cuánto pagar depende de cada caso: ahí entra un contador.\n📌 Fuente: Ley del ISR, arts. 113-E a 113-G: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Ley del IVA, arts. 1, 14 y 15: https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf | SAT, Realiza tu inscripción en el RFC persona física: https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n💬 ¿Ya sabes en qué régimen darías de alta tus clases o asesorías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #RFC #RESICO #EmprendeDesdeCero #FinanzasPersonales #Impuestos #TrabajoIndependiente #EducacionFiscal",
+  "id": "20261214-121506",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#06",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "deslizar",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "Doy asesorías por mi cuenta, ¿cómo me doy de alta?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué te toca, en general?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué es lo primero?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué error es el más común?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Dar clases por tu cuenta lleva RFC, facturas y pagos al SAT; el régimen y los montos los define tu caso con un profesional.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Doy asesorías por mi cuenta, ¿cómo me doy de alta? · Resuelve en 30 segundos lo básico para empezar, sin tecnicismos · $0 · cuesta tu inscripción",
+    "01 · ¿Qué te toca, en general? · Dar clases por tu cuenta es trabajo independiente, y lo que cobras es ingreso. Por eso hay ISR (impuesto sobre tus ingresos) y, en general, IVA de 16% por dar un servicio.\nEl RESICO (régimen simplificado) cobra de 1% a 2.5%. · Ejemplo ilustrativo · Ilustrativo: si cobras $10,000 en un mes y aplica la tasa de 1%, el ISR sería de $100 (sin contar el IVA).",
+    "02 · ¿Qué es lo primero? · Lo primero: inscribirte en el RFC, tu registro ante el SAT. No cuesta, es para mayores de 18 años y se hace con tu CURP. El plazo es dentro del mes siguiente al día en que debas inscribirte. · Tradúcelo · Si eliges RESICO, también necesitas e.firma (tu firma digital) y buzón tributario activo (donde el SAT te avisa).",
+    "03 · ¿Qué error es el más común? · Cobrar sin dar factura. En RESICO se debe emitir CFDI por todo lo que cobras. Si la autoridad detecta ingresos sin comprobante, dejas de tributar en ese régimen. · Tradúcelo · CFDI: la factura electrónica que respalda cada cobro.",
+    "Dar clases por tu cuenta lleva RFC, facturas y pagos al SAT; el régimen y los montos los define tu caso con un profesional. · LISR arts. 113-E a 113-G; LIVA arts. 1, 14 y 15; SAT, trámite de inscripción en el RFC de personas físicas"
+  ]
+}

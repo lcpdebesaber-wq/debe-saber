@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-04T07:08-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-04T07:08-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-04-0630-revision.md))"
-  },
-  {
     "t": "2026-12-04T07:10-06:00",
     "d": "bot",
     "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-14T07:14-06:00",
     "d": "tú",
     "x": "tts 20261214-070657r0709"
+  },
+  {
+    "t": "2026-12-14T12:16-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-14T12:16-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CASO"
   }
 ]
