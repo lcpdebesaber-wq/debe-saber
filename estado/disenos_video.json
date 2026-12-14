@@ -300,6 +300,13 @@
       "apertura": "oscuro",
       "entrada": "pop",
       "ciclo": 0
+    },
+    {
+      "id": "20261214-155317r1555",
+      "fecha": "2026-12-14 15:55",
+      "apertura": "salviac",
+      "entrada": "deslizar",
+      "ciclo": 3
     }
   ]
 }
