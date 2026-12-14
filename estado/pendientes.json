@@ -5503,7 +5503,7 @@
   },
   "20261214-070657r0709": {
     "creado": "2026-12-14T07:10-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1077,
     "publicacion": {
       "titulo_interno": "IMSS: modifican lineamientos del art. 15-A LSS y el Aviso de Actualización del ICSOE (vigor 21-dic-2026)",
@@ -5681,6 +5681,7 @@
       "texto_archivo": "estado/pdfs/drvf79234482b40.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-14-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-14T13:00-06:00"
   }
 }
