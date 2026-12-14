@@ -1,11 +1,6 @@
 [
   {
     "t": "2026-12-03T12:27-06:00",
-    "d": "tú",
-    "x": "pub 20261203-121301"
-  },
-  {
-    "t": "2026-12-03T12:27-06:00",
     "d": "bot",
     "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
   },
@@ -1998,5 +1993,10 @@
     "t": "2026-12-13T20:00-06:00",
     "d": "bot",
     "x": "📈 Reporte de Instagram pendiente: falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
+  },
+  {
+    "t": "2026-12-14T07:05-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-14-0630-revision.md):"
   }
 ]
