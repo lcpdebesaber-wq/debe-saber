@@ -272,6 +272,13 @@
       "apertura": "oscuro",
       "entrada": "subir",
       "ciclo": 0
+    },
+    {
+      "id": "20261214-070657r0709",
+      "fecha": "2026-12-14 07:09",
+      "apertura": "salviac",
+      "entrada": "pop",
+      "ciclo": 3
     }
   ]
 }
