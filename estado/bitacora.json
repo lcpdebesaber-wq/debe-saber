@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-04T07:07-06:00",
-    "d": "tú",
-    "x": "drvno 09f9b9492e84"
-  },
-  {
-    "t": "2026-12-04T07:07-06:00",
-    "d": "tú",
-    "x": "drvsi 83f54acd5ba9"
-  },
-  {
     "t": "2026-12-04T07:08-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-14T07:12-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «IMSS: modifican lineamientos del art. 15-A LSS y el Aviso de Actualización del ICSOE (vigor 21-dic-2026)»"
+  },
+  {
+    "t": "2026-12-14T07:14-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-14T07:14-06:00",
+    "d": "tú",
+    "x": "tts 20261214-070657r0709"
   }
 ]
