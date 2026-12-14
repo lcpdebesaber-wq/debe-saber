@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-03T12:13-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · ERROR"
-  },
-  {
-    "t": "2026-12-03T12:27-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-03T12:27-06:00",
     "d": "tú",
     "x": "pub 20261203-121301"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-13T09:30-06:00",
     "d": "tú",
     "x": "tts 20261213-084015r0925"
+  },
+  {
+    "t": "2026-12-13T20:00-06:00",
+    "d": "bot",
+    "x": "💰 Consumo de IA, últimos 7 días: 4.80 USD (≈ 0.69 al día)"
+  },
+  {
+    "t": "2026-12-13T20:00-06:00",
+    "d": "bot",
+    "x": "📈 Reporte de Instagram pendiente: falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
   }
 ]

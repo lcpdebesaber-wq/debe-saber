@@ -356,23 +356,23 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 ## Estado actual (automático)
 
 <!-- AUTO:INICIO -->
-_Actualizado por el bot el 06/12/2026 20:00. No edites esta sección a mano: se reescribe cada domingo._
+_Actualizado por el bot el 13/12/2026 20:00. No edites esta sección a mano: se reescribe cada domingo._
 
-- **Seguidores en Instagram:** 70 (al 2026-12-06)
-- **Publicado en los últimos 7 días:** 21 · **subidos a TikTok:** 7
-  - 2026-12-03 · Noticia · CONSAR: nuevas reglas para traspasos entre Afores (código de un solo uso, Firma  — alcance 14, guardados 0, compartidos 0
-  - 2026-12-03 · Noticia · TUA del AICM: actualización de 3.74% para 2027 (SHCP) — alcance 18, guardados 0, compartidos 0
-  - 2026-12-03 · Error común · Error común: facturar con el régimen fiscal equivocado (CFF 29-A, 83, 84 y corre — alcance 17, guardados 0, compartidos 0
-  - 2026-12-04 · Noticia · SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/20 — alcance 18, guardados 0, compartidos 0
-  - 2026-12-04 · Noticia · Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No — alcance 8, guardados 0, compartidos 1
-  - 2026-12-04 · Noticia · STPS: nuevas disposiciones para que quienes trabajan de pie tengan sillas con re — alcance 16, guardados 0, compartidos 0
-  - 2026-12-04 · Noticia · Diputados aprueba reforma a seguros de gastos médicos mayores (minuta en el Sena — alcance 7, guardados 0, compartidos 0
-  - 2026-12-04 · Noticia · Diputados aprueba la Ley de Servicios de Salud del IMSS-Bienestar (turnada al Se — alcance 9, guardados 0, compartidos 0
-  - 2026-12-04 · Para quien va empezando · Resuelve en 30 s: hago uñas, pestañas o cortes a domicilio, ¿tengo que estar en  — alcance 10, guardados 0, compartidos 0
-  - 2026-12-05 · Error común · Error común: que gastes no significa que deduzcas (gastos deducibles y RESICO) — alcance 20, guardados 0, compartidos 0
-  - 2026-12-05 · Checklist · Checklist educativo: antes de contratar a tu primer empleado (contrato escrito y — alcance 18, guardados 0, compartidos 0
-  - 2026-12-06 · En corto · Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)
+- **Seguidores en Instagram:** 72 (al 2026-12-10), +2 en la semana
+- **Publicado en los últimos 7 días:** 12 · **subidos a TikTok:** 6
+  - 2026-12-07 · Noticia · Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+ — alcance 21, guardados 0, compartidos 0
+  - 2026-12-07 · Para quien va empezando · Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC) — alcance 63, guardados 0, compartidos 0
+  - 2026-12-08 · Noticia · SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclar — alcance 9, guardados 0, compartidos 0
+  - 2026-12-08 · Noticia · Iniciativa en el Senado: penas para contadores y profesionales afines en hechos  — alcance 16, guardados 0, compartidos 0
+  - 2026-12-09 · Noticia · IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 
+  - 2026-12-09 · Noticia · Diputados aprueba adición al art. 76 Bis de la LFPC (transparencia de precios en
+  - 2026-12-09 · Noticia · Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de pro
+  - 2026-12-09 · Paso a paso · Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CF
+  - 2026-12-11 · Noticia · DOF 11/12/2026 — Calendarios de presupuesto autorizados para 2027 (SHCP)
+  - 2026-12-11 · Error común · Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)
+  - 2026-12-12 · Checklist · Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)
+  - 2026-12-13 · En corto · Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)
 - **Horarios vigentes:** L-V 09:00, 13:00 · sáb 11:00 · dom 12:00
-- **Gasto en la API de Claude (7 días):** ~7.93 USD
+- **Gasto en la API de Claude (7 días):** ~6.22 USD
 - **En cola:** 0 borrador(es) esperando aprobación · 0 programado(s)
 <!-- AUTO:FIN -->
