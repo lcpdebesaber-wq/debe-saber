@@ -769,6 +769,23 @@
       "ig_media_id": "18161393710520408",
       "permalink": "https://www.instagram.com/p/Dg7iAeBHfxT/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261214-155317r1600",
+      "fecha": "2026-12-14T16:05-06:00",
+      "tipo": "cambio",
+      "tema": "aguinaldo y derechos laborales de fin de año",
+      "titulo": "STPS: exhorto de cierre de año (aguinaldo al 20 de dic. y sin bajas en seguridad social para recontratar en enero)",
+      "fuentes": [
+        {
+          "nombre": "STPS, 14/12/2026 — Boletín Conjunto 24/2026: exhorto de cierre de año a empresarios",
+          "url": "https://www.gob.mx/stps/prensa/ante-el-cierre-de-ano-gobierno-de-mexico-exhorta-a-empresarios-a-proteger-los-derechos-sociales-de-las-personas-trabajadoras?idiom=es"
+        }
+      ],
+      "ig_media_id": "17942383845403921",
+      "permalink": "https://www.instagram.com/p/Dg8fE66F1qI/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18121027444833111"
     }
   ],
   "fuentes_vistas": [
@@ -901,7 +918,8 @@
     "no activar el buzón tributario",
     "antes de vender tu primer producto",
     "qué obligaciones fiscales tienes desde el primer mes de tu negocio",
-    "aviso de actualización icsoe"
+    "aviso de actualización icsoe",
+    "aguinaldo y derechos laborales de fin de año"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
