@@ -2,21 +2,6 @@
   {
     "t": "2026-12-04T07:10-06:00",
     "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-04T07:10-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «SAT: listado definitivo de 45 contribuyentes del art. 69-B del CFF (DOF 04/12/2026)»"
-  },
-  {
-    "t": "2026-12-04T07:10-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 19:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-04T07:10-06:00",
-    "d": "bot",
     "x": "¿Lo quieres antes? «Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)»"
   },
   {
@@ -1998,5 +1983,20 @@
     "t": "2026-12-14T12:21-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CASO"
+  },
+  {
+    "t": "2026-12-14T12:23-06:00",
+    "d": "bot",
+    "x": "🗑 Descartando…"
+  },
+  {
+    "t": "2026-12-14T12:23-06:00",
+    "d": "tú",
+    "x": "des 20261214-121506r1220"
+  },
+  {
+    "t": "2026-12-14T12:23-06:00",
+    "d": "bot",
+    "x": "🗑 Descartado. No se publicará."
   }
 ]
