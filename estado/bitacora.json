@@ -2,11 +2,6 @@
   {
     "t": "2026-12-04T07:10-06:00",
     "d": "bot",
-    "x": "¿Lo quieres antes? «Mantenimiento de VUCEM y VUTCE el sábado 5 de diciembre de 2026 (Atento Aviso No. 06)»"
-  },
-  {
-    "t": "2026-12-04T07:10-06:00",
-    "d": "bot",
     "x": "🚀 Publicando ahora… te confirmo en un momento."
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-14T12:23-06:00",
     "d": "bot",
     "x": "🗑 Descartado. No se publicará."
+  },
+  {
+    "t": "2026-12-14T15:52-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-14-1530-revision.md):"
   }
 ]
