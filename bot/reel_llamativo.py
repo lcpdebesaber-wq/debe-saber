@@ -45,15 +45,19 @@ def _f(tam):
 
 def _piezas(texto):
     """*frase* = una pieza resaltada; la puntuación final queda fuera del resaltado."""
+    # El guion a veces trae **dobles** asteriscos (como el carrusel) o uno suelto: se normalizan para que
+    # ningún asterisco llegue a la pantalla (Beto, 8 y 10 dic: «no debe haber en ninguna publicación o video»).
+    texto = re.sub(r"\*{2,}", "*", str(texto or ""))
     out = []
     for m in re.finditer(r"\*([^*]+)\*([?.,!:]*)|(\S+)", texto):
         if m.group(1):
-            out.append((m.group(1), True))
+            out.append((m.group(1).strip(), True))
             if m.group(2):
                 out.append((m.group(2), False))
         else:
             out.append((m.group(3), False))
-    return out
+    out = [(p.replace("*", ""), r) for p, r in out]
+    return [(p, r) for p, r in out if p]
 
 
 def _maqueta(ps, tam):

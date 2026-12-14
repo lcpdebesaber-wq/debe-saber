@@ -18,6 +18,8 @@ def _resaltar(texto) -> Markup:
     """Escapa el texto y convierte **palabra** en <mark>palabra</mark>."""
     seguro = str(escape(texto or ""))
     seguro = re.sub(r"\*\*(.+?)\*\*", r"<mark>\1</mark>", seguro)
+    seguro = re.sub(r"\*([^*\s][^*]*?)\*", r"<mark>\1</mark>", seguro)  # *palabra* con un solo asterisco
+    seguro = seguro.replace("*", "")  # nunca un asterisco suelto en la lámina
     return Markup(seguro)
 
 
