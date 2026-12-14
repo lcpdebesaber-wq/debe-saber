@@ -5621,7 +5621,7 @@
   },
   "20261214-155317r1600": {
     "creado": "2026-12-14T16:01-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1128,
     "publicacion": {
       "titulo_interno": "STPS: exhorto de cierre de año (aguinaldo al 20 de dic. y sin bajas en seguridad social para recontratar en enero)",
@@ -5795,6 +5795,7 @@
       "texto_archivo": "estado/pdfs/drve5eca32e4eab.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-14-1530-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-15T13:00-06:00"
   }
 }
