@@ -1,0 +1,154 @@
+{
+  "titulo_interno": "Resuelve en 30 s: doy clases particulares, ¿cómo me doy de alta en el RFC?",
+  "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Doy clases por mi cuenta: ¿cómo me **doy de alta**?",
+      "subtitulo": "Resuelve en 30 segundos lo básico para empezar con el pie derecho",
+      "cifra": "1 mes",
+      "unidad": "para inscribirte"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué te toca, en general?",
+      "texto": "Si das clases a cambio de dinero, lo primero es inscribirte en el **RFC**. El SAT lo pide a quien va a tener que **declarar** o emitir comprobantes por lo que cobra.\nCuánto y cómo pagas depende de tu caso.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: tu clave ante el SAT. Es como tu identificación para temas de impuestos."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Lo primero para empezar",
+      "texto": "El trámite es **gratuito**. Puedes iniciarlo en el portal del SAT y terminarlo en una oficina, con cita. Lleva una identificación oficial vigente y tu CURP; si preinscribiste en línea, también tu acuse.",
+      "recuadro_titulo": "Ojo con la edad",
+      "recuadro": "Este trámite es para mayores de 18. De 16 a 17 años, el SAT solo permite inscribirse para trabajo con sueldo."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "El error más común",
+      "texto": "Esperar a que las clases \"se consoliden\" para registrarte. El plazo que marca el SAT se cuenta desde que **empiezas** tus actividades: es dentro del mes siguiente.\nEl reloj corre desde la primera clase que cobras.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Empezar = la primera vez que ofreces y cobras tus clases, no cuando ya tienes muchos alumnos."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Si cobras por dar clases, el primer paso es el RFC: sin costo, con cita y dentro del mes siguiente a que empiezas.",
+      "fuente": "SAT, «Realiza tu inscripción en el RFC persona física» (Portal de trámites y servicios)"
+    }
+  ],
+  "caption": "Doy clases por mi cuenta, ¿cómo me doy de alta? 👇\n\nEl primer paso es inscribirte en el RFC, tu clave ante el SAT.\nEl trámite no tiene costo.\nPuedes iniciarlo en el portal del SAT y terminarlo en una oficina, con cita.\nEl plazo se cuenta desde que empiezas tus actividades: es dentro del mes siguiente.\nEs para mayores de 18; de 16 a 17 años solo aplica para trabajo con sueldo.\nCuánto y cómo pagas depende de tu caso: ahí es donde un contador te acompaña.\n\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\n💬 ¿Ya tienes tu RFC o todavía cobras tus clases sin registrarte? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#Emprender",
+    "#RFC",
+    "#ClasesParticulares",
+    "#FinanzasPersonales",
+    "#ImpuestosMexico",
+    "#Contaduria",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT — Realiza tu inscripción en el RFC persona física (Portal de trámites y servicios)",
+      "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
+    },
+    {
+      "nombre": "SAT — Realiza tu preinscripción en el RFC como persona física (fundamento listado por el SAT: CFF art. 27, RCFF art. 22, RMF regla 2.4.14)",
+      "url": "http://www.sat.gob.mx/aplicacion/24452/realiza-tu-preinscripcion-en-el-rfc-como-persona-fisica"
+    },
+    {
+      "nombre": "SAT — Lo que debes saber como emprendedor para realizar la inscripción en el RFC",
+      "url": "https://wwwmatnp.sat.gob.mx/consulta/09789/lo-que-debes-saber-como-emprendedor-"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La inscripción se presenta dentro del mes siguiente al inicio de actividades",
+      "respaldo": "Ficha SAT: se presenta dentro del mes siguiente al día en que inicies tus actividades económicas."
+    },
+    {
+      "afirmacion": "El SAT pide la inscripción a quien tiene que declarar o emitir comprobantes por sus actividades",
+      "respaldo": "Ficha SAT: obligación de inscribirse cuando se deban presentar declaraciones o expedir comprobantes fiscales por las actividades que se realicen."
+    },
+    {
+      "afirmacion": "El trámite es gratuito",
+      "respaldo": "Ficha SAT, apartado Costo: Gratuito."
+    },
+    {
+      "afirmacion": "Se puede iniciar en el portal y concluir en oficina con cita",
+      "respaldo": "Ficha SAT: puedes iniciarlo por internet y concluirlo en cualquier oficina del SAT, previa cita."
+    },
+    {
+      "afirmacion": "Se pide identificación oficial vigente, CURP y acuse de preinscripción si se inició en línea",
+      "respaldo": "Orientación SAT para emprendedores: CURP, acuse de preinscripción e identificación oficial vigente; ficha de inscripción: identificación y acuse."
+    },
+    {
+      "afirmacion": "El trámite es para personas de 18 años o más; de 16 a 17 solo por salarios",
+      "respaldo": "Ficha SAT: personas físicas a partir de los 18 años; los menores desde los 16 pueden inscribirse solo para servicio personal subordinado (salarios)."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No se pudo verificar el régimen fiscal aplicable a quien da clases por su cuenta (LISR Título IV o RESICO, art. 113-E), ni el tratamiento de IVA de la enseñanza dada por particulares sin reconocimiento de validez oficial (LIVA art. 15; el texto consultado solo confirma la exención para escuelas públicas y particulares con autorización o RVOE). Por eso los slides no los mencionan. Conviene una segunda entrega sobre ISR e IVA. Tampoco se pudo abrir el texto vigente de CFF art. 27 en diputados.gob.mx; por eso se retiró del slide de cierre y solo aparece como fundamento listado por el SAT en la ficha de preinscripción. Revisar la fecha de actualización de las fichas del SAT y si la URL del portal de emprendedores (subdominio wwwmatnp) tiene una versión equivalente en www.sat.gob.mx. El recuadro del slide 3 («Empezar = la primera vez que ofreces y cobras») es una explicación didáctica, no una cita de la ficha; validar que sea fiel. El «error común» (esperar a que las clases se consoliden) es un planteamiento editorial, no un dato de la fuente.",
+  "pregunta_cierre": "¿Ya tienes tu RFC o todavía cobras tus clases sin registrarte?",
+  "sello_fuente": "SAT · Inscripción RFC",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-14",
+  "caption_final": "Doy clases por mi cuenta, ¿cómo me doy de alta? 👇\n\nEl primer paso es inscribirte en el RFC, tu clave ante el SAT.\nEl trámite no tiene costo.\nPuedes iniciarlo en el portal del SAT y terminarlo en una oficina, con cita.\nEl plazo se cuenta desde que empiezas tus actividades: es dentro del mes siguiente.\nEs para mayores de 18; de 16 a 17 años solo aplica para trabajo con sueldo.\nCuánto y cómo pagas depende de tu caso: ahí es donde un contador te acompaña.\n\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\n💬 ¿Ya tienes tu RFC o todavía cobras tus clases sin registrarte? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #Emprender #RFC #ClasesParticulares #FinanzasPersonales #ImpuestosMexico #Contaduria #DebeSaber",
+  "id": "20261214-121506r1220",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#06",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "Doy clases por mi cuenta: ¿cómo me **doy de alta**?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "¿Qué te toca, en general?",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Lo primero para empezar",
+      "etiqueta": ""
+    },
+    {
+      "texto": "El error más común",
+      "etiqueta": ""
+    },
+    {
+      "texto": "Si cobras por dar clases, el primer paso es el RFC: sin costo, con cita y dentro del mes siguiente a que empiezas.",
+      "etiqueta": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos en @debesaber.mx",
+      "etiqueta": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Doy clases por mi cuenta: ¿cómo me doy de alta? · Resuelve en 30 segundos lo básico para empezar con el pie derecho · 1 mes · para inscribirte",
+    "01 · ¿Qué te toca, en general? · Si das clases a cambio de dinero, lo primero es inscribirte en el RFC. El SAT lo pide a quien va a tener que declarar o emitir comprobantes por lo que cobra.\nCuánto y cómo pagas depende de tu caso. · Tradúcelo · RFC: tu clave ante el SAT. Es como tu identificación para temas de impuestos.",
+    "02 · Lo primero para empezar · El trámite es gratuito. Puedes iniciarlo en el portal del SAT y terminarlo en una oficina, con cita. Lleva una identificación oficial vigente y tu CURP; si preinscribiste en línea, también tu acuse. · Ojo con la edad · Este trámite es para mayores de 18. De 16 a 17 años, el SAT solo permite inscribirse para trabajo con sueldo.",
+    "03 · El error más común · Esperar a que las clases \"se consoliden\" para registrarte. El plazo que marca el SAT se cuenta desde que empiezas tus actividades: es dentro del mes siguiente.\nEl reloj corre desde la primera clase que cobras. · Tradúcelo · Empezar = la primera vez que ofreces y cobras tus clases, no cuando ya tienes muchos alumnos.",
+    "Si cobras por dar clases, el primer paso es el RFC: sin costo, con cita y dentro del mes siguiente a que empiezas. · SAT, «Realiza tu inscripción en el RFC persona física» (Portal de trámites y servicios)"
+  ]
+}
