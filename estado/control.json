@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-13",
-    "id": "msgbatch_016oHrBWQMrQBRWhjhS22qFt",
-    "estado": "recogido",
+    "fecha": "2026-12-14",
+    "id": "msgbatch_014xHNQQu27KRLY7YSnvjPNt",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué obligaciones fiscales tienes desde el primer mes de tu negocio",
-        "fecha": "2026-12-13"
+        "tipo": "caso",
+        "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
+        "fecha": "2026-12-14"
       }
     }
   },
