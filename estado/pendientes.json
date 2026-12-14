@@ -5443,7 +5443,7 @@
   },
   "20261214-155317r1555": {
     "creado": "2026-12-14T15:56-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1119,
     "publicacion": {
       "titulo_interno": "STPS: exhorto de cierre de año (aguinaldo al 20 de dic. y sin bajas en seguridad social para recontratar en enero)",
@@ -5606,6 +5606,184 @@
         "01 · ¿Qué haces tú? · Si te aplica, tienes hasta el 20 de diciembre de 2026 para pagar el aguinaldo.\nTambién se recuerdan prima vacacional, prima dominical, descansos y PTU (reparto de utilidades); se pide no dar de baja en seguridad social en diciembre. · Antes del · 20 de diciembre de 2026 (aguinaldo). Fuente: Boletín Conjunto 24/2026 de la STPS.",
         "Aguinaldo a más tardar el 20 de diciembre y sin bajas en seguridad social para recontratar en enero. · STPS, 14 de diciembre de 2026 — Boletín Conjunto 24/2026 (exhorto de cierre de año)"
       ]
+    },
+    "candidato": {
+      "id": "drve5eca32e4eab",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 14 de diciembre de 2026, 15:30",
+      "fecha": "14/12/2026",
+      "url": "https://www.gob.mx/stps/prensa/ante-el-cierre-de-ano-gobierno-de-mexico-exhorta-a-empresarios-a-proteger-los-derechos-sociales-de-las-personas-trabajadoras?idiom=es",
+      "texto_archivo": "estado/pdfs/drve5eca32e4eab.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-14-1530-revision.md)"
+    }
+  },
+  "20261214-155317r1600": {
+    "creado": "2026-12-14T16:01-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1128,
+    "publicacion": {
+      "titulo_interno": "STPS: exhorto de cierre de año (aguinaldo al 20 de dic. y sin bajas en seguridad social para recontratar en enero)",
+      "tema": "aguinaldo y derechos laborales de fin de año",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Cierre de año: **aguinaldo** y seguridad social",
+          "subtitulo": "La STPS (Secretaría del Trabajo y Previsión Social) exhorta a empresarios a proteger derechos vigentes de…",
+          "cifra": "20",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Fecha límite",
+          "cifra": "20",
+          "unidad": "de diciembre",
+          "texto": "Último día para pagar el **aguinaldo** 2026, según recuerda la STPS en su exhorto de cierre de año a empresarios. Es un derecho que ya existía, no una obligación nueva."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien tiene su primer empleado: aguinaldo y demás prestaciones ya aplican",
+            "Empresarios y negocios con personal: la STPS dirige a ellos su exhorto",
+            "Quien da de baja personal: la STPS pide no hacerlo en diciembre para recontratar en enero",
+            "Personas trabajadoras: son quienes reciben aguinaldo, primas, descansos y PTU"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "La STPS recuerda que, si te aplica, tienes hasta el **20 de diciembre de 2026** para pagar el aguinaldo.\nTambién recuerda prima vacacional, prima dominical, descansos y PTU (reparto de utilidades), y pide no dar de baja en seguridad social en diciembre.",
+          "recuadro_titulo": "Antes del",
+          "recuadro": "20 de diciembre de 2026 (aguinaldo). Fuente: exhorto de la STPS a empresarios, Boletín Conjunto 24/2026."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La STPS exhorta a empresarios: **aguinaldo** a más tardar el 20 de diciembre y sin bajas en seguridad social para recontratar en enero.",
+          "fuente": "STPS, 14 de diciembre de 2026 — Boletín Conjunto 24/2026 (exhorto de cierre de año a empresarios)"
+        }
+      ],
+      "caption": "El aguinaldo tiene fecha límite: 20 de diciembre de 2026, según recuerda la STPS.\n\nLa STPS (Secretaría del Trabajo y Previsión Social) publicó el 14 de diciembre de 2026 un exhorto de cierre de año dirigido a empresarios.\nLo que pide: no dar de baja en seguridad social en diciembre para recontratar en enero.\nLo que recuerda: el aguinaldo, la prima vacacional, la prima dominical, los días de descanso y el PTU (reparto de utilidades).\nAdvierte que hay sanciones.\nNo crea obligaciones nuevas: reitera derechos que ya estaban vigentes.\n\n📌 Fuente: STPS, Boletín Conjunto 24/2026, 14/12/2026. https://www.gob.mx/stps/prensa/ante-el-cierre-de-ano-gobierno-de-mexico-exhorta-a-empresarios-a-proteger-los-derechos-sociales-de-las-personas-trabajadoras?idiom=es\n\n💬 ¿Ya sabes en qué fecha vence el aguinaldo de quien trabaja contigo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Aguinaldo",
+        "#DerechosLaborales",
+        "#SeguridadSocial",
+        "#CierreDeAño",
+        "#PTU",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "STPS, 14/12/2026 — Boletín Conjunto 24/2026: exhorto de cierre de año a empresarios",
+          "url": "https://www.gob.mx/stps/prensa/ante-el-cierre-de-ano-gobierno-de-mexico-exhorta-a-empresarios-a-proteger-los-derechos-sociales-de-las-personas-trabajadoras?idiom=es"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El aguinaldo debe pagarse a más tardar el 20 de diciembre de 2026",
+          "respaldo": "Recuerda el aguinaldo a más tardar el 20 de diciembre de 2026"
+        },
+        {
+          "afirmacion": "Se pide no dar de baja en seguridad social en diciembre para recontratar en enero",
+          "respaldo": "no dar de baja en seguridad social en diciembre para recontratar en enero"
+        },
+        {
+          "afirmacion": "También se recuerdan prima vacacional, prima dominical, días de descanso y PTU, y se advierte de sanciones",
+          "respaldo": "prima vacacional, prima dominical, días de descanso y PTU, y advierte sanciones"
+        },
+        {
+          "afirmacion": "No es una obligación nueva",
+          "respaldo": "No crea obligación nueva; reitera derechos vigentes."
+        },
+        {
+          "afirmacion": "Publicado el 14 de diciembre de 2026 como Boletín Conjunto 24/2026",
+          "respaldo": "Boletín Conjunto 24/2026, publicado el 14 de diciembre de 2026."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "El texto base es una nota-resumen tipo «Revisión fiscal… Noticia elegida por Beto», no el boletín completo; conviene cotejar todo con el boletín en gob.mx/stps. La nota no detalla: tipo o monto de las sanciones, fecha de pago de la PTU, a quién se dirige exactamente el exhorto más allá de «empresarios», ni trámite o portal. Por eso no se incluyeron. El perfil «primer empleado» del slide 3 es una lectura del exhorto a empresarios, no un dato de la fuente; verificar o ajustar. «PTU (reparto de utilidades)» es una traducción del editor. El título oficial se abrevó como «Boletín Conjunto 24/2026»; confirmar el título exacto del boletín. Indicación del revisor (mostrar más del origen: quién y qué propone): se reforzó que quien emite es la STPS (se desarrolló el acrónimo como «Secretaría del Trabajo y Previsión Social») mediante un exhorto a empresarios, y se distinguió lo que pide (no dar de baja en diciembre) de lo que recuerda (aguinaldo, primas, descansos, PTU). No se añadió ningún dato nuevo: al ser un «Boletín Conjunto», podría haber otras dependencias u organismos participantes, pero el borrador y su respaldo solo identifican a la STPS, por lo que no se nombraron otros; verificar en el boletín completo si se quiere citar a todas las instancias emisoras, así como el nombre de la persona o área que firma el exhorto.",
+      "pregunta_cierre": "¿Ya sabes en qué fecha vence el aguinaldo de quien trabaja contigo?",
+      "sello_fuente": "STPS · 14 dic 2026",
+      "accion_para_quien_empieza": "si",
+      "razon_accion": "Tener personal implica pagar el aguinaldo a más tardar el 20 de diciembre de 2026.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "14/12/2026",
+      "diseno_video": {
+        "apertura": "salvia",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tienes *empleados*? Ojo con esta *fecha*",
+          "etiqueta": "",
+          "voz": "¿Tienes empleados? Ojo con esta fecha, porque el aguinaldo tiene límite."
+        },
+        {
+          "texto": "La *STPS* recuerda: el *20 de diciembre* es el último día para pagar el *aguinaldo*.",
+          "etiqueta": "FECHA",
+          "voz": "La Secretaría del Trabajo, la STPS, recuerda que el veinte de diciembre es el último día para pagar el aguinaldo de dos mil veintiséis."
+        },
+        {
+          "texto": "Es un *derecho* que ya existía, no una obligación nueva.",
+          "etiqueta": "OJO",
+          "voz": "Ojo: es un derecho que ya existía. No es una obligación nueva que se agregue este año."
+        },
+        {
+          "texto": "El exhorto de la STPS va dirigido a *empresarios* y negocios con personal.",
+          "etiqueta": "A QUIÉN",
+          "voz": "El exhorto de la STPS va dirigido a empresarios y negocios con personal, incluso si acabas de contratar a tu primer empleado."
+        },
+        {
+          "texto": "La STPS también recuerda prima vacacional, prima dominical, descansos y *PTU*.",
+          "etiqueta": "INCLUYE",
+          "voz": "La STPS también recuerda la prima vacacional, la prima dominical, los descansos y el PTU, que es el reparto de utilidades."
+        },
+        {
+          "texto": "La STPS pide *no dar de baja* en seguridad social en diciembre.",
+          "etiqueta": "CLAVE",
+          "voz": "Además, la STPS pide no dar de baja personal en seguridad social en diciembre, para recontratar en enero."
+        },
+        {
+          "texto": "Recordatorio: *aguinaldo* a más tardar el 20 de diciembre.",
+          "etiqueta": "LISTO",
+          "voz": "Como resumen, el aguinaldo se paga a más tardar el veinte de diciembre."
+        },
+        {
+          "texto": "Fuente: STPS, Boletín Conjunto 24/2026. *Guárdalo* y *síguenos* para la parte 2.",
+          "etiqueta": "",
+          "voz": "Guárdalo para tenerlo a la mano y síguenos para la parte dos."
+        }
+      ],
+      "textos_alt": [
+        "Cierre de año: aguinaldo y seguridad social · La STPS (Secretaría del Trabajo y Previsión Social) exhorta a empresarios a proteger derechos vigentes de… · 20 · de diciembre",
+        "Fecha límite · 20 · de diciembre · Último día para pagar el aguinaldo 2026, según recuerda la STPS en su exhorto de cierre de año a empresarios. Es un derecho que ya existía, no una obligación nueva.",
+        "¿A quién le afecta? · Quien tiene su primer empleado: aguinaldo y demás prestaciones ya aplican · Empresarios y negocios con personal: la STPS dirige a ellos su exhorto · Quien da de baja personal: la STPS pide no hacerlo en diciembre para recontratar en enero · Personas trabajadoras: son quienes reciben aguinaldo, primas, descansos y PTU",
+        "01 · ¿Qué haces tú? · La STPS recuerda que, si te aplica, tienes hasta el 20 de diciembre de 2026 para pagar el aguinaldo.\nTambién recuerda prima vacacional, prima dominical, descansos y PTU (reparto de utilidades), y pide no dar de baja en seguridad social en diciembre. · Antes del · 20 de diciembre de 2026 (aguinaldo). Fuente: exhorto de la STPS a empresarios, Boletín Conjunto 24/2026.",
+        "La STPS exhorta a empresarios: aguinaldo a más tardar el 20 de diciembre y sin bajas en seguridad social para recontratar en enero. · STPS, 14 de diciembre de 2026 — Boletín Conjunto 24/2026 (exhorto de cierre de año a empresarios)"
+      ],
+      "caption_final": "El aguinaldo tiene fecha límite: 20 de diciembre de 2026, según recuerda la STPS.\n\nLa STPS (Secretaría del Trabajo y Previsión Social) publicó el 14 de diciembre de 2026 un exhorto de cierre de año dirigido a empresarios.\nLo que pide: no dar de baja en seguridad social en diciembre para recontratar en enero.\nLo que recuerda: el aguinaldo, la prima vacacional, la prima dominical, los días de descanso y el PTU (reparto de utilidades).\nAdvierte que hay sanciones.\nNo crea obligaciones nuevas: reitera derechos que ya estaban vigentes.\n\n📌 Fuente: STPS, Boletín Conjunto 24/2026, 14/12/2026. https://www.gob.mx/stps/prensa/ante-el-cierre-de-ano-gobierno-de-mexico-exhorta-a-empresarios-a-proteger-los-derechos-sociales-de-las-personas-trabajadoras?idiom=es\n\n💬 ¿Ya sabes en qué fecha vence el aguinaldo de quien trabaja contigo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Aguinaldo #DerechosLaborales #SeguridadSocial #CierreDeAño #PTU #Contabilidad #DerechoLaboral #DebeSaber",
+      "id": "20261214-155317r1600",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "14 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "reel": "reel.mp4"
     },
     "candidato": {
       "id": "drve5eca32e4eab",
