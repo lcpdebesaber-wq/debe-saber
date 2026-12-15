@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-04T09:36-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-04T09:36-06:00",
-    "d": "tú",
-    "x": "tts 20261204-092434"
-  },
-  {
-    "t": "2026-12-04T09:38-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (….md):"
-  },
-  {
-    "t": "2026-12-04T09:42-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-04T09:42-06:00",
     "d": "tú",
     "x": "drvsi 938a8e41836a"
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-15T07:04-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-15T07:04-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261215-070304»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-15T07:04-06:00",
+    "d": "tú",
+    "x": "reh 20261215-070304 Explica mas que cambia y quitas los * del video"
+  },
+  {
+    "t": "2026-12-15T07:05-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-15T07:05-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
   }

@@ -321,6 +321,13 @@
       "apertura": "blanco",
       "entrada": "subir",
       "ciclo": 1
+    },
+    {
+      "id": "20261215-070304r0705",
+      "fecha": "2026-12-15 07:05",
+      "apertura": "lima",
+      "entrada": "deslizar",
+      "ciclo": 0
     }
   ]
 }
