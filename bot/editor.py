@@ -315,7 +315,10 @@ NO COMPITAS EN RESUMIR: COMPITE EN «QUÉ HAGO YO CON ESTO». Formato fijo de no
 
 FILTRO: además del JSON normal, agrega "accion_para_quien_empieza": "si" | "no" y "razon_accion" (máx. 15 palabras).
 Es "no" cuando la noticia no cambia nada de lo que tiene que hacer una persona que empieza o tiene un negocio
-(informes de finanzas públicas, deuda, tarifas de aeropuertos, nombramientos…). Aun así redacta el carrusel.
+(informes de finanzas públicas, deuda, tarifas de aeropuertos, nombramientos…). Si es "no", redacta la VERSIÓN
+BREVE «En corto» de 3 slides: portada, «dato» o «punto» con qué cambió, desde cuándo y a quién aplica, y cierre.
+No inventes acciones ni preguntas para negocios: la pregunta de cierre debe tratar del tema de la noticia.
+REGLA DEL RECUADRO: «recuadro_titulo» = «Antes del» solo si «recuadro» empieza con una fecha; si no, usa «Ojo».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
     global TAREA
@@ -332,7 +335,7 @@ Es "no" cuando la noticia no cambia nada de lo que tiene que hacer una persona q
         # Filtro «qué hago yo con esto»: no se descarta solo; Beto decide con el aviso en el borrador
         pub.setdefault("alertas", []).append(
             "Sin acción para quien empieza un negocio" + (f" ({pub['razon_accion']})" if pub.get("razon_accion") else "")
-            + ". Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve.")
+            + ". Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar.")
     pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
     return validar(pub)
 
@@ -583,45 +586,44 @@ Devuelve SOLO el JSON completo del borrador con el mismo formato."""
     return validar(nuevo)
 
 
-def guion_video(pub: dict) -> list[dict]:
+def guion_video(pub: dict, indicaciones: str = "") -> list[dict]:
     """Guion corto para el video llamativo (Reel/TikTok): 7–9 pantallas de 4 s. Usa el modelo barato y solo
-    datos que ya están en el carrusel. Si falla, arma un guion simple con las láminas."""
+    datos que ya están en el carrusel. Si falla, lanza el error y preparar() usa el reel clásico de láminas
+    (T-2026-054: el antiguo guion de respaldo solo copiaba las preguntas de las láminas y dejaba ** visibles)."""
     import json as _j
     contenido = _j.dumps([{k: v for k, v in s.items() if k != "layout"} for s in pub.get("slides", [])],
                          ensure_ascii=False)[:6000]
+    con_voz = bool(pub.get("con_voz"))
+    campo_voz = (', "voz": "…"' if con_voz else "")
+    regla_voz = ("""- "voz": lo que dice la voz en off en esa pantalla. Frase natural y hablada, de 6 a 20 palabras, que diga lo mismo
+  que el texto en pantalla. Cantidades como se dicen («dos mil pesos»). Sin asteriscos ni emojis.
+""" if con_voz else "")
+    extra = f"\nINDICACIONES DE BETO PARA EL VIDEO (aplícalas): {indicaciones}\n" if indicaciones else ""
     pedido = f"""Convierte este carrusel en el guion de un video vertical para TikTok/Reels de 7 a 9 pantallas.
 Cada pantalla dura 4 segundos: el texto debe leerse cómodo en ese tiempo.
 
 Reglas:
 - Pantalla 1 = GANCHO: máximo 7 palabras, una pregunta o alerta que haga que alguien que va empezando un negocio
   se detenga (p. ej. «¿Vendes y NO estás en el SAT?»). Nada de logos ni títulos formales.
-- Pantallas intermedias: UNA idea cada una, máximo 12 palabras. Puedes poner "etiqueta" corta (máx. 10 caracteres,
-  mayúsculas): PASO 1, PASO 2, OJO, DATO, LISTO, CLAVE…
-- Última pantalla: cierre que invite a guardar o seguir (p. ej. «Guárdalo y síguenos para la parte 2»).
-- Marca con *asteriscos* 1 o 2 palabras clave por pantalla (frases cortas).
+- Pantallas intermedias: UNA idea cada una, máximo 12 palabras, con el DATO (qué cambia, desde cuándo, a quién le
+  aplica, qué se hace). Nunca una pantalla que sea solo una pregunta o un título de sección («¿A quién le afecta?»).
+  Puedes poner "etiqueta" corta (máx. 10 caracteres, mayúsculas): PASO 1, PASO 2, OJO, DATO, LISTO, CLAVE…
+- Última pantalla: cierre que invite a guardar o seguir (p. ej. «Guárdalo y síguenos»), sin prometer otra parte.
+- Marca con UN asterisco a cada lado (*así*) 1 o 2 palabras clave por pantalla. Nunca dobles asteriscos.
 - Usa SOLO datos que estén en el carrusel; no inventes cifras, plazos ni requisitos. Sin emojis ni URLs largas.
-- "voz": lo que dice la voz en off en esa pantalla. Frase natural y hablada, de 6 a 20 palabras, que diga lo mismo
-  que el texto en pantalla (puede completarlo un poco, con los mismos datos). Cantidades como se dicen
-  («dos mil pesos»). Sin asteriscos ni emojis.
-
+{regla_voz}{extra}
 Carrusel:
 {contenido}
 
-Devuelve solo JSON: [{{"texto": "…", "etiqueta": "", "voz": "…"}}, …]"""
+Responde SOLO con el arreglo JSON, sin texto antes ni después: [{{"texto": "…", "etiqueta": ""{campo_voz}}}, …]"""
     global TAREA
     TAREA = "guion_video"
-    try:
-        g = _llamar_json(VOZ, pedido, max_tokens=1500, modelo=config.MODELO_SIMPLE)
-        g = [{"texto": str(x["texto"]).strip(), "etiqueta": str(x.get("etiqueta") or "")[:12].upper(),
-              "voz": str(x.get("voz") or "").strip()}
-             for x in g if str(x.get("texto", "")).strip()]
-        if 5 <= len(g) <= 12:
-            return g
-    except Exception as e:
-        print(f"[Guion video] uso el guion simple: {e}")
-    g = []
-    for s in pub.get("slides", []):
-        t = s.get("titulo") or s.get("pregunta") or s.get("afirmacion") or s.get("en_corto") or ""
-        if t:
-            g.append({"texto": t, "etiqueta": ""})
-    return (g + [{"texto": "*Guárdalo* y síguenos en @debesaber.mx", "etiqueta": ""}])[:10]
+    g = _llamar_json(VOZ, pedido, max_tokens=4000, modelo=config.MODELO_SIMPLE)
+    if isinstance(g, dict):  # a veces el modelo envuelve el arreglo: {"pantallas": [...]}
+        g = next((v for v in g.values() if isinstance(v, list)), [])
+    g = [{"texto": re.sub(r"\*{2,}", "*", str(x["texto"])).strip(), "etiqueta": str(x.get("etiqueta") or "")[:12].upper(),
+          "voz": str(x.get("voz") or "").replace("*", "").strip()}
+         for x in g if isinstance(x, dict) and str(x.get("texto", "")).strip()]
+    if not 5 <= len(g) <= 12:
+        raise ValueError(f"guion con {len(g)} pantallas")
+    return g
