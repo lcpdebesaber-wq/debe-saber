@@ -803,6 +803,23 @@
       "permalink": "https://www.instagram.com/p/Dg-l3yPjhOo/",
       "fuente_comentada": true,
       "ig_reel_id": "18117487424154160"
+    },
+    {
+      "id": "20261215-113852",
+      "fecha": "2026-12-15T13:01-06:00",
+      "tipo": "cambio",
+      "tema": "lista de personas bloqueadas",
+      "titulo": "UIF: 16 personas incluidas en la LPB a solicitud de la ASF (Comunicado 104)",
+      "fuentes": [
+        {
+          "nombre": "SHCP/UIF, 15/12/2026 — Comunicado No. 104, Lista de Personas Bloqueadas",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es"
+        }
+      ],
+      "ig_media_id": "18006811131109876",
+      "permalink": "https://www.instagram.com/p/Dg-u4AYl6Ex/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18034185596870992"
     }
   ],
   "fuentes_vistas": [
@@ -940,7 +957,8 @@
     "qué obligaciones fiscales tienes desde el primer mes de tu negocio",
     "aviso de actualización icsoe",
     "aguinaldo y derechos laborales de fin de año",
-    "bonos ods"
+    "bonos ods",
+    "lista de personas bloqueadas"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
