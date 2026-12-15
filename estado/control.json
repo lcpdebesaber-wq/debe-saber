@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-14",
-    "id": "msgbatch_014xHNQQu27KRLY7YSnvjPNt",
-    "estado": "recogido",
+    "fecha": "2026-12-15",
+    "id": "msgbatch_01SMhinpYkrxYC6nMvWydAGE",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
-        "fecha": "2026-12-14"
+        "tipo": "en_corto",
+        "tema": "cómo darte de alta en el RFC paso a paso",
+        "fecha": "2026-12-15"
       }
     }
   },
