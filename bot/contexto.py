@@ -10,7 +10,7 @@ from . import config, estado
 
 ARCHIVO = config.RAIZ / "CONTEXTO.md"
 INICIO, FIN = "<!-- AUTO:INICIO -->", "<!-- AUTO:FIN -->"
-NOMBRES = {"cambio": "Noticia", "caso": "Para quien va empezando", "en_corto": "En corto", "paso": "Paso a paso",
+NOMBRES = {"cambio": "Noticia", "caso": "Para quien va empezando", "en_corto": "En corto", "paso": "Cómo funciona",
            "error": "Error común", "checklist": "Checklist", "mito": "Mito", "semana": "Semana",
            "calendario": "Calendario"}
 

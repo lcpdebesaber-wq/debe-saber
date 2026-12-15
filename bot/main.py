@@ -42,7 +42,7 @@ SECCIONES = {  # tipo → (clase de color, etiqueta, hashtag)
     "en_corto": ("encorto", "En corto", "#DebeSaberEnCorto"),
     "mito": ("mito", "Mito", "#DebeSaberMito"),
     "caso": ("caso", "Caso", "#DebeSaberCaso"),
-    "paso": ("paso", "Paso a paso", "#DebeSaberPasoAPaso"),
+    "paso": ("paso", "Cómo funciona", "#DebeSaberCómoFunciona"),
     "error": ("error", "Error común", "#DebeSaberErrorComun"),
     "checklist": ("checklist", "Checklist", "#DebeSaberChecklist"),
     "calendario": ("calendario", "Calendario", "#DebeSaberCalendario"),
