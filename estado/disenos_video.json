@@ -335,6 +335,13 @@
       "apertura": "oscuro",
       "entrada": "pop",
       "ciclo": 3
+    },
+    {
+      "id": "20261215-070304r0709",
+      "fecha": "2026-12-15 07:09",
+      "apertura": "salvia",
+      "entrada": "subir",
+      "ciclo": 1
     }
   ]
 }
