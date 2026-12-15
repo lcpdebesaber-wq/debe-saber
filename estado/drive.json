@@ -127,6 +127,10 @@
     "1OP1xvjybzghWBAQdw1sUDOov21JI10oE": {
       "nombre": "2026-12-15-0630-revision.md",
       "visto": "2026-12-15T07:01-06:00"
+    },
+    "1PZEAYqUJVV4kd1kSmhvjCeiAqEP5IEis": {
+      "nombre": "2026-12-15-1100-revision.md",
+      "visto": "2026-12-15T11:37-06:00"
     }
   },
   "noticias": [
@@ -171,7 +175,9 @@
     "512e5aab47e7",
     "f79234482b40",
     "e5eca32e4eab",
-    "23d092706096"
+    "23d092706096",
+    "7b3b1aa49823",
+    "ee4dc974acb9"
   ],
   "ultima_hora": "2026-12-01T12:07-06:00"
 }
