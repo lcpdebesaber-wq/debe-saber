@@ -47,7 +47,7 @@ def _sin_notas_personales(texto: str) -> str:
     """Quita las líneas internas de quién guardó el documento («Guardada en Drive por indicación de …»):
     el repositorio es público y esa línea no aporta a la noticia (auditoría H07)."""
     return "\n".join(l for l in texto.splitlines()
-                     if not re.match(r"^\W*guardad[oa] en drive por indicaci[oó]n", l.strip(), re.I))
+                     if not re.match(r"^\W*(guardad[oa] en drive por indicaci[oó]n|noticia elegida por \w+ para guardar)", l.strip(), re.I))
 
 
 def _descargar(a: dict) -> str:
