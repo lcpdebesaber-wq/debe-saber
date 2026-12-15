@@ -1,40 +1,5 @@
 [
   {
-    "t": "2026-12-04T23:27-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-04T23:27-06:00",
-    "d": "tú",
-    "x": "tts 20261204-120759"
-  },
-  {
-    "t": "2026-12-04T23:35-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-04T23:35-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-04T23:35-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-04T23:35-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-04T23:35-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
     "t": "2026-12-04T23:35-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
@@ -1998,5 +1963,40 @@
     "t": "2026-12-15T12:11-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
+  },
+  {
+    "t": "2026-12-15T12:50-06:00",
+    "d": "bot",
+    "x": "🗑 Descartando…"
+  },
+  {
+    "t": "2026-12-15T12:50-06:00",
+    "d": "tú",
+    "x": "des 20261215-121037"
+  },
+  {
+    "t": "2026-12-15T12:50-06:00",
+    "d": "bot",
+    "x": "🗑 Descartado. No se publicará."
+  },
+  {
+    "t": "2026-12-15T12:57-06:00",
+    "d": "bot",
+    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-15T12:57-06:00",
+    "d": "tú",
+    "x": "reh 20261215-070304r0709"
+  },
+  {
+    "t": "2026-12-15T12:59-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-15T12:59-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
   }
 ]

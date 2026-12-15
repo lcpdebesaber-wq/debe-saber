@@ -5024,7 +5024,7 @@
   },
   "20261215-070304r0709": {
     "creado": "2026-12-15T07:10-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1171,
     "publicacion": {
       "titulo_interno": "CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16-dic-2026)",
@@ -5516,7 +5516,7 @@
   },
   "20261215-121037": {
     "creado": "2026-12-15T12:11-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 1204,
     "publicacion": {
       "titulo_interno": "Educativo: cómo darte de alta en el RFC (persona física) paso a paso",
@@ -5683,5 +5683,160 @@
       ]
     },
     "candidato": null
+  },
+  "20261215-070304r1258": {
+    "creado": "2026-12-15T12:59-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1212,
+    "publicacion": {
+      "titulo_interno": "CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16/dic/2026)",
+      "tema": "publicidad afore consar",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Regula la publicidad de Afore y promotores; no pide trámite a quien empieza un negocio.",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Nuevas reglas para la **publicidad** de las Afore",
+          "subtitulo": "CONSAR actualiza cómo se puede anunciar y promover el ahorro para el retiro",
+          "cifra": "16",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "Desde el **16 de diciembre de 2026** rigen nuevas reglas de la CONSAR sobre cómo se anuncia y promueve el ahorro para el retiro.\nAplican a Afore y Siefores, y también a promotores o asesores de ahorro voluntario y solidario.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Afore: empresa que administra tu cuenta de retiro. Siefore: el fondo donde se invierte ese ahorro."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el **16 de diciembre**, anunciar las Afore exige cifras recientes de CONSAR y comparaciones veraces y comprobables.",
+          "fuente": "DOF, 15/12/2026 — Disposiciones de CONSAR en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro"
+        }
+      ],
+      "caption": "Desde el 16 de diciembre cambian las reglas para anunciar las Afore.\n\nLa CONSAR modificó sus disposiciones sobre publicidad y promoción del ahorro para el retiro.\nAplican a Afore y Siefores, y también a promotores o asesores de ahorro voluntario y solidario.\nLa promoción o el patrocinio no pueden condicionar el registro, el traspaso ni la permanencia del trabajador.\nLas cifras de rendimientos y comisiones deben apoyarse en datos recientes de la propia CONSAR.\n\n📌 Fuente: DOF, 15/12/2026 — Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro. https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026\n\n💬 ¿Sabes en qué Afore está tu ahorro para el retiro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#Afore",
+        "#AhorroParaElRetiro",
+        "#Pensiones",
+        "#DOF",
+        "#EducaciónFinanciera",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 15/12/2026 — Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro (CONSAR)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Las nuevas reglas rigen desde el 16 de diciembre de 2026",
+          "respaldo": "Publicado en el DOF el 15 de diciembre de 2026... En vigor el 16 de diciembre de 2026."
+        },
+        {
+          "afirmacion": "Aplican a Afore, Siefores y promotores o asesores de ahorro voluntario y solidario",
+          "respaldo": "Aplica principalmente a AFORE y SIEFORES; también menciona a Agentes Promotores o Asesores Previsionales para ahorro voluntario y solidario."
+        },
+        {
+          "afirmacion": "La promoción no puede condicionar registro, traspaso ni permanencia del trabajador",
+          "respaldo": "La promoción y el patrocinio no deben condicionar registro, traspaso o permanencia del trabajador."
+        },
+        {
+          "afirmacion": "Las cifras deben apoyarse en datos recientes de CONSAR y las comparaciones ser veraces y comprobables",
+          "respaldo": "Publicidad de rendimientos, comisiones, servicios e inversiones con fuente y cifras más recientes de CONSAR; publicidad comparativa veraz y comprobable."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) El título oficial recibido («Revisión fiscal — 15 de diciembre de 2026, 06:30») es el de un resumen; el texto trae como disposición «Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro». En fuentes y cierre se usó ese nombre. Conviene confirmarlo en el DOF (código 5807606). 2) Se marcó 'no' en accion_para_quien_empieza porque la norma regula a Afore, Siefores y promotores, y no pide trámite a quien empieza un negocio; por eso es la versión breve de 3 slides. 3) La definición de Afore y Siefore en el recuadro «Tradúcelo» es explicación general, no viene en el texto de la fuente; verificar. 4) Se omitieron por espacio los transitorios (código de ética y materiales en 60 días naturales; retiro o cese de materiales digitales en máximo 24 horas), la frase obligatoria, el SEMPA y la regla de retiro de publicidad en 30 días naturales. 5) El texto de la fuente incluye una nota editorial ajena a la disposición («Noticia elegida por Beto…») que no se usó.",
+      "pregunta_cierre": "¿Sabes en qué Afore está tu ahorro para el retiro?",
+      "sello_fuente": "DOF · 15 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "15/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Regula la publicidad de Afore y promotores; no pide trámite a quien empieza un negocio.). Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar."
+      ],
+      "caption_final": "Desde el 16 de diciembre cambian las reglas para anunciar las Afore.\n\nLa CONSAR modificó sus disposiciones sobre publicidad y promoción del ahorro para el retiro.\nAplican a Afore y Siefores, y también a promotores o asesores de ahorro voluntario y solidario.\nLa promoción o el patrocinio no pueden condicionar el registro, el traspaso ni la permanencia del trabajador.\nLas cifras de rendimientos y comisiones deben apoyarse en datos recientes de la propia CONSAR.\n\n📌 Fuente: DOF, 15/12/2026 — Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro. https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026\n\n💬 ¿Sabes en qué Afore está tu ahorro para el retiro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Afore #AhorroParaElRetiro #Pensiones #DOF #EducaciónFinanciera #DebeSaber",
+      "id": "20261215-070304r1258",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "15 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "¿Promocionas *Afores*? Llegan *nuevas reglas*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "*CONSAR* actualiza cómo se *anuncia* el ahorro para el retiro.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Rigen desde el *16 de diciembre de 2026*.",
+          "etiqueta": "DESDE",
+          "voz": ""
+        },
+        {
+          "texto": "Aplican a *Afore*, *Siefores* y *asesores* de ahorro voluntario.",
+          "etiqueta": "QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "*Afore*: empresa que administra tu cuenta de retiro.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "*Siefore*: el fondo donde se invierte ese ahorro.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Deben usar *cifras recientes* de CONSAR y comparaciones *comprobables*.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos* por más novedades.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Nuevas reglas para la publicidad de las Afore · CONSAR actualiza cómo se puede anunciar y promover el ahorro para el retiro · 16 · de diciembre",
+        "01 · ¿Qué cambió? · Desde el 16 de diciembre de 2026 rigen nuevas reglas de la CONSAR sobre cómo se anuncia y promueve el ahorro para el retiro.\nAplican a Afore y Siefores, y también a promotores o asesores de ahorro voluntario y solidario. · Tradúcelo · Afore: empresa que administra tu cuenta de retiro. Siefore: el fondo donde se invierte ese ahorro.",
+        "Desde el 16 de diciembre, anunciar las Afore exige cifras recientes de CONSAR y comparaciones veraces y comprobables. · DOF, 15/12/2026 — Disposiciones de CONSAR en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro"
+      ]
+    },
+    "candidato": {
+      "id": "drv23d092706096",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 15 de diciembre de 2026, 06:30",
+      "fecha": "15/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026",
+      "texto_archivo": "estado/pdfs/drv23d092706096.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-15-0630-revision.md)"
+    }
   }
 }
