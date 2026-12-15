@@ -93,13 +93,17 @@ def preparar(pub: dict, candidato: dict | None, pid: str | None = None) -> None:
             from . import diseno_video, editor, reel_llamativo
             from .render import _variante, sello_de
             pub["diseno_video"] = diseno_video.elegir(pub["id"])  # control para no repetir siempre el mismo diseño
-            pub["guion_video"] = pub.get("guion_video") or editor.guion_video(pub)
+            # T-2026-054: al rehacer, el guion se vuelve a escribir con las indicaciones de Beto (antes se heredaba)
+            if pub.pop("rehacer_guion", None) is not None or not pub.get("guion_video"):
+                pub["guion_video"] = editor.guion_video(pub, pub.pop("indicaciones_video", ""))
             reel_llamativo.renderizar(pub["guion_video"], pub["portada"].get("clase", "novedad"),
                                       carpeta / "reel.mp4", _variante(pub), pub["diseno_video"], sello_de(pub),
                                       con_voz=bool(pub.get("con_voz")))
             pub["reel"] = "reel.mp4"
         except Exception as e:
             print(f"[Reel llamativo] {e}; uso el formato clásico")
+            pub.pop("guion_video", None)
+            pub.setdefault("alertas", []).append("El guion del video falló; el reel salió en formato clásico (láminas).")
             try:
                 from . import reel
                 reel.renderizar(pub, imagenes, carpeta / "reel.mp4")
@@ -933,6 +937,10 @@ def _atender_una(a: dict) -> None:
                     nueva = editor.redactar_respaldo(pub.get("tipo"), a.get("indicaciones", ""),
                                                      fecha=_date.fromisoformat(fp) if fp else None,
                                                      tema=pub.get("tema"))
+                nueva["rehacer_guion"] = True
+                nueva.pop("guion_video", None)
+                if a.get("indicaciones"):
+                    nueva["indicaciones_video"] = a["indicaciones"]
                 preparar(nueva, cand, pid=f"{a['id'].split('r')[0]}r{estado.ahora().strftime('%H%M')}")
                 _guardar_en_repo()  # así puedes publicar la nueva versión sin esperar
             except Exception as e:
