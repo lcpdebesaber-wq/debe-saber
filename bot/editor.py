@@ -343,7 +343,7 @@ REGLA DEL RECUADRO: «recuadro_titulo» = «Antes del» solo si «recuadro» emp
 TIPOS_RESPALDO = {  # prioridad: emprendimiento (caso = «para quien va empezando»)
     0: "caso",        # lunes: para quien va empezando
     1: "en_corto",    # martes
-    2: "paso",        # miércoles: paso a paso de un trámite
+    2: "paso",        # miércoles: cómo funciona un trámite
     3: "error",       # jueves: error común
     4: "caso",        # viernes: para quien va empezando (sin «Mito o realidad» desde 2 dic 2026)
     5: "checklist",   # sábado: lista para revisar
@@ -419,10 +419,10 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
         guia = {
             "en_corto": "Explica el concepto como para alguien de primer semestre: qué es, para qué sirve, un ejemplo cotidiano con cifras redondas, y en qué ley o regla está.",
             "mito": "Formato «Mito o realidad»: portada con la creencia, slide layout «mito» con el veredicto, 1-2 slides que expliquen, cierre.",
-            "paso": "Formato «Paso a paso» para quien va empezando: portada con el trámite («Cómo… paso a paso»), luego un slide por paso (layout punto, numerados 01, 02…; 4 a 6 pasos) con lo que debes saber de cada paso: en qué consiste, qué necesitas tener a la mano y en qué fijarte; cierre con el resultado que obtienes. Es una orientación para entender el trámite, no un instructivo exacto: si el trámite cambia según el caso, dilo con naturalidad. Usa los nombres reales de las opciones del portal solo si los verificas en la fuente oficial; si no, descríbelas de forma general.",
+            "paso": "Formato «Cómo funciona» para quien va empezando: portada con el trámite («Cómo funciona…»; nunca «paso a paso»), luego un slide por paso (layout punto, numerados 01, 02…; 4 a 6 pasos) con lo que debes saber de cada paso: en qué consiste, qué necesitas tener a la mano y en qué fijarte; cierre con el resultado que obtienes. Es una orientación para entender el trámite, no un instructivo exacto: si el trámite cambia según el caso, dilo con naturalidad. Usa los nombres reales de las opciones del portal solo si los verificas en la fuente oficial; si no, descríbelas de forma general.",
             "error": "Formato «Error común» para quien va empezando: portada con el error dicho como lo hace la gente («Facturar con…»), slide de por qué pasa, slide de qué consecuencia tiene (multa, rechazo, recargos: solo lo que esté en la ley, con artículo), slide de cómo evitarlo o corregirlo hoy, cierre. Tono directo y sin regaños, de tú.",
             "checklist": "Formato «Checklist» para quien va empezando: portada «Checklist: …», un slide layout lista con 5 a 7 puntos cortos y accionables (máx. 60 caracteres cada uno), 1 slide que explique el punto más importante, cierre invitando a guardar la publicación.",
-            "caso": "Formato «Resuelve en 30 segundos», pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca en términos generales (y por qué), lo primero que debe saber para empezar y el error más común que debe evitar. No prometas resolver su caso: la publicación orienta; el caso particular lo ve un profesional, y eso se nota en el tono, sin repetirlo como frase fija. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
+            "caso": "Formato «En 30 segundos» (nunca «Resuelve en 30 segundos»), pensado para quien va empezando: muchos jóvenes y personas empiezan a vender o a trabajar por su cuenta por necesidad, sin saber lo fiscal. Háblale directo y sin regaños, de tú. Portada: la pregunta tal como la diría esa persona. Luego 2-3 slides cortos: qué le toca en términos generales (y por qué), lo primero que debe saber para empezar y el error más común que debe evitar. No prometas resolver su caso: la publicación orienta; el caso particular lo ve un profesional, y eso se nota en el tono, sin repetirlo como frase fija. Nada de tecnicismos sin explicar. Si hay cálculo, cifras redondas y aclara que es ilustrativo.",
         }[tipo]
         extra = f"Tema: «{tema}». {guia}"
 
@@ -432,8 +432,8 @@ como regla general sin inventar días festivos. Si en 14 días no vence nada, ex
 Verifica cada dato legal con web_search/web_fetch en fuentes oficiales (ley vigente en diputados.gob.mx,
 sat.gob.mx, imss.gob.mx…) y cita en «fuentes» el ordenamiento y artículo con su URL oficial.
 Si no puedes verificar un dato, no lo incluyas. Etiqueta de portada sugerida:
-calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad», caso→«Resuelve en 30 s»,
-paso→«Paso a paso», error→«Error común», checklist→«Checklist»,
+calendario→«Calendario», en_corto→«En corto», mito→«Mito o realidad», caso→«En 30 segundos»,
+paso→«Cómo funciona», error→«Error común», checklist→«Checklist»,
 semana→«La semana». Fecha de portada: «{_fecha_larga(hoy)}».
 {('INDICACIONES DEL REVISOR (aplícalas): ' + indicaciones) if indicaciones else ''}
 {FORMATO}"""
