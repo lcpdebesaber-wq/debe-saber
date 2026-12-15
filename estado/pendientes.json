@@ -5907,7 +5907,7 @@
   },
   "20261215-114028": {
     "creado": "2026-12-15T11:41-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1185,
     "publicacion": {
       "titulo_interno": "SHCP presenta el Sexto Reporte de Asignación e Impacto de los Bonos Soberanos ODS (versión breve)",
@@ -6061,6 +6061,7 @@
       "texto_archivo": "estado/pdfs/drvee4dc974acb9.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-15-1100-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-16T13:00-06:00"
   }
 }
