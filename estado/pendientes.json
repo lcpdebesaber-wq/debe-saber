@@ -5686,7 +5686,7 @@
   },
   "20261215-070304r1258": {
     "creado": "2026-12-15T12:59-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1212,
     "publicacion": {
       "titulo_interno": "CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16/dic/2026)",
@@ -5780,7 +5780,7 @@
       },
       "guion_video": [
         {
-          "texto": "¿Promocionas *Afores*? Llegan *nuevas reglas*.",
+          "texto": "¿Promocionas una *Afore*? Llegan *nuevas reglas*.",
           "etiqueta": "",
           "voz": ""
         },
@@ -5837,6 +5837,7 @@
       "texto_archivo": "estado/pdfs/drv23d092706096.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-15-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-16T13:00-06:00"
   }
 }
