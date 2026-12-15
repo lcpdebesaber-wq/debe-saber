@@ -5968,7 +5968,7 @@
   },
   "20261215-070304r0705": {
     "creado": "2026-12-15T07:05-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1154,
     "publicacion": {
       "titulo_interno": "CONSAR: nuevas reglas de publicidad y promoción de las Afores (en vigor 16 dic 2026)",
@@ -6107,6 +6107,174 @@
       ],
       "caption_final": "Lo que ves sobre tu Afore ahora tiene reglas más claras.\n\nCONSAR publicó cambios a sus disposiciones sobre publicidad y promoción del ahorro para el retiro. Entran en vigor el 16 de diciembre de 2026.\n\nAplican sobre todo a Afores y Siefores, y también a agentes promotores o asesores previsionales de ahorro voluntario y solidario.\n\nQué cambia:\n• La promoción no puede condicionar el registro, el traspaso ni la permanencia del trabajador.\n• Los anuncios de rendimientos y comisiones deben usar las cifras más recientes de CONSAR.\n• Los saldos proyectados (estimaciones de cuánto habría en la cuenta más adelante) llevan una leyenda de cálculo estimado.\n• La publicidad obsoleta debe retirarse en máximo 30 días naturales tras actualizarse comisiones o el indicador de rendimiento neto.\n• Los materiales se presentan a CONSAR por SEMPA, su sistema de evaluación de publicidad, a más tardar 5 días hábiles antes de su primera emisión.\n• Hay plazos para ajustarse: los materiales digitales, 24 horas desde la entrada en vigor; los de radio, TV y escritos, 60 días.\n\n📌 Fuente: Diario Oficial de la Federación, 15/12/2026 — CONSAR, Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro. https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026\n\n💬 ¿Ya sabes en qué Afore está tu ahorro para el retiro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Afore #CONSAR #AhorroParaElRetiro #DOF #EducaciónFinanciera #Finanzas #Contabilidad #DebeSaber",
       "id": "20261215-070304r0705",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "15 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "reel": "reel.mp4"
+    },
+    "candidato": {
+      "id": "drv23d092706096",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 15 de diciembre de 2026, 06:30",
+      "fecha": "15/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026",
+      "texto_archivo": "estado/pdfs/drv23d092706096.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-15-0630-revision.md)"
+    }
+  },
+  "20261215-070304r0707": {
+    "creado": "2026-12-15T07:08-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1163,
+    "publicacion": {
+      "titulo_interno": "CONSAR: nuevas reglas de publicidad y promoción de las Afores (en vigor 16 dic 2026)",
+      "tema": "publicidad afore consar",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Nuevas reglas para la publicidad de tu **Afore**",
+          "subtitulo": "CONSAR actualiza cómo se anuncia y se promueve el ahorro para el retiro.",
+          "cifra": "16",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Desde",
+          "cifra": "16",
+          "unidad": "de diciembre",
+          "texto": "Entran en vigor las reglas de **CONSAR** sobre publicidad y promoción del ahorro para el retiro.\nQué cambia: los anuncios de rendimientos y comisiones usan las cifras más recientes de CONSAR. Los saldos proyectados (estimaciones de cuánto habría en una cuenta más adelante) llevan una leyenda de…"
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "**Afores y Siefores**, que manejan el ahorro para el retiro: las principales obligadas",
+            "**Agentes promotores** y asesores previsionales de ahorro voluntario y solidario",
+            "Trabajadores: la promoción no puede condicionar su registro, traspaso ni permanencia"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Si eres Afore, Siefore o agente que promueve ahorro voluntario, los materiales se presentan a CONSAR por **SEMPA** (su sistema de evaluación de publicidad) 5 días hábiles antes de salir.\nComo trabajador, verás una frase oficial en los materiales.",
+          "recuadro_titulo": "Antes del",
+          "recuadro": "Digitales: 24 horas desde el 16 dic. Radio, TV y escritos: 60 días naturales."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 16 de diciembre rigen nuevas reglas de CONSAR para anunciar Afores: cifras recientes, leyenda en saldos proyectados y retiro de publicidad obsoleta. Quienes…",
+          "fuente": "DOF, 15 dic 2026 · CONSAR: Disposiciones en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro"
+        }
+      ],
+      "caption": "Lo que ves sobre tu Afore ahora tiene reglas más claras.\n\nCONSAR publicó cambios a sus disposiciones sobre publicidad y promoción del ahorro para el retiro. Entran en vigor el 16 de diciembre de 2026.\n\nAplican sobre todo a Afores y Siefores, y también a agentes promotores o asesores previsionales de ahorro voluntario y solidario.\n\nQué cambia:\n• La promoción no puede condicionar el registro, el traspaso ni la permanencia del trabajador.\n• Los anuncios de rendimientos y comisiones deben usar las cifras más recientes de CONSAR.\n• Los saldos proyectados (estimaciones de cuánto habría en la cuenta más adelante) llevan una leyenda de cálculo estimado.\n• La publicidad obsoleta debe retirarse en máximo 30 días naturales tras actualizarse comisiones o el indicador de rendimiento neto.\n• Los materiales se presentan a CONSAR por SEMPA, su sistema de evaluación de publicidad, a más tardar 5 días hábiles antes de su primera emisión.\n• Hay plazos para ajustarse: los materiales digitales, 24 horas desde la entrada en vigor; los de radio, TV y escritos, 60 días.\n\n📌 Fuente: Diario Oficial de la Federación, 15/12/2026 — CONSAR, Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro. https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026\n\n💬 ¿Ya sabes en qué Afore está tu ahorro para el retiro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Afore",
+        "#CONSAR",
+        "#AhorroParaElRetiro",
+        "#DOF",
+        "#EducaciónFinanciera",
+        "#Finanzas",
+        "#Contabilidad",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 15/12/2026 — CONSAR: Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Las reglas entran en vigor el 16 de diciembre de 2026",
+          "respaldo": "En vigor el 16 de diciembre de 2026."
+        },
+        {
+          "afirmacion": "Aplica principalmente a Afores y Siefores, y a agentes promotores o asesores previsionales de ahorro voluntario y solidario",
+          "respaldo": "Aplica principalmente a AFORE y SIEFORES; también menciona a Agentes Promotores o Asesores Previsionales para ahorro voluntario y solidario."
+        },
+        {
+          "afirmacion": "La promoción no puede condicionar registro, traspaso ni permanencia del trabajador",
+          "respaldo": "La promoción y el patrocinio no deben condicionar registro, traspaso o permanencia del trabajador."
+        },
+        {
+          "afirmacion": "Los materiales se presentan a CONSAR por SEMPA 5 días hábiles antes de su primera emisión",
+          "respaldo": "Presentación de materiales ante CONSAR por SEMPA a más tardar 5 días hábiles antes de su primera emisión."
+        },
+        {
+          "afirmacion": "Plazos transitorios: digitales 24 horas desde la entrada en vigor; radio, TV y escritos 60 días naturales",
+          "respaldo": "materiales de radio/TV y escritos en 60 días; digitales, retiro o cese en máximo 24 horas desde la entrada en vigor."
+        },
+        {
+          "afirmacion": "La publicidad obsoleta se retira en máximo 30 días naturales tras actualizar comisiones o el Indicador de Rendimiento Neto",
+          "respaldo": "Retiro de publicidad obsoleta en máximo 30 días naturales tras actualización de comisiones o Indicador de Rendimiento Neto."
+        },
+        {
+          "afirmacion": "Los saldos proyectados llevan leyenda de cálculo estimado",
+          "respaldo": "Saldos proyectados con leyenda de cálculo estimado."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) El título oficial que llegó es el de una revisión diaria (\"Revisión fiscal — 15 de diciembre de 2026, 06:30\"), y el texto es una lista resumida de la noticia CONSAR; conviene contrastar con la nota original del DOF (código 5807606). 2) No queda claro desde cuándo corren los 60 días naturales de los transitorios (¿desde la publicación o desde la entrada en vigor?), por eso no se calculó una fecha exacta en el slide 4. 3) El plazo de 24 horas para materiales digitales se expresó como «desde el 16 dic»; verificar la redacción exacta del transitorio. 4) El código de ética (60 días naturales), la frase obligatoria y los subtítulos en video quedaron fuera del carrusel por el formato fijo de 5 slides; la frase obligatoria no se citó porque excede 15 palabras. 5) Las aclaraciones sobre qué son Afore/Siefore, SEMPA y saldo proyectado son explicaciones generales, no vienen detalladas en la fuente. 6) No hay acción directa para personas que empiezan un negocio; el slide 4 describe obligaciones de los sujetos regulados. 7) Indicaciones del revisor aplicadas: se amplió la explicación de «qué cambia» (slide 2, en corto del cierre y caption) usando solo datos ya presentes en el borrador y en las citas de verificación, y se quitaron los asteriscos del guion de video. No se explicó en qué consiste el «Indicador de Rendimiento Neto» ni cómo se calcula, porque la fuente disponible no trae ese detalle. 8) Los asteriscos de énfasis en los slides se conservaron porque la indicación se refería solo al video; confirmar que no deban quitarse también del diseño. 9) Indicación del revisor aplicada: el guion de video tenía como pantallas intermedias solo preguntas («¿A quién le afecta?», «¿Qué haces tú?»). Se reemplazaron por afirmaciones con contenido, usando solo datos ya presentes en el borrador y en las citas de verificación (quiénes están obligados y la presentación por SEMPA 5 días hábiles antes). Los títulos de los slides no se modificaron; las preguntas siguen en el carrusel, pero ya no son lo único que dice el video. El guion sigue sin asteriscos.",
+      "pregunta_cierre": "¿Ya sabes en qué Afore está tu ahorro para el retiro?",
+      "sello_fuente": "DOF · 15 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Obligaciones recaen en Afores, Siefores y promotores; no en quien emprende.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "15/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Obligaciones recaen en Afores, Siefores y promotores; no en quien emprende.). Sugerencia: 🗑 Descartar, o responde «hazlo En corto» para una versión breve."
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "Nuevas reglas para la publicidad de tu Afore",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Aplican a Afores y Siefores, y también a agentes promotores y asesores previsionales de ahorro voluntario y solidario.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Sus materiales se presentan a CONSAR por SEMPA, su sistema de evaluación de publicidad, 5 días hábiles antes de salir.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Desde el 16 de diciembre rigen nuevas reglas de CONSAR para anunciar Afores: cifras recientes, leyenda en saldos proyectados y retiro de publicidad obsoleta. Quienes las promueven tienen plazos para ajustarse.",
+          "etiqueta": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos en @debesaber.mx",
+          "etiqueta": ""
+        }
+      ],
+      "textos_alt": [
+        "Nuevas reglas para la publicidad de tu Afore · CONSAR actualiza cómo se anuncia y se promueve el ahorro para el retiro. · 16 · de diciembre",
+        "Desde · 16 · de diciembre · Entran en vigor las reglas de CONSAR sobre publicidad y promoción del ahorro para el retiro.\nQué cambia: los anuncios de rendimientos y comisiones usan las cifras más recientes de CONSAR. Los saldos proyectados (estimaciones de cuánto habría en una cuenta más adelante) llevan una leyenda de…",
+        "¿A quién le afecta? · Afores y Siefores, que manejan el ahorro para el retiro: las principales obligadas · Agentes promotores y asesores previsionales de ahorro voluntario y solidario · Trabajadores: la promoción no puede condicionar su registro, traspaso ni permanencia",
+        "01 · ¿Qué haces tú? · Si eres Afore, Siefore o agente que promueve ahorro voluntario, los materiales se presentan a CONSAR por SEMPA (su sistema de evaluación de publicidad) 5 días hábiles antes de salir.\nComo trabajador, verás una frase oficial en los materiales. · Antes del · Digitales: 24 horas desde el 16 dic. Radio, TV y escritos: 60 días naturales.",
+        "Desde el 16 de diciembre rigen nuevas reglas de CONSAR para anunciar Afores: cifras recientes, leyenda en saldos proyectados y retiro de publicidad obsoleta. Quienes… · DOF, 15 dic 2026 · CONSAR: Disposiciones en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro"
+      ],
+      "caption_final": "Lo que ves sobre tu Afore ahora tiene reglas más claras.\n\nCONSAR publicó cambios a sus disposiciones sobre publicidad y promoción del ahorro para el retiro. Entran en vigor el 16 de diciembre de 2026.\n\nAplican sobre todo a Afores y Siefores, y también a agentes promotores o asesores previsionales de ahorro voluntario y solidario.\n\nQué cambia:\n• La promoción no puede condicionar el registro, el traspaso ni la permanencia del trabajador.\n• Los anuncios de rendimientos y comisiones deben usar las cifras más recientes de CONSAR.\n• Los saldos proyectados (estimaciones de cuánto habría en la cuenta más adelante) llevan una leyenda de cálculo estimado.\n• La publicidad obsoleta debe retirarse en máximo 30 días naturales tras actualizarse comisiones o el indicador de rendimiento neto.\n• Los materiales se presentan a CONSAR por SEMPA, su sistema de evaluación de publicidad, a más tardar 5 días hábiles antes de su primera emisión.\n• Hay plazos para ajustarse: los materiales digitales, 24 horas desde la entrada en vigor; los de radio, TV y escritos, 60 días.\n\n📌 Fuente: Diario Oficial de la Federación, 15/12/2026 — CONSAR, Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro. https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026\n\n💬 ¿Ya sabes en qué Afore está tu ahorro para el retiro? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Afore #CONSAR #AhorroParaElRetiro #DOF #EducaciónFinanciera #Finanzas #Contabilidad #DebeSaber",
+      "id": "20261215-070304r0707",
       "portada": {
         "clase": "novedad",
         "tag": "Oficial",

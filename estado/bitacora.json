@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-04T09:42-06:00",
-    "d": "tú",
-    "x": "drvsi 938a8e41836a"
-  },
-  {
-    "t": "2026-12-04T09:44-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-04T09:44-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
-  },
-  {
-    "t": "2026-12-04T09:45-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-04T09:45-06:00",
     "d": "tú",
     "x": "pub 20261204-094316"
@@ -1996,6 +1976,26 @@
   },
   {
     "t": "2026-12-15T07:05-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-15T07:07-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261215-070304r0705»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-15T07:07-06:00",
+    "d": "tú",
+    "x": "reh 20261215-070304r0705 El video solo tiene preguntas eso no sirve"
+  },
+  {
+    "t": "2026-12-15T07:08-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-15T07:08-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
   }

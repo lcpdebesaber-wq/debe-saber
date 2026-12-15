@@ -537,12 +537,12 @@
       "usd": 0.0389
     },
     "ajustar": {
-      "llamadas": 1,
-      "entrada": 3796,
-      "cache": 1030,
-      "salida": 6121,
+      "llamadas": 2,
+      "entrada": 8207,
+      "cache": 2060,
+      "salida": 11628,
       "busquedas": 0,
-      "usd": 0.069
+      "usd": 0.1331
     }
   }
 }
