@@ -837,6 +837,23 @@
       "permalink": "https://www.instagram.com/p/DhAtv3sicxx/",
       "fuente_comentada": true,
       "ig_reel_id": "18661248385010224"
+    },
+    {
+      "id": "20261216-072244r0735",
+      "fecha": "2026-12-16T08:00-06:00",
+      "tipo": "cambio",
+      "tema": "investigación antimonopolio",
+      "titulo": "DOF 16/12/2026: Comisión Nacional Antimonopolio inicia investigación IEBC-004-2026 (hospitales privados y seguros GMM)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026"
+        }
+      ],
+      "ig_media_id": "17951742930360038",
+      "permalink": "https://www.instagram.com/p/DhAxNspDopI/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17927394102453195"
     }
   ],
   "fuentes_vistas": [
@@ -978,7 +995,8 @@
     "aguinaldo y derechos laborales de fin de año",
     "bonos ods",
     "lista de personas bloqueadas",
-    "registro electrónico de la jornada laboral"
+    "registro electrónico de la jornada laboral",
+    "investigación antimonopolio"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
