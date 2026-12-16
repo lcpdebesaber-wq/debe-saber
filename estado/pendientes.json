@@ -5842,7 +5842,7 @@
   },
   "20261216-072053": {
     "creado": "2026-12-16T07:22-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1227,
     "publicacion": {
       "titulo_interno": "STPS: disposiciones del Registro Electrónico de la Jornada Laboral (DOF 16/12/2026)",
@@ -6021,7 +6021,8 @@
       "texto_archivo": "estado/pdfs/drv8a5bf5348850.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-16-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-17T13:00-06:00"
   },
   "20261216-072244": {
     "creado": "2026-12-16T07:23-06:00",
