@@ -6022,5 +6022,166 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-16-0630-revision.md)"
     }
+  },
+  "20261216-072244": {
+    "creado": "2026-12-16T07:23-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1232,
+    "publicacion": {
+      "titulo_interno": "Comisión Nacional Antimonopolio: inicio de investigación IEBC-004-2026 (hospitales privados y seguros de gastos médicos mayores)",
+      "tema": "investigación antimonopolio hospitales y seguros",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es el inicio de una investigación y no crea obligaciones nuevas.",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Investigan **hospitales privados** y seguros de gastos médicos",
+          "subtitulo": "La Comisión Nacional Antimonopolio abrió una investigación en esos sectores",
+          "cifra": "30-120",
+          "unidad": "días de investigación"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué cambió?",
+          "texto": "El 16 de diciembre de 2026 el DOF publicó el inicio de la **investigación** IEBC-004-2026 sobre hospitales privados y seguros de gastos médicos mayores.\nEl periodo de investigación es de 30 a 120 días. Sin obligación nueva.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Extracto: versión resumida del documento, publicada en el DOF."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Arrancó una **investigación** sobre hospitales privados y seguros de gastos médicos mayores. No trae obligaciones nuevas.",
+          "fuente": "DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026"
+        }
+      ],
+      "caption": "Hay una nueva investigación en el sector salud privado. 🏥\n\nLa Comisión Nacional Antimonopolio publicó en el DOF el extracto del inicio de la investigación IEBC-004-2026.\nSe enfoca en hospitales privados y seguros de gastos médicos mayores.\nEl periodo de investigación es de 30 a 120 días.\nNo crea ninguna obligación nueva.\n\n📌 Fuente: DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026. https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026\n\n💬 ¿Sabes qué hace la Comisión Nacional Antimonopolio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#DOF",
+        "#LibreCompetencia",
+        "#Antimonopolio",
+        "#GastosMedicos",
+        "#Derecho",
+        "#Administracion",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El DOF publicó el 16 de diciembre de 2026 el inicio de la investigación IEBC-004-2026",
+          "respaldo": "Extracto de inicio de investigación IEBC-004-2026… Publicado en el DOF el 16 de diciembre de 2026, código 5807829."
+        },
+        {
+          "afirmacion": "La investigación es sobre hospitales privados y seguros de gastos médicos mayores",
+          "respaldo": "…en hospitales privados y seguros de gastos médicos mayores."
+        },
+        {
+          "afirmacion": "El periodo de investigación es de 30 a 120 días",
+          "respaldo": "Periodo de investigación de 30 a 120 días."
+        },
+        {
+          "afirmacion": "No se crea ninguna obligación nueva",
+          "respaldo": "Sin obligación nueva."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "La fuente es muy breve. No indica si los 30 a 120 días son hábiles o naturales (los slides solo dicen «días»), ni qué conducta o mercado se investiga con precisión, ni quién es investigado. Tampoco desarrolla las siglas IEBC, por lo que no se expandieron. Conviene abrir la nota del DOF para confirmar estos puntos y el alcance exacto antes de aprobar. La cifra de portada «30-120» se tomó del periodo de investigación, no de una fecha de entrada en vigor.",
+      "pregunta_cierre": "¿Sabes qué hace la Comisión Nacional Antimonopolio?",
+      "sello_fuente": "DOF · 16 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "16/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es el inicio de una investigación y no crea obligaciones nuevas.). Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar."
+      ],
+      "caption_final": "Hay una nueva investigación en el sector salud privado. 🏥\n\nLa Comisión Nacional Antimonopolio publicó en el DOF el extracto del inicio de la investigación IEBC-004-2026.\nSe enfoca en hospitales privados y seguros de gastos médicos mayores.\nEl periodo de investigación es de 30 a 120 días.\nNo crea ninguna obligación nueva.\n\n📌 Fuente: DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026. https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026\n\n💬 ¿Sabes qué hace la Comisión Nacional Antimonopolio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DOF #LibreCompetencia #Antimonopolio #GastosMedicos #Derecho #Administracion #DebeSaber",
+      "id": "20261216-072244",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "16 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "subir",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Negocio de salud? Investigan *hospitales privados*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "La *Comisión Nacional Antimonopolio* abrió una investigación.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Sectores: *hospitales privados* y seguros de gastos médicos mayores.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "No trae *obligaciones nuevas*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "El DOF lo publicó el *16 de diciembre de 2026*.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "La investigación dura entre *30 y 120 días*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Antimonopolio: vigila que haya *competencia* justa entre empresas.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Expediente IEBC-004-2026, publicado en el DOF.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos*.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Investigan hospitales privados y seguros de gastos médicos · La Comisión Nacional Antimonopolio abrió una investigación en esos sectores · 30-120 · días de investigación",
+        "01 · ¿Qué cambió? · El 16 de diciembre de 2026 el DOF publicó el inicio de la investigación IEBC-004-2026 sobre hospitales privados y seguros de gastos médicos mayores.\nEl periodo de investigación es de 30 a 120 días. Sin obligación nueva. · Tradúcelo · Extracto: versión resumida del documento, publicada en el DOF.",
+        "Arrancó una investigación sobre hospitales privados y seguros de gastos médicos mayores. No trae obligaciones nuevas. · DOF, 16/12/2026 — Comisión Nacional Antimonopolio: investigación IEBC-004-2026"
+      ]
+    },
+    "candidato": {
+      "id": "drv465e0379c890",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Comisión Nacional Antimonopolio: investigación IEBC-004-2026",
+      "fecha": "16/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026",
+      "texto_archivo": "estado/pdfs/drv465e0379c890.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-16-0630-revision.md)"
+    }
   }
 }

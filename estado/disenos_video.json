@@ -377,6 +377,13 @@
       "apertura": "salvia",
       "entrada": "deslizar",
       "ciclo": 2
+    },
+    {
+      "id": "20261216-072244",
+      "fecha": "2026-12-16 07:22",
+      "apertura": "lima",
+      "entrada": "subir",
+      "ciclo": 1
     }
   ]
 }

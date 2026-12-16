@@ -885,6 +885,7 @@
     "drv3498034b88dc",
     "drv39bc93ce2daa",
     "drv3e7741aa9bd9",
+    "drv465e0379c890",
     "drv47169b8e941f",
     "drv512e5aab47e7",
     "drv6a29b2ae0b38",
@@ -995,6 +996,7 @@
     "dof:5807551",
     "dof:5807606",
     "dof:5807804",
+    "dof:5807829",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
@@ -1054,7 +1056,8 @@
     "revision fiscal 15 de diciembre de 2026 06 30",
     "shcp uif comunicado no 104 lista de personas bloqueadas",
     "shcp comunicado no 105 finanzas sostenibles y bonos ods",
-    "stps registro electronico de la jornada laboral"
+    "stps registro electronico de la jornada laboral",
+    "comision nacional antimonopolio investigacion iebc 004 2026"
   ],
   "vistos_sembrados": true
 }
