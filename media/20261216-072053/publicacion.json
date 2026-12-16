@@ -1,0 +1,167 @@
+{
+  "titulo_interno": "STPS: disposiciones del Registro Electrónico de la Jornada Laboral (DOF 16/12/2026)",
+  "tema": "registro electrónico de la jornada laboral",
+  "accion_para_quien_empieza": "si",
+  "razon_accion": "Quien emplea personas puede quedar obligado según su tamaño; hay fechas por etapas.",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Llega el **registro electrónico** de la jornada laboral",
+      "subtitulo": "Se publicaron las disposiciones y se aplicarán por etapas, según el tamaño de la empresa.",
+      "cifra": "1°",
+      "unidad": "de enero de 2027"
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Desde",
+      "cifra": "1°",
+      "unidad": "de enero de 2027",
+      "texto": "Entran en vigor las disposiciones del Registro Electrónico de la **Jornada Laboral**. Su aplicación en cada empresa es por etapas."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien emplea de 1 a 10 personas (por ejemplo, su primer empleado): exceptuado.",
+        "Empresas grandes: les aplica desde el 1 de mayo de 2027.",
+        "Empresas medianas: les aplica desde el 1 de enero de 2029.",
+        "Empresas pequeñas: les aplica desde el 1 de enero de 2030."
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "Para saber si te aplica, lo que se revisa es **cuántas personas** trabajan en la empresa y en qué tamaño cae.\nDe eso depende la fecha: 2027, 2029 o 2030. Las micro, de 1 a 10 trabajadores, están exceptuadas.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Las fechas cambian según el tamaño. Revisa el texto completo en el DOF y consulta a un contador o abogado."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El registro de la jornada laboral entra en vigor el 1 de enero de 2027 y se aplica por etapas, según el tamaño de la empresa.",
+      "fuente": "DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral"
+    }
+  ],
+  "caption": "Tu jornada de trabajo también va a tener registro electrónico.\n\nLa STPS publicó en el DOF las disposiciones del Registro Electrónico de la Jornada Laboral.\nEntran en vigor el 1 de enero de 2027.\nSe aplican por etapas: empresas grandes desde el 1 de mayo de 2027, medianas desde el 1 de enero de 2029 y pequeñas desde el 1 de enero de 2030.\nLas micro, de 1 a 10 trabajadores, están exceptuadas.\n\n📌 Fuente: DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral. https://dof.gob.mx/nota_detalle.php?codigo=5807804&fecha=16/12/2026\n\n💬 ¿Ya sabes si tu negocio cuenta como micro, pequeño o mediano? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSTPS",
+    "#Contabilidad",
+    "#DerechoLaboral",
+    "#JornadaLaboral",
+    "#Emprender",
+    "#Empresas",
+    "#Mexico",
+    "#Laboral",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807804&fecha=16/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Las disposiciones entran en vigor el 1 de enero de 2027",
+      "respaldo": "En vigor el 1 de enero de 2027."
+    },
+    {
+      "afirmacion": "Empresas grandes: aplicación desde el 1 de mayo de 2027",
+      "respaldo": "empresas grandes desde el 1 de mayo de 2027"
+    },
+    {
+      "afirmacion": "Empresas medianas desde el 1 de enero de 2029 y pequeñas desde el 1 de enero de 2030",
+      "respaldo": "medianas el 1 de enero de 2029, pequeñas el 1 de enero de 2030"
+    },
+    {
+      "afirmacion": "Las micro, de 1 a 10 trabajadores, están exceptuadas",
+      "respaldo": "micro de 1 a 10 trabajadores exceptuadas"
+    },
+    {
+      "afirmacion": "Fecha de publicación en el DOF: 16 de diciembre de 2026",
+      "respaldo": "Publicado en el DOF el 16 de diciembre de 2026, código 5807804."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "La fuente no define los rangos de trabajadores para empresa grande, mediana y pequeña (solo micro: 1 a 10); los slides no los mencionan. Tampoco indica qué datos se registran, quién los registra, plataforma o portal, ni sanciones; por eso el slide 4 solo orienta sobre qué revisar. Conviene confirmar en el texto completo del DOF la clasificación por tamaño antes de aprobar. El origen aparece como STPS y la publicación es del DOF.",
+  "pregunta_cierre": "¿Ya sabes si tu negocio cuenta como micro, pequeño o mediano?",
+  "sello_fuente": "DOF · 16 dic 2026",
+  "tipo": "cambio",
+  "origen": "STPS",
+  "fecha_fuente": "16/12/2026",
+  "caption_final": "Tu jornada de trabajo también va a tener registro electrónico.\n\nLa STPS publicó en el DOF las disposiciones del Registro Electrónico de la Jornada Laboral.\nEntran en vigor el 1 de enero de 2027.\nSe aplican por etapas: empresas grandes desde el 1 de mayo de 2027, medianas desde el 1 de enero de 2029 y pequeñas desde el 1 de enero de 2030.\nLas micro, de 1 a 10 trabajadores, están exceptuadas.\n\n📌 Fuente: DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral. https://dof.gob.mx/nota_detalle.php?codigo=5807804&fecha=16/12/2026\n\n💬 ¿Ya sabes si tu negocio cuenta como micro, pequeño o mediano? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSTPS #Contabilidad #DerechoLaboral #JornadaLaboral #Emprender #Empresas #Mexico #Laboral #DebeSaber",
+  "id": "20261216-072053",
+  "portada": {
+    "clase": "novedad",
+    "tag": "STPS",
+    "num": "16 dic",
+    "hashtag": "#DebeSaberSTPS"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "deslizar",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "¿Tienes empleados? Ojo con *2027*.",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Desde el *1 de enero de 2027* entra en vigor el registro.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Se aplica por etapas, según el *tamaño* de la empresa.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Empresas grandes: desde el *1 de mayo de 2027*.",
+      "etiqueta": "GRANDES",
+      "voz": ""
+    },
+    {
+      "texto": "Empresas medianas: desde el *1 de enero de 2029*.",
+      "etiqueta": "MEDIANAS",
+      "voz": ""
+    },
+    {
+      "texto": "Empresas pequeñas: desde el *1 de enero de 2030*.",
+      "etiqueta": "PEQUEÑAS",
+      "voz": ""
+    },
+    {
+      "texto": "Quien emplea de 1 a 10 personas queda *exceptuado*.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Lo que define tu fecha: *cuántas personas* trabajan en la empresa.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y síguenos. Fuente: DOF, 16/12/2026.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Llega el registro electrónico de la jornada laboral · Se publicaron las disposiciones y se aplicarán por etapas, según el tamaño de la empresa. · 1° · de enero de 2027",
+    "Desde · 1° · de enero de 2027 · Entran en vigor las disposiciones del Registro Electrónico de la Jornada Laboral. Su aplicación en cada empresa es por etapas.",
+    "¿A quién le afecta? · Quien emplea de 1 a 10 personas (por ejemplo, su primer empleado): exceptuado. · Empresas grandes: les aplica desde el 1 de mayo de 2027. · Empresas medianas: les aplica desde el 1 de enero de 2029. · Empresas pequeñas: les aplica desde el 1 de enero de 2030.",
+    "03 · ¿Qué haces tú? · Para saber si te aplica, lo que se revisa es cuántas personas trabajan en la empresa y en qué tamaño cae.\nDe eso depende la fecha: 2027, 2029 o 2030. Las micro, de 1 a 10 trabajadores, están exceptuadas. · Ojo · Las fechas cambian según el tamaño. Revisa el texto completo en el DOF y consulta a un contador o abogado.",
+    "El registro de la jornada laboral entra en vigor el 1 de enero de 2027 y se aplica por etapas, según el tamaño de la empresa. · DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral"
+  ]
+}
