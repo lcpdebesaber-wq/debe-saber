@@ -820,6 +820,23 @@
       "permalink": "https://www.instagram.com/p/Dg-u4AYl6Ex/",
       "fuente_comentada": true,
       "ig_reel_id": "18034185596870992"
+    },
+    {
+      "id": "20261216-072053",
+      "fecha": "2026-12-16T07:30-06:00",
+      "tipo": "cambio",
+      "tema": "registro electrónico de la jornada laboral",
+      "titulo": "STPS: disposiciones del Registro Electrónico de la Jornada Laboral (DOF 16/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 16/12/2026 — STPS: Registro Electrónico de la Jornada Laboral",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807804&fecha=16/12/2026"
+        }
+      ],
+      "ig_media_id": "18021347981977090",
+      "permalink": "https://www.instagram.com/p/DhAtv3sicxx/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18661248385010224"
     }
   ],
   "fuentes_vistas": [
@@ -960,7 +977,8 @@
     "aviso de actualización icsoe",
     "aguinaldo y derechos laborales de fin de año",
     "bonos ods",
-    "lista de personas bloqueadas"
+    "lista de personas bloqueadas",
+    "registro electrónico de la jornada laboral"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
