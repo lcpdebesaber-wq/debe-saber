@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-07T07:52-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (….pdf):"
-  },
-  {
-    "t": "2026-12-07T07:53-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-07T07:53-06:00",
     "d": "tú",
     "x": "drvsi a484c37d3d34"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-16T08:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «DOF 16/12/2026: Comisión Nacional Antimonopolio inicia investigación IEBC-004-2026 (hospitales privados y seguros GMM)»"
+  },
+  {
+    "t": "2026-12-16T12:12-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-16T12:12-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · PASO"
   }
 ]

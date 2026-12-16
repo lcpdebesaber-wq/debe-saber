@@ -563,12 +563,12 @@
       "usd": 0.1591
     },
     "guion_video": {
-      "llamadas": 6,
-      "entrada": 9550,
-      "cache": 4120,
-      "salida": 22727,
+      "llamadas": 8,
+      "entrada": 14099,
+      "cache": 5150,
+      "salida": 33106,
       "busquedas": 0,
-      "usd": 0.1241
+      "usd": 0.1809
     },
     "ajustar": {
       "llamadas": 1,
@@ -577,6 +577,14 @@
       "salida": 5706,
       "busquedas": 0,
       "usd": 0.0629
+    },
+    "redactar_respaldo": {
+      "llamadas": 2,
+      "entrada": 64275,
+      "cache": 63820,
+      "salida": 14045,
+      "busquedas": 2,
+      "usd": 0.3302
     }
   }
 }
