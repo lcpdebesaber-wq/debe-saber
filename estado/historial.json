@@ -854,6 +854,34 @@
       "permalink": "https://www.instagram.com/p/DhAxNspDopI/",
       "fuente_comentada": true,
       "ig_reel_id": "17927394102453195"
+    },
+    {
+      "id": "20261216-121131",
+      "fecha": "2026-12-16T12:23-06:00",
+      "tipo": "paso",
+      "tema": "cómo descargar tu constancia de situación fiscal",
+      "titulo": "Cómo funciona: descargar tu Constancia de Situación Fiscal (orientación para quien empieza)",
+      "fuentes": [
+        {
+          "nombre": "SAT, ficha de trámite 308/CFF «Constancia de Situación Fiscal» (fundamento indicado: Código Fiscal de la Federación, art. 27, apartado C, fracción VIII; Resolución Miscelánea Fiscal, regla 2.4.10)",
+          "url": "https://wwwmat.sat.gob.mx/tramites/17596/solicitud-de-generacion-de-constancia-de-situacion-fiscal-con-cif-para-personas-fisicas-a-traves-de-sat-id"
+        },
+        {
+          "nombre": "Gob.mx, trámite «Constancia de situación fiscal con Cédula de Identificación Fiscal» (SAT-2025-271-051-A)",
+          "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SAT-2025-271-051-A"
+        },
+        {
+          "nombre": "SAT, «Obtén tu Constancia de Situación Fiscal en línea o presencial»",
+          "url": "https://www.gob.mx/sat/articulos/obten-tu-constancia-de-situacion-fiscal-en-linea-o-presencial?idiom=es"
+        },
+        {
+          "nombre": "DOF, 29/12/2025 (Edición Vespertina) — Anexo 2 de la Resolución Miscelánea Fiscal para 2026",
+          "url": "https://dof.gob.mx/2025/SHCP/SHCP_291225_VES.pdf"
+        }
+      ],
+      "ig_media_id": "18176972713462790",
+      "permalink": "https://www.instagram.com/p/DhBPTFFid2P/",
+      "ig_reel_id": "18094022915267457"
     }
   ],
   "fuentes_vistas": [
@@ -996,7 +1024,8 @@
     "bonos ods",
     "lista de personas bloqueadas",
     "registro electrónico de la jornada laboral",
-    "investigación antimonopolio"
+    "investigación antimonopolio",
+    "cómo descargar tu constancia de situación fiscal"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
