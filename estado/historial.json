@@ -882,6 +882,23 @@
       "ig_media_id": "18176972713462790",
       "permalink": "https://www.instagram.com/p/DhBPTFFid2P/",
       "ig_reel_id": "18094022915267457"
+    },
+    {
+      "id": "20261215-070304r1258",
+      "fecha": "2026-12-16T13:00-06:00",
+      "tipo": "cambio",
+      "tema": "publicidad afore consar",
+      "titulo": "CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16/dic/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 15/12/2026 — Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro (CONSAR)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807606&fecha=15/12/2026"
+        }
+      ],
+      "ig_media_id": "18117284153524020",
+      "permalink": "https://www.instagram.com/p/DhBTfn4nLeZ/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18079540703483299"
     }
   ],
   "fuentes_vistas": [
@@ -1025,7 +1042,8 @@
     "lista de personas bloqueadas",
     "registro electrónico de la jornada laboral",
     "investigación antimonopolio",
-    "cómo descargar tu constancia de situación fiscal"
+    "cómo descargar tu constancia de situación fiscal",
+    "publicidad afore consar"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

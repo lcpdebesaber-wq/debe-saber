@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-07T07:54-06:00",
-    "d": "bot",
-    "x": "❌ No pude redactar «Correo electrónico, en su caso.» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para reintentar."
-  },
-  {
-    "t": "2026-12-07T09:35-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-07-salario-minimo-2027.md):"
-  },
-  {
-    "t": "2026-12-07T09:35-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-07T09:35-06:00",
     "d": "tú",
     "x": "drvsi 3e7741aa9bd9"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-16T12:24-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Cómo funciona: descargar tu Constancia de Situación Fiscal (orientación para quien empieza)»"
+  },
+  {
+    "t": "2026-12-16T13:01-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-16T13:01-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-16T13:01-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16/dic/2026)»"
   }
 ]
