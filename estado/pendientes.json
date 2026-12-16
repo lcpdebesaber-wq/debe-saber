@@ -5783,7 +5783,7 @@
   },
   "20261216-121131": {
     "creado": "2026-12-16T12:12-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1274,
     "publicacion": {
       "titulo_interno": "Cómo funciona: descargar tu Constancia de Situación Fiscal (orientación para quien empieza)",
@@ -5988,6 +5988,7 @@
         "La constancia es gratuita. La vía cambia según tu caso y obtienes un documento con tus datos fiscales y tu CIF. · SAT, ficha de trámite 308/CFF «Constancia de Situación Fiscal»; Resolución Miscelánea Fiscal, regla 2.4.10"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-16T12:23-06:00"
   }
 }
