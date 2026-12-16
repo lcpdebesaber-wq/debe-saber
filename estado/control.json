@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-15",
-    "id": "msgbatch_01SMhinpYkrxYC6nMvWydAGE",
-    "estado": "recogido",
+    "fecha": "2026-12-16",
+    "id": "msgbatch_014T7BgY58mGKRQtGyM5uYiL",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "cómo darte de alta en el RFC paso a paso",
-        "fecha": "2026-12-15"
+        "tipo": "paso",
+        "tema": "cómo descargar tu constancia de situación fiscal",
+        "fecha": "2026-12-16"
       }
     }
   },
