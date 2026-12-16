@@ -5819,7 +5819,7 @@
   },
   "20261216-072244r0735": {
     "creado": "2026-12-16T07:36-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1254,
     "publicacion": {
       "titulo_interno": "DOF 16/12/2026: Comisión Nacional Antimonopolio inicia investigación IEBC-004-2026 (hospitales privados y seguros GMM)",
@@ -5998,6 +5998,7 @@
       "texto_archivo": "estado/pdfs/drv465e0379c890.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-16-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-17T13:00-06:00"
   }
 }

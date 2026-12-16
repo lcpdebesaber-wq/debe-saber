@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-06T08:47-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · EN_CORTO"
-  },
-  {
-    "t": "2026-12-06T08:58-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-06T08:58-06:00",
-    "d": "tú",
-    "x": "pub 20261206-084046r0846"
-  },
-  {
-    "t": "2026-12-06T08:58-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 12:00, el horario de mayor alcance disponible."
-  },
-  {
     "t": "2026-12-06T08:58-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Educativo: primeros pasos ante el SAT al emprender (RFC, régimen y e.firma)»"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-16T07:36-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-16-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-16T07:48-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-16T07:48-06:00",
+    "d": "tú",
+    "x": "pub 20261216-072244r0735"
+  },
+  {
+    "t": "2026-12-16T07:48-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-16T07:48-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «DOF 16/12/2026: Comisión Nacional Antimonopolio inicia investigación IEBC-004-2026 (hospitales privados y seguros GMM)»"
   }
 ]
