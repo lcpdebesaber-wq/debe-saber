@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-08T08:24-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
-  },
-  {
-    "t": "2026-12-08T08:24-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261208-071518r0823»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
-  },
-  {
-    "t": "2026-12-08T08:24-06:00",
-    "d": "tú",
-    "x": "reh 20261208-071518r0823 El video ymtiene * que no vuelva a pasar"
-  },
-  {
-    "t": "2026-12-08T08:26-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-08T08:26-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-17T13:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripción al RFC por oficina virtual y diésel»"
+  },
+  {
+    "t": "2026-12-17T13:02-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-17T13:02-06:00",
+    "d": "tú",
+    "x": "pub 20261217-121350"
+  },
+  {
+    "t": "2026-12-17T13:02-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:12, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-17T13:02-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas CFF)»"
   }
 ]

@@ -5403,7 +5403,7 @@
   },
   "20261217-121350": {
     "creado": "2026-12-17T12:14-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1344,
     "publicacion": {
       "titulo_interno": "Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas CFF)",
@@ -5589,6 +5589,7 @@
         "La cuenta no decide tus obligaciones: las decide tu actividad. Para tu caso concreto, platícalo con un contador. · CFF, arts. 21, 27, 29, 29-A, 73, 79, 80, 83 y 84 (vigente, últ. reforma DOF 09-04-2026); SAT, trámite de inscripción en el RFC"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-17T13:12-06:00"
   }
 }
