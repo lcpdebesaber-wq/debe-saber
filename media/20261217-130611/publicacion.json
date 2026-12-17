@@ -1,0 +1,158 @@
+{
+  "titulo_interno": "SAT: atención presencial en periodo vacacional 2026-2027 (Nota informativa 40)",
+  "tema": "atención presencial sat vacaciones",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "El SAT atiende **en persona** en vacaciones",
+      "subtitulo": "Solo cierra dos días, y declaraciones, pagos y avisos siguen disponibles",
+      "cifra": "22",
+      "unidad": "de diciembre"
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Desde",
+      "cifra": "22",
+      "unidad": "de diciembre",
+      "texto": "Del 22 dic al 6 ene se **suspenden plazos** (los días para cumplir), pero declaraciones, pagos y avisos siguen abiertos."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien vende por redes o tiene un negocio y tiene declaraciones, pagos o avisos en puerta",
+        "Persona física con actividad empresarial o RESICO que hace sus trámites en oficina",
+        "Quien planea ir a una oficina del SAT entre el 22 de diciembre y el 6 de enero"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "04",
+      "pregunta": "¿Qué haces tú?",
+      "texto": "Si te aplica, puedes presentar **declaraciones, pagos y avisos** durante la suspensión de plazos, del 22 de diciembre al 6 de enero.\nSi irás a una oficina, el SAT atiende de forma presencial, salvo dos días.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "No hay atención presencial el 25 de diciembre de 2026 ni el 1 de enero de 2027."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Del 22 dic al 6 ene puedes presentar declaraciones, pagos y avisos; las oficinas solo cierran el 25 dic y el 1 ene.",
+      "fuente": "SAT, 17 dic 2026 — Nota informativa 40, atención presencial en periodo vacacional"
+    }
+  ],
+  "caption": "Las vacaciones no frenan todo en el SAT. 👀\n\nEl SAT informó que sigue la atención presencial en sus oficinas durante el periodo vacacional.\nSolo no habrá atención presencial el 25 de diciembre de 2026 y el 1 de enero de 2027.\nDel 22 de diciembre de 2026 al 6 de enero de 2027 hay suspensión de plazos.\nEsa suspensión no limita la presentación de declaraciones, pagos ni avisos.\nSi tienes un negocio o estás empezando, revisa la nota oficial para ubicar qué te aplica y consúltalo con un contador.\n\n📌 Fuente: SAT, Nota informativa 40, atención presencial en periodo vacacional (17/12/2026). https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional\n\n💬 ¿Ya sabes qué declaración, pago o aviso tienes pendiente con el SAT este diciembre? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSAT",
+    "#Contabilidad",
+    "#Impuestos",
+    "#Fiscal",
+    "#Emprendedores",
+    "#Declaraciones",
+    "#PeriodoVacacional",
+    "#Contaduria",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, 17/12/2026 — Nota informativa 40, atención presencial en periodo vacacional",
+      "url": "https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "No hay atención presencial el 25 de diciembre de 2026 ni el 1 de enero de 2027",
+      "respaldo": "Atención presencial en oficinas del SAT salvo el 25 de diciembre de 2026 y el 1 de enero de 2027."
+    },
+    {
+      "afirmacion": "La suspensión de plazos va del 22 de diciembre de 2026 al 6 de enero de 2027",
+      "respaldo": "La suspensión de plazos del 22 de diciembre de 2026 al 6 de enero de 2027"
+    },
+    {
+      "afirmacion": "La suspensión no limita declaraciones, pagos ni avisos",
+      "respaldo": "no limita la presentación de declaraciones, pagos ni avisos."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "La fuente no precisa qué plazos concretos se suspenden, qué trámites se atienden en oficina, horarios ni qué contribuyentes quedan comprendidos; los perfiles del slide 3 son ejemplos de quién podría usar la información, no los menciona la fuente. La cifra «22 de diciembre» de la portada es el inicio de la suspensión de plazos, no una fecha límite. Filtro marcado «si» por criterio editorial: no cambia obligaciones, pero aclara que las declaraciones, pagos y avisos siguen disponibles y los días sin atención presencial. Si se prefiere versión breve, cambiar a «no». La fuente no tiene PDF; solo página oficial.",
+  "pregunta_cierre": "¿Ya sabes qué declaración, pago o aviso tienes pendiente con el SAT este diciembre?",
+  "sello_fuente": "SAT · 17 dic 2026",
+  "accion_para_quien_empieza": "si",
+  "razon_accion": "Indica qué días hay atención presencial y que declaraciones y pagos siguen disponibles",
+  "tipo": "cambio",
+  "origen": "SAT",
+  "fecha_fuente": "17/12/2026",
+  "caption_final": "Las vacaciones no frenan todo en el SAT. 👀\n\nEl SAT informó que sigue la atención presencial en sus oficinas durante el periodo vacacional.\nSolo no habrá atención presencial el 25 de diciembre de 2026 y el 1 de enero de 2027.\nDel 22 de diciembre de 2026 al 6 de enero de 2027 hay suspensión de plazos.\nEsa suspensión no limita la presentación de declaraciones, pagos ni avisos.\nSi tienes un negocio o estás empezando, revisa la nota oficial para ubicar qué te aplica y consúltalo con un contador.\n\n📌 Fuente: SAT, Nota informativa 40, atención presencial en periodo vacacional (17/12/2026). https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional\n\n💬 ¿Ya sabes qué declaración, pago o aviso tienes pendiente con el SAT este diciembre? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSAT #Contabilidad #Impuestos #Fiscal #Emprendedores #Declaraciones #PeriodoVacacional #Contaduria #DebeSaber",
+  "id": "20261217-130611",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SAT",
+    "num": "17 dic",
+    "hashtag": "#DebeSaberSAT"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "deslizar",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vendes por *redes*? Ojo con *diciembre*",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Del *22 de diciembre* al 6 de enero se suspenden plazos.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Plazos son los *días* que tienes para cumplir.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Declaraciones, pagos y avisos *siguen abiertos* durante esa suspensión.",
+      "etiqueta": "SIGUE",
+      "voz": ""
+    },
+    {
+      "texto": "Aplica si vendes por redes y tienes pagos o avisos próximos.",
+      "etiqueta": "APLICA",
+      "voz": ""
+    },
+    {
+      "texto": "Si vas a una oficina, el SAT atiende *en persona*.",
+      "etiqueta": "PRESENCIAL",
+      "voz": ""
+    },
+    {
+      "texto": "Las oficinas cierran el *25 de diciembre* de 2026.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Y también el *1 de enero* de 2027.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y síguenos.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "El SAT atiende en persona en vacaciones · Solo cierra dos días, y declaraciones, pagos y avisos siguen disponibles · 22 · de diciembre",
+    "Desde · 22 · de diciembre · Del 22 dic al 6 ene se suspenden plazos (los días para cumplir), pero declaraciones, pagos y avisos siguen abiertos.",
+    "¿A quién le afecta? · Quien vende por redes o tiene un negocio y tiene declaraciones, pagos o avisos en puerta · Persona física con actividad empresarial o RESICO que hace sus trámites en oficina · Quien planea ir a una oficina del SAT entre el 22 de diciembre y el 6 de enero",
+    "04 · ¿Qué haces tú? · Si te aplica, puedes presentar declaraciones, pagos y avisos durante la suspensión de plazos, del 22 de diciembre al 6 de enero.\nSi irás a una oficina, el SAT atiende de forma presencial, salvo dos días. · Ojo · No hay atención presencial el 25 de diciembre de 2026 ni el 1 de enero de 2027.",
+    "Del 22 dic al 6 ene puedes presentar declaraciones, pagos y avisos; las oficinas solo cierran el 25 dic y el 1 ene. · SAT, 17 dic 2026 — Nota informativa 40, atención presencial en periodo vacacional"
+  ]
+}

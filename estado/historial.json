@@ -992,6 +992,7 @@
     "dof-pef-2027",
     "dof-sectores-pagos-digitales-271126",
     "dof-shcp-economia-digital-pagos-sectores",
+    "drv0134c146b106",
     "drv23d092706096",
     "drv2d1afa55a79c",
     "drv3498034b88dc",
@@ -1012,6 +1013,7 @@
     "drv8f928975e434",
     "drv92c74ce5aa8c",
     "drv938a8e41836a",
+    "drv9a92e2039df3",
     "drva06eb2a91dbc",
     "drva95375597554",
     "drvc19c69552ac6",
@@ -1124,8 +1126,10 @@
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
     "gob.mx/sat",
+    "gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional",
     "gob.mx/sat/prensa/lleva-sat-tramites-a-mas-de-7-mil-personas-en-43-municpios",
     "gob.mx/sat/prensa/tarjeta-informativa-442584",
+    "gob.mx/se/prensa/el-buen-fin-2026-rompe-record-con-ventas-nacionales-por-241-5-mil-millones-de-pesos",
     "gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico",
     "gob.mx/shcp/prensa/comunicado-no-104-443356",
     "gob.mx/shcp/prensa/comunicado-no-105",
@@ -1184,7 +1188,9 @@
     "comision nacional antimonopolio investigacion iebc 004 2026",
     "revision fiscal 17 de diciembre de 2026 06 30",
     "quinta resolucion de modificaciones a la rmf 2026",
-    "revision fiscal 17 de diciembre de 2026 09 30"
+    "revision fiscal 17 de diciembre de 2026 09 30",
+    "sat nota informativa 40 atencion presencial en periodo vacacional",
+    "secretaria de economia comunicado 125 2026 el buen fin 2026"
   ],
   "vistos_sembrados": true
 }
