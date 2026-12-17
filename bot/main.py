@@ -823,7 +823,10 @@ def revisar() -> None:
             except Exception as e:
                 print(f"[Historia] {e}")
             try:
-                repartir_programados()
+                try:
+                    repartir_programados()  # un fallo aquí no debe frenar las publicaciones (AG02)
+                except Exception as e:
+                    print(f"[Reparto] {e}")
                 publicar_programados()
             except Exception as e:
                 print(f"[Programados] {e}")

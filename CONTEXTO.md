@@ -119,7 +119,8 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   horario libre de `horarios.REPARTO` (entre semana 9, 11, 13, 15, 17, 19 y 21 h; sábado 11 a 19 h; domingo 12 a 20 h,
   cada dos horas) más los medidos por el ajuste automático, **separado al menos 110 minutos** de lo programado y de
   lo publicado en las últimas 24 h (`publicado_en`). Cada ronda, `repartir_programados` separa lo que haya quedado
-  encimado, dentro de su mismo día, y avisa en Telegram qué movió. No se mueven: «⚡ Publicar ahora», las horas que
+  encimado (solo las encimadas; primero busca después de su hora y luego antes, en su mismo día; si el día está
+  lleno, pasa al siguiente) y avisa en Telegram qué movió. No se mueven: «⚡ Publicar ahora», las horas que
   Beto pide por mensaje (`hora_fija`), las piezas externas con hora elegida ni los educativos.
 - **Ajuste automático:** cada domingo a las 20:00 se recalculan los horarios según el alcance medido (por hora, con
   mínimo 2 muestras) y una semana de cada tres se prueba una hora nueva. Beto pidió que se ajuste **sin preguntarle**.

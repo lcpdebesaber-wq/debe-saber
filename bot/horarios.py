@@ -33,10 +33,6 @@ def actuales() -> dict:
     return {g: h.get(g) or INICIAL[g] for g in INICIAL}
 
 
-def _ocupados() -> set[str]:
-    return {d.get("programado_para") for d in estado.pendientes().values() if d.get("estado") == "programado"}
-
-
 def _horas_dia(base: datetime) -> list[str]:
     return sorted(set(actuales()[grupo(base)]) | set(REPARTO[grupo(base)]))
 
@@ -128,32 +124,70 @@ def texto(dt: datetime) -> str:
     return f"{dia} a las {dt.strftime('%H:%M')}"
 
 
+
+def _fecha(txt: str | None) -> datetime | None:
+    try:
+        return datetime.fromisoformat(txt) if txt else None
+    except ValueError:
+        return None
+
+
+def _hueco_en_su_dia(dt: datetime, tomados: list[datetime]) -> datetime | None:
+    """Hueco separado en el mismo día: primero después de su hora original, luego antes (sin adelantarla de más)."""
+    ahora = estado.ahora()
+    base = dt.replace(hour=0, minute=0, second=0, microsecond=0)
+    apartado = None if _educativo_resuelto(base.date().isoformat()) else _hora_educativo(base.date())
+    ocupados = list(tomados)
+    if apartado:
+        h, m = map(int, apartado.split(":"))
+        ocupados.append(base.replace(hour=h, minute=m))
+    horas = [base.replace(hour=int(x[:2]), minute=int(x[3:])) for x in _horas_dia(base)]
+    despues = sorted(c for c in horas if c >= dt)
+    antes = sorted((c for c in horas if c < dt), reverse=True)
+    for cand in despues + antes:
+        if cand >= ahora + timedelta(minutes=5) and _separado(cand, ocupados):
+            return cand
+    return None
+
+
 def redistribuir() -> list[tuple[str, str, datetime]]:
     """Separa lo programado que quedó encimado (menos de SEPARACION entre sí). No mueve lo que Beto fijó (hora pedida
-    por mensaje, pieza externa con hora elegida) ni los educativos. Devuelve [(pid, título, nueva hora)]."""
+    por mensaje, pieza externa con hora elegida), los educativos ni lo que ya estaba bien separado (AG02).
+    Devuelve [(pid, título, nueva hora)]."""
     ahora = estado.ahora()
     pend = estado.pendientes()
-    fijos, movibles = [], []
+    tomados, movibles = [], []
     for k, d in pend.items():
-        if d.get("estado") != "programado" or not d.get("programado_para"):
+        if d.get("estado") == "publicado":
+            dt = _fecha(d.get("publicado_en"))
+            if dt and dt >= ahora - timedelta(hours=24):
+                tomados.append(dt)
+            continue
+        if d.get("estado") != "programado":
+            continue
+        dt = _fecha(d.get("programado_para"))
+        if not dt:
             continue
         pub = d.get("publicacion") or {}
-        dt = datetime.fromisoformat(d["programado_para"])
         fijo = d.get("hora_fija") or pub.get("fecha_plan") or pub.get("programar_para") or dt < ahora + timedelta(minutes=5)
-        (fijos if fijo else movibles).append((dt, k))
-    tomados = [dt for dt, _ in fijos]
-    for k, d in pend.items():
-        if d.get("estado") == "publicado" and d.get("publicado_en"):
-            dt = datetime.fromisoformat(d["publicado_en"])
-            if dt >= ahora - timedelta(hours=24):
-                tomados.append(dt)
-    cambios = []
+        (tomados.append(dt) if fijo else movibles.append((dt, k)))
+    # Paso 1: las que ya están separadas de todo lo demás se quedan donde están
+    encimadas = []
     for dt, k in sorted(movibles):
+        otros = tomados + [x for x, j in movibles if j != k]
+        if _separado(dt, otros):
+            tomados.append(dt)
+        else:
+            encimadas.append((dt, k))
+    # Paso 2: la primera de cada grupo encimado conserva su hora; las demás buscan hueco en su día
+    cambios = []
+    for dt, k in encimadas:
         if _separado(dt, tomados):
             tomados.append(dt)
             continue
-        inicio_dia = dt.replace(hour=0, minute=0)  # se reparte dentro de su propio día, sin adelantarla a hoy
-        nuevo = siguiente_hueco(desde=max(ahora, inicio_dia), respetar_educativo=True, tomados=tomados)
+        nuevo = _hueco_en_su_dia(dt, tomados) or \
+            siguiente_hueco(desde=max(ahora, dt.replace(hour=0, minute=0) + timedelta(days=1)),
+                            respetar_educativo=True, tomados=tomados)
         tomados.append(nuevo)
         estado.actualizar_pendiente(k, programado_para=nuevo.isoformat(timespec="minutes"))
         cambios.append((k, (pend[k].get("publicacion") or {}).get("titulo_interno") or k, nuevo))
