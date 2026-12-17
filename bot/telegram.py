@@ -298,6 +298,11 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 continue
             pid = _ficha_de(m.get("reply_to_message", {}).get("message_id"), pend)
             hor = interpretar_horario(texto)
+            if not hor and len(texto) <= 70 and re.search(_VERBO_HORA, texto, re.I) and re.search(r"\ba las \d", texto) \
+                    and re.search(r"\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\b", texto, re.I):
+                _responder("📅 Para cambiar la hora solo entiendo «hoy» o «mañana» (por ejemplo, «Publícalo mañana a las "
+                           "9»). Para otro día, responde a la ficha cuando falte un día.", m.get("message_id"))
+                continue
             if hor:
                 _bitacora("tú", f"(cambio de horario) {texto}")
                 acciones.append({"accion": "horario", "id": pid or "", **hor, "texto": texto})
