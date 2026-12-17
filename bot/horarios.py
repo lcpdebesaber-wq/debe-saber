@@ -83,10 +83,11 @@ def _mas_separado_hoy(dia_base: datetime, tomados: list[datetime], desde: dateti
     """Hora del día (de `desde` a FIN_DIA, cada 5 min) que queda más lejos de lo ya tomado; si empata, la más temprana.
     Si ya no queda ventana, a los 10 minutos: lo aprobado sale el mismo día."""
     fin = dia_base.replace(hour=FIN_DIA[0], minute=FIN_DIA[1])
+    ultimo = dia_base.replace(hour=23, minute=59)  # nunca otro día (AG02: a las 23:52 caía en el día siguiente)
     cand = desde + timedelta(minutes=(5 - desde.minute % 5) % 5)
     cand = cand.replace(second=0, microsecond=0)
     if cand > fin:
-        return desde + timedelta(minutes=10)
+        return min(desde + timedelta(minutes=5), ultimo)
     del_dia = [t for t in tomados if t.date() == dia_base.date()]
     if not del_dia:
         return cand
@@ -104,8 +105,8 @@ def hueco_en_el_dia(dia: datetime, tomados: list[datetime], respetar_educativo: 
     """Horario para una pieza en `dia`, SIEMPRE dentro de ese día: primero un horario del reparto separado de todo
     (después de `despues_de` si se da, luego antes); si no cabe, el punto más separado del resto del día."""
     ahora = estado.ahora()
-    minimo = ahora + timedelta(minutes=5)
     base = dia.replace(hour=0, minute=0, second=0, microsecond=0)
+    minimo = min(ahora + timedelta(minutes=5), base.replace(hour=23, minute=59))
     ocupados = list(tomados)
     if respetar_educativo and not _educativo_resuelto(base.date().isoformat()):
         h, m = map(int, _hora_educativo(base.date()).split(":"))
@@ -182,7 +183,20 @@ def redistribuir() -> list[tuple[str, str, datetime]]:
         movibles.append((dt, k, tarde))
     cambios = []
 
-    def mover(k, nuevo):
+    actuales_k = {k: dt for dt, k, _ in movibles}  # hora vigente de cada pieza movible
+
+    def distancia(x, k):
+        otros = tomados + [t for j, t in actuales_k.items() if j != k]
+        del_dia = [t for t in otros if t.date() == x.date()]
+        return min((abs(x - t) for t in del_dia), default=timedelta(days=1))
+
+    def mover(k, nuevo, actual):
+        # Solo se mueve si de verdad cambia y queda mejor separada de TODAS las demás (AG02: evitaba vaivenes,
+        # intercambios de hora entre piezas y avisos cada ronda)
+        if nuevo == actual or (nuevo.date() == actual.date() and distancia(nuevo, k) <= distancia(actual, k)):
+            tomados.append(actual)
+            return
+        actuales_k[k] = nuevo
         tomados.append(nuevo)
         estado.actualizar_pendiente(k, programado_para=nuevo.isoformat(timespec="minutes"))
         cambios.append((k, (pend[k].get("publicacion") or {}).get("titulo_interno") or k, nuevo))
@@ -204,9 +218,9 @@ def redistribuir() -> list[tuple[str, str, datetime]]:
         if lejos(dt, tomados):
             tomados.append(dt)
         else:
-            mover(k, hueco_en_el_dia(dt, tomados, despues_de=dt))
+            mover(k, hueco_en_el_dia(dt, tomados, despues_de=dt), dt)
     # Paso 3: las que quedaron para otro día se traen a hoy, repartidas
     for dt, k, tarde in sorted(movibles):
         if tarde:
-            mover(k, hueco_en_el_dia(ahora, tomados))
+            mover(k, hueco_en_el_dia(ahora, tomados), dt)
     return cambios
