@@ -5403,7 +5403,7 @@
   },
   "20261217-121350": {
     "creado": "2026-12-17T12:14-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1344,
     "publicacion": {
       "titulo_interno": "Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas CFF)",
@@ -5590,7 +5590,8 @@
       ]
     },
     "candidato": null,
-    "programado_para": "2026-12-17T13:12-06:00"
+    "programado_para": "2026-12-17T13:12-06:00",
+    "publicado_en": "2026-12-17T13:15-06:00"
   },
   "20261217-130611": {
     "creado": "2026-12-17T13:07-06:00",
