@@ -1,10 +1,5 @@
 [
   {
-    "t": "2026-12-07T09:35-06:00",
-    "d": "tú",
-    "x": "drvsi 3e7741aa9bd9"
-  },
-  {
     "t": "2026-12-07T09:37-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1993,10 @@
     "t": "2026-12-16T13:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «CONSAR: nuevas reglas de publicidad y promoción de los Sistemas de Ahorro para el Retiro (en vigor 16/dic/2026)»"
+  },
+  {
+    "t": "2026-12-17T06:54-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-0630-revision.md):"
   }
 ]
