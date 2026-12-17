@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-16",
-    "id": "msgbatch_014T7BgY58mGKRQtGyM5uYiL",
-    "estado": "recogido",
+    "fecha": "2026-12-17",
+    "id": "msgbatch_01CEpyuL19x9ENPi7WMg8v9j",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "paso",
-        "tema": "cómo descargar tu constancia de situación fiscal",
-        "fecha": "2026-12-16"
+        "tipo": "error",
+        "tema": "cobrar en tu cuenta personal sin estar dado de alta",
+        "fecha": "2026-12-17"
       }
     }
   },
