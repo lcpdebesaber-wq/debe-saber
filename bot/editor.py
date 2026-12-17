@@ -283,7 +283,14 @@ Devuelve SOLO este JSON:
 
 
 # ------------------------------------------------------------------ 3. redactar
+def es_de_drive(candidato: dict | None) -> bool:
+    """Noticia que Beto eligió y guardó en su carpeta de Drive (la clave empieza con «drv»)."""
+    return bool(candidato) and str(candidato.get("id", "")).startswith("drv")
+
+
 def redactar_cambio(candidato: dict, texto_fuente: str, indicaciones: str = "") -> dict:
+    if es_de_drive(candidato) and texto_fuente:
+        return _redactar_drive(candidato, texto_fuente, indicaciones)
     fuente = texto_fuente or "(El texto no se pudo descargar automáticamente: léelo con web_fetch desde la URL oficial.)"
     pedido = f"""Redacta un carrusel sobre esta publicación oficial.
 
@@ -338,6 +345,182 @@ REGLA DEL RECUADRO: «recuadro_titulo» = «Antes del» solo si «recuadro» emp
             + ". Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar.")
     pub.setdefault("fuentes", [{"nombre": candidato["titulo"], "url": candidato["url"]}])
     return validar(pub)
+
+
+
+# ------------------------------------------------------------------ noticias de la carpeta de Drive
+# Beto (12–17 dic 2026) corrigió casi todas las noticias de Drive con lo mismo: «Muestra más del origen; quién y qué
+# propone», «Explica más qué cambia», «Explícalo más», «Explica en más de 3 láminas», «Explica más el contexto».
+# Causa: su nota trae 3 a 6 viñetas y el bot solo podía usar esas viñetas; si no había acción, salía en 3 láminas.
+# Arreglo: la nota guía qué destacar y la fuente oficial (web_fetch) da el contexto; formato fijo completo.
+FORMATO_DRIVE = """Formato fijo de noticia de la carpeta de Beto (siempre completo, 6 o 7 láminas; NUNCA versión «En corto»
+salvo que las indicaciones lo pidan expresamente):
+1. portada: el cambio o el hecho en el titular, en lenguaje de todos los días. Con fecha clara (entrada en vigor o
+   límite) ponla en «cifra» y «unidad»; si no, solo titular y un subtítulo que diga por qué importa.
+2. «¿Qué es y quién lo emite?» (layout «punto»): qué documento es (acuerdo, resolución, comunicado, reforma…), quién
+   lo emite o lo propone y dónde se publicó. Traduce el nombre oficial a palabras simples.
+3. «¿De dónde viene?» (layout «punto»): el contexto. Qué problema, criterio, reforma o situación previa lo origina,
+   y qué pasaba antes. Si es una propuesta o una ley en trámite, en qué etapa va y qué falta para que aplique.
+4. «¿Qué cambia?» (layout «dato» si hay fecha, si no «punto»): lo concreto, de preferencia «antes… / ahora…».
+   Si no cambia ninguna obligación, dilo y explica qué SÍ cambia (un criterio, una investigación, un plazo, un dato).
+5. «¿A quién le afecta?» (layout «lista»): 2 a 4 perfiles concretos y por qué. Primero quien tiene o empieza un
+   negocio SOLO si de verdad le aplica; si no le aplica, dilo en un perfil («Si vas empezando: no te pide nada»).
+6. «¿Qué haces tú?» (layout «punto»): la acción y la fecha si la fuente las da, dicha como información («Si te
+   aplica, tienes hasta…»). Si no hay acción, la pregunta es «¿Qué conviene vigilar?» y dices qué revisar o
+   qué sigue (próxima etapa, fecha de vigencia, publicación pendiente).
+7. cierre: «en_corto» = la idea central en una línea; «fuente» = organismo, fecha y título oficial abreviado.
+Puedes unir 2 y 3 en una sola lámina solo si el contexto cabe en dos frases claras (6 láminas en total).
+Cada lámina explica: no copies la viñeta de la nota tal cual; di qué significa. Toda sigla o término técnico
+(IMMEX, PLD, GAFI, retorno virtual, ICSOE…) se explica la primera vez que aparece, en el texto o en un recuadro
+«Tradúcelo»."""
+
+
+def _redactar_drive(candidato: dict, nota: str, indicaciones: str = "") -> dict:
+    url = candidato.get("url") or ""
+    pedido = f"""Redacta un carrusel sobre esta noticia que Beto eligió y guardó en su carpeta.
+
+NOTA DE BETO (dice QUÉ noticia es y qué destacar; sus datos son confiables)
+<<<
+{nota[:12000]}
+>>>
+URL OFICIAL: {url or '(la nota no trae URL)'}
+
+CÓMO INVESTIGAR
+- La nota es breve a propósito: tú explicas. Lee con web_fetch la URL oficial (y, si la nota la menciona, la fuente
+  oficial del antecedente) para entender el contexto, quién lo emite y qué cambia. Usa web_search solo si la nota
+  menciona un antecedente (una resolución, un criterio, una reforma) sin URL.
+- Todo dato del carrusel debe estar en la nota o en una fuente oficial que leíste; anota en «verificacion» de dónde
+  sale cada dato. Si no pudiste leer la fuente, redacta con la nota, explica con conocimiento general SIN inventar
+  cifras, fechas ni artículos, y dilo en «notas_para_revisor».
+- Si la nota trae líneas «Contexto:», «Qué cambia:» o «A quién:», respétalas: son lo que Beto quiere que se diga.
+
+{FORMATO_DRIVE}
+REGLA DEL RECUADRO: «recuadro_titulo» = «Antes del» solo si «recuadro» empieza con una fecha; si no, usa «Ojo» o
+«Tradúcelo».
+Agrega también "accion_para_quien_empieza": "si" | "no" y "razon_accion" (máx. 15 palabras).
+{('INDICACIONES DE BETO (aplícalas; si piden más explicación, investiga y agrega contenido nuevo, no repartas lo mismo en más láminas): ' + indicaciones) if indicaciones else ''}
+{FORMATO}"""
+    global TAREA
+    TAREA = "redactar_novedad"
+    herr = _herramientas(busqueda=True, lectura=True, usos=config.USOS_FUENTE_DRIVE)
+    pub = _llamar_json(VOZ, pedido, herr)
+    pub["tipo"] = "cambio"
+    pub["origen"] = candidato.get("origen") or "Oficial"
+    pub["fecha_fuente"] = candidato.get("fecha", "")
+    pub["de_drive"] = True
+    pub["alertas"] = []  # las alertas las pone el bot, no el modelo
+    pub.setdefault("fuentes", [{"nombre": candidato.get("titulo", "Fuente oficial"), "url": url}])
+    pub = validar(pub)
+    breve = bool(re.search(r"\ben corto\b|\bbreve\b", indicaciones or "", re.I))
+    problemas = [] if breve else revisar_explicacion(pub, nota)
+    if problemas:
+        # Chequeo D: una sola corrección, SIN herramientas (lo leído ya está en «verificacion»); si persiste, aviso
+        try:
+            corregido = _corregir_drive(pub, nota, problemas)
+            problemas = revisar_explicacion(corregido, nota)
+            pub = corregido
+        except Exception as e:
+            print(f"[Drive] la corrección falló: {e}")
+    if problemas:
+        pub.setdefault("alertas", []).append("Revisión automática: " + " ".join(problemas))
+    if str(pub.get("accion_para_quien_empieza", "si")).lower().startswith("n") and not breve:
+        pub.setdefault("alertas", []).append(
+            "Sin acción para quien empieza un negocio"
+            + (f" ({str(pub['razon_accion']).rstrip('. ')})" if pub.get("razon_accion") else "")
+            + ". Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto».")
+    return pub
+
+
+def _corregir_drive(pub: dict, nota: str, problemas: list[str]) -> dict:
+    """Segunda vuelta barata: corrige lo que marcó revisar_explicacion sin volver a investigar."""
+    base = {k: v for k, v in pub.items() if k not in ("imagenes", "portada", "caption_final", "id", "reel", "alertas")}
+    pedido = f"""Este borrador sobre una noticia de la carpeta de Beto tiene estos problemas:
+{chr(10).join('- ' + p for p in problemas)}
+
+NOTA DE BETO:
+<<<
+{nota[:6000]}
+>>>
+BORRADOR (sus «verificacion» traen lo que se leyó en la fuente oficial):
+<<<
+{json.dumps(base, ensure_ascii=False)}
+>>>
+Corrígelo siguiendo este formato:
+{FORMATO_DRIVE}
+Usa solo datos de la nota, del borrador o de sus citas de verificación; para explicar términos y contexto general
+puedes usar conocimiento general, sin inventar cifras, fechas ni artículos. Conserva fuentes y verificacion.
+Devuelve SOLO el JSON completo del borrador con el mismo formato."""
+    nuevo = _llamar_json(VOZ, pedido, None, max_tokens=8000)
+    for k in ("tipo", "origen", "fecha_fuente", "de_drive", "fuentes", "accion_para_quien_empieza", "razon_accion"):
+        if k in pub:
+            nuevo.setdefault(k, pub[k])
+    nuevo["alertas"] = []
+    return validar(nuevo)
+
+
+SIGLA = re.compile(r"(?<![\w/-])[A-ZÁÉÍÓÚÑ]{2,}(?![\w/-])")  # «17/2026-LAG» o «IEBC-004» son claves, no siglas
+ROMANO = re.compile(r"^[IVXLCDM]+$")
+PALABRAS_MAYUS = {"NO", "SI", "SÍ", "YA", "OJO", "HOY", "ANTES", "AHORA", "DESDE", "HASTA", "SOLO", "TODO", "NADA",
+                  "NUEVO", "NUEVA", "MITO", "REALIDAD", "DEPENDE", "VERDADERO", "FALSO", "IMPORTANTE", "AVISO", "FECHA"}
+SIGLAS_COMUNES = {"SAT", "IMSS", "RFC", "IVA", "ISR", "DOF", "CFDI", "SHCP", "RESICO", "INFONAVIT", "PTU", "STPS",
+                  "LISR", "CFF", "RMF", "MX", "PDF", "SCJN", "UMA", "NSS", "CURP", "PYME", "PYMES", "OK"}
+
+RELLENO = {"aplica", "aplican", "aplicar", "quien", "quienes", "desde", "hasta", "haces", "hacer", "afecta", "cambio",
+           "cambia", "cuando", "donde", "tambien", "estos", "estas", "ellos", "mismo", "segun", "puede",
+           "pueden", "tiene", "tienen", "sobre", "entre", "porque", "trata", "habla", "refiere", "informo", "nueva",
+           "nuevo", "nuevas", "nuevos", "ninguna", "ninguno", "importa", "conviene", "revisar", "negocio", "empieza"}
+
+
+def _texto_lamina(s: dict) -> str:
+    partes = [s.get(k) for k in ("titulo", "subtitulo", "pregunta", "texto", "recuadro", "en_corto")]
+    partes += [str(i) for i in (s.get("items") or [])]
+    return re.sub(r"\*\*", "", " ".join(str(p) for p in partes if p))
+
+
+def revisar_explicacion(pub: dict, nota: str) -> list[str]:
+    """Chequeo D, sin IA: detecta láminas que solo copian una viñeta de la nota, carruseles cortos y siglas sin
+    explicar. Devuelve la lista de problemas en frases que el modelo pueda corregir (vacía si todo bien)."""
+    from difflib import SequenceMatcher
+    problemas = []
+    slides = pub.get("slides", [])
+    medias = [s for s in slides if s.get("layout") not in ("portada", "cierre")]
+    if len(medias) < 4:
+        n = len(medias)
+        problemas.append(f"El carrusel tiene {n} lámina{'' if n == 1 else 's'} de contenido; deben ser al menos 4 (qué es, de "
+                         "dónde viene, qué cambia, a quién le afecta, qué haces tú).")
+    vinetas = [re.sub(r"^[-*\s]+", "", l).strip() for l in nota.splitlines()]
+    vinetas = [v for v in vinetas if len(v) > 30 and not v.lower().startswith(("fuente", "http", "#"))]
+    copias = 0
+    for s in medias:
+        for frase in re.split(r"(?<=[.!?])\s+|\n", _texto_lamina(s)):
+            if len(frase) > 30 and any(SequenceMatcher(None, frase.lower(), v.lower()).ratio() > 0.85 for v in vinetas):
+                copias += 1
+                break
+    if medias and copias >= max(2, (len(medias) + 1) // 2):
+        problemas.append(f"{copias} láminas repiten casi igual una viñeta de la nota; explica qué significa cada dato "
+                         "en lugar de copiarlo.")
+    # Que aporte contexto: palabras de contenido nuevas (que no están en la nota). La versión de la SCJN que Beto
+    # objetó (17 dic) traía ~10; las que aprobó tras pedir más explicación, 25 o más.
+    import unicodedata
+
+    def _n(w):
+        return "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn")
+    de_la_nota = {_n(w) for w in re.findall(r"\w{5,}", nota)}
+    nuevas = {_n(w) for s in medias for w in re.findall(r"\w{5,}", _texto_lamina(s))} - de_la_nota - RELLENO
+    if medias and len(nuevas) < 15:
+        problemas.append("El carrusel casi no agrega información a la nota: explica el contexto (de dónde viene, quién "
+                         "lo emite, qué pasaba antes) con lo que leíste en la fuente oficial.")
+    todo = " ".join(_texto_lamina(s) for s in slides)
+    sin_explicar = []
+    for sig in dict.fromkeys(SIGLA.findall(todo)):
+        if sig in SIGLAS_COMUNES or sig in PALABRAS_MAYUS or ROMANO.match(sig) or len(sig) > 12:
+            continue
+        explicada = re.search(rf"{re.escape(sig)}\s*\(|\([^)]*{re.escape(sig)}[^)]*\)|{re.escape(sig)}\s*[:—–-]\s", todo)
+        if not explicada:
+            sin_explicar.append(sig)
+    if sin_explicar:
+        problemas.append("Explica estas siglas la primera vez que aparecen: " + ", ".join(sin_explicar[:5]) + ".")
+    return problemas
 
 
 TIPOS_RESPALDO = {  # prioridad: emprendimiento (caso = «para quien va empezando»)

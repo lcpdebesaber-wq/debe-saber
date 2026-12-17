@@ -527,6 +527,84 @@ def _drive_decision(a: dict) -> None:
     _guardar_en_repo()
 
 
+def cambiar_horario(a: dict) -> str:
+    """«Publícalo a las 9 am hoy» / «El de las 13:00 que sea a las 9» (17 dic 2026). Mueve una publicación programada
+    a la hora pedida. A un borrador que aún no apruebas NO lo aprueba: pregunta con un botón (AG02).
+    A cuál se aplica: la ficha a la que respondiste; si no, la programada que coincide con «el de las…»; si no, el
+    borrador en espera si llegó después de la última programada; si no, la programada más reciente."""
+    from datetime import datetime, timedelta
+    from . import horarios, telegram
+    pend = estado.pendientes()
+    ahora = estado.ahora()
+    ahora_txt = ahora.isoformat(timespec="minutes")
+    pid = a.get("id") or ""
+    destino_fecha = None
+    if not pid:
+        programados = sorted((d.get("programado_para") or "", d.get("creado", ""), k) for k, d in pend.items()
+                             if d.get("estado") == "programado" and (d.get("programado_para") or "") > ahora_txt)
+        if a.get("de_las"):
+            coinciden = [x for x in programados if x[0][11:16] in a["de_las"]]
+            if not coinciden:
+                return (f"⚠️ No encontré ninguna publicación programada a las {' o '.join(a['de_las'])}. "
+                        "Responde a su ficha con la hora nueva.")
+            pid = coinciden[0][2]  # la más próxima con esa hora
+            destino_fecha = datetime.fromisoformat(coinciden[0][0]).date()
+        else:
+            espera = telegram._borrador_reciente(pend)
+            ult_prog = max(programados, key=lambda x: x[1]) if programados else None
+            if espera and (not ult_prog or pend[espera].get("creado", "") > ult_prog[1]):
+                pid = espera
+            elif ult_prog:
+                pid = ult_prog[2]
+    d = pend.get(pid)
+    if not d or d.get("estado") not in ("programado", "esperando", "caducado"):
+        return "⚠️ No encontré una publicación programada ni un borrador en espera para cambiarle la hora."
+    base = ahora.replace(hour=a["hora"], minute=a["minuto"], second=0, microsecond=0)
+    if a.get("dia") == "mañana":
+        base += timedelta(days=1)
+    elif a.get("dia") is None and destino_fecha:
+        base = base.replace(year=destino_fecha.year, month=destino_fecha.month, day=destino_fecha.day)
+    elif a.get("dia") is None and base < ahora + timedelta(minutes=5):
+        base += timedelta(days=1)
+    if base < ahora + timedelta(minutes=5):
+        return (f"⚠️ Las {base.strftime('%H:%M')} de hoy ya pasaron (o faltan menos de 5 minutos). "
+                "Dime otra hora o toca «⚡ Publicar ahora».")
+    nuevo = base.isoformat(timespec="minutes")
+    ocupado = [k for k, x in pend.items() if k != pid and x.get("estado") == "programado" and x.get("programado_para") == nuevo]
+    if ocupado:
+        return f"⚠️ A esa hora ya sale otra publicación. Elige otra hora (por ejemplo, {horarios.texto(base + timedelta(minutes=30))})."
+    titulo = ((d.get("publicacion") or {}).get("titulo_interno") or pid)[:90]
+    if d.get("estado") != "programado":
+        # Borrador sin aprobar: se guarda la hora pedida y se pide el sí con un botón
+        estado.actualizar_pendiente(pid, hora_pedida=nuevo)
+        telegram.preguntar(f"¿Apruebo «{titulo}» para que salga {horarios.texto(base)}?",
+                           [(f"✅ Sí, {horarios.texto(base)}", f"hsi|{pid}")])
+        return "👆 Confirma con el botón; todavía no lo apruebo."
+    estado.actualizar_pendiente(pid, programado_para=nuevo)
+    return f"🕘 Listo, cambié la hora: «{titulo}» sale {horarios.texto(base)}."
+
+
+def confirmar_horario(pid: str) -> str:
+    """Botón «✅ Sí» de cambiar_horario: aprueba el borrador a la hora que Beto pidió por mensaje."""
+    from datetime import datetime, timedelta
+    from . import horarios, telegram
+    d = estado.pendientes().get(pid)
+    if not d or not d.get("hora_pedida") or d.get("estado") not in ("esperando", "caducado", "programado"):
+        return "⚠️ Ese borrador ya no está en espera."
+    cuando = datetime.fromisoformat(d["hora_pedida"])
+    if cuando < estado.ahora() + timedelta(minutes=5):
+        return "⚠️ Esa hora ya pasó. Pídeme otra o toca «Publicar» en su ficha."
+    ocupado = any(k != pid and x.get("estado") == "programado" and x.get("programado_para") == d["hora_pedida"]
+                  for k, x in estado.pendientes().items())
+    if ocupado:
+        return "⚠️ A esa hora ya sale otra publicación. Pídeme otra hora."
+    estado.actualizar_pendiente(pid, estado="programado", programado_para=d["hora_pedida"])
+    titulo = ((d.get("publicacion") or {}).get("titulo_interno") or pid)[:90]
+    if d.get("mensaje_id"):
+        telegram.cerrar_ficha(d["mensaje_id"], f"📅 Aprobado. Se publica {horarios.texto(cuando)}.")
+    return f"📅 Aprobado: «{titulo}» sale {horarios.texto(cuando)}."
+
+
 def fuentes_pendientes() -> None:
     """Deja el comentario con la fuente en las noticias de los últimos 3 días que salieron sin él."""
     from datetime import timedelta
@@ -805,6 +883,16 @@ def _atender_una(a: dict) -> None:
         if a["accion"] in ("drvsi", "drvno"):
             _drive_decision(a)
             return
+        if a["accion"] == "horario":
+            telegram.aviso(cambiar_horario(a))
+            _guardar_en_repo()
+            return
+        if a["accion"] == "hsi":
+            if a.get("mensaje_id"):
+                telegram.quitar_botones(a["mensaje_id"])
+            telegram.aviso(confirmar_horario(a["id"]))
+            _guardar_en_repo()
+            return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
             return
@@ -919,8 +1007,12 @@ def _atender_una(a: dict) -> None:
             telegram.quitar_botones(mid)
             cand = pend.get("candidato")
             try:
-                if a.get("indicaciones") and pub.get("slides"):
-                    # Con indicaciones: se ajusta el borrador sin volver a investigar (mucho más barato)
+                pide_mas = bool(re.search(r"expli|desarroll|contexto|origen|detalle|por ?qu[eé]|"
+                                          r"profundi|ampl[ií]a|m[aá]s info", a.get("indicaciones", ""), re.I))
+                if a.get("indicaciones") and pub.get("slides") and not (editor.es_de_drive(cand) and pide_mas):
+                    # Con indicaciones: se ajusta el borrador sin volver a investigar (mucho más barato).
+                    # Excepción (17 dic): en noticias de Drive, si Beto pide explicar más, se vuelve a leer la fuente
+                    # oficial; ajustar() solo repartía las mismas viñetas en más láminas.
                     nueva = editor.ajustar(pub, a["indicaciones"])
                 elif cand:
                     if cand.get("texto_archivo"):
