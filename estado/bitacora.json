@@ -1,100 +1,5 @@
 [
   {
-    "t": "2026-12-08T12:09-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · EN_CORTO"
-  },
-  {
-    "t": "2026-12-08T12:10-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-08T12:10-06:00",
-    "d": "tú",
-    "x": "drvsi c3b5ad2f32ef"
-  },
-  {
-    "t": "2026-12-08T12:11-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-08T12:11-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
-  },
-  {
-    "t": "2026-12-08T12:12-06:00",
-    "d": "bot",
-    "x": "🗑 Descartando…"
-  },
-  {
-    "t": "2026-12-08T12:12-06:00",
-    "d": "tú",
-    "x": "des 20261208-120823"
-  },
-  {
-    "t": "2026-12-08T12:12-06:00",
-    "d": "bot",
-    "x": "🗑 Descartado. No se publicará."
-  },
-  {
-    "t": "2026-12-08T12:12-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-08T12:12-06:00",
-    "d": "tú",
-    "x": "reh 20261208-121048 El video nuevamente tiene *"
-  },
-  {
-    "t": "2026-12-08T12:13-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-08T12:13-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
-  },
-  {
-    "t": "2026-12-08T12:14-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-08T12:14-06:00",
-    "d": "tú",
-    "x": "pub 20261208-121048r1213"
-  },
-  {
-    "t": "2026-12-08T12:14-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-08T12:14-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Iniciativa en el Senado: penas para contadores y profesionales afines en hechos de corrupción (arts. 39, 40 y 41)»"
-  },
-  {
-    "t": "2026-12-08T12:15-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-08T12:15-06:00",
-    "d": "tú",
-    "x": "ya 20261208-121048r1213"
-  },
-  {
-    "t": "2026-12-08T12:16-06:00",
-    "d": "bot",
-    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
-  },
-  {
     "t": "2026-12-08T12:16-06:00",
     "d": "bot",
     "x": "🎵 <b>SUBIR A TIKTOK</b>"
@@ -1998,5 +1903,100 @@
     "t": "2026-12-17T13:09-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Buen Fin 2026: balance oficial de ventas (versión En corto)»"
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "bot",
+    "x": "🚀 Publicando ahora… te confirmo en un momento."
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "bot",
+    "x": "🚀 Publicando ahora… te confirmo en un momento."
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "bot",
+    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "tú",
+    "x": "ya 20261217-130754"
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "tú",
+    "x": "ya 20261217-130754"
+  },
+  {
+    "t": "2026-12-17T13:11-06:00",
+    "d": "tú",
+    "x": "reh 20261217-130611"
+  },
+  {
+    "t": "2026-12-17T13:12-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-17T13:12-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-17T13:12-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Buen Fin 2026: balance oficial de ventas (versión En corto)»"
+  },
+  {
+    "t": "2026-12-17T13:12-06:00",
+    "d": "bot",
+    "x": "El borrador 20261217-130754 ya estaba en estado «publicado»."
+  },
+  {
+    "t": "2026-12-17T13:14-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-17T13:14-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-1230-revision.md))"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas CFF)»"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "tú",
+    "x": "pub 20261217-130611r1313"
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 17:00, el siguiente horario libre del día, separado de las demás publicaciones."
+  },
+  {
+    "t": "2026-12-17T13:15-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1 ene)»"
   }
 ]

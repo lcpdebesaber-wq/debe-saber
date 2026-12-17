@@ -1,0 +1,194 @@
+{
+  "titulo_interno": "SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1 ene)",
+  "tema": "atención sat vacaciones",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "El SAT sí atiende en oficinas en vacaciones",
+      "subtitulo": "Solo hay dos días sin atención, y tus declaraciones y pagos siguen abiertos",
+      "cifra": "25",
+      "unidad": "de diciembre"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es un **comunicado**: un aviso informativo que el Servicio de Administración Tributaria (SAT) publicó el 17 de diciembre de 2026 en su sitio oficial de gob.mx. No es una ley ni una regla nueva.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "SAT: la autoridad que administra los impuestos federales en México."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "Cada fin de año el SAT avisa cómo trabajará en vacaciones. En diciembre de 2025 informó que sus oficinas atenderían con normalidad, salvo el 25 de diciembre y el 1 de enero. Este año es un esquema **parecido**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Suspender plazos es pausar el conteo de días de ciertos plazos legales. No significa que el SAT cierre."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Plazos suspendidos",
+      "cifra": "22 dic",
+      "unidad": "al 6 de enero de 2027",
+      "texto": "No cambia ninguna obligación. Los plazos se suspenden, pero presentar declaraciones, pagos y avisos sigue permitido."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Si vas empezando: no te pide nada nuevo. Solo informa que las oficinas siguen abiertas.",
+        "Quien tiene un trámite en una oficina del SAT: hay atención presencial en el periodo vacacional.",
+        "Quien presenta declaraciones, pagos o avisos: la suspensión de plazos no se lo impide."
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Las fechas sin atención presencial: el **25 de diciembre** de 2026 y el 1 de enero de 2027. La suspensión de plazos llega hasta el 6 de enero de 2027. El detalle está en el comunicado oficial del SAT.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Plazos suspendidos no es lo mismo que oficinas cerradas ni que presentación bloqueada."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El SAT atiende en oficinas en vacaciones, salvo el 25 de diciembre y el 1 de enero, y declarar, pagar y avisar sigue permitido.",
+      "fuente": "SAT, comunicado del 17 de diciembre de 2026: «Continúa SAT con atención presencial en periodo vacacional»."
+    }
+  ],
+  "caption": "Las oficinas del SAT no se van de vacaciones (casi).\n\nEl SAT informó que mantiene atención presencial en su periodo vacacional.\nLos únicos días sin atención son el 25 de diciembre de 2026 y el 1 de enero de 2027.\nLos plazos se suspenden del 22 de diciembre de 2026 al 6 de enero de 2027.\nEsa suspensión no limita presentar declaraciones, pagos ni avisos.\nSi vas empezando, no te pide nada nuevo: es un aviso informativo.\n\n📌 Fuente: SAT, comunicado «Continúa SAT con atención presencial en periodo vacacional», 17/12/2026. https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional\n\n💬 ¿Sabes qué trámites del SAT puedes hacer sin ir a una oficina? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSAT",
+    "#Contabilidad",
+    "#Impuestos",
+    "#Fiscal",
+    "#Contaduría",
+    "#EducaciónFiscal",
+    "#México",
+    "#Emprendedores",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, 17/12/2026 — Continúa SAT con atención presencial en periodo vacacional (comunicado)",
+      "url": "https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional"
+    },
+    {
+      "nombre": "SAT, diciembre de 2025 — SAT mantiene atención continua a contribuyentes en periodo vacacional (Comunicado 067-2025)",
+      "url": "https://www.gob.mx/sat/prensa/sat-mantiene-atencion-continua-a-contribuyentes-en-periodo-vacacional-067-2025"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El SAT publicó el comunicado el 17 de diciembre de 2026 con ese título",
+      "respaldo": "Portada gob.mx/sat lista «Continúa SAT con atención presencial en periodo vacacional», 17 de diciembre de 2026, Comunicado"
+    },
+    {
+      "afirmacion": "Atención presencial salvo el 25 de diciembre de 2026 y el 1 de enero de 2027",
+      "respaldo": "Nota de Beto (la página 2026 no se pudo abrir con web_fetch)"
+    },
+    {
+      "afirmacion": "Suspensión de plazos del 22 de diciembre de 2026 al 6 de enero de 2027, sin limitar declaraciones, pagos ni avisos",
+      "respaldo": "Nota de Beto"
+    },
+    {
+      "afirmacion": "En 2025 el SAT avisó atención normal salvo el 25 de diciembre de 2025 y el 1 de enero de 2026",
+      "respaldo": "Comunicado 067-2025: «Las únicas fechas en que no se brindará atención serán los días oficiales de descanso»"
+    },
+    {
+      "afirmacion": "Es un comunicado, no una ley ni una regla",
+      "respaldo": "Portada gob.mx/sat lo clasifica como «Comunicado»"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No se pudo abrir con web_fetch la página oficial del comunicado de 2026 (url_not_accessible). Se confirmó solo el título, la fecha y que es un comunicado, desde la portada gob.mx/sat. El resto sale de la nota de Beto. El antecedente (diciembre de 2025) sale del Comunicado 067-2025, leído en búsqueda. Conviene abrir la página oficial y comprobar: (1) si menciona citas, horarios o trámites digitales (omitidos a propósito); (2) la redacción exacta de la suspensión de plazos; (3) el recuadro «Suspender plazos», que es explicación general sin cifras ni artículos. «Cada fin de año el SAT avisa…» se apoya en comunicados de años anteriores (2016, 2017, 2025). La fecha exacta de publicación del comunicado de 2025 no se verificó, por eso se escribe «diciembre de 2025».",
+  "pregunta_cierre": "¿Sabes qué trámites del SAT puedes hacer sin ir a una oficina?",
+  "sello_fuente": "SAT · 17 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Es un aviso informativo; no crea obligaciones nuevas.",
+  "tipo": "cambio",
+  "origen": "SAT",
+  "fecha_fuente": "17/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Es un aviso informativo; no crea obligaciones nuevas). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Las oficinas del SAT no se van de vacaciones (casi).\n\nEl SAT informó que mantiene atención presencial en su periodo vacacional.\nLos únicos días sin atención son el 25 de diciembre de 2026 y el 1 de enero de 2027.\nLos plazos se suspenden del 22 de diciembre de 2026 al 6 de enero de 2027.\nEsa suspensión no limita presentar declaraciones, pagos ni avisos.\nSi vas empezando, no te pide nada nuevo: es un aviso informativo.\n\n📌 Fuente: SAT, comunicado «Continúa SAT con atención presencial en periodo vacacional», 17/12/2026. https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional\n\n💬 ¿Sabes qué trámites del SAT puedes hacer sin ir a una oficina? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSAT #Contabilidad #Impuestos #Fiscal #Contaduría #EducaciónFiscal #México #Emprendedores #DebeSaber",
+  "id": "20261217-130611r1313",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SAT",
+    "num": "17 dic",
+    "hashtag": "#DebeSaberSAT"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salviac",
+    "entrada": "subir",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "¿El SAT *cierra* en vacaciones?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "El SAT sigue *atendiendo* en oficinas en vacaciones.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "*Comunicado* es un aviso informativo, no una ley nueva.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "*Plazos suspendidos* del 22 de dic al 6 de enero de 2027.",
+      "etiqueta": "FECHAS",
+      "voz": ""
+    },
+    {
+      "texto": "No cambia ninguna obligación: declarar, pagar y avisar *sigue permitido*.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    },
+    {
+      "texto": "Si vas empezando, no te pide *nada nuevo*.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Si presentas declaraciones, la suspensión no te lo impide.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "*Sin atención* presencial el 25 de diciembre y el 1 de enero.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos para más novedades fiscales.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "El SAT sí atiende en oficinas en vacaciones · Solo hay dos días sin atención, y tus declaraciones y pagos siguen abiertos · 25 · de diciembre",
+    "01 · ¿Qué es y quién lo emite? · Es un comunicado: un aviso informativo que el Servicio de Administración Tributaria (SAT) publicó el 17 de diciembre de 2026 en su sitio oficial de gob.mx. No es una ley ni una regla nueva. · Tradúcelo · SAT: la autoridad que administra los impuestos federales en México.",
+    "02 · ¿De dónde viene? · Cada fin de año el SAT avisa cómo trabajará en vacaciones. En diciembre de 2025 informó que sus oficinas atenderían con normalidad, salvo el 25 de diciembre y el 1 de enero. Este año es un esquema parecido. · Tradúcelo · Suspender plazos es pausar el conteo de días de ciertos plazos legales. No significa que el SAT cierre.",
+    "Plazos suspendidos · 22 dic · al 6 de enero de 2027 · No cambia ninguna obligación. Los plazos se suspenden, pero presentar declaraciones, pagos y avisos sigue permitido.",
+    "¿A quién le afecta? · Si vas empezando: no te pide nada nuevo. Solo informa que las oficinas siguen abiertas. · Quien tiene un trámite en una oficina del SAT: hay atención presencial en el periodo vacacional. · Quien presenta declaraciones, pagos o avisos: la suspensión de plazos no se lo impide.",
+    "03 · ¿Qué conviene vigilar? · Las fechas sin atención presencial: el 25 de diciembre de 2026 y el 1 de enero de 2027. La suspensión de plazos llega hasta el 6 de enero de 2027. El detalle está en el comunicado oficial del SAT. · Ojo · Plazos suspendidos no es lo mismo que oficinas cerradas ni que presentación bloqueada.",
+    "El SAT atiende en oficinas en vacaciones, salvo el 25 de diciembre y el 1 de enero, y declarar, pagar y avisar sigue permitido. · SAT, comunicado del 17 de diciembre de 2026: «Continúa SAT con atención presencial en periodo vacacional»."
+  ]
+}
