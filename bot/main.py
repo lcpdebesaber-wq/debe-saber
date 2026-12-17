@@ -604,6 +604,7 @@ def confirmar_horario(pid: str) -> str:
         telegram.cerrar_ficha(d["mensaje_id"], f"📅 Aprobado. Se publica {horarios.texto(cuando)}.")
     return f"📅 Aprobado: «{titulo}» sale {horarios.texto(cuando)}."
 
+
 def fuentes_pendientes() -> None:
     """Deja el comentario con la fuente en las noticias de los últimos 3 días que salieron sin él."""
     from datetime import timedelta
