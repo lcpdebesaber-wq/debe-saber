@@ -25,8 +25,8 @@ PRECIOS = {"claude-sonnet-5-5": (2.0, 10.0), "claude-haiku-5-5": (1.0, 5.0)}
 PRECIO_BUSQUEDA = 0.01  # USD por búsqueda web
 # Límite de texto por página leída con web_fetch (tokens)
 MAX_TOKENS_LECTURA = int(os.environ.get("MAX_TOKENS_LECTURA") or 7000)
-# Noticias de Drive: lecturas/búsquedas oficiales permitidas para dar contexto (dic 2026: ~0.05–0.10 USD extra por noticia)
-USOS_FUENTE_DRIVE = int(os.environ.get("USOS_FUENTE_DRIVE") or 3)
+# Noticias de Drive: lecturas y búsquedas oficiales permitidas (cada herramienta, por separado) para dar contexto
+USOS_FUENTE_DRIVE = int(os.environ.get("USOS_FUENTE_DRIVE") or 2)
 # Consultas por lote (50 % más baratas) para la historia y el post educativo del día siguiente
 USAR_LOTES = (os.environ.get("USAR_LOTES") or "si").lower() not in ("no", "0", "false")
 # Horas de revisión de novedades (DOF y sitios oficiales), hora de México

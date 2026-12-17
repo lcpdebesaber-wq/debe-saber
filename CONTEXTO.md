@@ -55,12 +55,12 @@ Estado: carpeta estado/ (JSON) y media/ (imágenes y videos) dentro del propio r
 2. El bot lista la carpeta (sin gastar tokens), separa las noticias y por cada una nueva pregunta en Telegram:
    **«¿La desarrollo?» → [📝 Desarrollar] [✋ No]**. Si ya se publicó algo igual, lo advierte (🔁).
 3. **Desde el 17 dic:** con **Desarrollar**, la nota de Beto dice qué noticia es y qué destacar, y Claude **lee la
-   fuente oficial** (web_fetch/web_search en dominios oficiales, hasta 3 usos, `USOS_FUENTE_DRIVE`) para explicar el
+   fuente oficial** (en dominios oficiales, hasta 2 lecturas y 2 búsquedas, `USOS_FUENTE_DRIVE`) para explicar el
    contexto. Formato fijo de 6 o 7 láminas (`editor._redactar_drive`): qué es y quién lo emite → de dónde viene →
    qué cambia (antes/ahora) → a quién le afecta → qué haces tú o qué vigilar → cierre. Sin «En corto» automático:
    solo si Beto responde «en corto». Un chequeo sin IA (`editor.revisar_explicacion`) pide una segunda versión si
-   hay menos de 4 láminas de contenido, si las láminas copian la nota o si quedan siglas sin explicar; si persiste,
-   llega con aviso. «Rehacer» con «explica más / contexto / origen…» vuelve a leer la fuente (ya no solo reacomoda).
+   hay menos de 4 láminas de contenido, si las láminas copian la nota o si quedan siglas sin explicar (una corrección
+   sin herramientas, `_corregir_drive`); si persiste, llega con aviso. «Rehacer» con «explica más / contexto / origen…» vuelve a leer la fuente (ya no solo reacomoda).
    Plantilla opcional de la nota: `docs/plantilla-noticia-drive.md`. Lo de abajo describe las demás fuentes.
    Antes (hasta el 16 dic): Claude redactaba el carrusel **solo con el texto del archivo** (sin buscar en internet) y el
    bot genera las imágenes y el video. **Formato fijo de noticia (desde el 4 dic):** portada con el cambio y la
@@ -322,7 +322,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 7 dic | Piezas externas con `slides` + `guion_video`: el bot las dibuja y les hace el Reel con voz (para la pieza de lanzamiento de los manuales, «¿Te pidieron factura?», programada a las 19:00 con aprobación de Beto). |
 | 7 dic | Voz de los videos: Beto eligió la muestra C (voz `marin` de OpenAI con indicaciones nuevas, tono conversado). Comando `muestras_voz` para comparar voces. |
 | 7 dic | Comando `enviar_historias`: manda a Telegram, como archivos, las historias de `externas/historias-*/` (por grupo según el prefijo del nombre) con su `instrucciones.txt`, para que Beto las suba desde la app. Lanzamiento de los manuales adelantado a las 18:00. Regla de Beto: sin precios en publicaciones; a quien se interese se le manda el enlace de la tienda. |
-| 17 dic | **Calidad de las noticias de Drive** (Beto: «cuando subo una noticia a drive en ocasiones no es claro lo que se pone o se dice»; sus correcciones del 14 al 17 dic pedían origen, contexto y más láminas). Causas: notas de 3 a 6 viñetas sin permiso de leer la fuente, recorte a 3 láminas sin acción y «Rehacer» que solo reacomodaba. Arreglo aprobado por Beto («intégralos»): lectura de la fuente oficial (~0.05–0.10 USD más por noticia), formato fijo con contexto, chequeo automático, plantilla de nota y **cambio de hora por mensaje** («Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 6:30 pm mañana»; `telegram.interpretar_horario` y `main.cambiar_horario`). |
+| 17 dic | **Calidad de las noticias de Drive** (Beto: «cuando subo una noticia a drive en ocasiones no es claro lo que se pone o se dice»; sus correcciones del 14 al 17 dic pedían origen, contexto y más láminas). Causas: notas de 3 a 6 viñetas sin permiso de leer la fuente, recorte a 3 láminas sin acción y «Rehacer» que solo reacomodaba. Arreglo aprobado por Beto («intégralos»): lectura de la fuente oficial (~0.05–0.10 USD más por noticia), formato fijo con contexto, chequeo automático, plantilla de nota y **cambio de hora por mensaje** («Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 6:30 pm mañana»; `telegram.interpretar_horario` y `main.cambiar_horario`). Solo se toma como cambio de hora un mensaje que sea únicamente esa orden (una corrección con «a las…» sigue siendo corrección). A una publicación programada le cambia la hora; a un borrador sin aprobar no lo aprueba: pregunta con el botón «✅ Sí» (`confirmar_horario`). Revisó AG02 (T-2026-056). |
 
 ## 10. Pendientes y decisiones abiertas
 

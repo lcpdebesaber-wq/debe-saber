@@ -163,39 +163,51 @@ AYUDA = ("ℹ️ Recibí tu mensaje, pero no hay ningún borrador en espera al q
          "«tiktok» (conectar TikTok) · «métricas» (estadísticas de la semana).")
 
 
-_VERBO_HORA = re.compile(r"\b(publ[ií]ca(lo|la|r)?|que (sea|salga)|s[aá]calo|mu[eé]velo|p[aá]salo|progr[aá]ma(lo|la)?|"
-                         r"c[aá]mbialo|ad[eé]lantalo|r[eé]trasalo|ponlo)\b", re.I)
-_HORA = re.compile(r"\ba las (\d{1,2})(?:[:.](\d{2}))?\s*(a\.?\s?m\.?|p\.?\s?m\.?|hrs?\.?|horas)?", re.I)
-_DE_LAS = re.compile(r"\b(?:el|la) de las (\d{1,2})(?:[:.](\d{2}))?", re.I)
+_VERBO_HORA = r"(?:publ[ií]ca(?:lo|la|r)?|que (?:sea|salga)|s[aá]ca(?:lo|la)|mu[eé]ve(?:lo|la)|p[aá]sa(?:lo|la)|" \
+              r"progr[aá]ma(?:lo|la)?|c[aá]mbia(?:lo|la)|ad[eé]lanta(?:lo|la)|r[eé]trasa(?:lo|la)|pon(?:lo|la))"
+_HORA = r"a las (\d{1,2})(?:[:.](\d{2}))?\s*(a\.?\s?m\.?|p\.?\s?m\.?|hrs?\.?|horas|de la (?:ma[nñ]ana|tarde|noche))?"
+_DE_LAS = re.compile(r"\b(?:el|la) de las (\d{1,2})(?:[:.](\d{2}))?\s*(a\.?\s?m\.?|p\.?\s?m\.?|hrs?\.?|horas)?", re.I)
+# Todo el mensaje debe ser solo la orden de hora (AG02, 17 dic: «Pásalo a las 7 láminas» o «el plazo vence a las
+# 6 pm» son correcciones del borrador, no cambios de hora).
+_SOLO_HORA = re.compile(rf"^\s*(?:(?:ok|oye|mejor|porfa|por favor|y)\s*,?\s*)*{_VERBO_HORA}\s+(?:hoy\s+|ma[nñ]ana\s+)?"
+                        rf"{_HORA}\s*(?:,?\s*(hoy|ma[nñ]ana))?\s*(?:,?\s*(?:mejor|porfa|por favor|gracias))?\s*[.!]*\s*$",
+                        re.I)
+
+
+def _a_24h(hora: int, sufijo: str) -> int:
+    suf = (sufijo or "").lower().replace(" ", "").replace(".", "")
+    if suf.startswith(("p", "delatarde", "delanoche")):
+        return hora + 12 if hora < 12 else hora
+    if suf.startswith(("a", "delama")):
+        return hora  # «12 am» se deja en 12:00: el bot no publica de madrugada
+    return hora + 12 if 1 <= hora <= 6 else hora  # «a las 2» = 14:00
 
 
 def interpretar_horario(texto: str) -> dict | None:
-    """«Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 18:30 mañana».
-    Devuelve {"hora", "minuto", "dia" ("hoy"/"mañana"/None), "de_las" ("13:00"/None)} o None si no es eso.
-    (16 dic 2026: Beto escribió dos mensajes así y el bot no los entendió.)"""
+    """«Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 6:30 pm mañana».
+    Devuelve {"hora", "minuto", "dia" ("hoy"/"mañana"/None), "de_las" (["13:00", …]/None)} o None si el mensaje
+    no es SOLO una orden de hora. (16 dic 2026: Beto escribió dos mensajes así y el bot no los entendió.)"""
     t = (texto or "").strip()
-    if not t or len(t) > 90 or not _VERBO_HORA.search(t):
+    if not t or len(t) > 70:
         return None
     de_las = None
     m_de = _DE_LAS.search(t)
-    resto = t
     if m_de:
-        de_las = f"{int(m_de.group(1)):02d}:{int(m_de.group(2) or 0):02d}"
-        resto = t[:m_de.start()] + t[m_de.end():]
-    m = _HORA.search(resto)
+        h0, mi0 = int(m_de.group(1)), int(m_de.group(2) or 0)
+        if h0 > 23 or mi0 > 59:
+            return None
+        opciones = {_a_24h(h0, m_de.group(3))} if m_de.group(3) else {h0, h0 + 12} if h0 < 12 else {h0}
+        de_las = sorted(f"{h:02d}:{mi0:02d}" for h in opciones if h <= 23)
+        t = (t[:m_de.start()] + t[m_de.end():]).strip(" ,")
+    dia_previo = re.match(rf"^.*?{_VERBO_HORA}\s+(hoy|ma[nñ]ana)\s+a las", t, re.I)
+    m = _SOLO_HORA.match(t)
     if not m:
         return None
-    hora, minuto = int(m.group(1)), int(m.group(2) or 0)
-    sufijo = (m.group(3) or "").lower().replace(" ", "").replace(".", "")
-    if not sufijo and 1 <= hora <= 6:
-        hora += 12  # «a las 2» = 14:00: el bot no publica de madrugada
-    if sufijo.startswith("p") and hora < 12:
-        hora += 12
-    elif sufijo.startswith("a") and hora == 12:
-        hora = 0
+    hora, minuto = _a_24h(int(m.group(1)), m.group(3)), int(m.group(2) or 0)
     if hora > 23 or minuto > 59:
         return None
-    dia = "mañana" if re.search(r"\bma[nñ]ana\b", t, re.I) else "hoy" if re.search(r"\bhoy\b", t, re.I) else None
+    dia = (m.group(4) or (dia_previo.group(1) if dia_previo else "") or "").lower()
+    dia = "mañana" if dia.startswith("ma") else "hoy" if dia == "hoy" else None
     return {"hora": hora, "minuto": minuto, "dia": dia, "de_las": de_las}
 
 
@@ -242,6 +254,7 @@ def leer_acciones(espera: int = 0) -> list[dict]:
               "drvsi": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos.",
               "drvno": "👍 Ok, esa no se publica.",
               "tts": "✅ Anotado: ya está en TikTok.",
+              "hsi": "📅 Va, lo apruebo a esa hora…",
               "hok": "✅ Historia aprobada.",
               "hreh": "🔁 Preparo otra historia… llega en 1 a 3 minutos.",
               "hdes": "🗑 Historia descartada: hoy no habrá historia."}

@@ -375,7 +375,7 @@ Cada lámina explica: no copies la viñeta de la nota tal cual; di qué signific
 «Tradúcelo»."""
 
 
-def _redactar_drive(candidato: dict, nota: str, indicaciones: str = "", _reintento: str = "") -> dict:
+def _redactar_drive(candidato: dict, nota: str, indicaciones: str = "") -> dict:
     url = candidato.get("url") or ""
     pedido = f"""Redacta un carrusel sobre esta noticia que Beto eligió y guardó en su carpeta.
 
@@ -399,7 +399,6 @@ REGLA DEL RECUADRO: «recuadro_titulo» = «Antes del» solo si «recuadro» emp
 «Tradúcelo».
 Agrega también "accion_para_quien_empieza": "si" | "no" y "razon_accion" (máx. 15 palabras).
 {('INDICACIONES DE BETO (aplícalas; si piden más explicación, investiga y agrega contenido nuevo, no repartas lo mismo en más láminas): ' + indicaciones) if indicaciones else ''}
-{_reintento}
 {FORMATO}"""
     global TAREA
     TAREA = "redactar_novedad"
@@ -410,33 +409,64 @@ Agrega también "accion_para_quien_empieza": "si" | "no" y "razon_accion" (máx.
     pub["fecha_fuente"] = candidato.get("fecha", "")
     pub["de_drive"] = True
     pub["alertas"] = []  # las alertas las pone el bot, no el modelo
-    if url:
-        pub.setdefault("fuentes", [{"nombre": candidato.get("titulo", "Fuente oficial"), "url": url}])
+    pub.setdefault("fuentes", [{"nombre": candidato.get("titulo", "Fuente oficial"), "url": url}])
     pub = validar(pub)
-    breve = bool(re.search(r"en corto|breve|corta|resum", indicaciones or "", re.I))
+    breve = bool(re.search(r"\ben corto\b|\bbreve\b", indicaciones or "", re.I))
     problemas = [] if breve else revisar_explicacion(pub, nota)
-    if problemas and not _reintento:
-        # Chequeo D: una sola vuelta extra para corregir; si persiste, llega con aviso para que Beto decida
+    if problemas:
+        # Chequeo D: una sola corrección, SIN herramientas (lo leído ya está en «verificacion»); si persiste, aviso
         try:
-            return _redactar_drive(candidato, nota, indicaciones,
-                                   "CORRIGE ESTO DE TU VERSIÓN ANTERIOR: " + " ".join(problemas))
+            corregido = _corregir_drive(pub, nota, problemas)
+            problemas = revisar_explicacion(corregido, nota)
+            pub = corregido
         except Exception as e:
-            print(f"[Drive] reintento falló: {e}")
+            print(f"[Drive] la corrección falló: {e}")
     if problemas:
         pub.setdefault("alertas", []).append("Revisión automática: " + " ".join(problemas))
     if str(pub.get("accion_para_quien_empieza", "si")).lower().startswith("n") and not breve:
         pub.setdefault("alertas", []).append(
-            "Sin acción para quien empieza un negocio" + (f" ({pub['razon_accion']})" if pub.get("razon_accion") else "")
+            "Sin acción para quien empieza un negocio"
+            + (f" ({str(pub['razon_accion']).rstrip('. ')})" if pub.get("razon_accion") else "")
             + ". Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto».")
     return pub
 
 
+def _corregir_drive(pub: dict, nota: str, problemas: list[str]) -> dict:
+    """Segunda vuelta barata: corrige lo que marcó revisar_explicacion sin volver a investigar."""
+    base = {k: v for k, v in pub.items() if k not in ("imagenes", "portada", "caption_final", "id", "reel", "alertas")}
+    pedido = f"""Este borrador sobre una noticia de la carpeta de Beto tiene estos problemas:
+{chr(10).join('- ' + p for p in problemas)}
+
+NOTA DE BETO:
+<<<
+{nota[:6000]}
+>>>
+BORRADOR (sus «verificacion» traen lo que se leyó en la fuente oficial):
+<<<
+{json.dumps(base, ensure_ascii=False)}
+>>>
+Corrígelo siguiendo este formato:
+{FORMATO_DRIVE}
+Usa solo datos de la nota, del borrador o de sus citas de verificación; para explicar términos y contexto general
+puedes usar conocimiento general, sin inventar cifras, fechas ni artículos. Conserva fuentes y verificacion.
+Devuelve SOLO el JSON completo del borrador con el mismo formato."""
+    nuevo = _llamar_json(VOZ, pedido, None, max_tokens=8000)
+    for k in ("tipo", "origen", "fecha_fuente", "de_drive", "fuentes", "accion_para_quien_empieza", "razon_accion"):
+        if k in pub:
+            nuevo.setdefault(k, pub[k])
+    nuevo["alertas"] = []
+    return validar(nuevo)
+
+
 SIGLA = re.compile(r"(?<![\w/-])[A-ZÁÉÍÓÚÑ]{2,}(?![\w/-])")  # «17/2026-LAG» o «IEBC-004» son claves, no siglas
+ROMANO = re.compile(r"^[IVXLCDM]+$")
+PALABRAS_MAYUS = {"NO", "SI", "SÍ", "YA", "OJO", "HOY", "ANTES", "AHORA", "DESDE", "HASTA", "SOLO", "TODO", "NADA",
+                  "NUEVO", "NUEVA", "MITO", "REALIDAD", "DEPENDE", "VERDADERO", "FALSO", "IMPORTANTE", "AVISO", "FECHA"}
 SIGLAS_COMUNES = {"SAT", "IMSS", "RFC", "IVA", "ISR", "DOF", "CFDI", "SHCP", "RESICO", "INFONAVIT", "PTU", "STPS",
                   "LISR", "CFF", "RMF", "MX", "PDF", "SCJN", "UMA", "NSS", "CURP", "PYME", "PYMES", "OK"}
 
 RELLENO = {"aplica", "aplican", "aplicar", "quien", "quienes", "desde", "hasta", "haces", "hacer", "afecta", "cambio",
-           "cambia", "cambio", "cuando", "donde", "tambien", "estos", "estas", "ellos", "mismo", "segun", "puede",
+           "cambia", "cuando", "donde", "tambien", "estos", "estas", "ellos", "mismo", "segun", "puede",
            "pueden", "tiene", "tienen", "sobre", "entre", "porque", "trata", "habla", "refiere", "informo", "nueva",
            "nuevo", "nuevas", "nuevos", "ninguna", "ninguno", "importa", "conviene", "revisar", "negocio", "empieza"}
 
@@ -455,7 +485,8 @@ def revisar_explicacion(pub: dict, nota: str) -> list[str]:
     slides = pub.get("slides", [])
     medias = [s for s in slides if s.get("layout") not in ("portada", "cierre")]
     if len(medias) < 4:
-        problemas.append(f"El carrusel tiene {len(medias)} láminas de contenido; deben ser al menos 4 (qué es, de "
+        n = len(medias)
+        problemas.append(f"El carrusel tiene {n} lámina{'' if n == 1 else 's'} de contenido; deben ser al menos 4 (qué es, de "
                          "dónde viene, qué cambia, a quién le afecta, qué haces tú).")
     vinetas = [re.sub(r"^[-*\s]+", "", l).strip() for l in nota.splitlines()]
     vinetas = [v for v in vinetas if len(v) > 30 and not v.lower().startswith(("fuente", "http", "#"))]
@@ -482,7 +513,7 @@ def revisar_explicacion(pub: dict, nota: str) -> list[str]:
     todo = " ".join(_texto_lamina(s) for s in slides)
     sin_explicar = []
     for sig in dict.fromkeys(SIGLA.findall(todo)):
-        if sig in SIGLAS_COMUNES or len(sig) > 12:
+        if sig in SIGLAS_COMUNES or sig in PALABRAS_MAYUS or ROMANO.match(sig) or len(sig) > 12:
             continue
         explicada = re.search(rf"{re.escape(sig)}\s*\(|\([^)]*{re.escape(sig)}[^)]*\)|{re.escape(sig)}\s*[:—–-]\s", todo)
         if not explicada:
