@@ -6135,5 +6135,213 @@
       "razon": "noticia de tu carpeta (2026-12-17-1230-revision.md)"
     },
     "programado_para": "2026-12-17T17:00-06:00"
+  },
+  "20261217-160156": {
+    "creado": "2026-12-17T16:03-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1404,
+    "publicacion": {
+      "titulo_interno": "Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)",
+      "tema": "política monetaria banxico",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Banxico deja la tasa **sin cambios**",
+          "subtitulo": "La tasa de referencia sigue igual y marca el costo del dinero en México",
+          "cifra": "6.25%",
+          "unidad": "tasa objetivo"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un comunicado de prensa llamado «Anuncio de Política Monetaria».\nLo emite la **Junta de Gobierno** del Banco de México, el banco central del país, y lo publicó el 17 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Tasa interbancaria a un día: lo que se cobran los bancos entre sí por prestarse dinero por una noche."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Banxico mueve esta tasa para cuidar que los precios suban poco. Entre la primera quincena de octubre y noviembre de 2026, la **inflación** general subió de 3.62% a 3.88%; la subyacente bajó de 3.78% a 3.65%.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Subyacente: precios más estables. No subyacente: precios que se mueven mucho, como los energéticos."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué cambia?",
+          "texto": "**Nada** en la tasa: antes 6.25%, ahora 6.25%. No hay ninguna obligación nueva.\nLa decisión fue por mayoría: un integrante votó por subirla 25 puntos base, a 6.50%.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Punto base: una centésima de punto porcentual. 25 puntos base equivalen a 0.25 puntos."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Si vas empezando: no te pide nada; es contexto para entender la economía.",
+            "Quien tiene o pide un crédito: esta tasa es referencia del costo de los préstamos.",
+            "Quien ahorra o invierte: esta tasa influye en los rendimientos que ofrecen los bancos.",
+            "Estudiantes de contaduría, derecho y administración: es un dato base del costo financiero."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Banxico considera que mantener la tasa en este nivel por un **tiempo prolongado** ayudará a que la inflación llegue a su meta. Prevé que ocurra a finales de 2027.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Sus próximas decisiones dependerán de la inflación, sus expectativas y el tipo de cambio."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Banxico mantuvo la tasa en 6.25% el 17 de diciembre de 2026 y prevé sostenerla por un tiempo prolongado.",
+          "fuente": "Banco de México, 17/12/2026 — Anuncio de Política Monetaria (comunicado de prensa)"
+        }
+      ],
+      "caption": "Banxico dejó su tasa en 6.25%. ¿Qué significa?\n\nEl 17 de diciembre de 2026 la Junta de Gobierno del Banco de México decidió mantener la tasa de interés de referencia.\nEs la tasa a un día que se cobran los bancos entre sí.\nLa decisión fue por mayoría: un integrante votó por subirla a 6.50%.\nBanxico prevé que la inflación llegue a su meta a finales de 2027.\nPara quien empieza: no es un trámite ni una obligación, es contexto.\n\n📌 Fuente: Banco de México, Anuncio de Política Monetaria, 17/12/2026. https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf\n\n💬 ¿Sabes si tu crédito o tarjeta tiene tasa fija o variable? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Banxico",
+        "#PoliticaMonetaria",
+        "#TasaDeInteres",
+        "#Inflacion",
+        "#EconomiaMexico",
+        "#Contabilidad",
+        "#Finanzas",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Banxico, 17/12/2026 — Anuncio de Política Monetaria (Comunicado de Prensa)",
+          "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La tasa objetivo se mantiene en 6.25%",
+          "respaldo": "La Junta de Gobierno decidió mantener el objetivo para la Tasa de Interés Interbancaria a un día en 6.25%."
+        },
+        {
+          "afirmacion": "Inflación general de 3.62% a 3.88% y subyacente de 3.78% a 3.65%",
+          "respaldo": "Entre la primera quincena de octubre y noviembre de 2026, la general aumentó de 3.62 a 3.88%; la subyacente disminuyó de 3.78 a 3.65%."
+        },
+        {
+          "afirmacion": "Decisión por mayoría; un voto por subir 25 puntos base a 6.50%",
+          "respaldo": "Decidió por mayoría mantener…; votó a favor de incrementar en 25 puntos base… a 6.50% un integrante."
+        },
+        {
+          "afirmacion": "Mantener la tasa por un tiempo prolongado; inflación converge a la meta a finales de 2027",
+          "respaldo": "Mantener la tasa por un tiempo prolongado en el nivel actual apoyará la convergencia…; se anticipa convergencia a finales de 2027."
+        },
+        {
+          "afirmacion": "Las próximas decisiones dependen de inflación, expectativas, holgura y tipo de cambio",
+          "respaldo": "Tomará en cuenta el comportamiento de la inflación, sus expectativas, holgura y traspaso del tipo de cambio."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "Leí el PDF completo (2 páginas). El comunicado no trae la fecha de la próxima decisión, así que no se incluyó. Tampoco dice cuál era la tasa previa: «mantener» implica que ya era 6.25%. No se escribió el número de la meta de inflación, porque solo aparece en la tabla de pronósticos y no en el texto. Se omitieron los nombres de los integrantes de la Junta y los datos de la Reserva Federal. Es un tema monetario, no fiscal: confirmar que encaja en la línea editorial. Las definiciones de «Tradúcelo» y la mención de créditos y ahorro son conocimiento general, no del comunicado.",
+      "pregunta_cierre": "¿Sabes si tu crédito o tarjeta tiene tasa fija o variable?",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es información económica; no establece obligaciones ni trámites.",
+      "sello_fuente": "Banxico · 17 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "17/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es información económica; no establece obligaciones ni trámites). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Banxico dejó su tasa en 6.25%. ¿Qué significa?\n\nEl 17 de diciembre de 2026 la Junta de Gobierno del Banco de México decidió mantener la tasa de interés de referencia.\nEs la tasa a un día que se cobran los bancos entre sí.\nLa decisión fue por mayoría: un integrante votó por subirla a 6.50%.\nBanxico prevé que la inflación llegue a su meta a finales de 2027.\nPara quien empieza: no es un trámite ni una obligación, es contexto.\n\n📌 Fuente: Banco de México, Anuncio de Política Monetaria, 17/12/2026. https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf\n\n💬 ¿Sabes si tu crédito o tarjeta tiene tasa fija o variable? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Banxico #PoliticaMonetaria #TasaDeInteres #Inflacion #EconomiaMexico #Contabilidad #Finanzas #DebeSaber",
+      "id": "20261217-160156",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "17 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "¿Sabes cuánto cuesta *pedir dinero* prestado?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Banxico deja la tasa de referencia *sin cambios*: 6.25%.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Lo emite la *Junta de Gobierno* de Banxico el 17/12/2026.",
+          "etiqueta": "FUENTE",
+          "voz": ""
+        },
+        {
+          "texto": "Banxico mueve la tasa para que los *precios* suban poco.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "*Inflación general*: de 3.62% a 3.88% (oct-nov 2026).",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "No todo subió: la *subyacente* bajó de 3.78% a 3.65%.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Nada cambió*: antes 6.25%, ahora 6.25%.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "La decisión fue por *mayoría*; un integrante votó por subirla a 6.50%.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos*.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Banxico deja la tasa sin cambios · La tasa de referencia sigue igual y marca el costo del dinero en México · 6.25% · tasa objetivo",
+        "01 · ¿Qué es y quién lo emite? · Es un comunicado de prensa llamado «Anuncio de Política Monetaria».\nLo emite la Junta de Gobierno del Banco de México, el banco central del país, y lo publicó el 17 de diciembre de 2026. · Tradúcelo · Tasa interbancaria a un día: lo que se cobran los bancos entre sí por prestarse dinero por una noche.",
+        "02 · ¿De dónde viene? · Banxico mueve esta tasa para cuidar que los precios suban poco. Entre la primera quincena de octubre y noviembre de 2026, la inflación general subió de 3.62% a 3.88%; la subyacente bajó de 3.78% a 3.65%. · Tradúcelo · Subyacente: precios más estables. No subyacente: precios que se mueven mucho, como los energéticos.",
+        "03 · ¿Qué cambia? · Nada en la tasa: antes 6.25%, ahora 6.25%. No hay ninguna obligación nueva.\nLa decisión fue por mayoría: un integrante votó por subirla 25 puntos base, a 6.50%. · Tradúcelo · Punto base: una centésima de punto porcentual. 25 puntos base equivalen a 0.25 puntos.",
+        "¿A quién le afecta? · Si vas empezando: no te pide nada; es contexto para entender la economía. · Quien tiene o pide un crédito: esta tasa es referencia del costo de los préstamos. · Quien ahorra o invierte: esta tasa influye en los rendimientos que ofrecen los bancos. · Estudiantes de contaduría, derecho y administración: es un dato base del costo financiero.",
+        "04 · ¿Qué conviene vigilar? · Banxico considera que mantener la tasa en este nivel por un tiempo prolongado ayudará a que la inflación llegue a su meta. Prevé que ocurra a finales de 2027. · Ojo · Sus próximas decisiones dependerán de la inflación, sus expectativas y el tipo de cambio.",
+        "Banxico mantuvo la tasa en 6.25% el 17 de diciembre de 2026 y prevé sostenerla por un tiempo prolongado. · Banco de México, 17/12/2026 — Anuncio de Política Monetaria (comunicado de prensa)"
+      ]
+    },
+    "candidato": {
+      "id": "drv99399ffce63a",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 17 de diciembre de 2026, 15:30",
+      "fecha": "17/12/2026",
+      "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf",
+      "texto_archivo": "estado/pdfs/drv99399ffce63a.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-17-1530-revision.md)"
+    }
   }
 }

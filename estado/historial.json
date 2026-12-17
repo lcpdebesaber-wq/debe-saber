@@ -1049,6 +1049,7 @@
     "drv8f928975e434",
     "drv92c74ce5aa8c",
     "drv938a8e41836a",
+    "drv99399ffce63a",
     "drv9a92e2039df3",
     "drva06eb2a91dbc",
     "drva95375597554",
@@ -1125,6 +1126,7 @@
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
+    "banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14ac4fb4-390e-3b0c-ba3d-c035e78959ff}.pdf",
     "canaldelcongreso.gob.mx/noticias/10384",
     "comunicacionsocial.diputados.gob.mx/index.php/boletines/recibe-camara-de-diputados-iniciativa-presidencial-para-expedir-ley-de-servicios-de-salud-del-instituto-mexicano-del-seguro-social-para-el-bienestar",
     "diputados.gob.mx/leyesbiblio/pdf/cff.pdf",
@@ -1228,7 +1230,8 @@
     "quinta resolucion de modificaciones a la rmf 2026",
     "revision fiscal 17 de diciembre de 2026 09 30",
     "sat nota informativa 40 atencion presencial en periodo vacacional",
-    "secretaria de economia comunicado 125 2026 el buen fin 2026"
+    "secretaria de economia comunicado 125 2026 el buen fin 2026",
+    "revision fiscal 17 de diciembre de 2026 15 30"
   ],
   "vistos_sembrados": true
 }
