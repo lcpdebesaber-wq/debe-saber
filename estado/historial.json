@@ -932,6 +932,23 @@
       "permalink": "https://www.instagram.com/p/DhD4cGFo7tP/",
       "fuente_comentada": true,
       "ig_reel_id": "18149702395519274"
+    },
+    {
+      "id": "20261217-130754",
+      "fecha": "2026-12-17T13:12-06:00",
+      "tipo": "cambio",
+      "tema": "buen fin 2026",
+      "titulo": "Buen Fin 2026: balance oficial de ventas (versión En corto)",
+      "fuentes": [
+        {
+          "nombre": "Secretaría de Economía, 17/12/2026 — Comunicado 125/2026, El Buen Fin 2026",
+          "url": "https://www.gob.mx/se/prensa/el-buen-fin-2026-rompe-record-con-ventas-nacionales-por-241-5-mil-millones-de-pesos?idiom=es"
+        }
+      ],
+      "ig_media_id": "18120168902582603",
+      "permalink": "https://www.instagram.com/p/DhD5pZEl8Jf/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18117442280177462"
     }
   ],
   "fuentes_vistas": [
@@ -1083,7 +1100,8 @@
     "cómo descargar tu constancia de situación fiscal",
     "publicidad afore consar",
     "iva retorno virtual",
-    "rmf 2026"
+    "rmf 2026",
+    "buen fin 2026"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

@@ -5768,7 +5768,7 @@
   },
   "20261217-130754": {
     "creado": "2026-12-17T13:08-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1367,
     "publicacion": {
       "titulo_interno": "Buen Fin 2026: balance oficial de ventas (versión En corto)",
@@ -5921,6 +5921,7 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-17-1230-revision.md)"
     },
-    "programado_para": "2026-12-19T12:00-06:00"
+    "programado_para": "2026-12-19T12:00-06:00",
+    "publicado_en": "2026-12-17T13:12-06:00"
   }
 }
