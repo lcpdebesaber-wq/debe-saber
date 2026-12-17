@@ -1,13 +1,6 @@
 {
   "entregados": [
     {
-      "id": "20261204-092434",
-      "fecha": "2026-12-04 09:24",
-      "apertura": "lima",
-      "entrada": "deslizar",
-      "ciclo": 0
-    },
-    {
       "id": "20261204-094316",
       "fecha": "2026-12-04 09:43",
       "apertura": "blanco",
@@ -419,6 +412,13 @@
       "apertura": "lima",
       "entrada": "deslizar",
       "ciclo": 1
+    },
+    {
+      "id": "20261217-090733",
+      "fecha": "2026-12-17 09:07",
+      "apertura": "oscuro",
+      "entrada": "pop",
+      "ciclo": 3
     }
   ]
 }

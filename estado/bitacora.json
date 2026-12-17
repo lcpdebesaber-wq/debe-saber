@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-07T11:38-06:00",
-    "d": "bot",
-    "x": "🚀 LANZAMIENTO · LO QUE SE PUBLICA HOY"
-  },
-  {
-    "t": "2026-12-07T12:04-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-07T12:04-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CASO"
-  },
-  {
-    "t": "2026-12-07T12:28-06:00",
-    "d": "bot",
-    "x": "🔁 Rehecho sin voz: te mando la versión nueva para aprobar."
-  },
-  {
     "t": "2026-12-07T12:29-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-17T09:06-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (….md):"
+  },
+  {
+    "t": "2026-12-17T09:06-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-17T09:06-06:00",
+    "d": "tú",
+    "x": "drvsi 683335d3a862"
+  },
+  {
+    "t": "2026-12-17T09:08-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-17T09:08-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
   }
 ]
