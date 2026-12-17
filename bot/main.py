@@ -282,7 +282,7 @@ def _publicar_pendiente(pid: str) -> None:
                 instagram.desactivar_comentarios(media_id)  # carruseles educativos: comentarios cerrados
             except Exception as e:
                 telegram.aviso(f"⚠️ Publicado, pero no pude apagar los comentarios del carrusel: {e}")
-        estado.actualizar_pendiente(pid, estado="publicado")
+        estado.actualizar_pendiente(pid, estado="publicado", publicado_en=estado.ahora().isoformat(timespec="minutes"))
         linea_fb = _publicar_facebook(urls, pub)
         linea_reel = _publicar_reels(pub)
         telegram.aviso(f"🚀 ¡Publicado! «{pub.get('titulo_interno', pid)}»\nInstagram: {enlace or ''}{linea_fb}{linea_reel}")
@@ -290,6 +290,17 @@ def _publicar_pendiente(pid: str) -> None:
         estado.actualizar_pendiente(pid, estado="programado")
         telegram.aviso(_explicar_error_meta(pid, e))
     _guardar_en_repo()
+
+
+def repartir_programados() -> None:
+    """Separa lo programado que quedó a la misma hora (17 dic: Beto no quiere que se encimen) y avisa qué movió."""
+    from . import horarios, telegram
+    cambios = horarios.redistribuir()
+    if cambios:
+        lineas = "\n".join(f"• «{t[:80]}» → {horarios.texto(c)}" for _, t, c in cambios)
+        telegram.aviso(f"🗓 Repartí en el día lo que estaba encimado:\n{lineas}\nSi quieres otra hora, dímela "
+                       "(«El de las 15:00 que sea a las 17») o toca «⚡ Publicar ahora».")
+        _guardar_en_repo()
 
 
 def publicar_programados() -> None:
@@ -580,7 +591,7 @@ def cambiar_horario(a: dict) -> str:
         telegram.preguntar(f"¿Apruebo «{titulo}» para que salga {horarios.texto(base)}?",
                            [(f"✅ Sí, {horarios.texto(base)}", f"hsi|{pid}")])
         return "👆 Confirma con el botón; todavía no lo apruebo."
-    estado.actualizar_pendiente(pid, programado_para=nuevo)
+    estado.actualizar_pendiente(pid, programado_para=nuevo, hora_fija=True)
     return f"🕘 Listo, cambié la hora: «{titulo}» sale {horarios.texto(base)}."
 
 
@@ -598,7 +609,7 @@ def confirmar_horario(pid: str) -> str:
                   for k, x in estado.pendientes().items())
     if ocupado:
         return "⚠️ A esa hora ya sale otra publicación. Pídeme otra hora."
-    estado.actualizar_pendiente(pid, estado="programado", programado_para=d["hora_pedida"])
+    estado.actualizar_pendiente(pid, estado="programado", programado_para=d["hora_pedida"], hora_fija=True)
     titulo = ((d.get("publicacion") or {}).get("titulo_interno") or pid)[:90]
     if d.get("mensaje_id"):
         telegram.cerrar_ficha(d["mensaje_id"], f"📅 Aprobado. Se publica {horarios.texto(cuando)}.")
@@ -812,6 +823,10 @@ def revisar() -> None:
             except Exception as e:
                 print(f"[Historia] {e}")
             try:
+                try:
+                    repartir_programados()  # un fallo aquí no debe frenar las publicaciones (AG02)
+                except Exception as e:
+                    print(f"[Reparto] {e}")
                 publicar_programados()
             except Exception as e:
                 print(f"[Programados] {e}")
@@ -990,7 +1005,8 @@ def _atender_una(a: dict) -> None:
                 except ValueError:
                     pass
             estado.actualizar_pendiente(a["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
-            telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, el horario de mayor alcance disponible.")
+            telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, el siguiente horario libre "
+                                       "del día, separado de las demás publicaciones.")
             telegram.preguntar(f"¿Lo quieres antes? «{pub.get('titulo_interno', a['id'])}»",
                                [("⚡ Publicar ahora", f"ya|{a['id']}")])
             _guardar_en_repo()
