@@ -1,10 +1,5 @@
 [
   {
-    "t": "2026-12-07T10:38-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · PASO"
-  },
-  {
     "t": "2026-12-07T11:38-06:00",
     "d": "bot",
     "x": "🚀 LANZAMIENTO · LO QUE SE PUBLICA HOY"
@@ -1998,5 +1993,10 @@
     "t": "2026-12-17T07:10-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «SCJN: Acuerdo General 17/2026-LAG sobre IVA y retorno virtual (en vigor 18/12/2026)»"
+  },
+  {
+    "t": "2026-12-17T09:06-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (….md):"
   }
 ]
