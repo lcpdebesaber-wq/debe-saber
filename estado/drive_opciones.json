@@ -75,5 +75,27 @@
       "origen": ""
     },
     "creado": "2026-12-07T07:52-06:00"
+  },
+  "0134c146b106": {
+    "archivo": "2026-12-17-1230-revision.md",
+    "noticia": {
+      "clave": "0134c146b106",
+      "titulo": "SAT: Nota informativa 40, atención presencial en periodo vacacional",
+      "texto": "- Fecha: 17 de diciembre de 2026.\n- Atención presencial en oficinas del SAT salvo el 25 de diciembre de 2026 y el 1 de enero de 2027.\n- La suspensión de plazos del 22 de diciembre de 2026 al 6 de enero de 2027 no limita la presentación de declaraciones, pagos ni avisos.\n- Sin PDF descargable; solo página oficial.\n- Fuente oficial: https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional",
+      "url": "https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional",
+      "origen": "SAT"
+    },
+    "creado": "2026-12-17T12:54-06:00"
+  },
+  "9a92e2039df3": {
+    "archivo": "2026-12-17-1230-revision.md",
+    "noticia": {
+      "clave": "9a92e2039df3",
+      "titulo": "Secretaría de Economía: Comunicado 125/2026, El Buen Fin 2026",
+      "texto": "- Fecha: 17 de diciembre de 2026.\n- Ventas nacionales por 241.5 mil millones de pesos, +5.7%.\n- 83% de las ventas con tarjeta, 75% a crédito, ventas en línea +23%.\n- Alcance limitado; dato oficial útil para conciliación e ingresos.\n- Sin PDF descargable; solo página oficial.\n- Fuente oficial: https://www.gob.mx/se/prensa/el-buen-fin-2026-rompe-record-con-ventas-nacionales-por-241-5-mil-millones-de-pesos?idiom=es",
+      "url": "https://www.gob.mx/se/prensa/el-buen-fin-2026-rompe-record-con-ventas-nacionales-por-241-5-mil-millones-de-pesos?idiom=es",
+      "origen": "Secretaría de Economía"
+    },
+    "creado": "2026-12-17T12:54-06:00"
   }
 }

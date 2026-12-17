@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-08T07:51-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
-    "t": "2026-12-08T08:00-06:00",
-    "d": "bot",
-    "x": "ℹ️ Recibí tu mensaje, pero no sé a qué borrador corresponde."
-  },
-  {
     "t": "2026-12-08T08:22-06:00",
     "d": "bot",
     "x": "✅ Recibido. Lo aplico al borrador más reciente («20261208-071518r0718»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
@@ -1998,5 +1988,15 @@
     "t": "2026-12-17T12:14-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · ERROR"
+  },
+  {
+    "t": "2026-12-17T12:54-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-1230-revision.md):"
+  },
+  {
+    "t": "2026-12-17T12:54-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-1230-revision.md):"
   }
 ]
