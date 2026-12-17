@@ -605,12 +605,12 @@
       "usd": 0.1866
     },
     "guion_video": {
-      "llamadas": 6,
-      "entrada": 12090,
-      "cache": 1030,
-      "salida": 25204,
+      "llamadas": 8,
+      "entrada": 16161,
+      "cache": 2060,
+      "salida": 32313,
       "busquedas": 0,
-      "usd": 0.1395
+      "usd": 0.1795
     },
     "ajustar": {
       "llamadas": 2,
