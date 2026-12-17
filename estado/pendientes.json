@@ -5927,7 +5927,7 @@
   },
   "20261217-130611r1313": {
     "creado": "2026-12-17T13:14-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1386,
     "publicacion": {
       "titulo_interno": "SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1 ene)",
@@ -6134,7 +6134,8 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-17-1230-revision.md)"
     },
-    "programado_para": "2026-12-17T17:00-06:00"
+    "programado_para": "2026-12-17T17:00-06:00",
+    "publicado_en": "2026-12-17T17:00-06:00"
   },
   "20261217-160156": {
     "creado": "2026-12-17T16:03-06:00",

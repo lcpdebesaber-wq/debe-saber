@@ -968,6 +968,27 @@
       ],
       "ig_media_id": "18124802389956754",
       "permalink": "https://www.instagram.com/p/DhD5_Jzl2yH/"
+    },
+    {
+      "id": "20261217-130611r1313",
+      "fecha": "2026-12-17T17:00-06:00",
+      "tipo": "cambio",
+      "tema": "atención sat vacaciones",
+      "titulo": "SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1 ene)",
+      "fuentes": [
+        {
+          "nombre": "SAT, 17/12/2026 — Continúa SAT con atención presencial en periodo vacacional (comunicado)",
+          "url": "https://www.gob.mx/sat/prensa/continua-sat-con-atencion-presencial-en-periodo-vacacional"
+        },
+        {
+          "nombre": "SAT, diciembre de 2025 — SAT mantiene atención continua a contribuyentes en periodo vacacional (Comunicado 067-2025)",
+          "url": "https://www.gob.mx/sat/prensa/sat-mantiene-atencion-continua-a-contribuyentes-en-periodo-vacacional-067-2025"
+        }
+      ],
+      "ig_media_id": "18105936317377160",
+      "permalink": "https://www.instagram.com/p/DhETyq2iWG6/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18105220253556940"
     }
   ],
   "fuentes_vistas": [
@@ -1122,7 +1143,8 @@
     "iva retorno virtual",
     "rmf 2026",
     "buen fin 2026",
-    "cobrar en tu cuenta personal sin estar dado de alta"
+    "cobrar en tu cuenta personal sin estar dado de alta",
+    "atención sat vacaciones"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
