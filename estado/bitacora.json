@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-08T07:16-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-08T07:16-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (….md))"
-  },
-  {
-    "t": "2026-12-08T07:17-06:00",
-    "d": "bot",
-    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-08T07:17-06:00",
-    "d": "tú",
-    "x": "reh 20261208-071518"
-  },
-  {
     "t": "2026-12-08T07:19-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-17T11:02-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-0930-revision.md))"
+  },
+  {
+    "t": "2026-12-17T11:13-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-17T11:13-06:00",
+    "d": "tú",
+    "x": "pub 20261217-103043r1101"
+  },
+  {
+    "t": "2026-12-17T11:13-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-17T11:13-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «SHCP Comunicado 106: México concluye favorablemente la Evaluación Mutua del GAFI (versión En corto)»"
   }
 ]

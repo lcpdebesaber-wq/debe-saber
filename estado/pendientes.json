@@ -5646,7 +5646,7 @@
   },
   "20261217-103043r1101": {
     "creado": "2026-12-17T11:02-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1333,
     "publicacion": {
       "titulo_interno": "SHCP Comunicado 106: México concluye favorablemente la Evaluación Mutua del GAFI (versión En corto)",
@@ -5797,6 +5797,7 @@
       "texto_archivo": "estado/pdfs/drvc19c69552ac6.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-17-0930-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-18T13:00-06:00"
   }
 }
