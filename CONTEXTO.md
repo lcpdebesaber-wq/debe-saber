@@ -114,6 +114,13 @@ Llega a las **12:00** entre semana y a las **8:30** en fin de semana, como borra
   de ese día. Las noticias aprobadas usan los demás horarios; en fin de semana, la hora siguiente de la lista de
   candidatas (sábado 12:00, domingo 13:00). Si el educativo se aprueba cuando ya pasaron los horarios del día, sale
   ese mismo día a los 10 minutos. «⚡ Publicar ahora» no cambia.
+- **Reparto en el día (desde el 17 dic):** Beto: «se están encimando las publicaciones… si las dejo para que propongas
+  la hora no quiero que se sumen todas a la misma hora, distribuye en el día». Al aprobar, la pieza toma el primer
+  horario libre de `horarios.REPARTO` (entre semana 9, 11, 13, 15, 17, 19 y 21 h; sábado 11 a 19 h; domingo 12 a 20 h,
+  cada dos horas) más los medidos por el ajuste automático, **separado al menos 110 minutos** de lo programado y de
+  lo publicado en las últimas 24 h (`publicado_en`). Cada ronda, `repartir_programados` separa lo que haya quedado
+  encimado, dentro de su mismo día, y avisa en Telegram qué movió. No se mueven: «⚡ Publicar ahora», las horas que
+  Beto pide por mensaje (`hora_fija`), las piezas externas con hora elegida ni los educativos.
 - **Ajuste automático:** cada domingo a las 20:00 se recalculan los horarios según el alcance medido (por hora, con
   mínimo 2 muestras) y una semana de cada tres se prueba una hora nueva. Beto pidió que se ajuste **sin preguntarle**.
 
@@ -323,6 +330,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 7 dic | Voz de los videos: Beto eligió la muestra C (voz `marin` de OpenAI con indicaciones nuevas, tono conversado). Comando `muestras_voz` para comparar voces. |
 | 7 dic | Comando `enviar_historias`: manda a Telegram, como archivos, las historias de `externas/historias-*/` (por grupo según el prefijo del nombre) con su `instrucciones.txt`, para que Beto las suba desde la app. Lanzamiento de los manuales adelantado a las 18:00. Regla de Beto: sin precios en publicaciones; a quien se interese se le manda el enlace de la tienda. |
 | 17 dic | **Calidad de las noticias de Drive** (Beto: «cuando subo una noticia a drive en ocasiones no es claro lo que se pone o se dice»; sus correcciones del 14 al 17 dic pedían origen, contexto y más láminas). Causas: notas de 3 a 6 viñetas sin permiso de leer la fuente, recorte a 3 láminas sin acción y «Rehacer» que solo reacomodaba. Arreglo aprobado por Beto («intégralos»): lectura de la fuente oficial (~0.05–0.10 USD más por noticia), formato fijo con contexto, chequeo automático, plantilla de nota y **cambio de hora por mensaje** («Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 6:30 pm mañana»; `telegram.interpretar_horario` y `main.cambiar_horario`). Solo se toma como cambio de hora un mensaje que sea únicamente esa orden (una corrección con «a las…» sigue siendo corrección). A una publicación programada le cambia la hora; a un borrador sin aprobar no lo aprueba: pregunta con el botón «✅ Sí» (`confirmar_horario`). Revisó AG02 (T-2026-056). |
+| 17 dic | **Reparto de publicaciones en el día** (Beto: «se están encimando las publicaciones»): antes solo había 09:00 (educativo) y 13:00 entre semana, así que toda noticia caía a las 13:00 o se iba al día siguiente. Ahora se reparten cada dos horas con separación mínima de 110 min; lo encimado se separa solo y se avisa. Ver §2, «Horarios de publicación». |
 
 ## 10. Pendientes y decisiones abiertas
 
