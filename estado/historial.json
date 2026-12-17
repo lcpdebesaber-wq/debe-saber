@@ -899,6 +899,22 @@
       "permalink": "https://www.instagram.com/p/DhBTfn4nLeZ/",
       "fuente_comentada": true,
       "ig_reel_id": "18079540703483299"
+    },
+    {
+      "id": "20261217-065534r0707",
+      "fecha": "2026-12-17T07:09-06:00",
+      "tipo": "cambio",
+      "tema": "iva retorno virtual",
+      "titulo": "SCJN: Acuerdo General 17/2026-LAG sobre IVA y retorno virtual (en vigor 18/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN, IVA y retorno virtual de mercancías",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807985&fecha=17/12/2026"
+        }
+      ],
+      "ig_media_id": "18390325183234122",
+      "permalink": "https://www.instagram.com/p/DhDQJLvid6J/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1044,7 +1060,8 @@
     "registro electrónico de la jornada laboral",
     "investigación antimonopolio",
     "cómo descargar tu constancia de situación fiscal",
-    "publicidad afore consar"
+    "publicidad afore consar",
+    "iva retorno virtual"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
