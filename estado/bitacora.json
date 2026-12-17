@@ -2,11 +2,6 @@
   {
     "t": "2026-12-07T14:37-06:00",
     "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 14:47, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-07T14:37-06:00",
-    "d": "bot",
     "x": "¿Lo quieres antes? «Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC)»"
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-17T09:10-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripción al RFC por oficina virtual y diésel»"
+  },
+  {
+    "t": "2026-12-17T10:29-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-0930-revision.md):"
   }
 ]
