@@ -5311,7 +5311,7 @@
   },
   "20261217-090733": {
     "creado": "2026-12-17T09:08-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1316,
     "publicacion": {
       "titulo_interno": "Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripción al RFC por oficina virtual y diésel",
@@ -5486,6 +5486,7 @@
       "texto_archivo": "estado/pdfs/drv683335d3a862.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-17-quinta-resolucion-rmf-2026.md)"
-    }
+    },
+    "programado_para": "2026-12-17T13:00-06:00"
   }
 }
