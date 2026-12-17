@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-08T08:28-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-08T08:28-06:00",
-    "d": "tú",
-    "x": "tts 20261208-071518r0825"
-  },
-  {
-    "t": "2026-12-08T12:06-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (….md):"
-  },
-  {
-    "t": "2026-12-08T12:09-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-08T12:09-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-17T13:08-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-1230-revision.md))"
+  },
+  {
+    "t": "2026-12-17T13:09-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-17T13:09-06:00",
+    "d": "tú",
+    "x": "pub 20261217-130754"
+  },
+  {
+    "t": "2026-12-17T13:09-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica el sábado a las 12:00, el horario de mayor alcance disponible."
+  },
+  {
+    "t": "2026-12-17T13:09-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Buen Fin 2026: balance oficial de ventas (versión En corto)»"
   }
 ]
