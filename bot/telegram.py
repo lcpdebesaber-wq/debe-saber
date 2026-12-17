@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import requests
@@ -155,10 +156,47 @@ def escribiendo() -> None:
 
 AYUDA = ("ℹ️ Recibí tu mensaje, pero no hay ningún borrador en espera al que aplicarlo.\n"
          "Para corregir uno: mantén presionada la ficha del borrador → «Responder» y escribe tus indicaciones.\n"
+         "Para cambiar la hora: «Publícalo a las 9 am hoy» o «El de las 13:00 que sea a las 9».\n"
          "Comandos: «estado» (resumen del día) · «respaldo» (pedir un post educativo extra) · "
          "«historia» (pedir la historia ¿Verdadero o falso? de hoy) · «consumo» (gasto de IA de la semana) · "
          "«saldo 25» (registrar el saldo de la API; «saldo» solo da el estimado) · "
          "«tiktok» (conectar TikTok) · «métricas» (estadísticas de la semana).")
+
+
+_VERBO_HORA = re.compile(r"\b(publ[ií]ca(lo|la|r)?|que (sea|salga)|s[aá]calo|mu[eé]velo|p[aá]salo|progr[aá]ma(lo|la)?|"
+                         r"c[aá]mbialo|ad[eé]lantalo|r[eé]trasalo|ponlo)\b", re.I)
+_HORA = re.compile(r"\ba las (\d{1,2})(?:[:.](\d{2}))?\s*(a\.?\s?m\.?|p\.?\s?m\.?|hrs?\.?|horas)?", re.I)
+_DE_LAS = re.compile(r"\b(?:el|la) de las (\d{1,2})(?:[:.](\d{2}))?", re.I)
+
+
+def interpretar_horario(texto: str) -> dict | None:
+    """«Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 18:30 mañana».
+    Devuelve {"hora", "minuto", "dia" ("hoy"/"mañana"/None), "de_las" ("13:00"/None)} o None si no es eso.
+    (16 dic 2026: Beto escribió dos mensajes así y el bot no los entendió.)"""
+    t = (texto or "").strip()
+    if not t or len(t) > 90 or not _VERBO_HORA.search(t):
+        return None
+    de_las = None
+    m_de = _DE_LAS.search(t)
+    resto = t
+    if m_de:
+        de_las = f"{int(m_de.group(1)):02d}:{int(m_de.group(2) or 0):02d}"
+        resto = t[:m_de.start()] + t[m_de.end():]
+    m = _HORA.search(resto)
+    if not m:
+        return None
+    hora, minuto = int(m.group(1)), int(m.group(2) or 0)
+    sufijo = (m.group(3) or "").lower().replace(" ", "").replace(".", "")
+    if not sufijo and 1 <= hora <= 6:
+        hora += 12  # «a las 2» = 14:00: el bot no publica de madrugada
+    if sufijo.startswith("p") and hora < 12:
+        hora += 12
+    elif sufijo.startswith("a") and hora == 12:
+        hora = 0
+    if hora > 23 or minuto > 59:
+        return None
+    dia = "mañana" if re.search(r"\bma[nñ]ana\b", t, re.I) else "hoy" if re.search(r"\bhoy\b", t, re.I) else None
+    return {"hora": hora, "minuto": minuto, "dia": dia, "de_las": de_las}
 
 
 def _borrador_reciente(pendientes: dict) -> str | None:
@@ -246,6 +284,11 @@ def leer_acciones(espera: int = 0) -> list[dict]:
                 acciones.append({"accion": "tttitulo", "id": tt, "texto": texto})
                 continue
             pid = _ficha_de(m.get("reply_to_message", {}).get("message_id"), pend)
+            hor = interpretar_horario(texto)
+            if hor:
+                _bitacora("tú", f"(cambio de horario) {texto}")
+                acciones.append({"accion": "horario", "id": pid or "", **hor, "texto": texto})
+                continue
             if pid and texto:
                 _responder("✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; "
                            "la nueva versión llega en 1 a 3 minutos.", m.get("message_id"))

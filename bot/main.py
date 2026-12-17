@@ -527,6 +527,49 @@ def _drive_decision(a: dict) -> None:
     _guardar_en_repo()
 
 
+def cambiar_horario(a: dict) -> str:
+    """«Publícalo a las 9 am hoy» / «El de las 13:00 que sea a las 9» (17 dic 2026). Mueve un borrador programado
+    (o aprueba el que está en espera) a la hora pedida. Sin respuesta a una ficha: el que coincide con «el de las…»,
+    si no el programado más reciente y, si no hay, el borrador en espera más reciente."""
+    from datetime import datetime, timedelta
+    from . import horarios, telegram
+    pend = estado.pendientes()
+    ahora = estado.ahora()
+    pid = a.get("id") or ""
+    if not pid:
+        programados = [(d.get("creado", ""), k, d.get("programado_para") or "") for k, d in pend.items()
+                       if d.get("estado") == "programado" and (d.get("programado_para") or "") > ahora.isoformat()]
+        if a.get("de_las"):
+            coinciden = sorted((p_, k) for _, k, p_ in programados if p_[11:16] == a["de_las"])
+            pid = coinciden[0][1] if coinciden else ""
+            if not pid:
+                return f"⚠️ No encontré ninguna publicación programada a las {a['de_las']}. Responde a su ficha con la hora nueva."
+        elif programados:
+            pid = max(programados)[1]
+        else:
+            pid = telegram._borrador_reciente(pend) or ""
+    d = pend.get(pid)
+    if not d or d.get("estado") not in ("programado", "esperando"):
+        return "⚠️ No encontré una publicación programada ni un borrador en espera para cambiarle la hora."
+    base = ahora.replace(hour=a["hora"], minute=a["minuto"], second=0, microsecond=0)
+    if a.get("dia") == "mañana":
+        base += timedelta(days=1)
+    elif a.get("dia") is None and base < ahora + timedelta(minutes=5):
+        base += timedelta(days=1)
+    if base < ahora + timedelta(minutes=5):
+        return f"⚠️ Las {base.strftime('%H:%M')} de hoy ya pasaron (o faltan menos de 5 minutos). Dime otra hora o toca «⚡ Publicar ahora»."
+    nuevo = base.isoformat(timespec="minutes")
+    ocupado = [k for k, x in pend.items() if k != pid and x.get("estado") == "programado" and x.get("programado_para") == nuevo]
+    if ocupado:
+        return f"⚠️ A esa hora ya sale otra publicación. Elige otra hora (por ejemplo, {horarios.texto(base + timedelta(minutes=30))})."
+    estado.actualizar_pendiente(pid, estado="programado", programado_para=nuevo)
+    titulo = (d.get("publicacion") or {}).get("titulo_interno") or pid
+    verbo = "Aprobado y programado" if d.get("estado") == "esperando" else "Listo, cambié la hora"
+    if d.get("estado") == "esperando" and d.get("mensaje_id"):
+        telegram.quitar_botones(d["mensaje_id"])
+    return f"🕘 {verbo}: «{titulo[:90]}» sale {horarios.texto(base)}."
+
+
 def fuentes_pendientes() -> None:
     """Deja el comentario con la fuente en las noticias de los últimos 3 días que salieron sin él."""
     from datetime import timedelta
@@ -805,6 +848,10 @@ def _atender_una(a: dict) -> None:
         if a["accion"] in ("drvsi", "drvno"):
             _drive_decision(a)
             return
+        if a["accion"] == "horario":
+            telegram.aviso(cambiar_horario(a))
+            _guardar_en_repo()
+            return
         if a["accion"] == "consumo":
             telegram.aviso(resumen_consumo(7))
             return
@@ -919,8 +966,12 @@ def _atender_una(a: dict) -> None:
             telegram.quitar_botones(mid)
             cand = pend.get("candidato")
             try:
-                if a.get("indicaciones") and pub.get("slides"):
-                    # Con indicaciones: se ajusta el borrador sin volver a investigar (mucho más barato)
+                pide_mas = bool(re.search(r"expli|desarroll|contexto|origen|detalle|l[aá]minas|qui[eé]n|por ?qu[eé]|"
+                                          r"profundi|ampl[ií]a|m[aá]s info|en corto", a.get("indicaciones", ""), re.I))
+                if a.get("indicaciones") and pub.get("slides") and not (editor.es_de_drive(cand) and pide_mas):
+                    # Con indicaciones: se ajusta el borrador sin volver a investigar (mucho más barato).
+                    # Excepción (17 dic): en noticias de Drive, si Beto pide explicar más, se vuelve a leer la fuente
+                    # oficial; ajustar() solo repartía las mismas viñetas en más láminas.
                     nueva = editor.ajustar(pub, a["indicaciones"])
                 elif cand:
                     if cand.get("texto_archivo"):
