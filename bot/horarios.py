@@ -22,6 +22,10 @@ REPARTO = {"laboral": ["09:00", "11:00", "13:00", "15:00", "17:00", "19:00", "21
            "sabado": ["11:00", "13:00", "15:00", "17:00", "19:00"],
            "domingo": ["12:00", "14:00", "16:00", "18:00", "20:00"]}
 SEPARACION = timedelta(minutes=110)  # casi dos horas entre publicaciones del mismo día
+# Beto (17 dic, 13:12): «los borradores que apruebe se deben publicar el mismo día, tú distribuyes horarios, no se
+# mandan a otro día». Si ya no cabe con SEPARACION, se reparte el resto del día lo más separado posible hasta FIN_DIA.
+FIN_DIA = (22, 15)
+ENCIMADO = timedelta(minutes=30)  # el reacomodo automático solo separa lo que sale a menos de esto (evita vaivenes)
 
 
 def grupo(dt: datetime) -> str:
@@ -60,28 +64,6 @@ def _separado(cand: datetime, tomados: list[datetime]) -> bool:
     return all(abs(cand - t) >= SEPARACION for t in tomados)
 
 
-def siguiente_hueco(desde: datetime | None = None, respetar_educativo: bool = False,
-                    excluir: str | None = None, tomados: list[datetime] | None = None) -> datetime:
-    """Primer horario del reparto (al menos 5 minutos en el futuro) separado de todo lo programado o recién publicado.
-    Con respetar_educativo=True (noticias y demás) el horario apartado del educativo de cada día cuenta como tomado."""
-    ahora = desde or estado.ahora()
-    tomados = list(_tomados(excluir) if tomados is None else tomados)
-    for dias in range(0, 15):
-        dia = (ahora + timedelta(days=dias)).date()
-        base = datetime.combine(dia, datetime.min.time(), tzinfo=ahora.tzinfo)
-        apartado = _hora_educativo(dia) if respetar_educativo and not _educativo_resuelto(dia.isoformat()) else None
-        ocupados_dia = list(tomados)
-        if apartado:
-            h, m = map(int, apartado.split(":"))
-            ocupados_dia.append(base.replace(hour=h, minute=m))
-        for hhmm in _horas_dia(base):
-            h, m = map(int, hhmm.split(":"))
-            cand = base.replace(hour=h, minute=m)
-            if cand >= ahora + timedelta(minutes=5) and _separado(cand, ocupados_dia):
-                return cand
-    return ahora + timedelta(minutes=10)
-
-
 def _hora_educativo(dia) -> str:
     """Horario apartado cada día para el carrusel educativo: el primero del día."""
     base = datetime.combine(dia, datetime.min.time())
@@ -97,25 +79,64 @@ def _educativo_resuelto(dia_iso: str) -> bool:
     return False
 
 
-def hueco_para(pub: dict) -> datetime:
-    """Horario al aprobar. El educativo del día va primero a su horario apartado (o al siguiente libre del mismo
-    día); las noticias y demás piezas nunca usan el horario apartado de un día cuyo educativo sigue pendiente."""
+def _mas_separado_hoy(dia_base: datetime, tomados: list[datetime], desde: datetime) -> datetime:
+    """Hora del día (de `desde` a FIN_DIA, cada 5 min) que queda más lejos de lo ya tomado; si empata, la más temprana.
+    Si ya no queda ventana, a los 10 minutos: lo aprobado sale el mismo día."""
+    fin = dia_base.replace(hour=FIN_DIA[0], minute=FIN_DIA[1])
+    ultimo = dia_base.replace(hour=23, minute=59)  # nunca otro día (AG02: a las 23:52 caía en el día siguiente)
+    cand = desde + timedelta(minutes=(5 - desde.minute % 5) % 5)
+    cand = cand.replace(second=0, microsecond=0)
+    if cand > fin:
+        return min(desde + timedelta(minutes=5), ultimo)
+    del_dia = [t for t in tomados if t.date() == dia_base.date()]
+    if not del_dia:
+        return cand
+    mejor, dist_mejor = cand, timedelta(-1)
+    while cand <= fin:
+        d = min(abs(cand - t) for t in del_dia)
+        if d > dist_mejor:
+            mejor, dist_mejor = cand, d
+        cand += timedelta(minutes=5)
+    return mejor
+
+
+def hueco_en_el_dia(dia: datetime, tomados: list[datetime], respetar_educativo: bool = True,
+                    despues_de: datetime | None = None) -> datetime:
+    """Horario para una pieza en `dia`, SIEMPRE dentro de ese día: primero un horario del reparto separado de todo
+    (después de `despues_de` si se da, luego antes); si no cabe, el punto más separado del resto del día."""
     ahora = estado.ahora()
+    base = dia.replace(hour=0, minute=0, second=0, microsecond=0)
+    minimo = min(ahora + timedelta(minutes=5), base.replace(hour=23, minute=59))
+    ocupados = list(tomados)
+    if respetar_educativo and not _educativo_resuelto(base.date().isoformat()):
+        h, m = map(int, _hora_educativo(base.date()).split(":"))
+        ocupados.append(base.replace(hour=h, minute=m))
+    horas = [base.replace(hour=int(x[:2]), minute=int(x[3:])) for x in _horas_dia(base)]
+    if despues_de:
+        orden = sorted(c for c in horas if c >= despues_de) + sorted((c for c in horas if c < despues_de), reverse=True)
+    else:
+        orden = sorted(horas)
+    for cand in orden:
+        if cand >= minimo and _separado(cand, ocupados):
+            return cand
+    return _mas_separado_hoy(base, ocupados, max(minimo, base))
+
+
+def hueco_para(pub: dict) -> datetime:
+    """Horario al aprobar: hoy mismo, repartido. El educativo del día va primero a su horario apartado si sigue libre;
+    las noticias y demás no usan el horario apartado de un educativo pendiente."""
+    ahora = estado.ahora()
+    tomados = _tomados()
     fp = pub.get("fecha_plan")
     if fp and fp == ahora.date().isoformat():
-        tomados = _tomados()
-        base = datetime.combine(ahora.date(), datetime.min.time(), tzinfo=ahora.tzinfo)
-        for hhmm in sorted(actuales()[grupo(base)]) + _horas_dia(base):
+        base = ahora.replace(hour=0, minute=0, second=0, microsecond=0)
+        for hhmm in sorted(actuales()[grupo(base)]):
             h, m = map(int, hhmm.split(":"))
             cand = base.replace(hour=h, minute=m)
             if cand >= ahora + timedelta(minutes=5) and _separado(cand, tomados):
                 return cand
-        # ya pasaron los horarios de hoy: sale hoy mismo, para no recorrer el plan al día siguiente
-        return ahora + timedelta(minutes=10)
-    if fp:  # educativo de otro día (aprobado tarde): siguiente libre, sin quitarle su horario al de hoy
-        return siguiente_hueco(respetar_educativo=True)
-    return siguiente_hueco(respetar_educativo=True)
-
+        return hueco_en_el_dia(ahora, tomados, respetar_educativo=False)
+    return hueco_en_el_dia(ahora, tomados, respetar_educativo=True)
 
 def texto(dt: datetime) -> str:
     hoy = estado.ahora().date()
@@ -132,27 +153,11 @@ def _fecha(txt: str | None) -> datetime | None:
         return None
 
 
-def _hueco_en_su_dia(dt: datetime, tomados: list[datetime]) -> datetime | None:
-    """Hueco separado en el mismo día: primero después de su hora original, luego antes (sin adelantarla de más)."""
-    ahora = estado.ahora()
-    base = dt.replace(hour=0, minute=0, second=0, microsecond=0)
-    apartado = None if _educativo_resuelto(base.date().isoformat()) else _hora_educativo(base.date())
-    ocupados = list(tomados)
-    if apartado:
-        h, m = map(int, apartado.split(":"))
-        ocupados.append(base.replace(hour=h, minute=m))
-    horas = [base.replace(hour=int(x[:2]), minute=int(x[3:])) for x in _horas_dia(base)]
-    despues = sorted(c for c in horas if c >= dt)
-    antes = sorted((c for c in horas if c < dt), reverse=True)
-    for cand in despues + antes:
-        if cand >= ahora + timedelta(minutes=5) and _separado(cand, ocupados):
-            return cand
-    return None
-
 
 def redistribuir() -> list[tuple[str, str, datetime]]:
-    """Separa lo programado que quedó encimado (menos de SEPARACION entre sí). No mueve lo que Beto fijó (hora pedida
-    por mensaje, pieza externa con hora elegida), los educativos ni lo que ya estaba bien separado (AG02).
+    """Cada ronda: (1) lo programado para un día posterior al de su aprobación (regla anterior al 17 dic) se trae a hoy;
+    (2) lo encimado (menos de SEPARACION) se separa dentro de su mismo día, nunca a otro. No mueve lo que Beto fijó
+    (hora pedida por mensaje, pieza externa con hora elegida), los educativos ni lo que ya estaba bien separado.
     Devuelve [(pid, título, nueva hora)]."""
     ahora = estado.ahora()
     pend = estado.pendientes()
@@ -170,25 +175,52 @@ def redistribuir() -> list[tuple[str, str, datetime]]:
             continue
         pub = d.get("publicacion") or {}
         fijo = d.get("hora_fija") or pub.get("fecha_plan") or pub.get("programar_para") or dt < ahora + timedelta(minutes=5)
-        (tomados.append(dt) if fijo else movibles.append((dt, k)))
-    # Paso 1: las que ya están separadas de todo lo demás se quedan donde están
-    encimadas = []
-    for dt, k in sorted(movibles):
-        otros = tomados + [x for x, j in movibles if j != k]
-        if _separado(dt, otros):
-            tomados.append(dt)
-        else:
-            encimadas.append((dt, k))
-    # Paso 2: la primera de cada grupo encimado conserva su hora; las demás buscan hueco en su día
-    cambios = []
-    for dt, k in encimadas:
-        if _separado(dt, tomados):
+        if fijo:
             tomados.append(dt)
             continue
-        nuevo = _hueco_en_su_dia(dt, tomados) or \
-            siguiente_hueco(desde=max(ahora, dt.replace(hour=0, minute=0) + timedelta(days=1)),
-                            respetar_educativo=True, tomados=tomados)
+        aprobado = _fecha(d.get("aprobado_en")) or _fecha(d.get("creado")) or ahora
+        tarde = dt.date() > max(aprobado.date(), ahora.date())  # quedó para después del día en que se aprobó
+        movibles.append((dt, k, tarde))
+    cambios = []
+
+    actuales_k = {k: dt for dt, k, _ in movibles}  # hora vigente de cada pieza movible
+
+    def distancia(x, k):
+        otros = tomados + [t for j, t in actuales_k.items() if j != k]
+        del_dia = [t for t in otros if t.date() == x.date()]
+        return min((abs(x - t) for t in del_dia), default=timedelta(days=1))
+
+    def mover(k, nuevo, actual):
+        # Solo se mueve si de verdad cambia y queda mejor separada de TODAS las demás (AG02: evitaba vaivenes,
+        # intercambios de hora entre piezas y avisos cada ronda)
+        if nuevo == actual or (nuevo.date() == actual.date() and distancia(nuevo, k) <= distancia(actual, k)):
+            tomados.append(actual)
+            return
+        actuales_k[k] = nuevo
         tomados.append(nuevo)
         estado.actualizar_pendiente(k, programado_para=nuevo.isoformat(timespec="minutes"))
         cambios.append((k, (pend[k].get("publicacion") or {}).get("titulo_interno") or k, nuevo))
+
+    a_tiempo = [(dt, k) for dt, k, tarde in movibles if not tarde]
+    def lejos(dt, otros):
+        return all(abs(dt - t) >= ENCIMADO for t in otros)
+
+    # Paso 1: las que no chocan con nada se quedan donde están
+    encimadas = []
+    for dt, k in sorted(a_tiempo):
+        otros = tomados + [x for x, j in a_tiempo if j != k]
+        if lejos(dt, otros):
+            tomados.append(dt)
+        else:
+            encimadas.append((dt, k))
+    # Paso 2: la primera de cada grupo encimado conserva su hora; las demás se reparten en su mismo día
+    for dt, k in encimadas:
+        if lejos(dt, tomados):
+            tomados.append(dt)
+        else:
+            mover(k, hueco_en_el_dia(dt, tomados, despues_de=dt), dt)
+    # Paso 3: las que quedaron para otro día se traen a hoy, repartidas
+    for dt, k, tarde in sorted(movibles):
+        if tarde:
+            mover(k, hueco_en_el_dia(ahora, tomados), dt)
     return cambios

@@ -1004,9 +1004,10 @@ def _atender_una(a: dict) -> None:
                         cuando = f
                 except ValueError:
                     pass
-            estado.actualizar_pendiente(a["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"))
-            telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, el siguiente horario libre "
-                                       "del día, separado de las demás publicaciones.")
+            estado.actualizar_pendiente(a["id"], estado="programado", programado_para=cuando.isoformat(timespec="minutes"),
+                                        aprobado_en=estado.ahora().isoformat(timespec="minutes"))
+            telegram.cerrar_ficha(mid, f"📅 Aprobado. Se publica {horarios.texto(cuando)}, repartido en el día con las "
+                                       "demás publicaciones.")
             telegram.preguntar(f"¿Lo quieres antes? «{pub.get('titulo_interno', a['id'])}»",
                                [("⚡ Publicar ahora", f"ya|{a['id']}")])
             _guardar_en_repo()
