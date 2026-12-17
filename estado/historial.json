@@ -915,6 +915,23 @@
       "ig_media_id": "18390325183234122",
       "permalink": "https://www.instagram.com/p/DhDQJLvid6J/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261217-090733",
+      "fecha": "2026-12-17T13:01-06:00",
+      "tipo": "cambio",
+      "tema": "rmf 2026",
+      "titulo": "Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripción al RFC por oficina virtual y diésel",
+      "fuentes": [
+        {
+          "nombre": "DOF, 17/12/2026 — Quinta Resolución de Modificaciones a la RMF 2026",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807946&fecha=17/12/2026"
+        }
+      ],
+      "ig_media_id": "18401060608163784",
+      "permalink": "https://www.instagram.com/p/DhD4cGFo7tP/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18149702395519274"
     }
   ],
   "fuentes_vistas": [
@@ -1063,7 +1080,8 @@
     "investigación antimonopolio",
     "cómo descargar tu constancia de situación fiscal",
     "publicidad afore consar",
-    "iva retorno virtual"
+    "iva retorno virtual",
+    "rmf 2026"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
