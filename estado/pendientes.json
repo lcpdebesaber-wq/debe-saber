@@ -5993,7 +5993,7 @@
   },
   "20261217-065534": {
     "creado": "2026-12-17T06:56-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1290,
     "publicacion": {
       "titulo_interno": "SCJN: Acuerdo General 17/2026-LAG sobre IVA y retorno virtual (en vigor 18/12/2026)",
@@ -6139,6 +6139,191 @@
         "01 · ¿Qué cambió? · Desde el 18 de diciembre de 2026 está en vigor el Acuerdo General 17/2026-LAG de la SCJN. Da seguimiento a un criterio sobre la retención del IVA en el retorno virtual.\nAplica al caso de maquiladoras e IMMEX. · Tradúcelo · IMMEX: programa para producir en México con insumos importados de forma temporal y exportar el producto.",
         "Acuerdo de la SCJN en vigor el 18 de diciembre: aplica un criterio sobre el IVA en el retorno virtual de maquiladoras e IMMEX. · DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN, IVA y retorno virtual de mercancías"
       ]
+    },
+    "candidato": {
+      "id": "drva06eb2a91dbc",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 17 de diciembre de 2026, 06:30",
+      "fecha": "17/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807985&fecha=17/12/2026",
+      "texto_archivo": "estado/pdfs/drva06eb2a91dbc.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-17-0630-revision.md)"
+    }
+  },
+  "20261217-065534r0707": {
+    "creado": "2026-12-17T07:08-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1300,
+    "publicacion": {
+      "titulo_interno": "SCJN: Acuerdo General 17/2026-LAG sobre IVA y retorno virtual (en vigor 18/12/2026)",
+      "tema": "iva retorno virtual",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Ordena aplicar un criterio de la SCJN en maquiladoras/IMMEX; no pide trámite a quien empieza.",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "La SCJN ordena cómo aplicar el **IVA** en retorno virtual",
+          "subtitulo": "No es un impuesto nuevo: es un acuerdo que ordena aplicar un criterio.",
+          "cifra": "18",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es?",
+          "texto": "Es el **Acuerdo General 17/2026-LAG** de la Suprema Corte de Justicia de la Nación (SCJN).\nTrata sobre el IVA y el retorno virtual de mercancías.\nSe publicó en el DOF el 17 de diciembre de 2026."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De qué trata?",
+          "texto": "El acuerdo da seguimiento a un criterio de la **Contradicción de criterios 8/2025**.\nEse criterio habla de la retención del IVA en operaciones de retorno virtual."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿A quién aplica?",
+          "texto": "El criterio se refiere al caso de **maquiladoras e IMMEX**.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "IMMEX: programa para producir en México con insumos importados de forma temporal y exportar el producto."
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "¿Desde cuándo y qué no es?",
+          "texto": "Está en vigor desde el **18 de diciembre de 2026**.\nNo es un impuesto nuevo: el acuerdo ordena aplicar ese criterio."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Acuerdo de la SCJN en vigor el 18 de diciembre: aplica un criterio sobre el IVA en el retorno virtual de maquiladoras e IMMEX.",
+          "fuente": "DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN, IVA y retorno virtual de mercancías"
+        }
+      ],
+      "caption": "La Suprema Corte publicó un acuerdo sobre el IVA en el retorno virtual de mercancías.\n\nSe trata del Acuerdo General 17/2026-LAG, que ordena aplicar un criterio de la Contradicción de criterios 8/2025.\nEse criterio habla de maquiladoras, IMMEX y la retención del IVA en operaciones de retorno virtual.\nEntra en vigor el 18 de diciembre de 2026.\nNo es un impuesto nuevo: es la forma de aplicar un criterio ya resuelto.\n\n📌 Fuente: DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN. https://dof.gob.mx/nota_detalle.php?codigo=5807985&fecha=17/12/2026\n\n💬 ¿Sabías qué es el retorno virtual de mercancías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#IVA",
+        "#SCJN",
+        "#DOF",
+        "#IMMEX",
+        "#Fiscal",
+        "#Derecho",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN, IVA y retorno virtual de mercancías",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807985&fecha=17/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El acuerdo entra en vigor el 18 de diciembre de 2026",
+          "respaldo": "En vigor el 18 de diciembre de 2026."
+        },
+        {
+          "afirmacion": "Es el Acuerdo General 17/2026-LAG de la SCJN sobre IVA y retorno virtual de mercancías",
+          "respaldo": "Acuerdo General 17/2026-LAG de la Suprema Corte de Justicia de la Nación, sobre IVA y retorno virtual de mercancías."
+        },
+        {
+          "afirmacion": "Da seguimiento a un criterio sobre maquiladoras/IMMEX y retención del IVA en retorno virtual",
+          "respaldo": "seguimiento al criterio de la Contradicción de criterios 8/2025, maquiladoras/IMMEX y retención del IVA en operaciones de retorno virtual"
+        },
+        {
+          "afirmacion": "No es un impuesto nuevo",
+          "respaldo": "No es un impuesto nuevo; ordena la aplicación de ese criterio."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "Carrusel ampliado de 3 a 6 slides por indicación del revisor, usando solo los datos ya verificados del borrador (nombre del acuerdo, publicación en el DOF el 17/12/2026, vigencia el 18/12/2026, Contradicción de criterios 8/2025, maquiladoras/IMMEX, retención del IVA en retorno virtual y que no es un impuesto nuevo). No se agregaron datos nuevos: la fuente no detalla el contenido del criterio de la Contradicción 8/2025, a quién obliga exactamente el acuerdo ni qué se debe hacer con la retención del IVA, ni qué es en concreto el retorno virtual; por eso no se explican esos puntos y más láminas no implican más detalle técnico. Conviene revisar el texto completo en el DOF (código 5807985) por si se desea profundizar. La definición de IMMEX en el recuadro «Tradúcelo» es explicación general, no viene de la fuente; confirmar. El título de la nota es «Revisión fiscal — 17 de diciembre de 2026, 06:30»; se usó el nombre del acuerdo como título oficial abreviado. La fuente menciona «guardada en Drive ese día»; es dato interno y no se usó. No se usó la fecha de resolución (7/12/2026) en los slides.",
+      "pregunta_cierre": "¿Sabías qué es el retorno virtual de mercancías?",
+      "sello_fuente": "DOF · 17 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "17/12/2026",
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Ordena aplicar un criterio de la SCJN en maquiladoras/IMMEX; no pide trámite a quien empieza.). Si no te sirve, 🗑 Descartar."
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "deslizar",
+        "ciclo": 1
+      },
+      "textos_alt": [
+        "La SCJN ordena cómo aplicar el IVA en retorno virtual · No es un impuesto nuevo: es un acuerdo que ordena aplicar un criterio. · 18 · de diciembre",
+        "01 · ¿Qué es? · Es el Acuerdo General 17/2026-LAG de la Suprema Corte de Justicia de la Nación (SCJN).\nTrata sobre el IVA y el retorno virtual de mercancías.\nSe publicó en el DOF el 17 de diciembre de 2026.",
+        "02 · ¿De qué trata? · El acuerdo da seguimiento a un criterio de la Contradicción de criterios 8/2025.\nEse criterio habla de la retención del IVA en operaciones de retorno virtual.",
+        "03 · ¿A quién aplica? · El criterio se refiere al caso de maquiladoras e IMMEX. · Tradúcelo · IMMEX: programa para producir en México con insumos importados de forma temporal y exportar el producto.",
+        "04 · ¿Desde cuándo y qué no es? · Está en vigor desde el 18 de diciembre de 2026.\nNo es un impuesto nuevo: el acuerdo ordena aplicar ese criterio.",
+        "Acuerdo de la SCJN en vigor el 18 de diciembre: aplica un criterio sobre el IVA en el retorno virtual de maquiladoras e IMMEX. · DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN, IVA y retorno virtual de mercancías"
+      ],
+      "caption_final": "La Suprema Corte publicó un acuerdo sobre el IVA en el retorno virtual de mercancías.\n\nSe trata del Acuerdo General 17/2026-LAG, que ordena aplicar un criterio de la Contradicción de criterios 8/2025.\nEse criterio habla de maquiladoras, IMMEX y la retención del IVA en operaciones de retorno virtual.\nEntra en vigor el 18 de diciembre de 2026.\nNo es un impuesto nuevo: es la forma de aplicar un criterio ya resuelto.\n\n📌 Fuente: DOF, 17/12/2026 — Acuerdo General 17/2026-LAG de la SCJN. https://dof.gob.mx/nota_detalle.php?codigo=5807985&fecha=17/12/2026\n\n💬 ¿Sabías qué es el retorno virtual de mercancías? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #IVA #SCJN #DOF #IMMEX #Fiscal #Derecho #DebeSaber",
+      "id": "20261217-065534r0707",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "17 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "guion_video": [
+        {
+          "texto": "¿Maquilas o usas *IMMEX*? Esto te interesa.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Es un acuerdo de la *SCJN* sobre el IVA.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "Trata del *retorno virtual* de mercancías.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Sigue la *Contradicción 8/2025* sobre retención del IVA.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a *maquiladoras e IMMEX*.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "*IMMEX*: programa para producir en México con insumos importados temporalmente.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Desde el *18 de diciembre de 2026* está en vigor.",
+          "etiqueta": "DESDE",
+          "voz": ""
+        },
+        {
+          "texto": "No es un *impuesto nuevo*: ordena aplicar un criterio.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4"
     },
     "candidato": {
       "id": "drva06eb2a91dbc",
