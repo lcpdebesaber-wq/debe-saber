@@ -1,35 +1,5 @@
 [
   {
-    "t": "2026-12-09T07:35-06:00",
-    "d": "bot",
-    "x": "El borrador 20261209-072825 ya estaba en estado «publicado»."
-  },
-  {
-    "t": "2026-12-09T07:36-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-09T07:36-06:00",
-    "d": "tú",
-    "x": "pub 20261209-073350"
-  },
-  {
-    "t": "2026-12-09T07:36-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-09T07:36-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de promulgación)»"
-  },
-  {
-    "t": "2026-12-09T07:36-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
     "t": "2026-12-09T07:36-06:00",
     "d": "tú",
     "x": "ya 20261209-073350"
@@ -1998,5 +1968,35 @@
     "t": "2026-12-18T06:42-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, casas de bolsa y ahorro y crédito popular — DOF 18/12/2026»"
+  },
+  {
+    "t": "2026-12-18T06:45-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-18T06:45-06:00",
+    "d": "tú",
+    "x": "tts 20261218-063757"
+  },
+  {
+    "t": "2026-12-18T06:45-06:00",
+    "d": "bot",
+    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261218-063451»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
+  },
+  {
+    "t": "2026-12-18T06:45-06:00",
+    "d": "tú",
+    "x": "reh 20261218-063451 Continua"
+  },
+  {
+    "t": "2026-12-18T06:47-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-18T06:47-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-18-0630-revision.md))"
   }
 ]

@@ -6351,7 +6351,7 @@
   },
   "20261218-063451": {
     "creado": "2026-12-18T06:36-06:00",
-    "estado": "esperando",
+    "estado": "rehecho",
     "mensaje_id": 1429,
     "publicacion": {
       "titulo_interno": "DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 (en vigor 19/12/2026)",
@@ -6776,5 +6776,206 @@
     "programado_para": "2026-12-18T11:00-06:00",
     "aprobado_en": "2026-12-18T06:41-06:00",
     "publicado_en": "2026-12-18T06:42-06:00"
+  },
+  "20261218-063451r0646": {
+    "creado": "2026-12-18T06:47-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1460,
+    "publicacion": {
+      "titulo_interno": "DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 (en vigor 19/12/2026)",
+      "tema": "días inhábiles 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ya hay calendario de días inhábiles para **2027**",
+          "subtitulo": "Define qué días no cuentan para plazos ni trámites con la autoridad que lo emitió",
+          "cifra": "19",
+          "unidad": "dic 2026: en vigor"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **calendario oficial**: la lista de días de 2027 en que se suspenden labores y no se cuentan como hábiles.\nSe publicó el 18 de diciembre de 2026 en el Diario Oficial de la Federación (DOF), el medio donde el gobierno da a conocer sus avisos.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Día inhábil: día que no cuenta para los plazos de un trámite ante la autoridad. Si un plazo corre, ese día no se suma."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Las autoridades avisan con anticipación qué días **no corren plazos**. Por eso, hacia el cierre de cada año se publican calendarios como este para el año siguiente.\nAsí, todos conocen la lista de 2027 desde diciembre de 2026."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "19 dic",
+          "unidad": "de 2026",
+          "texto": "Desde esta fecha ya rige el calendario que fija los días de 2027 en que se suspenden labores y que no cuentan como hábiles."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "A quien tiene trámites o plazos abiertos ante la autoridad que publicó el calendario",
+            "A negocios y despachos que cuentan fechas límite: un día inhábil no suma al plazo",
+            "A estudiantes de contaduría, derecho y administración: es un ejemplo real de cómo se cuentan los plazos",
+            "Si vas empezando: no te pide registrar ni presentar nada"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Lo que sigue es leer la lista completa en el DOF y ubicar qué días de 2027 quedan marcados.\nTambién sirve identificar ante qué autoridad corren tus plazos, porque cada una publica su propio calendario.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Un calendario aplica a la autoridad que lo publica. El de una dependencia no siempre vale para otra."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Ya está publicado el calendario oficial de días inhábiles de 2027: indica cuándo no corren plazos con la autoridad que lo emitió.",
+          "fuente": "Diario Oficial de la Federación (DOF), 18 de diciembre de 2026. Calendario de días inhábiles y suspensión de labores para 2027."
+        }
+      ],
+      "caption": "Ya se publicó el calendario de días inhábiles para 2027.\n\nSe publicó en el DOF el 18 de diciembre de 2026.\nEs la lista de días de 2027 en que se suspenden labores.\nUn día inhábil no cuenta para los plazos de un trámite.\nEntró en vigor el 19 de diciembre de 2026.\nCada autoridad publica su propio calendario: revisa el documento original.\n\n📌 Fuente: DOF, 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808144&fecha=18/12/2026\n\n💬 ¿Sabes ante qué autoridad corren los plazos de tu trámite? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#DOF",
+        "#DiasInhabiles",
+        "#Calendario2027",
+        "#Derecho",
+        "#Administracion",
+        "#Tramites",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808144&fecha=18/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Calendario de días inhábiles y suspensión de labores para 2027, publicado en el DOF el 18 de diciembre de 2026",
+          "respaldo": "Nota de Beto (código DOF 5808144, 18/12/2026). No se pudo abrir la URL oficial."
+        },
+        {
+          "afirmacion": "En vigor el 19 de diciembre de 2026",
+          "respaldo": "Nota de Beto: «En vigor el 19 de diciembre de 2026». No verificado en el texto del DOF."
+        },
+        {
+          "afirmacion": "En días inhábiles o de suspensión de labores no corren plazos ni vencen términos legales",
+          "respaldo": "Acuerdo del INEGI para 2027 (SIDOF 5801266): días de suspensión «durante los cuales no correrán plazos, ni vencerán términos legales». Se usa como explicación general de este tipo de calendarios."
+        },
+        {
+          "afirmacion": "Cada autoridad publica su propio calendario y estos se publican al cierre del año para el siguiente",
+          "respaldo": "Varios acuerdos en el buscador del DOF (dic 2026) de distintas dependencias sobre días inhábiles de 2027, y el acuerdo de Economía publicado el 18/12/2025 para 2026."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo leer la URL oficial (web_fetch devolvió url_not_allowed) y la búsqueda no localizó la nota 5808144. Por eso los slides se redactaron con la nota de Beto y con explicación general. Falta confirmar en el DOF: (1) quién emite el calendario y el nombre oficial exacto del documento (acuerdo, aviso, etc.); (2) la lista concreta de días inhábiles y de suspensión; (3) si aplica solo a actos, trámites y servicios de esa autoridad o también a su personal; (4) la fecha de entrada en vigor (19/12/2026, dato de Beto). Con esos datos se pueden añadir un slide de calendario y la fuente exacta. El título de la fuente es una descripción basada en la nota de Beto, no un título verificado. Los slides no nombran a la autoridad emisora ni listan días porque no se pudieron verificar. Indicación del revisor: «Continua». No pedía un cambio concreto, así que el contenido se conserva sin modificaciones.",
+      "pregunta_cierre": "¿Sabes ante qué autoridad corren los plazos de tu trámite?",
+      "sello_fuente": "DOF · 18 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es un calendario informativo; no pide registro ni trámite nuevo.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "18/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es un calendario informativo; no pide registro ni trámite nuevo). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "deslizar",
+        "ciclo": 1
+      },
+      "textos_alt": [
+        "Ya hay calendario de días inhábiles para 2027 · Define qué días no cuentan para plazos ni trámites con la autoridad que lo emitió · 19 · dic 2026: en vigor",
+        "01 · ¿Qué es y quién lo emite? · Es un calendario oficial: la lista de días de 2027 en que se suspenden labores y no se cuentan como hábiles.\nSe publicó el 18 de diciembre de 2026 en el Diario Oficial de la Federación (DOF), el medio donde el gobierno da a conocer sus avisos. · Tradúcelo · Día inhábil: día que no cuenta para los plazos de un trámite ante la autoridad. Si un plazo corre, ese día no se suma.",
+        "02 · ¿De dónde viene? · Las autoridades avisan con anticipación qué días no corren plazos. Por eso, hacia el cierre de cada año se publican calendarios como este para el año siguiente.\nAsí, todos conocen la lista de 2027 desde diciembre de 2026.",
+        "Entra en vigor · 19 dic · de 2026 · Desde esta fecha ya rige el calendario que fija los días de 2027 en que se suspenden labores y que no cuentan como hábiles.",
+        "¿A quién le afecta? · A quien tiene trámites o plazos abiertos ante la autoridad que publicó el calendario · A negocios y despachos que cuentan fechas límite: un día inhábil no suma al plazo · A estudiantes de contaduría, derecho y administración: es un ejemplo real de cómo se cuentan los plazos · Si vas empezando: no te pide registrar ni presentar nada",
+        "03 · ¿Qué conviene vigilar? · Lo que sigue es leer la lista completa en el DOF y ubicar qué días de 2027 quedan marcados.\nTambién sirve identificar ante qué autoridad corren tus plazos, porque cada una publica su propio calendario. · Ojo · Un calendario aplica a la autoridad que lo publica. El de una dependencia no siempre vale para otra.",
+        "Ya está publicado el calendario oficial de días inhábiles de 2027: indica cuándo no corren plazos con la autoridad que lo emitió. · Diario Oficial de la Federación (DOF), 18 de diciembre de 2026. Calendario de días inhábiles y suspensión de labores para 2027."
+      ],
+      "caption_final": "Ya se publicó el calendario de días inhábiles para 2027.\n\nSe publicó en el DOF el 18 de diciembre de 2026.\nEs la lista de días de 2027 en que se suspenden labores.\nUn día inhábil no cuenta para los plazos de un trámite.\nEntró en vigor el 19 de diciembre de 2026.\nCada autoridad publica su propio calendario: revisa el documento original.\n\n📌 Fuente: DOF, 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808144&fecha=18/12/2026\n\n💬 ¿Sabes ante qué autoridad corren los plazos de tu trámite? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DOF #DiasInhabiles #Calendario2027 #Derecho #Administracion #Tramites #DebeSaber",
+      "id": "20261218-063451r0646",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "18 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "guion_video": [
+        {
+          "texto": "¿Sabes qué *días* no cuentan?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Ya está publicado el calendario de días inhábiles de *2027*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Día inhábil: no *suma* a un plazo ante la autoridad.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Fue publicado en el *DOF* el 18 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "DOF: *Diario Oficial*, donde el gobierno da a conocer sus avisos.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Las autoridades avisan con anticipación qué días *no corren* plazos.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Un calendario aplica a la autoridad que lo publica.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Si vas empezando: no te pide registrar ni presentar nada.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos* para estar al día.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4"
+    },
+    "candidato": {
+      "id": "drv83f6563171a1",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Centro Federal de Conciliación y Registro Laboral: días inhábiles 2027",
+      "fecha": "18/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808144&fecha=18/12/2026",
+      "texto_archivo": "estado/pdfs/drv83f6563171a1.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-18-0630-revision.md)"
+    }
   }
 }
