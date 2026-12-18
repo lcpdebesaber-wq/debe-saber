@@ -6140,7 +6140,7 @@
   },
   "20261217-160156": {
     "creado": "2026-12-17T16:03-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1404,
     "publicacion": {
       "titulo_interno": "Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)",
@@ -6346,6 +6346,7 @@
       "razon": "noticia de tu carpeta (2026-12-17-1530-revision.md)"
     },
     "programado_para": "2026-12-17T21:00-06:00",
-    "aprobado_en": "2026-12-17T16:06-06:00"
+    "aprobado_en": "2026-12-17T16:06-06:00",
+    "publicado_en": "2026-12-17T21:02-06:00"
   }
 }

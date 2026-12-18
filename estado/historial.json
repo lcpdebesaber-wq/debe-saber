@@ -1006,6 +1006,23 @@
       "permalink": "https://www.instagram.com/p/DhEhmNQniru/",
       "fuente_comentada": true,
       "ig_reel_id": "18105382070420945"
+    },
+    {
+      "id": "20261217-160156",
+      "fecha": "2026-12-17T21:02-06:00",
+      "tipo": "cambio",
+      "tema": "política monetaria banxico",
+      "titulo": "Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "Banxico, 17/12/2026 — Anuncio de Política Monetaria (Comunicado de Prensa)",
+          "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf"
+        }
+      ],
+      "ig_media_id": "18141559390710374",
+      "permalink": "https://www.instagram.com/p/DhEvbw_jnGP/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17895975150456567"
     }
   ],
   "fuentes_vistas": [
@@ -1162,7 +1179,8 @@
     "buen fin 2026",
     "cobrar en tu cuenta personal sin estar dado de alta",
     "atención sat vacaciones",
-    "evaluación gafi"
+    "evaluación gafi",
+    "política monetaria banxico"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
