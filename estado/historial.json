@@ -989,6 +989,23 @@
       "permalink": "https://www.instagram.com/p/DhETyq2iWG6/",
       "fuente_comentada": true,
       "ig_reel_id": "18105220253556940"
+    },
+    {
+      "id": "20261217-103043r1101",
+      "fecha": "2026-12-17T19:01-06:00",
+      "tipo": "cambio",
+      "tema": "evaluación gafi",
+      "titulo": "SHCP Comunicado 106: México concluye favorablemente la Evaluación Mutua del GAFI (versión En corto)",
+      "fuentes": [
+        {
+          "nombre": "SHCP, 17/12/2026 — Comunicado No. 106: México concluye favorablemente la Evaluación Mutua del GAFI y reafirma su compromiso contra el lavado de dinero",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-106-mexico-concluye-favorablemente-la-evaluacion-mutua-del-gafi-y-reafirma-su-compromiso-contra-el-lavado-de-dinero"
+        }
+      ],
+      "ig_media_id": "18120128870033016",
+      "permalink": "https://www.instagram.com/p/DhEhmNQniru/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18105382070420945"
     }
   ],
   "fuentes_vistas": [
@@ -1144,7 +1161,8 @@
     "rmf 2026",
     "buen fin 2026",
     "cobrar en tu cuenta personal sin estar dado de alta",
-    "atención sat vacaciones"
+    "atención sat vacaciones",
+    "evaluación gafi"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
