@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-17",
-    "id": "msgbatch_01CEpyuL19x9ENPi7WMg8v9j",
-    "estado": "recogido",
+    "fecha": "2026-12-18",
+    "id": "msgbatch_01BGRaYNZXqsS4QY8Vd7rMxo",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "error",
-        "tema": "cobrar en tu cuenta personal sin estar dado de alta",
-        "fecha": "2026-12-17"
+        "tipo": "caso",
+        "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
+        "fecha": "2026-12-18"
       }
     }
   },
