@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-09T12:07-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · PASO"
-  },
-  {
-    "t": "2026-12-09T12:49-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-09T12:49-06:00",
     "d": "tú",
     "x": "pub 20261209-120605"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-18T11:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 (en vigor 19/12/2026)»"
+  },
+  {
+    "t": "2026-12-18T12:03-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-18T12:03-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CASO"
   }
 ]

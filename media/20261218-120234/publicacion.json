@@ -1,0 +1,161 @@
+{
+  "titulo_interno": "En 30 segundos: hago diseño o fotos por mi cuenta, ¿qué régimen me toca? (RESICO, RFC y factura)",
+  "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Hago diseño o fotos: ¿qué **régimen** me toca?",
+      "subtitulo": "En 30 segundos: lo básico para empezar sin enredarte"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué te toca, en general?",
+      "texto": "Quien cobra por diseñar o fotografiar por su cuenta suele ser persona física con actividad empresarial o profesional.\nSi tus ingresos anuales no pasan de 3.5 millones de pesos, el **RESICO** es una opción prevista en la ley.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RESICO: régimen con tasas de 1% a 2.5% sobre lo que cobras. Ilustrativo: $20,000 al mes a 1% son $200 de impuesto."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué va primero?",
+      "texto": "Inscribirte en el **RFC**, que es tu registro ante el SAT, y dar factura electrónica por lo que cobras.\nEn RESICO el pago es mensual, a más tardar el día 17 del mes siguiente.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Factura electrónica (CFDI): el comprobante digital de cada cobro que haces."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Cuál es el error más común?",
+      "texto": "Empezar a cobrar **sin registro ni factura**, o mezclar el dinero personal con el del trabajo.\nLuego cuesta reconstruir qué cobraste, cuándo y a quién.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Cuentas separadas: una para lo personal y otra para lo que cobras por tu trabajo."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Tu actividad y tus ingresos definen tu régimen. RFC y factura son el primer paso; tu caso lo afina un contador.",
+      "fuente": "Ley del ISR, art. 113-E, y Código Fiscal de la Federación, arts. 27 y 29 (texto vigente, Cámara de Diputados)"
+    }
+  ],
+  "caption": "¿Haces diseño o fotos por tu cuenta y nadie te explicó lo fiscal? Empieza por aquí.\n\nSi cobras por tu trabajo, la ley te ubica como persona física con actividad empresarial o profesional.\nUna opción prevista para ingresos de hasta 3.5 millones al año es el RESICO, con tasas de 1% a 2.5%.\nLo primero: tu RFC (registro ante el SAT) y dar factura electrónica por lo que cobras.\nEjemplo ilustrativo: cobrar $20,000 al mes con tasa de 1% da $200 de impuesto.\nTu situación particular se revisa con un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-E: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Código Fiscal de la Federación, arts. 27 y 29: https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n💬 ¿Ya facturas o todavía cobras sin RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#Fiscal",
+    "#RESICO",
+    "#EmprendeEnMexico",
+    "#Freelance",
+    "#Fotografia",
+    "#DisenoGrafico",
+    "#EducacionFiscal"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta, art. 113-E (Régimen Simplificado de Confianza, personas físicas)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "Código Fiscal de la Federación, arts. 27 (inscripción al RFC) y 29 (comprobantes fiscales digitales)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El RESICO para personas físicas aplica a quienes tienen ingresos anuales de hasta 3.5 millones de pesos",
+      "respaldo": "LISR art. 113-E: personas físicas con actividades empresariales, profesionales u otorgamiento de uso o goce de bienes, con ingresos que no excedan 3,500,000 pesos (por confirmar en texto vigente)"
+    },
+    {
+      "afirmacion": "Las tasas del RESICO van de 1% a 2.5% y 1% corresponde al primer tramo (ingresos mensuales de hasta 25,000 pesos)",
+      "respaldo": "LISR art. 113-E, tabla de tasas mensuales (por confirmar en texto vigente)"
+    },
+    {
+      "afirmacion": "El pago mensual se hace a más tardar el día 17 del mes siguiente",
+      "respaldo": "LISR art. 113-E: pagos mensuales a más tardar el día 17 del mes inmediato posterior (por confirmar en texto vigente)"
+    },
+    {
+      "afirmacion": "Hay que inscribirse en el RFC y emitir factura electrónica por los cobros",
+      "respaldo": "CFF art. 27 (inscripción al RFC) y art. 29 (comprobantes fiscales digitales por internet) (por confirmar en texto vigente)"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "IMPORTANTE: en esta sesión no hubo búsqueda web ni la respuesta anterior de investigación venía incluida (el bloque estaba vacío), así que NINGÚN dato quedó verificado contra la fuente; se redactó con conocimiento previo. Antes de aprobar, confirmar en LISR vigente a dic 2026: (1) tope de 3.5 millones y que no haya cambiado para 2026; (2) rango de tasas 1% a 2.5% y que el tramo de 1% llegue a 25,000 pesos mensuales (base del ejemplo de $20,000 = $200); (3) pago mensual a más tardar el día 17; (4) que el RESICO siga aplicando a actividades profesionales y empresariales como diseño y fotografía; (5) artículos 27 y 29 del CFF. Verificar también las exclusiones del RESICO (p. ej. socios o accionistas de ciertas sociedades) y valorar si conviene mencionarlas. Si algún dato no se confirma, retirarlo del slide 2, 3 y del caption. Los enlaces a diputados.gob.mx son los PDF generales de cada ley; sustituir por la liga del texto vigente si se prefiere.",
+  "pregunta_cierre": "¿Ya facturas o todavía cobras sin RFC?",
+  "sello_fuente": "LISR art. 113-E",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-18",
+  "caption_final": "¿Haces diseño o fotos por tu cuenta y nadie te explicó lo fiscal? Empieza por aquí.\n\nSi cobras por tu trabajo, la ley te ubica como persona física con actividad empresarial o profesional.\nUna opción prevista para ingresos de hasta 3.5 millones al año es el RESICO, con tasas de 1% a 2.5%.\nLo primero: tu RFC (registro ante el SAT) y dar factura electrónica por lo que cobras.\nEjemplo ilustrativo: cobrar $20,000 al mes con tasa de 1% da $200 de impuesto.\nTu situación particular se revisa con un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-E: https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Código Fiscal de la Federación, arts. 27 y 29: https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n💬 ¿Ya facturas o todavía cobras sin RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #Fiscal #RESICO #EmprendeEnMexico #Freelance #Fotografia #DisenoGrafico #EducacionFiscal",
+  "id": "20261218-120234",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#06",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "subir",
+    "ciclo": 0
+  },
+  "guion_video": [
+    {
+      "texto": "¿Cobras por diseñar y NO tienes *RFC*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Quien cobra por diseñar o fotografiar suele ser *persona física*.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Ingresos anuales de hasta *3.5 millones*: *RESICO* es una opción.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "RESICO: régimen con tasas de *1% a 2.5%* sobre lo que cobras.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Lo primero: el *RFC*, tu registro ante el SAT.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Después: da *factura electrónica* por cada cobro que hagas.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "RESICO: *pago mensual*, a más tardar el día 17 del mes siguiente.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Error común: cobrar *sin registro ni factura*.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y *síguenos*. Tu caso lo afina un contador.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Hago diseño o fotos: ¿qué régimen me toca? · En 30 segundos: lo básico para empezar sin enredarte",
+    "01 · ¿Qué te toca, en general? · Quien cobra por diseñar o fotografiar por su cuenta suele ser persona física con actividad empresarial o profesional.\nSi tus ingresos anuales no pasan de 3.5 millones de pesos, el RESICO es una opción prevista en la ley. · Tradúcelo · RESICO: régimen con tasas de 1% a 2.5% sobre lo que cobras. Ilustrativo: $20,000 al mes a 1% son $200 de impuesto.",
+    "02 · ¿Qué va primero? · Inscribirte en el RFC, que es tu registro ante el SAT, y dar factura electrónica por lo que cobras.\nEn RESICO el pago es mensual, a más tardar el día 17 del mes siguiente. · Tradúcelo · Factura electrónica (CFDI): el comprobante digital de cada cobro que haces.",
+    "03 · ¿Cuál es el error más común? · Empezar a cobrar sin registro ni factura, o mezclar el dinero personal con el del trabajo.\nLuego cuesta reconstruir qué cobraste, cuándo y a quién. · Tradúcelo · Cuentas separadas: una para lo personal y otra para lo que cobras por tu trabajo.",
+    "Tu actividad y tus ingresos definen tu régimen. RFC y factura son el primer paso; tu caso lo afina un contador. · Ley del ISR, art. 113-E, y Código Fiscal de la Federación, arts. 27 y 29 (texto vigente, Cámara de Diputados)"
+  ]
+}
