@@ -1,30 +1,5 @@
 [
   {
-    "t": "2026-12-09T07:34-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-09-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-09T07:35-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-09T07:35-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-09T07:35-06:00",
-    "d": "tú",
-    "x": "tts 20261209-072627"
-  },
-  {
-    "t": "2026-12-09T07:35-06:00",
-    "d": "tú",
-    "x": "reh 20261209-072825 Haz el video de nuevo, no explica nada"
-  },
-  {
     "t": "2026-12-09T07:35-06:00",
     "d": "bot",
     "x": "El borrador 20261209-072825 ya estaba en estado «publicado»."
@@ -1998,5 +1973,30 @@
     "t": "2026-12-18T06:41-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, casas de bolsa y ahorro y crédito popular — DOF 18/12/2026»"
+  },
+  {
+    "t": "2026-12-18T06:41-06:00",
+    "d": "bot",
+    "x": "🚀 Publicando ahora… te confirmo en un momento."
+  },
+  {
+    "t": "2026-12-18T06:41-06:00",
+    "d": "tú",
+    "x": "ya 20261218-063757"
+  },
+  {
+    "t": "2026-12-18T06:42-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-18T06:42-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-18T06:42-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, casas de bolsa y ahorro y crédito popular — DOF 18/12/2026»"
   }
 ]

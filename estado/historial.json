@@ -1023,6 +1023,31 @@
       "permalink": "https://www.instagram.com/p/DhEvbw_jnGP/",
       "fuente_comentada": true,
       "ig_reel_id": "17895975150456567"
+    },
+    {
+      "id": "20261218-063757",
+      "fecha": "2026-12-18T06:42-06:00",
+      "tipo": "cambio",
+      "tema": "conservación documental financiera",
+      "titulo": "Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, casas de bolsa y ahorro y crédito popular — DOF 18/12/2026",
+      "fuentes": [
+        {
+          "nombre": "DOF, 18/12/2026 — Instituciones de crédito, conservación documental (código 5808107)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808107&fecha=18/12/2026"
+        },
+        {
+          "nombre": "DOF, 18/12/2026 — Casas de bolsa, conservación documental (código 5808108)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808108&fecha=18/12/2026"
+        },
+        {
+          "nombre": "DOF, 18/12/2026 — Entidades de ahorro y crédito popular, conservación documental (código 5808109)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808109&fecha=18/12/2026"
+        }
+      ],
+      "ig_media_id": "18143043487634206",
+      "permalink": "https://www.instagram.com/p/DhFxy3DiU9D/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18172943530471214"
     }
   ],
   "fuentes_vistas": [
@@ -1182,7 +1207,8 @@
     "cobrar en tu cuenta personal sin estar dado de alta",
     "atención sat vacaciones",
     "evaluación gafi",
-    "política monetaria banxico"
+    "política monetaria banxico",
+    "conservación documental financiera"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

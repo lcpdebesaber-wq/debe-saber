@@ -6552,7 +6552,7 @@
   },
   "20261218-063757": {
     "creado": "2026-12-18T06:38-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1439,
     "publicacion": {
       "titulo_interno": "Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, casas de bolsa y ahorro y crédito popular — DOF 18/12/2026",
@@ -6774,6 +6774,7 @@
       "razon": "noticia de tu carpeta (2026-12-18-0630-revision.md)"
     },
     "programado_para": "2026-12-18T11:00-06:00",
-    "aprobado_en": "2026-12-18T06:41-06:00"
+    "aprobado_en": "2026-12-18T06:41-06:00",
+    "publicado_en": "2026-12-18T06:42-06:00"
   }
 }
