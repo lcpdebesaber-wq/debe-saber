@@ -6615,7 +6615,7 @@
   },
   "20261218-063451r0646": {
     "creado": "2026-12-18T06:47-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1460,
     "publicacion": {
       "titulo_interno": "DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 (en vigor 19/12/2026)",
@@ -6814,6 +6814,7 @@
       "razon": "noticia de tu carpeta (2026-12-18-0630-revision.md)"
     },
     "programado_para": "2026-12-18T11:00-06:00",
-    "aprobado_en": "2026-12-18T06:47-06:00"
+    "aprobado_en": "2026-12-18T06:47-06:00",
+    "publicado_en": "2026-12-18T11:01-06:00"
   }
 }
