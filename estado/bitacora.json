@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-10T07:23-06:00",
-    "d": "tú",
-    "x": "reh 20261210-072028"
-  },
-  {
-    "t": "2026-12-10T07:24-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-10T07:24-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-10T07:26-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Estoy rehaciendo el borrador con tus indicaciones; la nueva versión llega en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-10T07:26-06:00",
     "d": "tú",
     "x": "reh 20261210-072028r0723 Vuelve a hacer l noticia en en que cambio y a quien le afecta muestra una postura no te centres en los grupos que pones sin cambios la noticia puede afectar la inversión y eso"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-19T07:37-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del 1T2027 (Comunicado No. 108)»"
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "tú",
+    "x": "drvsi 3d3d6214c79a"
+  },
+  {
+    "t": "2026-12-19T07:39-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-19T07:39-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-19-0630-revision.md))"
   }
 ]

@@ -1,0 +1,183 @@
+{
+  "titulo_interno": "BORRADOR INCOMPLETO – DOF vespertino 18/dic/2026, código 5808219 (tema por confirmar, no aprobar sin completar)",
+  "tema": "dof 18 diciembre 2026",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Ya rige: nueva publicación del DOF del 18 de diciembre",
+      "subtitulo": "Entró en vigor el mismo día en que salió. Aquí te explicamos cómo leerla.",
+      "cifra": "18",
+      "unidad": "de diciembre"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es una publicación del **Diario Oficial de la Federación** (DOF), el medio donde el gobierno federal da a conocer leyes, acuerdos y resoluciones.\nSalió en la edición vespertina del 18 de diciembre de 2026, con el código 5808219.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Edición vespertina: la edición de la tarde. El DOF puede publicar más de una edición el mismo día."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "Cada texto del DOF lo emite una autoridad y suele responder a una reforma, un criterio o una situación previa.\nPara saber cuál es el origen de esta nota, lo más seguro es leer su texto completo en el sitio oficial.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "El código 5808219 es el número con el que el DOF identifica esta nota. Sirve para encontrarla rápido."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "18",
+      "unidad": "de dic",
+      "texto": "Rige desde el día de su publicación: no hay periodo de espera antes de que empiece a valer."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien ya tiene un negocio: debe revisar el texto oficial para saber si lo alcanza",
+        "Estudiantes de contaduría, derecho y administración: es material para seguir de cerca",
+        "Si vas empezando: lee la nota original antes de sacar conclusiones",
+        "Contadores y abogados: pueden confirmar el alcance exacto del texto"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Como ya está en vigor, lo primero es abrir la nota en el sitio del **DOF** con el código 5808219.\nAhí verás quién la firma, qué dice y a quién se dirige. Un contador o abogado puede confirmar cómo aplica a cada caso.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Esta lámina explica cómo leer la nota. El contenido preciso está en el documento oficial."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El DOF del 18 de diciembre de 2026 (vespertina) trae una publicación que ya está en vigor. Léela en la fuente.",
+      "fuente": "Diario Oficial de la Federación, edición vespertina del 18 de diciembre de 2026, nota 5808219."
+    }
+  ],
+  "caption": "Ya está en vigor: hay una nueva publicación en el DOF del 18 de diciembre.\n\nSalió en la edición vespertina del Diario Oficial de la Federación.\nSu código es 5808219.\nEmpezó a regir el mismo día en que se publicó.\nLo más seguro es leer el texto completo en la fuente oficial.\n\n📌 Fuente: Diario Oficial de la Federación, edición vespertina del 18/12/2026. https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026\n\n💬 ¿Ya sabes dónde consultar el DOF para leer las normas tú mismo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSHCP",
+    "#DOF",
+    "#Contabilidad",
+    "#Fiscal",
+    "#DiarioOficial",
+    "#Mexico",
+    "#Derecho",
+    "#Administracion",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 18/12/2026 (edición vespertina) — nota código 5808219",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Publicada en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808219",
+      "respaldo": "Nota de Beto: «Publicado en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808219». No pude abrir la nota oficial."
+    },
+    {
+      "afirmacion": "En vigor el día de su publicación (18 de diciembre de 2026)",
+      "respaldo": "Nota de Beto: «En vigor el día de su publicación». No se contrastó con el texto oficial."
+    },
+    {
+      "afirmacion": "El DOF publica leyes, decretos, reglamentos, acuerdos, circulares y otros actos de los Poderes de la Federación",
+      "respaldo": "Descripción del DOF en el portal sidof.segob.gob.mx (resultado de búsqueda)."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "NO APROBAR TAL CUAL. No pude leer la nota oficial: web_fetch rechazó la URL del DOF (url_not_allowed) y las pruebas con sidof y la versión popup también fallaron por el límite de uso de la herramienta. Tampoco apareció en las búsquedas ningún título para el código 5808219. Por eso no sé qué documento es, quién lo emite, qué cambia ni a quién aplica. Para no inventar, el carrusel solo usa lo que dice Beto (fecha, edición vespertina, código, vigencia el mismo día) y explicaciones generales del DOF. Faltan por completar con el texto oficial: título del documento, emisor, antecedente, el «antes/ahora», los perfiles afectados y la acción. Las láminas 02 y 05 son genéricas a propósito. Cuando se conozca el tema, hay que reescribir portada, láminas 01 a 03, lista, «tema», caption, hashtags, pregunta_cierre y sello_fuente. No hay respaldo para decir que la nota es fiscal, laboral o contable. Los hashtags #Fiscal y #Contabilidad responden a la línea editorial de la cuenta, no al contenido de la nota; ajústalos al tema real.",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "No se pudo leer el documento; no hay acción verificada para quien empieza.",
+  "pregunta_cierre": "¿Ya sabes dónde consultar el DOF para leer las normas tú mismo?",
+  "sello_fuente": "DOF · 18 dic 2026",
+  "tipo": "cambio",
+  "origen": "SHCP",
+  "fecha_fuente": "19/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (No se pudo leer el documento; no hay acción verificada para quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Ya está en vigor: hay una nueva publicación en el DOF del 18 de diciembre.\n\nSalió en la edición vespertina del Diario Oficial de la Federación.\nSu código es 5808219.\nEmpezó a regir el mismo día en que se publicó.\nLo más seguro es leer el texto completo en la fuente oficial.\n\n📌 Fuente: Diario Oficial de la Federación, edición vespertina del 18/12/2026. https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026\n\n💬 ¿Ya sabes dónde consultar el DOF para leer las normas tú mismo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #DOF #Contabilidad #Fiscal #DiarioOficial #Mexico #Derecho #Administracion #DebeSaber",
+  "id": "20261219-073828",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SHCP",
+    "num": "19 dic",
+    "hashtag": "#DebeSaberSHCP"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "subir",
+    "ciclo": 0
+  },
+  "guion_video": [
+    {
+      "texto": "¿Te perdiste la *nueva publicación* del DOF?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Es del *DOF*: el Diario Oficial de la Federación.",
+      "etiqueta": "QUÉ ES",
+      "voz": ""
+    },
+    {
+      "texto": "Vespertina: *edición de la tarde*. El DOF puede sacar varias al día.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Su número de identificación es *5808219*. Sirve para encontrarla rápido.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "*Ya rige* desde su publicación: no hay periodo de espera.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Quien ya tiene un negocio debe *revisar* el texto oficial.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Si vas empezando, lee la nota *original* antes de sacar conclusiones.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Abre la nota en el sitio del *DOF* con el código 5808219.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos para más novedades explicadas.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Ya rige: nueva publicación del DOF del 18 de diciembre · Entró en vigor el mismo día en que salió. Aquí te explicamos cómo leerla. · 18 · de diciembre",
+    "01 · ¿Qué es y quién lo emite? · Es una publicación del Diario Oficial de la Federación (DOF), el medio donde el gobierno federal da a conocer leyes, acuerdos y resoluciones.\nSalió en la edición vespertina del 18 de diciembre de 2026, con el código 5808219. · Tradúcelo · Edición vespertina: la edición de la tarde. El DOF puede publicar más de una edición el mismo día.",
+    "02 · ¿De dónde viene? · Cada texto del DOF lo emite una autoridad y suele responder a una reforma, un criterio o una situación previa.\nPara saber cuál es el origen de esta nota, lo más seguro es leer su texto completo en el sitio oficial. · Ojo · El código 5808219 es el número con el que el DOF identifica esta nota. Sirve para encontrarla rápido.",
+    "Entra en vigor · 18 · de dic · Rige desde el día de su publicación: no hay periodo de espera antes de que empiece a valer.",
+    "¿A quién le afecta? · Quien ya tiene un negocio: debe revisar el texto oficial para saber si lo alcanza · Estudiantes de contaduría, derecho y administración: es material para seguir de cerca · Si vas empezando: lee la nota original antes de sacar conclusiones · Contadores y abogados: pueden confirmar el alcance exacto del texto",
+    "03 · ¿Qué conviene vigilar? · Como ya está en vigor, lo primero es abrir la nota en el sitio del DOF con el código 5808219.\nAhí verás quién la firma, qué dice y a quién se dirige. Un contador o abogado puede confirmar cómo aplica a cada caso. · Ojo · Esta lámina explica cómo leer la nota. El contenido preciso está en el documento oficial.",
+    "El DOF del 18 de diciembre de 2026 (vespertina) trae una publicación que ya está en vigor. Léela en la fuente. · Diario Oficial de la Federación, edición vespertina del 18 de diciembre de 2026, nota 5808219."
+  ]
+}

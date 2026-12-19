@@ -1130,6 +1130,7 @@
     "drv2d1afa55a79c",
     "drv3498034b88dc",
     "drv39bc93ce2daa",
+    "drv3d3d6214c79a",
     "drv3e7741aa9bd9",
     "drv465e0379c890",
     "drv47169b8e941f",
@@ -1270,6 +1271,7 @@
     "dof:5807985",
     "dof:5808109",
     "dof:5808144",
+    "dof:5808219",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
@@ -1345,7 +1347,8 @@
     "centro federal de conciliacion y registro laboral dias inhabiles 2027",
     "cnbv paquete de conservacion documental",
     "sat shcp nota informativa 41 certeza juridica y fiscal",
-    "shcp comunicado no 108 plan anual de financiamiento 2027"
+    "shcp comunicado no 108 plan anual de financiamiento 2027",
+    "shcp acuerdo ramos 28 y 33 para 2027"
   ],
   "vistos_sembrados": true
 }
