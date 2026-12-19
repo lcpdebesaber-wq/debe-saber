@@ -1,0 +1,202 @@
+{
+  "titulo_interno": "SAT y Hacienda refrendan no retroactividad de criterios en auditorías (comunicado 067-2026, 18/12/2026)",
+  "tema": "no retroactividad en auditorías",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Auditorías del SAT: sus criterios no van hacia atrás",
+      "subtitulo": "Hacienda y SAT lo reiteraron el 18 de diciembre de 2026. Te explicamos qué significa."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es un **comunicado** de prensa: un aviso oficial, no una ley nueva. Lo emiten la Secretaría de Hacienda y el SAT, y lo publicó el SAT en su sitio el 18 de diciembre de 2026 (número 067-2026).",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Comunicado: mensaje oficial que informa o recuerda algo ya definido en otra norma."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "Se apoya en un acuerdo de Hacienda publicado en el DOF (el diario donde el gobierno publica sus normas) el 4 de mayo de 2026. Además, el SAT dice que desde octubre de 2025 trabaja en unificar sus criterios de revisión.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Retroactividad: aplicar hoy una regla nueva a hechos que ocurrieron antes de que existiera."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué cambia?",
+      "texto": "No nace ninguna obligación nueva. Se reitera lo que dice el acuerdo de mayo: al auditar, el SAT **no aplica hacia atrás** sus criterios de revisión y respeta los plazos de caducidad (el tiempo límite que tiene para revisar).",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "El acuerdo es de carácter orientador: no limita las facultades que la ley ya da a las autoridades fiscales."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien invierte en México, nacional o extranjero: el mensaje busca darle previsibilidad.",
+        "Contribuyentes que sean revisados: el acuerdo habla de las auditorías del SAT.",
+        "Quien estudia contaduría o derecho: es un caso claro de cómo opera la no retroactividad.",
+        "Si vas empezando: no te pide nada. Es información sobre cómo revisa el SAT."
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "04",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Lee el texto del acuerdo en el DOF del 4 de mayo de 2026, donde está la regla completa. Cada revisión concreta se rige por la ley fiscal aplicable; para un caso real, lo habitual es acudir con un contador o abogado.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "El acuerdo también busca, por regla general, una sola revisión integral por ejercicio y por contribuyente."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El SAT reiteró que sus auditorías no aplican criterios de revisión de forma retroactiva. No hay trámite nuevo.",
+      "fuente": "SAT y Hacienda, 18/12/2026: comunicado 067-2026 «Hacienda y SAT refrendan certeza jurídica y fiscal…». Antecedente: DOF, 04/05/2026."
+    }
+  ],
+  "caption": "Las auditorías del SAT no deben aplicar sus criterios de revisión hacia atrás.\n\nEl 18 de diciembre de 2026, Hacienda y el SAT lo reiteraron en un comunicado dirigido a quienes invierten en México.\n\nSe apoya en un acuerdo publicado en el DOF el 4 de mayo de 2026.\n\nNo crea obligaciones nuevas: recuerda una regla sobre cómo se hacen las revisiones.\n\nSi vas empezando, no te pide ningún trámite. Es para entender cómo revisa la autoridad.\n\n📌 Fuente: SAT, comunicado 067-2026, «Hacienda y SAT refrendan certeza jurídica y fiscal a los inversionistas nacionales y extranjeros» — https://www.gob.mx/sat/prensa/hacienda-y-sat-refrendan-certeza-juridica-y-fiscal-a-los-inversionistas-nacionales-y-extranjeros?idiom=es\n\n💬 ¿Ya sabes qué es una auditoría del SAT y cómo empieza? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Fiscal",
+    "#Auditoria",
+    "#CertezaJuridica",
+    "#Impuestos",
+    "#Contaduria",
+    "#Derecho",
+    "#Mexico"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, 18/12/2026 — Comunicado 067-2026: Hacienda y SAT refrendan certeza jurídica y fiscal a los inversionistas nacionales y extranjeros",
+      "url": "https://www.gob.mx/sat/prensa/hacienda-y-sat-refrendan-certeza-juridica-y-fiscal-a-los-inversionistas-nacionales-y-extranjeros?idiom=es"
+    },
+    {
+      "nombre": "DOF, 04/05/2026 — Acuerdo por el que se emiten criterios generales y lineamientos operativos de carácter orientador para el fomento a la inversión productiva y el cumplimiento fiscal",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786601&fecha=04%2F05%2F2026"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Comunicado de Hacienda y SAT, 18 de diciembre de 2026, número 067-2026",
+      "respaldo": "Archivo de prensa SAT: «Comunicado SAT 067-2026… 18 de diciembre de 2026 Fecha de publicación»"
+    },
+    {
+      "afirmacion": "Se apoya en el acuerdo publicado en el DOF el 4 de mayo de 2026",
+      "respaldo": "Comunicado: «el acuerdo publicado en el Diario Oficial de la Federación el 4 de mayo de 2026…»"
+    },
+    {
+      "afirmacion": "Las auditorías no aplican criterios de revisión de forma retroactiva y se respetan los plazos de caducidad",
+      "respaldo": "DOF 04/05/2026, Primero: «Las auditorías observarán el principio de no retroactividad… respeto a los plazos de caducidad»"
+    },
+    {
+      "afirmacion": "Desde octubre de 2025 el SAT trabaja en homologar criterios de fiscalización",
+      "respaldo": "Comunicado: «Desde octubre de 2025, el SAT ha implementado acciones para homologar los criterios de fiscalización»"
+    },
+    {
+      "afirmacion": "El acuerdo es orientador y no limita facultades de las autoridades",
+      "respaldo": "DOF 04/05/2026: criterios de carácter orientador y programático, «en ningún caso constituyen limitación, renuncia o modificación» de facultades"
+    },
+    {
+      "afirmacion": "Por regla general, una sola revisión integral por ejercicio y por contribuyente",
+      "respaldo": "DOF 04/05/2026, Primero: «por regla general, se realice una sola revisión integral por ejercicio fiscal y por persona contribuyente»"
+    },
+    {
+      "afirmacion": "El mensaje busca previsibilidad para inversión nacional y extranjera",
+      "respaldo": "Comunicado: refrenda certeza jurídica y fiscal para favorecer la inversión nacional y extranjera de largo plazo"
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "web_fetch no pudo abrir la URL con ?idiom=es (url_not_accessible). El texto del comunicado se verificó con el resultado de búsqueda de la misma página en gob.mx (sin el parámetro idiom) y con el DOF del 04/05/2026 (nota 5786601). El comunicado es breve: no trae medidas nuevas ni fecha de vigencia, por eso la lámina 03 se presenta como «no cambia ninguna obligación». La frase «no crea obligaciones nuevas» y la definición de comunicado son explicación general del editor. El perfil de quien estudia contaduría o derecho es enfoque didáctico, no dato de la fuente. Revisar que el comunicado no haya sido actualizado.",
+  "pregunta_cierre": "¿Ya sabes qué es una auditoría del SAT y cómo empieza?",
+  "sello_fuente": "SAT · 18 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Es un comunicado informativo; no crea trámites ni obligaciones nuevas.",
+  "tipo": "cambio",
+  "origen": "SAT/SHCP",
+  "fecha_fuente": "19/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Es un comunicado informativo; no crea trámites ni obligaciones nuevas). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Las auditorías del SAT no deben aplicar sus criterios de revisión hacia atrás.\n\nEl 18 de diciembre de 2026, Hacienda y el SAT lo reiteraron en un comunicado dirigido a quienes invierten en México.\n\nSe apoya en un acuerdo publicado en el DOF el 4 de mayo de 2026.\n\nNo crea obligaciones nuevas: recuerda una regla sobre cómo se hacen las revisiones.\n\nSi vas empezando, no te pide ningún trámite. Es para entender cómo revisa la autoridad.\n\n📌 Fuente: SAT, comunicado 067-2026, «Hacienda y SAT refrendan certeza jurídica y fiscal a los inversionistas nacionales y extranjeros» — https://www.gob.mx/sat/prensa/hacienda-y-sat-refrendan-certeza-juridica-y-fiscal-a-los-inversionistas-nacionales-y-extranjeros?idiom=es\n\n💬 ¿Ya sabes qué es una auditoría del SAT y cómo empieza? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fiscal #Auditoria #CertezaJuridica #Impuestos #Contaduria #Derecho #Mexico",
+  "id": "20261219-073243",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "19 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "deslizar",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Sabes cómo te *revisa* el SAT?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Hacienda y el SAT *reiteraron* esto el 18 de diciembre de 2026.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Es un *comunicado*: aviso oficial, no una ley nueva.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "No hay obligación nueva: el SAT *no aplica* hacia atrás sus criterios.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "*Retroactividad*: aplicar una regla nueva a hechos anteriores.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "El acuerdo es *orientador*: no limita lo que la ley ya permite.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Aplica a quien el SAT *audite* o *invierta* en México.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Busca el *acuerdo* del 4 de mayo de 2026 en el DOF.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y *síguenos*.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Auditorías del SAT: sus criterios no van hacia atrás · Hacienda y SAT lo reiteraron el 18 de diciembre de 2026. Te explicamos qué significa.",
+    "01 · ¿Qué es y quién lo emite? · Es un comunicado de prensa: un aviso oficial, no una ley nueva. Lo emiten la Secretaría de Hacienda y el SAT, y lo publicó el SAT en su sitio el 18 de diciembre de 2026 (número 067-2026). · Tradúcelo · Comunicado: mensaje oficial que informa o recuerda algo ya definido en otra norma.",
+    "02 · ¿De dónde viene? · Se apoya en un acuerdo de Hacienda publicado en el DOF (el diario donde el gobierno publica sus normas) el 4 de mayo de 2026. Además, el SAT dice que desde octubre de 2025 trabaja en unificar sus criterios de revisión. · Tradúcelo · Retroactividad: aplicar hoy una regla nueva a hechos que ocurrieron antes de que existiera.",
+    "03 · ¿Qué cambia? · No nace ninguna obligación nueva. Se reitera lo que dice el acuerdo de mayo: al auditar, el SAT no aplica hacia atrás sus criterios de revisión y respeta los plazos de caducidad (el tiempo límite que tiene para revisar). · Ojo · El acuerdo es de carácter orientador: no limita las facultades que la ley ya da a las autoridades fiscales.",
+    "¿A quién le afecta? · Quien invierte en México, nacional o extranjero: el mensaje busca darle previsibilidad. · Contribuyentes que sean revisados: el acuerdo habla de las auditorías del SAT. · Quien estudia contaduría o derecho: es un caso claro de cómo opera la no retroactividad. · Si vas empezando: no te pide nada. Es información sobre cómo revisa el SAT.",
+    "04 · ¿Qué conviene vigilar? · Lee el texto del acuerdo en el DOF del 4 de mayo de 2026, donde está la regla completa. Cada revisión concreta se rige por la ley fiscal aplicable; para un caso real, lo habitual es acudir con un contador o abogado. · Ojo · El acuerdo también busca, por regla general, una sola revisión integral por ejercicio y por contribuyente.",
+    "El SAT reiteró que sus auditorías no aplican criterios de revisión de forma retroactiva. No hay trámite nuevo. · SAT y Hacienda, 18/12/2026: comunicado 067-2026 «Hacienda y SAT refrendan certeza jurídica y fiscal…». Antecedente: DOF, 04/05/2026."
+  ]
+}
