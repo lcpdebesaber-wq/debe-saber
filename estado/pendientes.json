@@ -7849,5 +7849,203 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
     }
+  },
+  "20261219-074813": {
+    "creado": "2026-12-19T07:50-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1546,
+    "publicacion": {
+      "titulo_interno": "DOF 18/12/2026 (vespertina, código 5808217): publicación que entra en vigor el 16 de junio de 2027. BORRADOR SIN TEMA CONFIRMADO",
+      "tema": "dof 18 dic 2026",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Una publicación del DOF empezará a regir el **16 de junio**",
+          "subtitulo": "Salió el 18 de diciembre de 2026 y rige 180 días naturales después",
+          "cifra": "16",
+          "unidad": "de junio de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es una publicación del **Diario Oficial de la Federación** (DOF), el medio donde el gobierno federal da a conocer de forma oficial sus leyes, decretos y acuerdos.\nSalió en la edición vespertina del 18 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Edición vespertina: la del turno de la tarde. El DOF puede sacar más de una edición el mismo día."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Lo que se publica en el DOF queda como versión oficial, y desde ese día empieza a correr el tiempo para que aplique.\nAquí el reloj arrancó el **18 de diciembre de 2026**. En el DOF la nota lleva el código 5808217.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Publicar no es lo mismo que entrar en vigor: son dos fechas distintas."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "16",
+          "unidad": "de junio 2027",
+          "texto": "Rige a los **180 días naturales** de su publicación. Naturales: se cuentan todos los días del calendario, incluso fines de semana y festivos."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien empieza un negocio: el texto oficial dice a quién alcanza; ahí se confirma si le toca",
+            "Personas y empresas a las que el texto sí aplique: tienen unos seis meses antes de que rija",
+            "Estudiantes de contaduría, derecho y administración: es un texto vigente para conocer",
+            "Contadores y abogados: son quienes aterrizan el texto a cada caso concreto"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "La fecha que marca el calendario es el **16 de junio de 2027**. Mientras llega, la referencia es el texto publicado en el DOF, que es la fuente oficial.\nPara saber cómo aplica a cada caso, lo indicado es acudir a un profesional.",
+          "recuadro_titulo": "Antes del",
+          "recuadro": "16 de junio de 2027: fecha en que el texto empieza a regir, según los 180 días naturales."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El DOF publicó el 18 de diciembre de 2026 un texto que empezará a regir el 16 de junio de 2027.",
+          "fuente": "Diario Oficial de la Federación (DOF), edición vespertina del 18 de diciembre de 2026, nota código 5808217."
+        }
+      ],
+      "caption": "El 16 de junio de 2027 empieza a regir una publicación del DOF.\n\nSalió en la edición vespertina del 18 de diciembre de 2026.\nRige a los 180 días naturales de su publicación.\nNaturales quiere decir que cuentan todos los días del calendario.\nPublicar y entrar en vigor son dos fechas distintas.\nEl texto oficial es la referencia para saber a quién alcanza.\n\n📌 Fuente: Diario Oficial de la Federación, 18/12/2026, nota código 5808217. https://dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026\n\n💬 ¿Ya consultas el DOF para enterarte de lo que afecta a tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#DiarioOficial",
+        "#NovedadesFiscales",
+        "#Derecho",
+        "#Administración",
+        "#México",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 18/12/2026 — nota código 5808217 (edición vespertina). Título oficial por confirmar",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Se publicó en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808217",
+          "respaldo": "Nota de Beto: «Publicado en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808217». No pude leer la nota oficial."
+        },
+        {
+          "afirmacion": "Entra en vigor a los 180 días naturales de su publicación, el 16 de junio de 2027",
+          "respaldo": "Nota de Beto: «En vigor a los 180 días naturales de su publicación, el 16 de junio de 2027». Recalculé la fecha: 18/12/2026 + 180 días = 16/06/2027."
+        },
+        {
+          "afirmacion": "Definición de DOF, edición vespertina y días naturales",
+          "respaldo": "Conocimiento general, no tomado de la nota. La descripción del DOF coincide con la que da el propio sitio SIDOF (medio de publicación de leyes, decretos, acuerdos y otros actos)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "NO APROBAR TAL CUAL. web_fetch bloqueó la URL oficial del DOF y su versión SIDOF, y la búsqueda no devolvió la nota 5808217. No pude leer el título, el tipo de documento (decreto, acuerdo, resolución…), quién lo emite, el tema ni a quién aplica. Por eso las láminas 2, 3, 5 y 6 son genéricas y solo usan los datos de Beto (fecha de publicación, edición, código y entrada en vigor el 16/06/2027, que sí verifiqué con el cálculo de 180 días). Falta: título oficial, dependencia emisora, antecedente y qué cambia (antes/ahora), sujetos afectados y si hay acción para quien empieza. Con eso hay que reescribir el titular, el caption, «fuentes», «pregunta_cierre» y las láminas 2 a 6. Revisar también si los 180 días se cuentan desde el día de publicación o desde el siguiente; solo se tomó la fecha final de Beto.",
+      "pregunta_cierre": "¿Ya consultas el DOF para enterarte de lo que afecta a tu negocio?",
+      "sello_fuente": "DOF · 18 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Sin contenido confirmado no hay acción verificable; la vigencia es hasta el 16/06/2027.",
+      "tipo": "cambio",
+      "origen": "Decreto",
+      "fecha_fuente": "19/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Sin contenido confirmado no hay acción verificable; la vigencia es hasta el 16/06/2027). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "El 16 de junio de 2027 empieza a regir una publicación del DOF.\n\nSalió en la edición vespertina del 18 de diciembre de 2026.\nRige a los 180 días naturales de su publicación.\nNaturales quiere decir que cuentan todos los días del calendario.\nPublicar y entrar en vigor son dos fechas distintas.\nEl texto oficial es la referencia para saber a quién alcanza.\n\n📌 Fuente: Diario Oficial de la Federación, 18/12/2026, nota código 5808217. https://dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026\n\n💬 ¿Ya consultas el DOF para enterarte de lo que afecta a tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DiarioOficial #NovedadesFiscales #Derecho #Administración #México #DebeSaber",
+      "id": "20261219-074813",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "19 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "pop",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Empiezas un negocio? Revisa *esta fecha*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "El *DOF* publicó un texto oficial el *18 de diciembre de 2026*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "DOF: *Diario Oficial de la Federación*, medio oficial del gobierno.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "*Publicar* no es lo mismo que *entrar en vigor*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Rige a los *180 días naturales* de su publicación.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Naturales: se cuentan todos los días, incluso fines de semana y festivos.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Entra en vigor el *16 de junio de 2027*.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Quien empieza un negocio: el texto dice a *quién alcanza*.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos*.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Una publicación del DOF empezará a regir el 16 de junio · Salió el 18 de diciembre de 2026 y rige 180 días naturales después · 16 · de junio de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es una publicación del Diario Oficial de la Federación (DOF), el medio donde el gobierno federal da a conocer de forma oficial sus leyes, decretos y acuerdos.\nSalió en la edición vespertina del 18 de diciembre de 2026. · Tradúcelo · Edición vespertina: la del turno de la tarde. El DOF puede sacar más de una edición el mismo día.",
+        "02 · ¿De dónde viene? · Lo que se publica en el DOF queda como versión oficial, y desde ese día empieza a correr el tiempo para que aplique.\nAquí el reloj arrancó el 18 de diciembre de 2026. En el DOF la nota lleva el código 5808217. · Ojo · Publicar no es lo mismo que entrar en vigor: son dos fechas distintas.",
+        "Entra en vigor · 16 · de junio 2027 · Rige a los 180 días naturales de su publicación. Naturales: se cuentan todos los días del calendario, incluso fines de semana y festivos.",
+        "¿A quién le afecta? · Quien empieza un negocio: el texto oficial dice a quién alcanza; ahí se confirma si le toca · Personas y empresas a las que el texto sí aplique: tienen unos seis meses antes de que rija · Estudiantes de contaduría, derecho y administración: es un texto vigente para conocer · Contadores y abogados: son quienes aterrizan el texto a cada caso concreto",
+        "03 · ¿Qué conviene vigilar? · La fecha que marca el calendario es el 16 de junio de 2027. Mientras llega, la referencia es el texto publicado en el DOF, que es la fuente oficial.\nPara saber cómo aplica a cada caso, lo indicado es acudir a un profesional. · Antes del · 16 de junio de 2027: fecha en que el texto empieza a regir, según los 180 días naturales.",
+        "El DOF publicó el 18 de diciembre de 2026 un texto que empezará a regir el 16 de junio de 2027. · Diario Oficial de la Federación (DOF), edición vespertina del 18 de diciembre de 2026, nota código 5808217."
+      ]
+    },
+    "candidato": {
+      "id": "drv4da2b944fb79",
+      "origen": "Decreto",
+      "organismo": "",
+      "titulo": "Decreto: Ley Federal del Derecho de Autor, proveedores de Internet",
+      "fecha": "19/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026",
+      "texto_archivo": "estado/pdfs/drv4da2b944fb79.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
+    }
   }
 }
