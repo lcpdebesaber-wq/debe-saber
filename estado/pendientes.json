@@ -6856,7 +6856,7 @@
   },
   "20261219-073632": {
     "creado": "2026-12-19T07:37-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1501,
     "publicacion": {
       "titulo_interno": "SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del 1T2027 (Comunicado No. 108)",
@@ -7082,7 +7082,8 @@
       "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
     },
     "programado_para": "2026-12-19T15:00-06:00",
-    "aprobado_en": "2026-12-19T07:37-06:00"
+    "aprobado_en": "2026-12-19T07:37-06:00",
+    "publicado_en": "2026-12-19T15:01-06:00"
   },
   "20261219-073828": {
     "creado": "2026-12-19T07:39-06:00",

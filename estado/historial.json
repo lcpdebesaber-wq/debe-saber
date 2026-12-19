@@ -1105,6 +1105,23 @@
       "permalink": "https://www.instagram.com/p/DhJB8k7CUn3/",
       "fuente_comentada": true,
       "ig_reel_id": "18071305994792795"
+    },
+    {
+      "id": "20261219-073632",
+      "fecha": "2026-12-19T15:01-06:00",
+      "tipo": "cambio",
+      "tema": "plan anual de financiamiento 2027",
+      "titulo": "SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del 1T2027 (Comunicado No. 108)",
+      "fuentes": [
+        {
+          "nombre": "SHCP, 18/12/2026 — Comunicado No. 108: Plan Anual de Financiamiento 2027 y Programa de Subastas de Valores Gubernamentales del 1T2027",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-108?idiom=es"
+        }
+      ],
+      "ig_media_id": "18176380891461425",
+      "permalink": "https://www.instagram.com/p/DhJPsTijaPv/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18106037048075995"
     }
   ],
   "fuentes_vistas": [
@@ -1272,7 +1289,8 @@
     "conservación documental financiera",
     "días inhábiles 2027",
     "cada mes si estás en RESICO",
-    "no retroactividad en auditorías"
+    "no retroactividad en auditorías",
+    "plan anual de financiamiento 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
