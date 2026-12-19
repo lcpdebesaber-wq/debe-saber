@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-11T08:12-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-11T08:12-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-11-0630-revision.md))"
-  },
-  {
     "t": "2026-12-11T08:25-06:00",
     "d": "bot",
     "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-19T11:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Checklist mensual para quien empieza en RESICO (personas físicas)»"
+  },
+  {
+    "t": "2026-12-19T11:14-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-19T11:14-06:00",
+    "d": "tú",
+    "x": "tts 20261219-083745"
   }
 ]
