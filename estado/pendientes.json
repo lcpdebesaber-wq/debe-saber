@@ -1,178 +1,4 @@
 {
-  "20261212-083537": {
-    "creado": "2026-12-12T08:36-06:00",
-    "estado": "publicado",
-    "mensaje_id": 1014,
-    "publicacion": {
-      "titulo_interno": "Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)",
-      "tema": "antes de vender tu primer producto",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "Checklist: antes de vender tu **primer producto**",
-          "subtitulo": "Los primeros pasos ante el SAT, explicados para quien empieza",
-          "cifra": "1 mes",
-          "unidad": "para inscribirte al RFC"
-        },
-        {
-          "layout": "lista",
-          "titulo": "Tu checklist de arranque",
-          "items": [
-            "Inscríbete en el RFC: el trámite es gratuito",
-            "Hazlo en el mes siguiente a iniciar actividades",
-            "Agenda tu cita en el portal del SAT",
-            "Si vas a facturar, el RFC va primero"
-          ]
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Por qué empezar por el RFC?",
-          "texto": "El **RFC** es tu alta ante el SAT. La ley lo exige a quien presenta declaraciones periódicas o debe expedir facturas electrónicas.\nEl trámite es gratuito y se presenta dentro del mes siguiente al día en que inicias actividades.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "RFC: la clave con la que el SAT te identifica como contribuyente. Es el primer registro de tu negocio."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "Antes de vender, el primer paso es tu **RFC**: es gratuito y tiene un plazo. Guarda esta publicación para tenerla a la mano.",
-          "fuente": "SAT, trámite «Realiza tu inscripción en el RFC persona física»; CFF, art. 27 (texto vigente, última reforma DOF 09-04-2026)"
-        }
-      ],
-      "caption": "¿Vas a vender tu primer producto? Empieza por aquí.\n\nAntes de vender, hay un primer paso ante el SAT: darte de alta en el RFC.\nEl RFC es tu registro como contribuyente. La ley lo pide a quien presenta declaraciones periódicas o debe expedir facturas electrónicas por su actividad.\nSegún el SAT, el trámite es gratuito y se presenta dentro del mes siguiente al día en que inicias actividades.\nLa cita se agenda en el portal del SAT.\nEn el checklist también va la e.firma (su primera obtención no tiene costo) y el Buzón Tributario.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» — https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberChecklist",
-        "#Contabilidad",
-        "#RFC",
-        "#Emprendedores",
-        "#PrimerosPasos",
-        "#Fiscal",
-        "#Checklist",
-        "#EducacionFiscal",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Código Fiscal de la Federación, art. 27 (texto vigente, última reforma DOF 09-04-2026) — Cámara de Diputados",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf"
-        },
-        {
-          "nombre": "SAT — Trámites del RFC: «Realiza tu inscripción en el RFC persona física»",
-          "url": "https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
-        },
-        {
-          "nombre": "SAT — Compilado de la Primera Modificación al Anexo 2 de la RMF 2026 (17/07/2026): fichas 1/CFF (inscripción en el RFC), e.firma y Buzón Tributario",
-          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_PrimeraModificacion_Anexo2_RMF2026-17072026.pdf"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "El RFC lo exige la ley a quien debe presentar declaraciones periódicas o expedir CFDI por su actividad",
-          "respaldo": "CFF art. 27, A, fracción I: personas físicas y morales obligadas si «Deban presentar declaraciones periódicas» o «Estén obligadas a expedir comprobantes fiscales digitales por Internet»."
-        },
-        {
-          "afirmacion": "La inscripción en el RFC de persona física es gratuita",
-          "respaldo": "Ficha SAT 82714, «Costo: Gratuito»; RMF 2026 Anexo 2, ficha 1/CFF: «Gratuito»."
-        },
-        {
-          "afirmacion": "Se presenta dentro del mes siguiente al día en que inicias actividades",
-          "respaldo": "Ficha SAT 82714: «Dentro del mes siguiente al día en que inicies tus actividades económicas…»; RMF 2026 Anexo 2, ficha 1/CFF: «Dentro del mes siguiente al día en que inicies operaciones o requieras tu clave en el RFC»."
-        },
-        {
-          "afirmacion": "La cita se agenda en el portal del SAT",
-          "respaldo": "RMF 2026 Anexo 2, ficha 1/CFF: «En las oficinas del SAT, previa cita registrada en el Portal del SAT: https://citas.sat.gob.mx/». Ficha SAT 82714: cita en portal del SAT, SAT Móvil o Portal GOB.MX."
-        },
-        {
-          "afirmacion": "La primera obtención de la e.firma es gratuita",
-          "respaldo": "RMF 2026 Anexo 2: trámite que «Te permite obtener tu certificado digital de e.firma por primera vez», costo «Gratuito»."
-        },
-        {
-          "afirmacion": "Existe el trámite para habilitar el Buzón Tributario en el portal del SAT",
-          "respaldo": "RMF 2026 Anexo 2: indica ingresar al Portal del SAT y oprimir el botón «Habilita o actualiza tu Buzón Tributario»."
-        }
-      ],
-      "confianza": "media",
-      "notas_para_revisor": "1) Se agotó el límite de consultas antes de abrir el texto completo de CFF y LISR. El art. 27 CFF se verificó con el extracto del PDF vigente (última reforma DOF 09-04-2026). Conviene confirmar el texto completo en diputados.gob.mx. 2) Por eso se dejaron fuera, a propósito, datos que no se pudieron verificar: requisitos de facturación (CFF 29 y 29-A), fundamento del Buzón Tributario (CFF 17-K), régimen fiscal (LISR, RESICO) e IMSS. Se puede hacer una segunda entrega con ellos. 3) La ficha SAT 82714 que se consultó es de wwwmat.sat.gob.mx (espejo del portal). Falta confirmar la URL pública en www.sat.gob.mx y que no haya cambiado. Los requisitos documentales de la ficha que aparecieron correspondían a «personas físicas sin obligaciones fiscales», así que no se incluyó ningún requisito de documentos. 4) El Buzón Tributario y la e.firma se respaldan solo con las fichas del Anexo 2 de la RMF 2026 (compilado de 17/07/2026). No se incluyó plazo ni artículo para el Buzón. 5) El layout «lista» sugiere un máximo de 4 elementos, pero la instrucción de la nota pedía 5 a 7 puntos de máx. 60 caracteres. Se usaron 6 y hay que revisar que el diseño los acomode. 6) La cifra de portada «1 mes» resume el plazo «dentro del mes siguiente» al inicio de actividades. Si se prefiere más precisión, se puede omitir la cifra. 7) La portada no lleva fecha ni etiqueta porque esos campos los pone el sistema («Checklist», «12 dic 2026»).",
-      "pregunta_cierre": "¿Ya tienes tu RFC o todavía vendes sin darte de alta?",
-      "sello_fuente": "CFF art. 27 y ficha SAT",
-      "tipo": "checklist",
-      "fecha_plan": "2026-12-12",
-      "caption_final": "¿Vas a vender tu primer producto? Empieza por aquí.\n\nAntes de vender, hay un primer paso ante el SAT: darte de alta en el RFC.\nEl RFC es tu registro como contribuyente. La ley lo pide a quien presenta declaraciones periódicas o debe expedir facturas electrónicas por su actividad.\nSegún el SAT, el trámite es gratuito y se presenta dentro del mes siguiente al día en que inicias actividades.\nLa cita se agenda en el portal del SAT.\nEn el checklist también va la e.firma (su primera obtención no tiene costo) y el Buzón Tributario.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf\n📌 Fuente: SAT, «Realiza tu inscripción en el RFC persona física» — https://wwwmat.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica\n\n💬 ¿Ya tienes tu RFC o todavía vendes sin darte de alta? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #Contabilidad #RFC #Emprendedores #PrimerosPasos #Fiscal #Checklist #EducacionFiscal #DebeSaber",
-      "id": "20261212-083537",
-      "portada": {
-        "clase": "checklist",
-        "tag": "Checklist",
-        "num": "#02",
-        "hashtag": "#DebeSaberChecklist"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg",
-        "04.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "oscuro",
-        "entrada": "deslizar",
-        "ciclo": 3
-      },
-      "guion_video": [
-        {
-          "texto": "¿Vendes y *NO* estás en el *SAT*?",
-          "etiqueta": "",
-          "voz": "¿Vendes y todavía no estás en el SAT? Aquí va lo primero que debes revisar."
-        },
-        {
-          "texto": "Tu primer paso es el *RFC*, tu alta ante el SAT.",
-          "etiqueta": "PASO 1",
-          "voz": "Antes de vender, tu primer paso es darte de alta en el RFC ante el SAT."
-        },
-        {
-          "texto": "La ley lo exige si *declaras* o *facturas*.",
-          "etiqueta": "CLAVE",
-          "voz": "La ley lo exige si presentas declaraciones periódicas o debes expedir facturas electrónicas."
-        },
-        {
-          "texto": "El trámite es *gratuito*.",
-          "etiqueta": "DATO",
-          "voz": "El trámite del RFC es gratuito, así que no tiene ningún costo darte de alta."
-        },
-        {
-          "texto": "Se presenta en *el mes siguiente* a iniciar actividades.",
-          "etiqueta": "PLAZO",
-          "voz": "Debes presentarlo dentro del mes siguiente al día en que inicias actividades."
-        },
-        {
-          "texto": "Si vas a facturar, el RFC va *primero*.",
-          "etiqueta": "OJO",
-          "voz": "Si vas a facturar, el RFC va primero, antes de tu primera factura."
-        },
-        {
-          "texto": "Después, agenda tu *cita* en el portal del *SAT*.",
-          "etiqueta": "PASO 2",
-          "voz": "Luego, agenda tu cita en el portal del SAT para hacer el trámite."
-        },
-        {
-          "texto": "RFC: la *clave* con la que el SAT te identifica.",
-          "etiqueta": "TRADÚCELO",
-          "voz": "Tradúcelo: el RFC es la clave con la que el SAT te identifica como contribuyente."
-        },
-        {
-          "texto": "Guárdalo y *síguenos* para la parte 2.",
-          "etiqueta": "LISTO",
-          "voz": "Guarda este video y síguenos para no perderte la parte dos."
-        }
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "Checklist: antes de vender tu primer producto · Los primeros pasos ante el SAT, explicados para quien empieza · 1 mes · para inscribirte al RFC",
-        "Tu checklist de arranque · Inscríbete en el RFC: el trámite es gratuito · Hazlo en el mes siguiente a iniciar actividades · Agenda tu cita en el portal del SAT · Si vas a facturar, el RFC va primero",
-        "01 · ¿Por qué empezar por el RFC? · El RFC es tu alta ante el SAT. La ley lo exige a quien presenta declaraciones periódicas o debe expedir facturas electrónicas.\nEl trámite es gratuito y se presenta dentro del mes siguiente al día en que inicias actividades. · Tradúcelo · RFC: la clave con la que el SAT te identifica como contribuyente. Es el primer registro de tu negocio.",
-        "Antes de vender, el primer paso es tu RFC: es gratuito y tiene un plazo. Guarda esta publicación para tenerla a la mano. · SAT, trámite «Realiza tu inscripción en el RFC persona física»; CFF, art. 27 (texto vigente, última reforma DOF 09-04-2026)"
-      ]
-    },
-    "candidato": null,
-    "programado_para": "2026-12-12T11:00-06:00"
-  },
   "20261213-084015": {
     "creado": "2026-12-13T08:41-06:00",
     "estado": "rehecho",
@@ -8047,5 +7873,178 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
     }
+  },
+  "20261219-083745": {
+    "creado": "2026-12-19T08:38-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1554,
+    "publicacion": {
+      "titulo_interno": "Checklist mensual para quien empieza en RESICO (personas físicas)",
+      "tema": "cada mes si estás en RESICO",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Checklist: cada mes si estás en **RESICO**",
+          "subtitulo": "Lo básico que revisa cada mes una persona física que apenas empieza en este régimen",
+          "cifra": "17",
+          "unidad": "de cada mes"
+        },
+        {
+          "layout": "lista",
+          "titulo": "Cada mes, revisa esto",
+          "items": [
+            "Emite factura por cada cobro del mes",
+            "Suma lo cobrado con factura, sin IVA",
+            "Ubica la tasa que marca la tabla mensual",
+            "Paga a más tardar el **día 17** del mes siguiente"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es lo más importante?",
+          "texto": "Cada mes calculas el ISR sobre lo que **cobraste** con factura, sin IVA y sin restar gastos. Pagas a más tardar el **día 17** del mes siguiente.\nOmitir tres o más pagos mensuales en un año, seguidos o no, saca a la persona del régimen.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "ISR es el impuesto sobre la renta. «Cobrado» es dinero que ya recibiste, no solo lo facturado."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Cada mes en RESICO: factura lo que cobras, calcula con la tabla y paga el **día 17**. Guarda esta publicación para repasarla.",
+          "fuente": "LISR, arts. 113-E, 113-G y 113-I (Cámara de Diputados), texto con última reforma DOF 13-11-2026"
+        }
+      ],
+      "caption": "Tu checklist de cada mes si estás en RESICO ✅\n\nEl pago mensual se presenta a más tardar el día 17 del mes siguiente.\nSe calcula sobre lo que cobraste con factura, sin IVA y sin restar gastos.\nTambién hay que guardar las facturas de tus gastos y mantener activos la e.firma y el Buzón Tributario.\nLa ley dice que omitir tres o más pagos mensuales en un año saca a la persona del régimen.\nEsto es solo un punto de partida: para tu caso concreto, lo ideal es platicarlo con un contador o contadora.\n\nGuarda esta publicación para tenerla a la mano cada mes. 🔖\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes activos tu e.firma y tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberChecklist",
+        "#RESICO",
+        "#Contabilidad",
+        "#Impuestos",
+        "#ISR",
+        "#Emprendedores",
+        "#PersonasFisicas",
+        "#EducacionFiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I (Cámara de Diputados, última reforma DOF 13-11-2026)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El pago mensual en RESICO se presenta a más tardar el día 17 del mes siguiente",
+          "respaldo": "LISR art. 113-E: «calcularán y pagarán el impuesto en forma mensual a más tardar el día 17 del mes inmediato posterior»; art. 113-G, fracc. VI, repite la obligación."
+        },
+        {
+          "afirmacion": "El cálculo parte de lo cobrado con factura, sin IVA y sin deducciones",
+          "respaldo": "LISR art. 113-E: ingresos amparados por CFDI «efectivamente cobrados, sin incluir el impuesto al valor agregado, y sin aplicar deducción alguna», según la tabla mensual."
+        },
+        {
+          "afirmacion": "Hay que emitir factura por los ingresos cobrados",
+          "respaldo": "LISR art. 113-G, fracc. III y V: contar con CFDI por la totalidad de ingresos efectivamente cobrados y expedirlos y entregarlos a los clientes."
+        },
+        {
+          "afirmacion": "Hay que guardar las facturas de los gastos",
+          "respaldo": "LISR art. 113-G, fracc. IV: obtener y conservar CFDI que amparen sus gastos e inversiones."
+        },
+        {
+          "afirmacion": "Se requiere e.firma y Buzón Tributario activo",
+          "respaldo": "LISR art. 113-G, fracc. II: contar con firma electrónica avanzada y buzón tributario activo."
+        },
+        {
+          "afirmacion": "Omitir tres o más pagos mensuales en un año saca a la persona del régimen",
+          "respaldo": "LISR art. 113-I: quienes omitan tres o más pagos mensuales en un año calendario, consecutivos o no, dejarán de tributar conforme a esta Sección."
+        },
+        {
+          "afirmacion": "La tabla mensual existe y se aplica sobre lo cobrado (sin citar tasas ni topes)",
+          "respaldo": "LISR art. 113-E incluye «TABLA MENSUAL» con tasas por monto de ingresos cobrados; el decreto DOF 13-11-2026 la reforma y entra en vigor el 1 de enero de 2027."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) El decreto DOF 13-11-2026 reforma el art. 113-E (límite de ingresos, tabla mensual) y el 113-F (tabla anual), y entra en vigor el 1 de enero de 2027. Por eso el checklist NO cita montos, límites ni tasas; solo dice que existe una tabla mensual. Si se quieren agregar cifras, hay que distinguir 2026 de 2027. 2) El slide «lista» lleva 6 puntos (el formato Checklist pide 5 a 7), pero la especificación general del layout dice máx. 4 elementos. Confirmar que el diseño admite 6 o recortar a 4. 3) No se pudo verificar en fuente oficial (se omitió): el IVA mensual del RESICO, el procedimiento y el prellenado de la declaración mensual en la RMF vigente, y posibles prórrogas del día 17 por el sexto dígito del RFC. 4) El texto vigente de la LISR en diputados.gob.mx ya muestra las reformas de 2026, que entran en vigor en 2027. Revisar al publicar que el enlace siga apuntando al texto consolidado. 5) La palabra «cobrado» en el recuadro es una explicación didáctica de «efectivamente cobrados».",
+      "pregunta_cierre": "¿Ya tienes activos tu e.firma y tu Buzón Tributario?",
+      "sello_fuente": "LISR arts. 113-E y 113-G",
+      "tipo": "checklist",
+      "fecha_plan": "2026-12-19",
+      "caption_final": "Tu checklist de cada mes si estás en RESICO ✅\n\nEl pago mensual se presenta a más tardar el día 17 del mes siguiente.\nSe calcula sobre lo que cobraste con factura, sin IVA y sin restar gastos.\nTambién hay que guardar las facturas de tus gastos y mantener activos la e.firma y el Buzón Tributario.\nLa ley dice que omitir tres o más pagos mensuales en un año saca a la persona del régimen.\nEsto es solo un punto de partida: para tu caso concreto, lo ideal es platicarlo con un contador o contadora.\n\nGuarda esta publicación para tenerla a la mano cada mes. 🔖\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes activos tu e.firma y tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #RESICO #Contabilidad #Impuestos #ISR #Emprendedores #PersonasFisicas #EducacionFiscal #DebeSaber",
+      "id": "20261219-083745",
+      "portada": {
+        "clase": "checklist",
+        "tag": "Checklist",
+        "num": "#03",
+        "hashtag": "#DebeSaberChecklist"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "subir",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "¿Estás en *RESICO*? Revisa esto *cada mes*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Emite factura por cada cobro del mes.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Suma lo cobrado con factura, sin IVA.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "Ubica la tasa que marca la tabla mensual.",
+          "etiqueta": "PASO 3",
+          "voz": ""
+        },
+        {
+          "texto": "Paga a más tardar el *día 17* del mes siguiente.",
+          "etiqueta": "PASO 4",
+          "voz": ""
+        },
+        {
+          "texto": "Sin restar gastos, el ISR va sobre lo *cobrado* con factura.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*Cobrado* es dinero ya recibido, no solo facturado.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Omitir *tres o más pagos* en un año saca del régimen.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para repasarlo cada mes.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Checklist: cada mes si estás en RESICO · Lo básico que revisa cada mes una persona física que apenas empieza en este régimen · 17 · de cada mes",
+        "Cada mes, revisa esto · Emite factura por cada cobro del mes · Suma lo cobrado con factura, sin IVA · Ubica la tasa que marca la tabla mensual · Paga a más tardar el día 17 del mes siguiente",
+        "01 · ¿Qué es lo más importante? · Cada mes calculas el ISR sobre lo que cobraste con factura, sin IVA y sin restar gastos. Pagas a más tardar el día 17 del mes siguiente.\nOmitir tres o más pagos mensuales en un año, seguidos o no, saca a la persona del régimen. · Tradúcelo · ISR es el impuesto sobre la renta. «Cobrado» es dinero que ya recibiste, no solo lo facturado.",
+        "Cada mes en RESICO: factura lo que cobras, calcula con la tabla y paga el día 17. Guarda esta publicación para repasarla. · LISR, arts. 113-E, 113-G y 113-I (Cámara de Diputados), texto con última reforma DOF 13-11-2026"
+      ]
+    },
+    "candidato": null
   }
 }

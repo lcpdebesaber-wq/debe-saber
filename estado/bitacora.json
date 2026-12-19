@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-10T12:48-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · ERROR"
-  },
-  {
-    "t": "2026-12-11T02:51-06:00",
-    "d": "bot",
-    "x": "⌛ El borrador 20261210-120938r1247 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
-  },
-  {
     "t": "2026-12-11T07:16-06:00",
     "d": "bot",
     "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-19T07:55-06:00",
     "d": "bot",
     "x": "🗑 Descartado. No se publicará."
+  },
+  {
+    "t": "2026-12-19T08:38-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-19T08:38-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CHECKLIST"
   }
 ]
