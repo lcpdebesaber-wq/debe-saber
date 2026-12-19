@@ -7026,5 +7026,233 @@
     },
     "programado_para": "2026-12-19T13:00-06:00",
     "aprobado_en": "2026-12-19T07:34-06:00"
+  },
+  "20261219-073632": {
+    "creado": "2026-12-19T07:37-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1501,
+    "publicacion": {
+      "titulo_interno": "SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del 1T2027 (Comunicado No. 108)",
+      "tema": "plan anual de financiamiento 2027",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es un plan de deuda del gobierno; no impone obligaciones a negocios nuevos.",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Hacienda presenta su plan de deuda para 2027",
+          "subtitulo": "Incluye el calendario de subastas de valores del primer trimestre",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es el comunicado de prensa No. 108 de la **Secretaría de Hacienda** (SHCP), publicado en gob.mx.\nPresenta dos cosas: el plan de deuda del gobierno federal para 2027 y el calendario de subastas del primer trimestre.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Plan Anual de Financiamiento: la hoja de ruta de cómo el gobierno federal conseguirá dinero prestado en el año."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Hacienda explicó cómo se financiará el gobierno federal en 2027. La prioridad es endeudarse dentro de México, a **tasa fija** (el interés no cambia) y a largo plazo. El financiamiento externo solo complementa.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Todo se presenta conforme al Paquete Económico 2027 aprobado por el Congreso y a la Ley Federal de Deuda Pública."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero",
+          "texto": "**Cetes** (deuda a corto plazo) de 28, 91 y 182 días se subastan cada semana. Sube el monto de Bonos M (largo plazo) de 3, 5, 10 y 20 años."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Si vas empezando un negocio: no te pide ningún trámite ni obligación.",
+            "Participantes del mercado de deuda: son quienes siguen el calendario de subastas.",
+            "Estudiantes de contaduría y administración: es un caso real de manejo de deuda pública.",
+            "Quien estudia derecho: la base legal es la Ley Federal de Deuda Pública."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Cada semana, el **Banco de México** publica las convocatorias con el monto de cada subasta de Cetes.\nSi Hacienda ajusta el programa, lo avisará por Banxico o por comunicados oficiales de prensa.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "El rango semanal de Cetes será de 5 mil a 20 mil millones de pesos, sumando todos los plazos."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Hacienda prioriza deuda interna, a tasa fija y largo plazo, y desde el 1 de enero de 2027 aplica un nuevo calendario de subastas.",
+          "fuente": "SHCP, 18 dic 2026 — Comunicado No. 108: Plan Anual de Financiamiento 2027 y Programa de Subastas de Valores Gubernamentales 1T2027"
+        }
+      ],
+      "caption": "¿Cómo pedirá prestado el gobierno federal en 2027?\n\nLa Secretaría de Hacienda presentó su Plan Anual de Financiamiento 2027.\nLa prioridad: deuda dentro de México, a tasa fija y largo plazo. El financiamiento externo complementa.\nSe estima que las necesidades de financiamiento serán de 16.4% del PIB (lo que produce el país en un año), 2.4 puntos menos que el cierre estimado de 2026.\nEl programa de subastas del primer trimestre entra en vigor el 1 de enero de 2027.\nLos Cetes de 28, 91 y 182 días se subastan cada semana.\n\n📌 Fuente: Secretaría de Hacienda y Crédito Público, Comunicado No. 108, «La Secretaría de Hacienda presenta el Plan Anual de Financiamiento 2027 y el Programa de Subastas de Valores Gubernamentales del 1T2027». https://www.gob.mx/shcp/prensa/comunicado-no-108?idiom=es\n\n💬 ¿Ya sabes qué es un Cete o todavía te suena a otro idioma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberSHCP",
+        "#Contabilidad",
+        "#FinanzasPublicas",
+        "#DeudaPublica",
+        "#Cetes",
+        "#Hacienda",
+        "#Mexico2027",
+        "#EducacionFinanciera",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "SHCP, 18/12/2026 — Comunicado No. 108: Plan Anual de Financiamiento 2027 y Programa de Subastas de Valores Gubernamentales del 1T2027",
+          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-108?idiom=es"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El plan prioriza deuda en el mercado interno, preferentemente a tasa fija y largo plazo; el financiamiento externo complementa",
+          "respaldo": "El PAF 2027 prioriza la emisión de deuda del gobierno federal en el mercado interno, preferentemente a tasa fija y de largo plazo. El financiamiento externo complementará esta estrategia."
+        },
+        {
+          "afirmacion": "El programa de subastas 1T2027 entra en vigor el 1 de enero de 2027",
+          "respaldo": "Se anuncia el Programa de Subastas de Valores Gubernamentales del primer trimestre de 2027 (1T2027), el cual entrará en vigor a partir del 1 de enero de 2027."
+        },
+        {
+          "afirmacion": "Cetes de 28, 91 y 182 días se subastan cada semana",
+          "respaldo": "Las subastas de Cetes de 28, 91 y 182 días se realizarán semanalmente, mientras que para los plazos de 1 y 2 años serán quincenales."
+        },
+        {
+          "afirmacion": "Aumenta el monto a subastar de Bonos M de 3, 5, 10 y 20 años",
+          "respaldo": "Respecto a los Bonos M, se aumentará el monto a subastar en los plazos de 3, 5, 10 y 20 años."
+        },
+        {
+          "afirmacion": "Rango semanal de Cetes entre 5 mil y 20 mil millones de pesos; el monto de cada subasta lo anuncia Banxico en convocatorias",
+          "respaldo": "El rango semanal para las subastas de Cetes se mantendrá entre 5 mil y 20 mil millones de pesos... El monto específico de cada subasta se anunciará semanalmente a través de las convocatorias emitidas por el Banco de México."
+        },
+        {
+          "afirmacion": "Si hay cambios al programa, Hacienda los comunicará por Banxico o comunicados de prensa",
+          "respaldo": "La SHCP lo comunicará oportunamente al mercado a través del Banco de México y/o mediante comunicados oficiales de prensa."
+        },
+        {
+          "afirmacion": "Todo se presenta conforme al Paquete Económico 2027 aprobado por el Congreso y la Ley Federal de Deuda Pública",
+          "respaldo": "Se presentan en estricto apego al Paquete Económico aprobado por el H. Congreso de la Unión para el ejercicio fiscal 2027 y a la Ley Federal de Deuda Pública."
+        },
+        {
+          "afirmacion": "Necesidades de financiamiento de 16.4% del PIB en 2027, 2.4 puntos porcentuales menos que el cierre estimado de 2026 (dato solo en el caption)",
+          "respaldo": "Comunicado No. 108: el plan estima necesidades de financiamiento de 16.4% del PIB para 2027, 2.4 puntos porcentuales menos que el cierre estimado de 2026 (resumen; ver nota para revisor)."
+        },
+        {
+          "afirmacion": "El documento es el comunicado de prensa No. 108 de la SHCP, fechado el 18 de diciembre de 2026",
+          "respaldo": "Nota de Beto: Fecha 18 de diciembre de 2026; fuente oficial gob.mx/shcp/prensa/comunicado-no-108."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) La verificación del dato de 16.4% del PIB y 2.4 puntos menos (solo en el caption) quedó cortada en el borrador previo; el respaldo está resumido, no es cita textual. Confirma cifra y redacción exacta contra el comunicado antes de aprobar, o quita esa línea del caption. 2) El comunicado no da un «antes» comparable, por eso la lámina «¿Qué cambia?» solo describe el calendario y el aumento de monto en Bonos M, sin cifras de monto. 3) Los perfiles de estudiantes y de derecho en «¿A quién le afecta?» son orientación editorial, no vienen de la fuente. 4) Los datos de la fuente se tomaron de la lectura previa del comunicado; verifica que no haya cambiado la página.",
+      "pregunta_cierre": "¿Ya sabes qué es un Cete o todavía te suena a otro idioma?",
+      "sello_fuente": "SHCP · 18 dic 2026",
+      "tipo": "cambio",
+      "origen": "SHCP",
+      "fecha_fuente": "19/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es un plan de deuda del gobierno; no impone obligaciones a negocios nuevos). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "¿Cómo pedirá prestado el gobierno federal en 2027?\n\nLa Secretaría de Hacienda presentó su Plan Anual de Financiamiento 2027.\nLa prioridad: deuda dentro de México, a tasa fija y largo plazo. El financiamiento externo complementa.\nSe estima que las necesidades de financiamiento serán de 16.4% del PIB (lo que produce el país en un año), 2.4 puntos menos que el cierre estimado de 2026.\nEl programa de subastas del primer trimestre entra en vigor el 1 de enero de 2027.\nLos Cetes de 28, 91 y 182 días se subastan cada semana.\n\n📌 Fuente: Secretaría de Hacienda y Crédito Público, Comunicado No. 108, «La Secretaría de Hacienda presenta el Plan Anual de Financiamiento 2027 y el Programa de Subastas de Valores Gubernamentales del 1T2027». https://www.gob.mx/shcp/prensa/comunicado-no-108?idiom=es\n\n💬 ¿Ya sabes qué es un Cete o todavía te suena a otro idioma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #FinanzasPublicas #DeudaPublica #Cetes #Hacienda #Mexico2027 #EducacionFinanciera #DebeSaber",
+      "id": "20261219-073632",
+      "portada": {
+        "clase": "novedad",
+        "tag": "SHCP",
+        "num": "19 dic",
+        "hashtag": "#DebeSaberSHCP"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Sabes cómo *financia* el gobierno?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Hacienda presenta su *plan de deuda* para 2027.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es el comunicado No. 108 de la *Secretaría de Hacienda*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Plan Anual de Financiamiento: cómo el gobierno consigue *dinero prestado*.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Desde el *1 de enero de 2027* aplica un nuevo calendario.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Los *Cetes* de 28, 91 y 182 días se *subastan cada semana*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Bonos M de 3, 5, 10 y 20 años: sube su *monto*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Si empiezas un negocio, no te pide *trámites ni obligaciones*.",
+          "etiqueta": "PARA TI",
+          "voz": ""
+        },
+        {
+          "texto": "Cada semana, *Banxico* publica el monto de cada subasta.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos para más novedades fiscales.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Hacienda presenta su plan de deuda para 2027 · Incluye el calendario de subastas de valores del primer trimestre · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es el comunicado de prensa No. 108 de la Secretaría de Hacienda (SHCP), publicado en gob.mx.\nPresenta dos cosas: el plan de deuda del gobierno federal para 2027 y el calendario de subastas del primer trimestre. · Tradúcelo · Plan Anual de Financiamiento: la hoja de ruta de cómo el gobierno federal conseguirá dinero prestado en el año.",
+        "02 · ¿De dónde viene? · Hacienda explicó cómo se financiará el gobierno federal en 2027. La prioridad es endeudarse dentro de México, a tasa fija (el interés no cambia) y a largo plazo. El financiamiento externo solo complementa. · Ojo · Todo se presenta conforme al Paquete Económico 2027 aprobado por el Congreso y a la Ley Federal de Deuda Pública.",
+        "Entra en vigor · 1° · de enero · Cetes (deuda a corto plazo) de 28, 91 y 182 días se subastan cada semana. Sube el monto de Bonos M (largo plazo) de 3, 5, 10 y 20 años.",
+        "¿A quién le afecta? · Si vas empezando un negocio: no te pide ningún trámite ni obligación. · Participantes del mercado de deuda: son quienes siguen el calendario de subastas. · Estudiantes de contaduría y administración: es un caso real de manejo de deuda pública. · Quien estudia derecho: la base legal es la Ley Federal de Deuda Pública.",
+        "03 · ¿Qué conviene vigilar? · Cada semana, el Banco de México publica las convocatorias con el monto de cada subasta de Cetes.\nSi Hacienda ajusta el programa, lo avisará por Banxico o por comunicados oficiales de prensa. · Ojo · El rango semanal de Cetes será de 5 mil a 20 mil millones de pesos, sumando todos los plazos.",
+        "Hacienda prioriza deuda interna, a tasa fija y largo plazo, y desde el 1 de enero de 2027 aplica un nuevo calendario de subastas. · SHCP, 18 dic 2026 — Comunicado No. 108: Plan Anual de Financiamiento 2027 y Programa de Subastas de Valores Gubernamentales 1T2027"
+      ]
+    },
+    "candidato": {
+      "id": "drv4ea6f1e12411",
+      "origen": "SHCP",
+      "organismo": "",
+      "titulo": "SHCP: Comunicado No. 108, Plan Anual de Financiamiento 2027",
+      "fecha": "19/12/2026",
+      "url": "https://www.gob.mx/shcp/prensa/comunicado-no-108?idiom=es",
+      "texto_archivo": "estado/pdfs/drv4ea6f1e12411.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
+    }
   }
 }
