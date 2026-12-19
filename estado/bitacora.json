@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-11T08:08-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-11-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-11T08:10-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-11T08:10-06:00",
-    "d": "tú",
-    "x": "drvsi 512e5aab47e7"
-  },
-  {
     "t": "2026-12-11T08:12-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-19T10:50-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Checklist mensual para quien empieza en RESICO (personas físicas)»"
+  },
+  {
+    "t": "2026-12-19T11:01-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-19T11:01-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-19T11:01-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Checklist mensual para quien empieza en RESICO (personas físicas)»"
   }
 ]

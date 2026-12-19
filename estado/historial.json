@@ -1065,6 +1065,25 @@
       "permalink": "https://www.instagram.com/p/DhGPcRlj4kC/",
       "fuente_comentada": true,
       "ig_reel_id": "17999267151076444"
+    },
+    {
+      "id": "20261219-083745",
+      "fecha": "2026-12-19T11:01-06:00",
+      "tipo": "checklist",
+      "tema": "cada mes si estás en RESICO",
+      "titulo": "Checklist mensual para quien empieza en RESICO (personas físicas)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I (Cámara de Diputados, última reforma DOF 13-11-2026)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
+        }
+      ],
+      "ig_media_id": "18069958358536874",
+      "permalink": "https://www.instagram.com/p/DhI0PIQlvP9/"
     }
   ],
   "fuentes_vistas": [
@@ -1230,7 +1249,8 @@
     "evaluación gafi",
     "política monetaria banxico",
     "conservación documental financiera",
-    "días inhábiles 2027"
+    "días inhábiles 2027",
+    "cada mes si estás en RESICO"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

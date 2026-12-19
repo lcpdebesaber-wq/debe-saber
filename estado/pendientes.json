@@ -7876,7 +7876,7 @@
   },
   "20261219-083745": {
     "creado": "2026-12-19T08:38-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1554,
     "publicacion": {
       "titulo_interno": "Checklist mensual para quien empieza en RESICO (personas físicas)",
@@ -8047,6 +8047,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-19T11:00-06:00",
-    "aprobado_en": "2026-12-19T10:50-06:00"
+    "aprobado_en": "2026-12-19T10:50-06:00",
+    "publicado_en": "2026-12-19T11:01-06:00"
   }
 }
