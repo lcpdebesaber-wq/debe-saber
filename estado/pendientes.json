@@ -6635,7 +6635,7 @@
   },
   "20261219-073243": {
     "creado": "2026-12-19T07:34-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1488,
     "publicacion": {
       "titulo_interno": "SAT y Hacienda refrendan no retroactividad de criterios en auditorías (comunicado 067-2026, 18/12/2026)",
@@ -6851,7 +6851,8 @@
       "razon": "noticia de tu carpeta (2026-12-19-0630-revision.md)"
     },
     "programado_para": "2026-12-19T13:00-06:00",
-    "aprobado_en": "2026-12-19T07:34-06:00"
+    "aprobado_en": "2026-12-19T07:34-06:00",
+    "publicado_en": "2026-12-19T13:01-06:00"
   },
   "20261219-073632": {
     "creado": "2026-12-19T07:37-06:00",
