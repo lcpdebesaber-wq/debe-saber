@@ -1,0 +1,176 @@
+{
+  "titulo_interno": "DOF 18/12/2026, edición vespertina, nota 5808219 (tema por confirmar: la fuente no se pudo leer)",
+  "tema": "dof 18 diciembre 2026",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Nueva publicación del DOF ya **está en vigor**",
+      "subtitulo": "Salió en la edición vespertina del 18 de diciembre y rige desde ese mismo día",
+      "cifra": "18",
+      "unidad": "de diciembre"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es una publicación del **Diario Oficial de la Federación** (DOF), el medio donde se dan a conocer leyes, decretos, acuerdos y otros actos del gobierno federal.\nSalió en la edición vespertina del 18 de diciembre de 2026, con el código 5808219.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Edición vespertina: la publicación de la tarde. El DOF puede sacar más de una edición el mismo día."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "18",
+      "unidad": "de diciembre",
+      "texto": "Rige desde el mismo día de su publicación en el DOF. No hay un periodo de espera antes de que aplique."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Quien esté dentro del alcance del documento: lo define su texto oficial en el DOF",
+        "Contaduría, derecho y administración: ubicar el original aclara su alcance",
+        "Si vas empezando: saber que existe es el primer paso; el texto oficial dice si te toca"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Como ya **rige**, lo útil es leer el documento completo en el DOF: ahí aparece quién lo emite, a quién aplica y si trae fechas posteriores.\nSe ubica con el código 5808219, en la edición vespertina del 18/12/2026.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Que algo esté vigente desde su publicación no siempre significa que todo se aplique ese día. Lo dice el texto oficial."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Hay una nueva publicación del DOF, vigente desde el 18 de diciembre de 2026. El detalle está en la fuente oficial.",
+      "fuente": "Diario Oficial de la Federación, edición vespertina del 18 de diciembre de 2026, nota con código 5808219."
+    }
+  ],
+  "caption": "Ya está en vigor: el DOF publicó algo nuevo el 18 de diciembre.\n\nSalió en la edición vespertina, la de la tarde.\nRige desde el mismo día de su publicación.\nSe identifica con el código 5808219.\nEl texto oficial es lo que dice a quién aplica y cómo.\nSi estudias o ejerces contaduría, derecho o administración, vale la pena ubicarlo y leerlo completo.\n\n📌 Fuente: Diario Oficial de la Federación, 18/12/2026, edición vespertina, código 5808219. https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026\n\n💬 ¿Sabes ubicar una publicación del DOF por su fecha y su código? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberSHCP",
+    "#Contabilidad",
+    "#DOF",
+    "#DiarioOficial",
+    "#NovedadesFiscales",
+    "#Derecho",
+    "#Administracion",
+    "#Mexico",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 18/12/2026 (edición vespertina) — nota código 5808219",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026"
+    },
+    {
+      "nombre": "Sistema de Información del DOF (SIDOF) — descripción del DOF",
+      "url": "https://sidof.segob.gob.mx/"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Publicado en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808219",
+      "respaldo": "Nota de Beto: «Publicado en el DOF, edición vespertina, el 18 de diciembre de 2026, código 5808219». No pude abrir la nota original."
+    },
+    {
+      "afirmacion": "Rige desde el 18 de diciembre de 2026, día de su publicación",
+      "respaldo": "Nota de Beto: «En vigor el día de su publicación»."
+    },
+    {
+      "afirmacion": "El DOF publica leyes, decretos, reglamentos, acuerdos y circulares de los Poderes de la Federación, y tiene edición matutina y vespertina",
+      "respaldo": "SIDOF (sidof.segob.gob.mx), página principal: descripción del DOF y 'Edición del 18 de diciembre de 2026 · Edición Vespertina · Edición Matutina'."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "NO APROBAR SIN LEER LA NOTA. No pude leer la URL oficial: web_fetch la rechazó (url_not_allowed) y la búsqueda no devolvió la nota 5808219. No sé qué documento es, quién lo emite, qué cambia ni a quién aplica. Por eso el carrusel solo usa lo que dice Beto (DOF, edición vespertina, 18/12/2026, código 5808219, vigente el día de su publicación) y una descripción general del DOF. Antes de publicar: 1) abrir la nota y cambiar la portada, el título y el 'Qué es y quién lo emite' por el tema real; 2) añadir el contexto ('¿De dónde viene?') y el 'antes/ahora' si aplican; 3) cambiar la lámina 'A quién le afecta' por perfiles concretos; 4) revisar 'accion_para_quien_empieza', que dejé en 'no' por prudencia y no porque lo haya confirmado; 5) poner el título oficial abreviado en el cierre y en 'fuentes'; 6) cambiar el 'tema', los hashtags y la pregunta de cierre por unos del tema real. Si la nota trae fechas posteriores o transitorios, 'vigente hoy' podría necesitar matices.",
+  "pregunta_cierre": "¿Sabes ubicar una publicación del DOF por su fecha y su código?",
+  "sello_fuente": "DOF · 18 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Sin leer el documento no se puede afirmar que aplique a quien empieza.",
+  "tipo": "cambio",
+  "origen": "SHCP",
+  "fecha_fuente": "19/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Sin leer el documento no se puede afirmar que aplique a quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Ya está en vigor: el DOF publicó algo nuevo el 18 de diciembre.\n\nSalió en la edición vespertina, la de la tarde.\nRige desde el mismo día de su publicación.\nSe identifica con el código 5808219.\nEl texto oficial es lo que dice a quién aplica y cómo.\nSi estudias o ejerces contaduría, derecho o administración, vale la pena ubicarlo y leerlo completo.\n\n📌 Fuente: Diario Oficial de la Federación, 18/12/2026, edición vespertina, código 5808219. https://dof.gob.mx/nota_detalle.php?codigo=5808219&fecha=18/12/2026\n\n💬 ¿Sabes ubicar una publicación del DOF por su fecha y su código? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #DOF #DiarioOficial #NovedadesFiscales #Derecho #Administracion #Mexico #DebeSaber",
+  "id": "20261219-073828r0740",
+  "portada": {
+    "clase": "novedad",
+    "tag": "SHCP",
+    "num": "19 dic",
+    "hashtag": "#DebeSaberSHCP"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "oscuro",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¡Nueva publicación en el DOF: *ya rige*!",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Salió en la *edición vespertina* del 18 de diciembre de 2026.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "*Publicación de la tarde*: así se llama la edición vespertina del DOF.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Rige desde el *mismo día* de su publicación.",
+      "etiqueta": "VIGENCIA",
+      "voz": ""
+    },
+    {
+      "texto": "No hay *periodo de espera* antes de que aplique.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Afecta a quien esté dentro de su *alcance*.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Lo define el *texto oficial* en el DOF.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Lo útil es leer el *documento completo* en el DOF.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y *síguenos*.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Nueva publicación del DOF ya está en vigor · Salió en la edición vespertina del 18 de diciembre y rige desde ese mismo día · 18 · de diciembre",
+    "01 · ¿Qué es y quién lo emite? · Es una publicación del Diario Oficial de la Federación (DOF), el medio donde se dan a conocer leyes, decretos, acuerdos y otros actos del gobierno federal.\nSalió en la edición vespertina del 18 de diciembre de 2026, con el código 5808219. · Tradúcelo · Edición vespertina: la publicación de la tarde. El DOF puede sacar más de una edición el mismo día.",
+    "Entra en vigor · 18 · de diciembre · Rige desde el mismo día de su publicación en el DOF. No hay un periodo de espera antes de que aplique.",
+    "¿A quién le afecta? · Quien esté dentro del alcance del documento: lo define su texto oficial en el DOF · Contaduría, derecho y administración: ubicar el original aclara su alcance · Si vas empezando: saber que existe es el primer paso; el texto oficial dice si te toca",
+    "02 · ¿Qué conviene vigilar? · Como ya rige, lo útil es leer el documento completo en el DOF: ahí aparece quién lo emite, a quién aplica y si trae fechas posteriores.\nSe ubica con el código 5808219, en la edición vespertina del 18/12/2026. · Ojo · Que algo esté vigente desde su publicación no siempre significa que todo se aplique ese día. Lo dice el texto oficial.",
+    "Hay una nueva publicación del DOF, vigente desde el 18 de diciembre de 2026. El detalle está en la fuente oficial. · Diario Oficial de la Federación, edición vespertina del 18 de diciembre de 2026, nota con código 5808219."
+  ]
+}
