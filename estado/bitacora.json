@@ -1,11 +1,6 @@
 [
   {
     "t": "2026-12-09T12:49-06:00",
-    "d": "tú",
-    "x": "pub 20261209-120605"
-  },
-  {
-    "t": "2026-12-09T12:49-06:00",
     "d": "bot",
     "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
   },
@@ -1998,5 +1993,10 @@
     "t": "2026-12-18T12:03-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CASO"
+  },
+  {
+    "t": "2026-12-19T02:04-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261218-120234 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]
