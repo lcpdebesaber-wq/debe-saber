@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-10T07:22-06:00",
-    "d": "tú",
-    "x": "reh 20261210-071859 Quita los *"
-  },
-  {
-    "t": "2026-12-10T07:23-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-10T07:23-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-10T07:23-06:00",
-    "d": "bot",
-    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-10T07:23-06:00",
     "d": "tú",
     "x": "reh 20261210-072028"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-19T07:37-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-19-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "tú",
+    "x": "pub 20261219-073632"
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 15:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-19T07:37-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del 1T2027 (Comunicado No. 108)»"
   }
 ]
