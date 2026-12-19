@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-11T07:16-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-11T07:16-06:00",
-    "d": "tú",
-    "x": "pub 20261210-120938r1247"
-  },
-  {
-    "t": "2026-12-11T07:16-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-11T07:16-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)»"
-  },
-  {
     "t": "2026-12-11T08:08-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-11-0630-revision.md):"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-19T08:38-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CHECKLIST"
+  },
+  {
+    "t": "2026-12-19T10:50-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-19T10:50-06:00",
+    "d": "tú",
+    "x": "pub 20261219-083745"
+  },
+  {
+    "t": "2026-12-19T10:50-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 11:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-19T10:50-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Checklist mensual para quien empieza en RESICO (personas físicas)»"
   }
 ]

@@ -7876,7 +7876,7 @@
   },
   "20261219-083745": {
     "creado": "2026-12-19T08:38-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1554,
     "publicacion": {
       "titulo_interno": "Checklist mensual para quien empieza en RESICO (personas físicas)",
@@ -8045,6 +8045,8 @@
         "Cada mes en RESICO: factura lo que cobras, calcula con la tabla y paga el día 17. Guarda esta publicación para repasarla. · LISR, arts. 113-E, 113-G y 113-I (Cámara de Diputados), texto con última reforma DOF 13-11-2026"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-19T11:00-06:00",
+    "aprobado_en": "2026-12-19T10:50-06:00"
   }
 }
