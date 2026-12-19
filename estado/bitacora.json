@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-10T07:18-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-10T07:18-06:00",
-    "d": "tú",
-    "x": "drvsi 92c74ce5aa8c"
-  },
-  {
-    "t": "2026-12-10T07:18-06:00",
-    "d": "tú",
-    "x": "drvsi 2d1afa55a79c"
-  },
-  {
-    "t": "2026-12-10T07:20-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-10T07:20-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-10-0630-revision.md))"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-19T07:34-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-19-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-19T07:34-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-19T07:34-06:00",
+    "d": "tú",
+    "x": "pub 20261219-073243"
+  },
+  {
+    "t": "2026-12-19T07:34-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-19T07:34-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «SAT y Hacienda refrendan no retroactividad de criterios en auditorías (comunicado 067-2026, 18/12/2026)»"
   }
 ]
