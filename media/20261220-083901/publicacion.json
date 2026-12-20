@@ -1,0 +1,150 @@
+{
+  "titulo_interno": "Educativo: qué es un régimen fiscal (RESICO, Sección I y personas morales) para quien empieza un negocio",
+  "tema": "qué régimen fiscal te conviene si empiezas un negocio",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "**Régimen fiscal**: lo básico si empiezas un negocio",
+      "subtitulo": "Qué es, para qué sirve y en qué parte de la ley está, explicado desde cero"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es un régimen fiscal?",
+      "texto": "Es el conjunto de **reglas** que dice cómo calculas y pagas el ISR por lo que gana tu negocio.\nLa Ley del ISR trae reglas distintas para las empresas (personas morales) y para las personas físicas.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "ISR: impuesto sobre la renta. Persona moral: una sociedad. Persona física: tú, con tu propio nombre."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Para qué sirve?",
+      "texto": "Define qué ingresos cuentan, si puedes **restar** gastos, cada cuándo pagas y qué comprobantes debes llevar.\nCon el mismo negocio, esas reglas cambian según el régimen en el que tributes.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Tributar: pagar impuestos conforme a las reglas de un régimen."
+    },
+    {
+      "layout": "lista",
+      "titulo": "Algunos regímenes de la Ley del ISR",
+      "items": [
+        "Personas físicas, **Sección I** (art. 100): negocio y servicios profesionales",
+        "RESICO (arts. 113-E a 113-J): el ISR se calcula sobre ingresos cobrados, sin restar gastos",
+        "Personas morales (art. 9): el ISR se calcula con una tasa de 30% sobre el resultado fiscal",
+        "RESICO es opcional y tiene requisitos; hay otros regímenes además de estos"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "Un ejemplo con cifras redondas",
+      "texto": "Ana vende postres y cobra **20,000** pesos al mes con factura, sin contar IVA. En RESICO, la tabla mensual marca 1% hasta 25,000 pesos: son 200 pesos de ISR.\nEs un caso inventado, solo para entender.",
+      "recuadro_titulo": "Para comparar",
+      "recuadro": "En la Sección I se restan gastos autorizados antes de aplicar la tarifa del art. 96."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Nuevo tope en RESICO desde",
+      "cifra": "1°",
+      "unidad": "de enero de 2027",
+      "texto": "Para optar por RESICO, tus ingresos del año anterior no deben pasar de **5 millones** de pesos (antes, 3.5)."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Un régimen fiscal son las reglas para calcular y pagar tu **ISR**. Tu caso concreto se revisa con un contador.",
+      "fuente": "Ley del Impuesto sobre la Renta, texto vigente (última reforma DOF 13-11-2026), arts. 9, 100, 103, 106, 113-E a 113-J. Cámara de Diputados."
+    }
+  ],
+  "caption": "Régimen fiscal: la palabra que más escucharás al abrir un negocio.\nEs el conjunto de reglas para calcular y pagar el ISR.\nLa Ley del ISR tiene reglas distintas para personas físicas y personas morales.\nEn RESICO el ISR se calcula sobre ingresos cobrados, con tasas de 1% a 2.5%.\nDesde el 1 de enero de 2027, el tope de ingresos para optar por RESICO es de 5 millones de pesos.\nEjemplo con cifras redondas en el carrusel.\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 9, 100, 113-E a 113-J — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n💬 ¿Ya sabes si tu negocio sería persona física o moral? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberEnCorto",
+    "#Contabilidad",
+    "#RegimenFiscal",
+    "#ISR",
+    "#RESICO",
+    "#Emprender",
+    "#FinanzasParaEmpezar",
+    "#Impuestos",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta (texto vigente, última reforma DOF 13-11-2026), arts. 9, 100, 103, 106, 113-E a 113-J y transitorio único del decreto de 13-11-2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Las personas morales calculan el ISR con tasa de 30% sobre el resultado fiscal",
+      "respaldo": "Art. 9: las personas morales calcularán el ISR aplicando al resultado fiscal la tasa del 30%."
+    },
+    {
+      "afirmacion": "La Sección I aplica a personas físicas con actividades empresariales y servicios profesionales, y permite deducciones",
+      "respaldo": "Art. 100 (Sección I) y art. 103: pueden efectuar las deducciones que enlista."
+    },
+    {
+      "afirmacion": "RESICO es opcional para personas físicas con ingresos del año anterior de hasta 5 millones de pesos",
+      "respaldo": "Art. 113-E, párrafo primero (reformado DOF 13-11-2026): podrán optar… no hubieran excedido de cinco millones de pesos."
+    },
+    {
+      "afirmacion": "El tope de 5 millones aplica desde el 1 de enero de 2027",
+      "respaldo": "Transitorio único del decreto de 13-11-2026: entrará en vigor el 1 de enero de 2027."
+    },
+    {
+      "afirmacion": "Antes el tope era de 3.5 millones",
+      "respaldo": "DOF 12-11-2021, texto original del art. 113-E: tres millones quinientos mil pesos."
+    },
+    {
+      "afirmacion": "En RESICO el ISR mensual se calcula sobre ingresos cobrados con CFDI, sin deducciones; tasa de 1.00% hasta 25,000 pesos mensuales; tasas de 1% a 2.5%",
+      "respaldo": "Art. 113-E: ingresos efectivamente cobrados, sin IVA y sin aplicar deducción alguna; TABLA MENSUAL: Hasta 25,000.00 – 1.00% … 2.50%."
+    },
+    {
+      "afirmacion": "Ejemplo: 20,000 × 1% = 200 pesos",
+      "respaldo": "Cálculo aritmético con la tasa de la tabla mensual del art. 113-E (ejemplo ilustrativo)."
+    },
+    {
+      "afirmacion": "En la Sección I se restan deducciones autorizadas y se aplica la tarifa del art. 96",
+      "respaldo": "Art. 106: se restan de los ingresos las deducciones autorizadas y se aplica la tarifa con base en el art. 96."
+    }
+  ],
+  "confianza": "alta",
+  "notas_para_revisor": "1) El tema pedido decía «qué régimen te conviene»; se reformuló a «qué es un régimen fiscal» para no dar una recomendación personalizada (regla 4). 2) Verificado en el texto consolidado de la Ley del ISR en diputados.gob.mx (última reforma DOF 13-11-2026). No se pudo abrir la nota del DOF del decreto, por eso solo se cita la ley consolidada. 3) El tope de 5 millones y las tablas reformadas entran en vigor el 1 de enero de 2027. Hasta el 31 de diciembre de 2026 el tope sigue en 3.5 millones, según el texto anterior de la ley. Revisar que la publicación salga con ese matiz. 4) No se incluyeron datos del RESICO de personas morales (art. 206 y ss.) porque no se confirmó su texto vigente. 5) El ejemplo de Ana es hipotético y está rotulado como caso inventado. 6) Etiqueta de portada sugerida: «Cómo funciona». Fecha de portada: «20 dic 2026» (el JSON no tiene campo para ella).",
+  "pregunta_cierre": "¿Ya sabes si tu negocio sería persona física o moral?",
+  "sello_fuente": "LISR arts. 100 y 113-E",
+  "tipo": "en_corto",
+  "fecha_plan": "2026-12-20",
+  "caption_final": "Régimen fiscal: la palabra que más escucharás al abrir un negocio.\nEs el conjunto de reglas para calcular y pagar el ISR.\nLa Ley del ISR tiene reglas distintas para personas físicas y personas morales.\nEn RESICO el ISR se calcula sobre ingresos cobrados, con tasas de 1% a 2.5%.\nDesde el 1 de enero de 2027, el tope de ingresos para optar por RESICO es de 5 millones de pesos.\nEjemplo con cifras redondas en el carrusel.\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 9, 100, 113-E a 113-J — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n💬 ¿Ya sabes si tu negocio sería persona física o moral? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #RegimenFiscal #ISR #RESICO #Emprender #FinanzasParaEmpezar #Impuestos #DebeSaber",
+  "id": "20261220-083901",
+  "portada": {
+    "clase": "encorto",
+    "tag": "En corto",
+    "num": "#05",
+    "hashtag": "#DebeSaberEnCorto"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "deslizar",
+    "ciclo": 2
+  },
+  "alertas": [
+    "El guion del video falló; el reel salió en formato clásico (láminas)."
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Régimen fiscal: lo básico si empiezas un negocio · Qué es, para qué sirve y en qué parte de la ley está, explicado desde cero",
+    "01 · ¿Qué es un régimen fiscal? · Es el conjunto de reglas que dice cómo calculas y pagas el ISR por lo que gana tu negocio.\nLa Ley del ISR trae reglas distintas para las empresas (personas morales) y para las personas físicas. · Tradúcelo · ISR: impuesto sobre la renta. Persona moral: una sociedad. Persona física: tú, con tu propio nombre.",
+    "02 · ¿Para qué sirve? · Define qué ingresos cuentan, si puedes restar gastos, cada cuándo pagas y qué comprobantes debes llevar.\nCon el mismo negocio, esas reglas cambian según el régimen en el que tributes. · Tradúcelo · Tributar: pagar impuestos conforme a las reglas de un régimen.",
+    "Algunos regímenes de la Ley del ISR · Personas físicas, Sección I (art. 100): negocio y servicios profesionales · RESICO (arts. 113-E a 113-J): el ISR se calcula sobre ingresos cobrados, sin restar gastos · Personas morales (art. 9): el ISR se calcula con una tasa de 30% sobre el resultado fiscal · RESICO es opcional y tiene requisitos; hay otros regímenes además de estos",
+    "03 · Un ejemplo con cifras redondas · Ana vende postres y cobra 20,000 pesos al mes con factura, sin contar IVA. En RESICO, la tabla mensual marca 1% hasta 25,000 pesos: son 200 pesos de ISR.\nEs un caso inventado, solo para entender. · Para comparar · En la Sección I se restan gastos autorizados antes de aplicar la tarifa del art. 96.",
+    "Nuevo tope en RESICO desde · 1° · de enero de 2027 · Para optar por RESICO, tus ingresos del año anterior no deben pasar de 5 millones de pesos (antes, 3.5).",
+    "Un régimen fiscal son las reglas para calcular y pagar tu ISR. Tu caso concreto se revisa con un contador. · Ley del Impuesto sobre la Renta, texto vigente (última reforma DOF 13-11-2026), arts. 9, 100, 103, 106, 113-E a 113-J. Cámara de Diputados."
+  ]
+}
