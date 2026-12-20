@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-50",
   "lote": {
-    "fecha": "2026-12-19",
-    "id": "msgbatch_017eg9srKfrCw8W8PUQKV4KC",
-    "estado": "recogido",
+    "fecha": "2026-12-20",
+    "id": "msgbatch_01A9JA1g36A3dxuoeQsbbEjA",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "checklist",
-        "tema": "cada mes si estás en RESICO",
-        "fecha": "2026-12-19"
+        "tipo": "en_corto",
+        "tema": "qué régimen fiscal te conviene si empiezas un negocio",
+        "fecha": "2026-12-20"
       }
     }
   },
