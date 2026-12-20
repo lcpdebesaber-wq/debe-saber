@@ -7458,7 +7458,7 @@
   },
   "20261220-083901": {
     "creado": "2026-12-20T08:41-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1578,
     "publicacion": {
       "titulo_interno": "Educativo: qué es un régimen fiscal (RESICO, Sección I y personas morales) para quien empieza un negocio",
@@ -7612,6 +7612,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-20T12:00-06:00",
-    "aprobado_en": "2026-12-20T08:49-06:00"
+    "aprobado_en": "2026-12-20T08:49-06:00",
+    "publicado_en": "2026-12-20T12:02-06:00"
   }
 }
