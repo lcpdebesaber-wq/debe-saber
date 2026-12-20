@@ -8054,7 +8054,7 @@
   },
   "20261220-083901": {
     "creado": "2026-12-20T08:41-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1578,
     "publicacion": {
       "titulo_interno": "Educativo: qué es un régimen fiscal (RESICO, Sección I y personas morales) para quien empieza un negocio",
@@ -8206,6 +8206,8 @@
         "Un régimen fiscal son las reglas para calcular y pagar tu ISR. Tu caso concreto se revisa con un contador. · Ley del Impuesto sobre la Renta, texto vigente (última reforma DOF 13-11-2026), arts. 9, 100, 103, 106, 113-E a 113-J. Cámara de Diputados."
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-20T12:00-06:00",
+    "aprobado_en": "2026-12-20T08:49-06:00"
   }
 }
