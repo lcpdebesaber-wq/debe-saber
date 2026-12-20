@@ -40,5 +40,8 @@
   },
   "2026-12-19": {
     "respaldo": "descartado: La respuesta no contiene JSON"
+  },
+  "2026-12-20": {
+    "respaldo": "descartado: Expecting ',' delimiter: line 63 column 6 (char 3949)"
   }
 }
