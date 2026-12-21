@@ -7692,5 +7692,231 @@
     "programado_para": "2026-12-21T13:00-06:00",
     "aprobado_en": "2026-12-21T07:17-06:00",
     "publicado_en": "2026-12-21T07:18-06:00"
+  },
+  "20261221-111345": {
+    "creado": "2026-12-21T11:15-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1633,
+    "publicacion": {
+      "titulo_interno": "PROFEDET llama a reclamar el aguinaldo 2026 tras vencer el plazo legal (21 dic 2026)",
+      "tema": "aguinaldo 2026",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "¿No te pagaron el aguinaldo? Aún puedes reclamarlo",
+          "subtitulo": "Venció el plazo legal y la PROFEDET invita a reclamar, con asesoría gratuita.",
+          "cifra": "20",
+          "unidad": "de diciembre"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **comunicado** de la Secretaría del Trabajo (STPS) en el que la PROFEDET hace un llamado a las personas trabajadoras. Se publicó el 21 de diciembre de 2026 en gob.mx.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "PROFEDET: la Procuraduría Federal de la Defensa del Trabajo, oficina que orienta y representa gratis a trabajadores."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "El artículo 87 de la **Ley Federal del Trabajo** da derecho a un aguinaldo anual: mínimo 15 días de salario, pagado antes del 20 de diciembre.\nEsa fecha ya pasó y por eso llega el recordatorio.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Aguinaldo: pago anual obligatorio que el patrón da a quien trabaja para él, aparte de su sueldo."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Plazo de pago vencido",
+          "cifra": "20",
+          "unidad": "de diciembre",
+          "texto": "Antes: el patrón debía pagar antes de esta fecha. Ahora: quien no recibió su aguinaldo puede reclamarlo. La ley no cambió."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Si tienes un negocio con personas empleadas: pagar el aguinaldo es obligación de quien emplea",
+            "Si trabajas para un patrón y no te pagaron, o te pagaron incompleto: puedes acudir a la PROFEDET",
+            "Si trabajaste menos de un año o ya no estás en la empresa: corresponde la parte proporcional",
+            "Si vas empezando y no tienes personal contratado: no te pide nada"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Quien no recibió su aguinaldo, o le llegó incompleto, puede acercarse a la **PROFEDET**: da asesoría y conciliación gratis, y representa gratis en juicio.\nPara reclamar, hay **un año**.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Parte proporcional: pago por los días que sí trabajaste en el año, cuando no completaste 12 meses."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Si el aguinaldo no llegó antes del 20 de diciembre, la PROFEDET asesora gratis a quien quiera reclamarlo.",
+          "fuente": "STPS / PROFEDET, 21 dic 2026 — «PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo»"
+        }
+      ],
+      "caption": "¿No te llegó el aguinaldo? Ya venció el plazo para pagarlo.\n\nLa PROFEDET, desde la Secretaría del Trabajo, llamó a reclamarlo.\nLa Ley Federal del Trabajo (art. 87) marca mínimo 15 días de salario.\nEl pago debía hacerse antes del 20 de diciembre de 2026.\nLa PROFEDET ofrece asesoría gratuita a quien no lo recibió.\nSi no completaste el año de trabajo, corresponde la parte proporcional.\n\n📌 Fuente: STPS / PROFEDET, 21 de diciembre de 2026 — «PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo». https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo?idiom=es\n\n💬 ¿Tu negocio ya tiene personas contratadas o todavía trabajas solo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Aguinaldo",
+        "#DerechosLaborales",
+        "#LeyFederalDelTrabajo",
+        "#PROFEDET",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#Trabajadores",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "STPS/PROFEDET, 21/12/2026 — PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo",
+          "url": "https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo?idiom=es"
+        },
+        {
+          "nombre": "PROFEDET — Preguntas Frecuentes Aguinaldo 2026",
+          "url": "https://www.gob.mx/profedet/documentos/preguntas-frecuentes-aguinaldo-2026"
+        },
+        {
+          "nombre": "PROFEDET — ¿Aún no recibes tu aguinaldo?; la PROFEDET te asesora",
+          "url": "https://www.gob.mx/profedet/es/articulos/aun-no-recibes-tu-aguinaldo-la-profedet-te-asesora"
+        },
+        {
+          "nombre": "PROFEDET — Aguinaldo 2026, Preguntas Frecuentes (PDF)",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/1115585/Aguinaldo_2026_Preguntas_Frecuentes.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El comunicado es de la STPS/PROFEDET, del 21 de diciembre de 2026, y llama a reclamar el aguinaldo 2026 porque venció el plazo legal",
+          "respaldo": "Nota de Beto (datos confiables); la URL oficial no se pudo abrir con web_fetch."
+        },
+        {
+          "afirmacion": "Aguinaldo: mínimo 15 días de salario, a pagar antes del 20 de diciembre, art. 87 LFT",
+          "respaldo": "PROFEDET, Preguntas Frecuentes Aguinaldo 2026: el art. 87 LFT da derecho a, como mínimo, 15 días de salario, y el empleador debe pagarlo antes del 20 de diciembre."
+        },
+        {
+          "afirmacion": "La PROFEDET asesora gratis, concilia y representa gratis en juicio",
+          "respaldo": "PROFEDET (PDF Aguinaldo 2026): ofrece de manera gratuita orientación, asesoría y acompañamiento en la conciliación, y representa gratis en el juicio."
+        },
+        {
+          "afirmacion": "Quien no completó un año de servicio o ya no está en la empresa tiene derecho a la parte proporcional",
+          "respaldo": "PROFEDET: quienes no hayan cumplido un año de servicio, estén o no laborando en la fecha de liquidación, deben recibir la parte proporcional al tiempo trabajado."
+        },
+        {
+          "afirmacion": "Hay un año para reclamar",
+          "respaldo": "PROFEDET (PDF Aguinaldo 2026): el plazo para reclamar es de un año si no se paga o se paga incompleto."
+        },
+        {
+          "afirmacion": "Pagar el aguinaldo es obligación del empleador",
+          "respaldo": "PROFEDET: la LFT establece que es obligación del empleador pagar el aguinaldo en tiempo y forma."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo abrir la URL oficial del comunicado (error url_not_accessible). El contenido se basó en la nota de Beto y en páginas oficiales de PROFEDET sobre aguinaldo 2026 (gob.mx/profedet). Conviene leer el comunicado antes de aprobar y confirmar que no incluya datos adicionales (teléfonos, número de boletín, etc.). Las páginas de PROFEDET difieren en desde cuándo corre el año para reclamar (unas dicen desde el 20 de diciembre y otra desde el 21), así que los slides solo dicen «un año» sin precisar el inicio. No se incluyeron multas ni montos de exención de ISR porque las fuentes leídas estaban incompletas o eran de otros años. La perspectiva de negocio (patrón con personal) se deduce de que la LFT pone el pago a cargo del empleador.",
+      "pregunta_cierre": "¿Tu negocio ya tiene personas contratadas o todavía trabajas solo?",
+      "sello_fuente": "STPS · 21 dic 2026",
+      "accion_para_quien_empieza": "si",
+      "razon_accion": "Si ya contratas personal, pagar el aguinaldo a tiempo es obligación del patrón.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "21/12/2026",
+      "de_drive": true,
+      "alertas": [],
+      "caption_final": "¿No te llegó el aguinaldo? Ya venció el plazo para pagarlo.\n\nLa PROFEDET, desde la Secretaría del Trabajo, llamó a reclamarlo.\nLa Ley Federal del Trabajo (art. 87) marca mínimo 15 días de salario.\nEl pago debía hacerse antes del 20 de diciembre de 2026.\nLa PROFEDET ofrece asesoría gratuita a quien no lo recibió.\nSi no completaste el año de trabajo, corresponde la parte proporcional.\n\n📌 Fuente: STPS / PROFEDET, 21 de diciembre de 2026 — «PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo». https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo?idiom=es\n\n💬 ¿Tu negocio ya tiene personas contratadas o todavía trabajas solo? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Aguinaldo #DerechosLaborales #LeyFederalDelTrabajo #PROFEDET #Contabilidad #DerechoLaboral #Trabajadores #DebeSaber",
+      "id": "20261221-111345",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "21 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tienes empleados? Ojo con el *aguinaldo*",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "La PROFEDET llama a reclamar el *aguinaldo* 2026.",
+          "etiqueta": "QUÉ PASA",
+          "voz": ""
+        },
+        {
+          "texto": "PROFEDET: oficina que orienta y representa gratis a trabajadores.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Es un *pago anual* obligatorio que el patrón da, aparte del sueldo.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Ley Federal del Trabajo, artículo 87: mínimo *15 días* de salario.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "El pago debía hacerse antes del *20 de diciembre*. Ese plazo ya venció.",
+          "etiqueta": "PLAZO",
+          "voz": ""
+        },
+        {
+          "texto": "Trabajaste menos de un año: te corresponde la *parte proporcional*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Parte proporcional: pago por los días que sí trabajaste.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Para reclamar hay *un año* y asesoría gratis en la PROFEDET.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos para más *novedades* fiscales y laborales.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "¿No te pagaron el aguinaldo? Aún puedes reclamarlo · Venció el plazo legal y la PROFEDET invita a reclamar, con asesoría gratuita. · 20 · de diciembre",
+        "01 · ¿Qué es y quién lo emite? · Es un comunicado de la Secretaría del Trabajo (STPS) en el que la PROFEDET hace un llamado a las personas trabajadoras. Se publicó el 21 de diciembre de 2026 en gob.mx. · Tradúcelo · PROFEDET: la Procuraduría Federal de la Defensa del Trabajo, oficina que orienta y representa gratis a trabajadores.",
+        "02 · ¿De dónde viene? · El artículo 87 de la Ley Federal del Trabajo da derecho a un aguinaldo anual: mínimo 15 días de salario, pagado antes del 20 de diciembre.\nEsa fecha ya pasó y por eso llega el recordatorio. · Tradúcelo · Aguinaldo: pago anual obligatorio que el patrón da a quien trabaja para él, aparte de su sueldo.",
+        "Plazo de pago vencido · 20 · de diciembre · Antes: el patrón debía pagar antes de esta fecha. Ahora: quien no recibió su aguinaldo puede reclamarlo. La ley no cambió.",
+        "¿A quién le afecta? · Si tienes un negocio con personas empleadas: pagar el aguinaldo es obligación de quien emplea · Si trabajas para un patrón y no te pagaron, o te pagaron incompleto: puedes acudir a la PROFEDET · Si trabajaste menos de un año o ya no estás en la empresa: corresponde la parte proporcional · Si vas empezando y no tienes personal contratado: no te pide nada",
+        "03 · ¿Qué haces tú? · Quien no recibió su aguinaldo, o le llegó incompleto, puede acercarse a la PROFEDET: da asesoría y conciliación gratis, y representa gratis en juicio.\nPara reclamar, hay un año. · Tradúcelo · Parte proporcional: pago por los días que sí trabajaste en el año, cuando no completaste 12 meses.",
+        "Si el aguinaldo no llegó antes del 20 de diciembre, la PROFEDET asesora gratis a quien quiera reclamarlo. · STPS / PROFEDET, 21 dic 2026 — «PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo»"
+      ]
+    },
+    "candidato": {
+      "id": "drv24bd08f808f5",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 21 de diciembre de 2026, 11:00",
+      "fecha": "21/12/2026",
+      "url": "https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo?idiom=es",
+      "texto_archivo": "estado/pdfs/drv24bd08f808f5.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-21-1100-revision.md)"
+    }
   }
 }
