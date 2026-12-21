@@ -7838,7 +7838,7 @@
   },
   "20261221-070928": {
     "creado": "2026-12-21T07:10-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1608,
     "publicacion": {
       "titulo_interno": "CONDUSEF: días inhábiles 2027 (DOF 21/12/2026, código 5808307)",
@@ -8046,6 +8046,8 @@
       "texto_archivo": "estado/pdfs/drv2e22149f14e2.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-21-0651-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-21T13:00-06:00",
+    "aprobado_en": "2026-12-21T07:17-06:00"
   }
 }

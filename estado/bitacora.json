@@ -2,26 +2,6 @@
   {
     "t": "2026-12-13T09:26-06:00",
     "d": "tú",
-    "x": "pub 20261213-084015r0925"
-  },
-  {
-    "t": "2026-12-13T09:26-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 12:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-13T09:26-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)»"
-  },
-  {
-    "t": "2026-12-13T09:26-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-13T09:26-06:00",
-    "d": "tú",
     "x": "ya 20261213-084015r0925"
   },
   {
@@ -1998,5 +1978,25 @@
     "t": "2026-12-21T07:17-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Salarios mínimos 2027: resolución de la CONASAMI publicada en el DOF el 21/12/2026»"
+  },
+  {
+    "t": "2026-12-21T07:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-21T07:17-06:00",
+    "d": "tú",
+    "x": "pub 20261221-070928"
+  },
+  {
+    "t": "2026-12-21T07:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-21T07:17-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «CONDUSEF: días inhábiles 2027 (DOF 21/12/2026, código 5808307)»"
   }
 ]
