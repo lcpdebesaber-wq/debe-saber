@@ -387,23 +387,23 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 ## Estado actual (automático)
 
 <!-- AUTO:INICIO -->
-_Actualizado por el bot el 13/12/2026 20:00. No edites esta sección a mano: se reescribe cada domingo._
+_Actualizado por el bot el 20/12/2026 20:12. No edites esta sección a mano: se reescribe cada domingo._
 
-- **Seguidores en Instagram:** 72 (al 2026-12-10), +2 en la semana
-- **Publicado en los últimos 7 días:** 12 · **subidos a TikTok:** 6
-  - 2026-12-07 · Noticia · Salarios mínimos 2027: zona general $348.12 (+10.5%) y Frontera Norte $462.91 (+ — alcance 21, guardados 0, compartidos 0
-  - 2026-12-07 · Para quien va empezando · Resuelve en 30 s: vendo por catálogo, ¿pago impuestos? (ISR, RESICO, RFC) — alcance 63, guardados 0, compartidos 0
-  - 2026-12-08 · Noticia · SCJN fija criterio sobre retención de IVA en retorno virtual (IMMEX) y SAT aclar — alcance 9, guardados 0, compartidos 0
-  - 2026-12-08 · Noticia · Iniciativa en el Senado: penas para contadores y profesionales afines en hechos  — alcance 16, guardados 0, compartidos 0
-  - 2026-12-09 · Noticia · IMPI: Marcanet 2.0 unifica Marcanet, Marcia y ClasNiza; versión actual hasta el 
-  - 2026-12-09 · Noticia · Diputados aprueba adición al art. 76 Bis de la LFPC (transparencia de precios en
-  - 2026-12-09 · Noticia · Senado aprueba la Ley de Servicios de Salud del IMSS-Bienestar (pendiente de pro
-  - 2026-12-09 · Paso a paso · Paso a paso: cómo emitir tu primera factura con el servicio gratuito del SAT (CF
-  - 2026-12-11 · Noticia · DOF 11/12/2026 — Calendarios de presupuesto autorizados para 2027 (SHCP)
-  - 2026-12-11 · Error común · Error común: no activar el buzón tributario (CFF 17-K, 86-C, 86-D, 134)
-  - 2026-12-12 · Checklist · Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)
-  - 2026-12-13 · En corto · Educativo: primeras obligaciones fiscales de un negocio nuevo (RFC y CFDI)
+- **Seguidores en Instagram:** 72 (al 2026-12-10), +0 en la semana
+- **Publicado en los últimos 7 días:** 21 · **subidos a TikTok:** 8
+  - 2026-12-17 · Noticia · Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripci
+  - 2026-12-17 · Noticia · Buen Fin 2026: balance oficial de ventas (versión En corto)
+  - 2026-12-17 · Error común · Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas
+  - 2026-12-17 · Noticia · SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1
+  - 2026-12-17 · Noticia · SHCP Comunicado 106: México concluye favorablemente la Evaluación Mutua del GAFI
+  - 2026-12-17 · Noticia · Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)
+  - 2026-12-18 · Noticia · Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, c
+  - 2026-12-18 · Noticia · DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 
+  - 2026-12-19 · Checklist · Checklist mensual para quien empieza en RESICO (personas físicas)
+  - 2026-12-19 · Noticia · SAT y Hacienda refrendan no retroactividad de criterios en auditorías (comunicad
+  - 2026-12-19 · Noticia · SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del
+  - 2026-12-20 · En corto · Educativo: qué es un régimen fiscal (RESICO, Sección I y personas morales) para 
 - **Horarios vigentes:** L-V 09:00, 13:00 · sáb 11:00 · dom 12:00
-- **Gasto en la API de Claude (7 días):** ~6.22 USD
+- **Gasto en la API de Claude (7 días):** ~9.55 USD
 - **En cola:** 0 borrador(es) esperando aprobación · 0 programado(s)
 <!-- AUTO:FIN -->
