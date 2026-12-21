@@ -1,0 +1,176 @@
+{
+  "titulo_interno": "En 30 segundos: ¿por qué me retienen impuestos si vendo por internet? (LISR 113-A a 113-C)",
+  "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Vendo en línea: ¿por qué me retienen impuestos?",
+      "subtitulo": "Lo básico, sin tecnicismos, para quien apenas empieza a vender."
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué me toca y por qué?",
+      "texto": "Si vendes por internet como negocio, la ley pide a la plataforma que **retenga** una parte de tus impuestos y la entregue al SAT. En venta de productos, el ISR es 1% de lo que cobras, sin contar IVA.\nEjemplo ilustrativo: cobras $10,000 y te retienen $100.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Retener: apartar una parte de tu pago para entregarla al SAT. No es multa: es impuesto."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué es lo primero que debo saber?",
+      "texto": "La plataforma necesita tu **RFC** para retener. Y si tus ingresos por plataformas no pasan de 300 mil pesos al año, la ley da una opción: que la retención sea tu pago definitivo de ISR.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Provisional: un adelanto del impuesto. Definitivo: ese pago ya es el impuesto final de esos ingresos."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Cuál es el error más común?",
+      "texto": "El error más común: tener tu cuenta **sin RFC**. Entonces la ley manda retener 20% de ISR sobre tus ingresos, en vez de 1%. Con el IVA pasa algo parecido: la retención sube de 50% a 100%.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: la clave con la que el SAT te identifica. Inscribirse no tiene costo."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Te retienen porque la ley pone a la plataforma a cobrar el impuesto por ti. Conocer la regla es el primer paso; tu caso lo aterriza un contador.",
+      "fuente": "LISR, arts. 113-A a 113-C, texto vigente (Cámara de Diputados, última reforma DOF 13-11-2026)"
+    }
+  ],
+  "caption": "¿Vendes por internet y te descuentan impuestos? Hay una razón en la ley.\n\nSi vendes como negocio en una plataforma, la ley le pide a esa plataforma que retenga impuestos y los entregue al SAT.\nEn venta de productos, el ISR retenido es de 1% sobre lo que cobras, sin contar el IVA.\nSi no le das tu RFC, la retención de ISR sube a 20%.\nSi tus ingresos por plataformas no pasan de 300 mil pesos al año, la ley da una opción para que esa retención sea tu pago definitivo.\nEl ejemplo de los slides es ilustrativo: tu situación real la revisa un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes RFC o sigues vendiendo sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#ImpuestosMexico",
+    "#ISR",
+    "#VentasEnLinea",
+    "#Emprender",
+    "#EducacionFiscal",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C (texto vigente, última reforma DOF 13-11-2026)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "SAT — Preguntas frecuentes para personas físicas con actividad empresarial que enajenan bienes a través de plataformas tecnológicas (retención de IVA 50% / 100%)",
+      "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/PreguntasFrecuentes_pf_con_act_emp.pdf"
+    },
+    {
+      "nombre": "Anexo 2 de la Resolución Miscelánea Fiscal para 2026, ficha 1/CFF «Solicitud de inscripción en el RFC de personas físicas» (trámite gratuito)",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La plataforma retiene el impuesto de quien vende por internet y lo paga al SAT",
+      "respaldo": "LISR 113-A: el impuesto «se pagará mediante retención» que efectúan las personas morales que proporcionan el uso de las plataformas."
+    },
+    {
+      "afirmacion": "En venta de productos, la retención de ISR es de 1% sobre lo cobrado, sin IVA",
+      "respaldo": "LISR 113-A, fracc. III: enajenación de bienes y prestación de servicios, «la retención se hará por el 1%»; se calcula sobre ingresos sin incluir el IVA."
+    },
+    {
+      "afirmacion": "Sin RFC, la retención de ISR es de 20%",
+      "respaldo": "LISR 113-C, fracc. IV: si no se proporciona el RFC, se retiene aplicando «la tasa del 20%» sobre los ingresos."
+    },
+    {
+      "afirmacion": "Con ingresos de hasta 300 mil pesos al año se puede optar por que la retención sea pago definitivo",
+      "respaldo": "LISR 113-B, fracc. I: pueden optar por considerar como pagos definitivos las retenciones si sus ingresos del ejercicio anterior no excedieron de trescientos mil pesos."
+    },
+    {
+      "afirmacion": "La retención de IVA es de 50% con RFC y de 100% sin RFC",
+      "respaldo": "SAT, preguntas frecuentes (pregunta 4): con RFC se retiene el 50% del IVA cobrado; en caso contrario, la retención es del 100%."
+    },
+    {
+      "afirmacion": "Inscribirse en el RFC no tiene costo",
+      "respaldo": "Anexo 2 RMF 2026, ficha 1/CFF: solicitud de inscripción en el RFC de personas físicas, costo «Gratuito»."
+    },
+    {
+      "afirmacion": "El ejemplo de $10,000 con retención de $100 es ilustrativo",
+      "respaldo": "Cálculo de 1% sobre $10,000 = $100, con la tasa de LISR 113-A, fracc. III."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) Confirmé el 1% y el 20% en el texto vigente de la LISR en diputados.gob.mx (última reforma DOF 13-11-2026). No pude revisar la Ley de Ingresos de la Federación 2027 ni la Ley del IVA actual en diputados.gob.mx (la consulta agotó el límite de herramientas). Conviene confirmar que la LIF 2027 no modifique las tasas de retención de plataformas. La LIF 2026 fija 2.5% solo para personas morales vendedoras, no para personas físicas. 2) Las cifras de IVA (50% con RFC, 100% sin RFC) salen de documentos del SAT; falta cotejarlas con el art. 18-J de la LIVA vigente. 3) No usé el nombre de la plataforma comercial de la solicitud (regla 5 de marca); la portada usa «vendo en línea». Si se quiere mantener el nombre, debe decidirlo el responsable de la cuenta. 4) El art. 113-A aplica a personas físicas con actividad empresarial que venden en plataformas intermediarias. El texto dice «en términos generales», pero casos como el de una venta ocasional o un servicio distinto no se abordan. 5) Omití el aviso de 30 días para la opción de pago definitivo (113-B, inciso d) y la obligación de expedir comprobantes en ventas fuera de la plataforma, por espacio. 6) Esta publicación no cubre la declaración anual ni el régimen de tributación.",
+  "pregunta_cierre": "¿Ya tienes RFC o sigues vendiendo sin él?",
+  "sello_fuente": "LISR art. 113-A",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-21",
+  "caption_final": "¿Vendes por internet y te descuentan impuestos? Hay una razón en la ley.\n\nSi vendes como negocio en una plataforma, la ley le pide a esa plataforma que retenga impuestos y los entregue al SAT.\nEn venta de productos, el ISR retenido es de 1% sobre lo que cobras, sin contar el IVA.\nSi no le das tu RFC, la retención de ISR sube a 20%.\nSi tus ingresos por plataformas no pasan de 300 mil pesos al año, la ley da una opción para que esa retención sea tu pago definitivo.\nEl ejemplo de los slides es ilustrativo: tu situación real la revisa un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes RFC o sigues vendiendo sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #ImpuestosMexico #ISR #VentasEnLinea #Emprender #EducacionFiscal #DebeSaber",
+  "id": "20261221-120151",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#06",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vendes en línea y te *retienen* impuestos?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Vendes por internet como negocio: la plataforma *retiene* parte de tu pago.",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Venta de productos: ISR de *1%* sobre lo que cobras, sin IVA.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Ejemplo ilustrativo: cobras $10,000 y te retienen *$100*.",
+      "etiqueta": "EJEMPLO",
+      "voz": ""
+    },
+    {
+      "texto": "La plataforma necesita tu *RFC* para retener.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Ingresos hasta 300 mil pesos al año: la retención puede ser *definitiva*.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Error común: cuenta *sin RFC*. Entonces retienen 20% de ISR, no 1%.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Con IVA también sube: la retención pasa de 50% a *100%*.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y síguenos para más novedades fiscales.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Vendo en línea: ¿por qué me retienen impuestos? · Lo básico, sin tecnicismos, para quien apenas empieza a vender.",
+    "01 · ¿Qué me toca y por qué? · Si vendes por internet como negocio, la ley pide a la plataforma que retenga una parte de tus impuestos y la entregue al SAT. En venta de productos, el ISR es 1% de lo que cobras, sin contar IVA.\nEjemplo ilustrativo: cobras $10,000 y te retienen $100. · Tradúcelo · Retener: apartar una parte de tu pago para entregarla al SAT. No es multa: es impuesto.",
+    "02 · ¿Qué es lo primero que debo saber? · La plataforma necesita tu RFC para retener. Y si tus ingresos por plataformas no pasan de 300 mil pesos al año, la ley da una opción: que la retención sea tu pago definitivo de ISR. · Tradúcelo · Provisional: un adelanto del impuesto. Definitivo: ese pago ya es el impuesto final de esos ingresos.",
+    "03 · ¿Cuál es el error más común? · El error más común: tener tu cuenta sin RFC. Entonces la ley manda retener 20% de ISR sobre tus ingresos, en vez de 1%. Con el IVA pasa algo parecido: la retención sube de 50% a 100%. · Tradúcelo · RFC: la clave con la que el SAT te identifica. Inscribirse no tiene costo.",
+    "Te retienen porque la ley pone a la plataforma a cobrar el impuesto por ti. Conocer la regla es el primer paso; tu caso lo aterriza un contador. · LISR, arts. 113-A a 113-C, texto vigente (Cámara de Diputados, última reforma DOF 13-11-2026)"
+  ]
+}

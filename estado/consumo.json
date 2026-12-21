@@ -741,12 +741,12 @@
       "usd": 0.5702
     },
     "guion_video": {
-      "llamadas": 5,
-      "entrada": 10451,
-      "cache": 3090,
-      "salida": 18864,
+      "llamadas": 7,
+      "entrada": 14248,
+      "cache": 4120,
+      "salida": 27945,
       "busquedas": 0,
-      "usd": 0.1057
+      "usd": 0.1552
     }
   }
 }
