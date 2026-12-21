@@ -7923,7 +7923,7 @@
   },
   "20261221-120151": {
     "creado": "2026-12-21T12:03-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1643,
     "publicacion": {
       "titulo_interno": "En 30 segundos: ¿por qué me retienen impuestos si vendo por internet? (LISR 113-A a 113-C)",
@@ -8101,6 +8101,8 @@
         "Te retienen porque la ley pone a la plataforma a cobrar el impuesto por ti. Conocer la regla es el primer paso; tu caso lo aterriza un contador. · LISR, arts. 113-A a 113-C, texto vigente (Cámara de Diputados, última reforma DOF 13-11-2026)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-21T15:00-06:00",
+    "aprobado_en": "2026-12-21T12:15-06:00"
   }
 }
