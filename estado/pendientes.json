@@ -7833,5 +7833,217 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-21-0651-revision.md)"
     }
+  },
+  "20261221-070928": {
+    "creado": "2026-12-21T07:10-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1608,
+    "publicacion": {
+      "titulo_interno": "CONDUSEF: días inhábiles 2027 (DOF 21/12/2026, código 5808307)",
+      "tema": "días inhábiles condusef 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ya están definidos los días inhábiles de 2027 para trámites de usuarios…",
+          "subtitulo": "La CONDUSEF, la comisión que defiende a quienes usan bancos y seguros, fijó los días en que no corren los…",
+          "cifra": "22",
+          "unidad": "de diciembre de 2026"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **acuerdo**: una decisión formal de la propia CONDUSEF (Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros), la comisión que defiende a quienes usan servicios financieros (bancos, seguros y similares).\nSe publicó en el DOF, el diario donde el gobierno…",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Día inhábil: día en que la oficina no trabaja para sus trámites y, por eso, no cuenta en los plazos."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Muchos trámites tienen plazos medidos en **días hábiles**. Para saber cuáles cuentan, cada autoridad avisa qué días no labora.\nEste acuerdo es esa lista para la CONDUSEF, y cubre todo el año 2027.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Plazo: tiempo límite para hacer algo. Si el día es inhábil, el reloj no avanza."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "22",
+          "unidad": "de diciembre",
+          "texto": "Desde el 22 de diciembre de 2026 rige el acuerdo que fija los días inhábiles de la CONDUSEF para 2027."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien da seguimiento a una **reclamación** contra un banco o aseguradora",
+            "Instituciones financieras con procedimientos abiertos ante la CONDUSEF",
+            "Estudiantes y profesionales de derecho o contaduría que llevan el control de plazos",
+            "Si vas empezando un negocio: no te pide ninguna acción"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Este acuerdo no pide ningún trámite. Quien tenga un asunto ante la CONDUSEF puede consultar en el DOF la lista completa de días inhábiles de 2027 para ubicar qué días cuentan en sus **plazos**.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Cada autoridad publica su propio calendario; el de la CONDUSEF no aplica automáticamente a otras oficinas."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Los días inhábiles de la CONDUSEF para 2027 ya están publicados: en ellos no corren los plazos de reclamaciones y procedimientos.",
+          "fuente": "CONDUSEF, DOF 21 dic 2026: Acuerdo por el que se establecen los días inhábiles de la CONDUSEF, año 2027"
+        }
+      ],
+      "caption": "Ya está publicado el calendario de días inhábiles 2027 de la CONDUSEF, la comisión que defiende a quienes usan servicios financieros.\n\nQué debes saber:\n• Es un acuerdo de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros.\n• Define los días en que no corren los plazos de reclamaciones y procedimientos ante ella.\n• Se publicó en el DOF el 21 de diciembre de 2026.\n• Entró en vigor el 22 de diciembre de 2026.\n• Si empiezas un negocio, no te pide ninguna acción.\n\n📌 Fuente: DOF, 21/12/2026 — Acuerdo por el que se establecen los días inhábiles de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, correspondientes al año 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808307&fecha=21/12/2026\n\n💬 ¿Sabes que cada autoridad tiene su propio calendario de días inhábiles? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#Derecho",
+        "#DiasInhabiles",
+        "#Plazos",
+        "#ServiciosFinancieros",
+        "#DiarioOficial",
+        "#Administracion",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 21/12/2026 — Acuerdo por el que se establecen los días inhábiles de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, correspondientes al año 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808307&fecha=21/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Es un acuerdo que establece los días inhábiles de CONDUSEF para 2027",
+          "respaldo": "Nota de Beto: «Acuerdo por el que se establecen los días inhábiles de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, correspondientes al año 2027». No se pudo abrir el DOF."
+        },
+        {
+          "afirmacion": "Publicado en el DOF el 21 de diciembre de 2026",
+          "respaldo": "Nota de Beto: «Publicado en el DOF el 21 de diciembre de 2026, código 5808307»."
+        },
+        {
+          "afirmacion": "Entra en vigor el 22 de diciembre de 2026",
+          "respaldo": "Nota de Beto: «En vigor el 22 de diciembre de 2026»."
+        },
+        {
+          "afirmacion": "Sirve para contar plazos en reclamaciones y procedimientos ante CONDUSEF",
+          "respaldo": "Nota de Beto: «Útil para cómputo de plazos en reclamaciones y procedimientos ante CONDUSEF»."
+        },
+        {
+          "afirmacion": "CONDUSEF defiende a quienes usan servicios financieros; los plazos suelen medirse en días hábiles; cada autoridad publica su calendario",
+          "respaldo": "Explicación de conocimiento general, no tomada del texto del acuerdo. Sin cifras ni artículos citados."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir la URL del DOF (web_fetch la bloqueó) ni localicé el texto del acuerdo con búsqueda. El carrusel se basa en la nota de Beto y en conocimiento general. Conviene revisar contra el DOF: (1) que emita el acuerdo la propia CONDUSEF (lo asumí por el título); (2) la lista exacta de días inhábiles, que no incluí a propósito; (3) si hay periodos vacacionales o excepciones (días que se habiliten), que no mencioné; (4) el fundamento legal, que no cité. Si el texto trae la lista de días, valdría la pena añadir una lámina de calendario o una cifra en la portada. La afirmación de que cada autoridad publica su propio calendario es general; se ve en otros acuerdos del DOF, como los de la CNBV y la SSA. No inventé fechas ni artículos. Corrección aplicada: la sigla CONDUSEF se explica desde su primera aparición (portada y primer renglón del pie), y su nombre completo se desarrolla en la lámina 01.",
+      "pregunta_cierre": "¿Sabes que cada autoridad tiene su propio calendario de días inhábiles?",
+      "sello_fuente": "DOF · 21 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es un calendario de plazos; no genera obligación para quien empieza.",
+      "tipo": "cambio",
+      "origen": "CONDUSEF",
+      "fecha_fuente": "21/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es un calendario de plazos; no genera obligación para quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Ya está publicado el calendario de días inhábiles 2027 de la CONDUSEF, la comisión que defiende a quienes usan servicios financieros.\n\nQué debes saber:\n• Es un acuerdo de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros.\n• Define los días en que no corren los plazos de reclamaciones y procedimientos ante ella.\n• Se publicó en el DOF el 21 de diciembre de 2026.\n• Entró en vigor el 22 de diciembre de 2026.\n• Si empiezas un negocio, no te pide ninguna acción.\n\n📌 Fuente: DOF, 21/12/2026 — Acuerdo por el que se establecen los días inhábiles de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, correspondientes al año 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808307&fecha=21/12/2026\n\n💬 ¿Sabes que cada autoridad tiene su propio calendario de días inhábiles? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Derecho #DiasInhabiles #Plazos #ServiciosFinancieros #DiarioOficial #Administracion #DebeSaber",
+      "id": "20261221-070928",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "21 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "subir",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tienes una *queja* con tu *banco*?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "La CONDUSEF fijó los *días inhábiles* de 2027.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "CONDUSEF: la comisión que *defiende* a usuarios de bancos y seguros.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Día inhábil: no corre el *plazo* en los trámites.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Se publicó en el *DOF* el 21 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Entró en *vigor* el 22 de diciembre de 2026.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Afecta a quien tiene una *reclamación* con un banco o aseguradora.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Si empiezas un negocio, no te pide *ninguna acción*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Cada autoridad tiene su *calendario*; este no aplica a otras automáticamente.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Ya están definidos los días inhábiles de 2027 para trámites de usuarios… · La CONDUSEF, la comisión que defiende a quienes usan bancos y seguros, fijó los días en que no corren los… · 22 · de diciembre de 2026",
+        "01 · ¿Qué es y quién lo emite? · Es un acuerdo: una decisión formal de la propia CONDUSEF (Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros), la comisión que defiende a quienes usan servicios financieros (bancos, seguros y similares).\nSe publicó en el DOF, el diario donde el gobierno… · Tradúcelo · Día inhábil: día en que la oficina no trabaja para sus trámites y, por eso, no cuenta en los plazos.",
+        "02 · ¿De dónde viene? · Muchos trámites tienen plazos medidos en días hábiles. Para saber cuáles cuentan, cada autoridad avisa qué días no labora.\nEste acuerdo es esa lista para la CONDUSEF, y cubre todo el año 2027. · Tradúcelo · Plazo: tiempo límite para hacer algo. Si el día es inhábil, el reloj no avanza.",
+        "Entra en vigor · 22 · de diciembre · Desde el 22 de diciembre de 2026 rige el acuerdo que fija los días inhábiles de la CONDUSEF para 2027.",
+        "¿A quién le afecta? · Quien da seguimiento a una reclamación contra un banco o aseguradora · Instituciones financieras con procedimientos abiertos ante la CONDUSEF · Estudiantes y profesionales de derecho o contaduría que llevan el control de plazos · Si vas empezando un negocio: no te pide ninguna acción",
+        "03 · ¿Qué conviene vigilar? · Este acuerdo no pide ningún trámite. Quien tenga un asunto ante la CONDUSEF puede consultar en el DOF la lista completa de días inhábiles de 2027 para ubicar qué días cuentan en sus plazos. · Ojo · Cada autoridad publica su propio calendario; el de la CONDUSEF no aplica automáticamente a otras oficinas.",
+        "Los días inhábiles de la CONDUSEF para 2027 ya están publicados: en ellos no corren los plazos de reclamaciones y procedimientos. · CONDUSEF, DOF 21 dic 2026: Acuerdo por el que se establecen los días inhábiles de la CONDUSEF, año 2027"
+      ]
+    },
+    "candidato": {
+      "id": "drv2e22149f14e2",
+      "origen": "CONDUSEF",
+      "organismo": "",
+      "titulo": "CONDUSEF: días inhábiles 2027",
+      "fecha": "21/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808307&fecha=21/12/2026",
+      "texto_archivo": "estado/pdfs/drv2e22149f14e2.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-21-0651-revision.md)"
+    }
   }
 }

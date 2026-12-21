@@ -1200,6 +1200,7 @@
     "drv0134c146b106",
     "drv23d092706096",
     "drv2d1afa55a79c",
+    "drv2e22149f14e2",
     "drv3276f29416cc",
     "drv3498034b88dc",
     "drv39bc93ce2daa",
@@ -1351,6 +1352,7 @@
     "dof:5808144",
     "dof:5808217",
     "dof:5808219",
+    "dof:5808307",
     "dof:5808309",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
@@ -1430,7 +1432,8 @@
     "shcp comunicado no 108 plan anual de financiamiento 2027",
     "shcp acuerdo ramos 28 y 33 para 2027",
     "decreto ley federal del derecho de autor proveedores de internet",
-    "salarios minimos 2027 ya en dof"
+    "salarios minimos 2027 ya en dof",
+    "condusef dias inhabiles 2027"
   ],
   "vistos_sembrados": true
 }

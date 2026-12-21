@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-13T09:22-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · EN_CORTO"
-  },
-  {
-    "t": "2026-12-13T09:24-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261213-084015r0921»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
-  },
-  {
     "t": "2026-12-13T09:24-06:00",
     "d": "tú",
     "x": "reh 20261213-084015r0921 No me gusta la portada eso de \"1 mes\" cambialo"
@@ -1996,6 +1986,16 @@
   },
   {
     "t": "2026-12-21T07:08-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-21-0651-revision.md))"
+  },
+  {
+    "t": "2026-12-21T07:10-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-21T07:10-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-21-0651-revision.md))"
   }
