@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-13T20:00-06:00",
-    "d": "bot",
-    "x": "📈 Reporte de Instagram pendiente: falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
-  },
-  {
-    "t": "2026-12-14T07:05-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-14-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-14T07:06-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-14T07:06-06:00",
     "d": "tú",
     "x": "drvsi f79234482b40"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-21T07:29-06:00",
     "d": "tú",
     "x": "tts 20261221-070928"
+  },
+  {
+    "t": "2026-12-21T11:03-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-21T11:03-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-21T11:03-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Salarios mínimos 2027: resolución de la CONASAMI publicada en el DOF el 21/12/2026»"
   }
 ]
