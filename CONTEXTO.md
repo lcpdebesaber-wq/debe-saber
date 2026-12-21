@@ -2,7 +2,7 @@
 
 > **Para quien retome el proyecto (persona o IA): lee este archivo primero.** Reúne qué es Debe Saber, cómo
 > funciona el bot, qué está configurado, qué se decidió y por qué, y qué sigue pendiente.
-> Última actualización manual: **14 de diciembre de 2026** (revisión semanal de AG40).
+> Última actualización manual: **21 de diciembre de 2026** (revisión semanal de AG40).
 >
 > **Documento vivo:** se mantiene al día de tres formas.
 > 1. Claude lo actualiza en el mismo commit de cada cambio (regla en `CLAUDE.md`).
@@ -338,6 +338,7 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 | 17 dic | **Calidad de las noticias de Drive** (Beto: «cuando subo una noticia a drive en ocasiones no es claro lo que se pone o se dice»; sus correcciones del 14 al 17 dic pedían origen, contexto y más láminas). Causas: notas de 3 a 6 viñetas sin permiso de leer la fuente, recorte a 3 láminas sin acción y «Rehacer» que solo reacomodaba. Arreglo aprobado por Beto («intégralos»): lectura de la fuente oficial (~0.05–0.10 USD más por noticia), formato fijo con contexto, chequeo automático, plantilla de nota y **cambio de hora por mensaje** («Publícalo a las 9 am hoy», «El de las 13:00 que sea a las 9», «muévelo a las 6:30 pm mañana»; `telegram.interpretar_horario` y `main.cambiar_horario`). Solo se toma como cambio de hora un mensaje que sea únicamente esa orden (una corrección con «a las…» sigue siendo corrección). A una publicación programada le cambia la hora; a un borrador sin aprobar no lo aprueba: pregunta con el botón «✅ Sí» (`confirmar_horario`). Revisó AG02 (T-2026-056). |
 | 17 dic | **Reparto de publicaciones en el día** (Beto: «se están encimando las publicaciones»): antes solo había 09:00 (educativo) y 13:00 entre semana, así que toda noticia caía a las 13:00 o se iba al día siguiente. Ahora se reparten cada dos horas con separación mínima de 110 min; lo encimado se separa solo y se avisa. Ver §2, «Horarios de publicación». |
 | 17 dic | **Lo aprobado sale el mismo día** (Beto, 13:12): nada se manda a otro día; si el día está lleno se reparte lo más separado posible hasta las 22:15. Lo que había quedado para mañana se trae a hoy. |
+| 21 dic | **Revisión semanal (AG40), semana del 14 al 21 dic.** ~1000 runs: 3 fallos, todos transitorios (15 dic: red al instalar; 18 dic 20:02: GitHub sin conexión al guardar, la ronda siguiente guardó bien); ~170 cancelados por concurrencia, normal. El **18 dic a las 06:39 el bot se quedó otra vez SIN SALDO** en la API de Claude (un «Rehacer» falló; a las 06:45 ya funcionaba): el aviso no saltó porque el saldo sigue sin registrarse. Fallo de código: las noticias de Drive con enlace del DOF (`nota_detalle.php`) no se pueden leer con `web_fetch` (robots.txt, `url_not_allowed`); 6 borradores del 18 y 19 dic no sabían qué documento era, Beto los corrigió («No dice de quién o qué autoridad hablas», «No explicas nada del contenido») y descartó 2 cuya nota solo traía fecha y código. Corrección en el **PR #15** (texto desde el servicio SIDOF, sin costo extra de búsqueda, y aviso sin gastar si la nota no dice el tema). Consumo de `redactar_novedad`: ~0.13–0.14 USD por llamada, debajo del umbral de 0.20, así que `USOS_FUENTE_DRIVE` se queda en 2. Privacidad: sin tokens ni ID de la carpeta de Drive; correos de la marca e institucionales. Sigue sin acceso al repositorio privado de manuales: AG40 trabajó sin su prompt oficial. |
 
 ## 10. Pendientes y decisiones abiertas
 
@@ -345,9 +346,9 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
-| 15 dic | Fusionar el **PR #10** (videos con datos, «Rehacer» aplica al video, versión breve sin acción) junto con el **PR #9**. Beto ya lo aprobó; falta el clic de fusión. |
+| 21 dic | Revisar y aprobar el **PR #15** (noticias de Drive del DOF: texto desde SIDOF y aviso si la nota no dice de qué trata). Sugerencia: en las notas del DOF que guardes en Drive, pon siempre una línea con el título o el tema. |
 | 14 dic | Dar acceso de la tarea programada de AG40 al repositorio privado `debe-saber-manuales` (se arregla en un chat nuevo de claude.ai pidiendo agregar ambos repositorios y reemplazar la tarea). |
-| 7 dic | Revisar y aprobar los **PR #7** (Drive: no partir los PDF del DOF en fracciones) y **#8** (descartar el borrador de lanzamiento ya publicado). Registrar el saldo de la API con «saldo N» en Telegram para que funcione el aviso de saldo bajo (sigue sin registrarse al 14 dic). |
+| 7 dic | Revisar y aprobar los **PR #7** (Drive: no partir los PDF del DOF en fracciones) y **#8** (descartar el borrador de lanzamiento ya publicado). Registrar el saldo de la API con «saldo N» en Telegram para que funcione el aviso de saldo bajo (sigue sin registrarse al 21 dic; el 18 dic volvió a quedarse sin saldo sin aviso). |
 | 5 dic | Dos publicaciones sobre el RFC contradicen fichas en curso del repositorio privado: «¿Qué es el RFC?» (29 nov) dice que las personas físicas sin actividad «pueden» inscribirse, y la ficha dice que todo mayor de edad está obligado (sin multa si no tiene actividad); «Paso a paso: alta en el RFC por internet» (2 dic) presenta un alta 100 % en línea con CURP (guía del SAT de 2021), y la ficha dice que hoy se hace con cita: Oficina Virtual sin actividad o solo con sueldo, oficina presencial con actividad propia. Decidir si se publica una aclaración o se dejan como están. |
 | 5 dic | GitHub avisa que `actions/checkout@v4` y `actions/setup-python@v5` usan Node.js 20 (obsoleto, hoy se fuerzan a Node 24 sin fallar). Actualizarlos sería un cambio de código por pull request; no es urgente. |
 | 30 nov | Decisiones del plan de monetización: cara o voz, tipo de cuenta de TikTok, primer producto (guía de declaración anual 2027), lista de correo |
@@ -356,7 +357,6 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 
 | Desde | Pendiente |
 |---|---|
-| 17 dic | Ver las primeras noticias de Drive con el formato nuevo y el consumo de `redactar_novedad` en el reporte del domingo; si pasa de ~0.20 USD por noticia, bajar `USOS_FUENTE_DRIVE`. |
 | 5 dic | **Enero 2027:** con 4 semanas de `estado/lotes.json`, decidir si el lote del post educativo sigue conviniendo: si su costo por pieza usada iguala o supera al de una pieza hecha en vivo, o se descarta más del 37 % de las veces, proponer a Beto apagarlo o probar la caché (T-2026-021). |
 | 30 nov | Aprobación de la auditoría de TikTok, para pasar a publicación automática (ver §4) |
 | 4 dic | Medir 2-3 semanas el formato «qué haces tú» y la pregunta de cierre: guardados, compartidos y comentarios por post; decidir entonces si se divide el público por plataforma |
