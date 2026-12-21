@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-20",
-    "id": "msgbatch_01A9JA1g36A3dxuoeQsbbEjA",
-    "estado": "recogido",
+    "fecha": "2026-12-21",
+    "id": "msgbatch_01WJPWSj9qmP2g2gQhUFRJ7k",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué régimen fiscal te conviene si empiezas un negocio",
-        "fecha": "2026-12-20"
+        "tipo": "caso",
+        "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+        "fecha": "2026-12-21"
       }
     }
   },
