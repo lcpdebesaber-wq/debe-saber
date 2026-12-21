@@ -7617,7 +7617,7 @@
   },
   "20261221-070644": {
     "creado": "2026-12-21T07:08-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1599,
     "publicacion": {
       "titulo_interno": "Salarios mínimos 2027: resolución de la CONASAMI publicada en el DOF el 21/12/2026",
@@ -7832,7 +7832,9 @@
       "texto_archivo": "estado/pdfs/drv3276f29416cc.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-21-0651-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-21T11:00-06:00",
+    "aprobado_en": "2026-12-21T07:17-06:00"
   },
   "20261221-070928": {
     "creado": "2026-12-21T07:10-06:00",
