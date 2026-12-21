@@ -1178,6 +1178,34 @@
       "permalink": "https://www.instagram.com/p/DhN9-3HF4TW/",
       "fuente_comentada": true,
       "ig_reel_id": "18119243948131524"
+    },
+    {
+      "id": "20261221-111345",
+      "fecha": "2026-12-21T13:01-06:00",
+      "tipo": "cambio",
+      "tema": "aguinaldo 2026",
+      "titulo": "PROFEDET llama a reclamar el aguinaldo 2026 tras vencer el plazo legal (21 dic 2026)",
+      "fuentes": [
+        {
+          "nombre": "STPS/PROFEDET, 21/12/2026 — PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo",
+          "url": "https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo?idiom=es"
+        },
+        {
+          "nombre": "PROFEDET — Preguntas Frecuentes Aguinaldo 2026",
+          "url": "https://www.gob.mx/profedet/documentos/preguntas-frecuentes-aguinaldo-2026"
+        },
+        {
+          "nombre": "PROFEDET — ¿Aún no recibes tu aguinaldo?; la PROFEDET te asesora",
+          "url": "https://www.gob.mx/profedet/es/articulos/aun-no-recibes-tu-aguinaldo-la-profedet-te-asesora"
+        },
+        {
+          "nombre": "PROFEDET — Aguinaldo 2026, Preguntas Frecuentes (PDF)",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/1115585/Aguinaldo_2026_Preguntas_Frecuentes.pdf"
+        }
+      ],
+      "ig_media_id": "18018364643762567",
+      "permalink": "https://www.instagram.com/p/DhOLjgTCU7Z/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1352,7 +1380,8 @@
     "plan anual de financiamiento 2027",
     "qué régimen fiscal te conviene si empiezas un negocio",
     "días inhábiles condusef 2027",
-    "salarios mínimos 2027"
+    "salarios mínimos 2027",
+    "aguinaldo 2026"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

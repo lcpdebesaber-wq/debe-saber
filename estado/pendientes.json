@@ -7359,7 +7359,7 @@
   },
   "20261221-111345": {
     "creado": "2026-12-21T11:15-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1633,
     "publicacion": {
       "titulo_interno": "PROFEDET llama a reclamar el aguinaldo 2026 tras vencer el plazo legal (21 dic 2026)",
@@ -7583,7 +7583,8 @@
       "razon": "noticia de tu carpeta (2026-12-21-1100-revision.md)"
     },
     "programado_para": "2026-12-21T13:00-06:00",
-    "aprobado_en": "2026-12-21T11:15-06:00"
+    "aprobado_en": "2026-12-21T11:15-06:00",
+    "publicado_en": "2026-12-21T13:01-06:00"
   },
   "20261221-120151": {
     "creado": "2026-12-21T12:03-06:00",
