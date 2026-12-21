@@ -1137,6 +1137,22 @@
       ],
       "ig_media_id": "17959420152036161",
       "permalink": "https://www.instagram.com/p/DhLgAT6jiK8/"
+    },
+    {
+      "id": "20261221-070928",
+      "fecha": "2026-12-21T07:18-06:00",
+      "tipo": "cambio",
+      "tema": "días inhábiles condusef 2027",
+      "titulo": "CONDUSEF: días inhábiles 2027 (DOF 21/12/2026, código 5808307)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 21/12/2026 — Acuerdo por el que se establecen los días inhábiles de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, correspondientes al año 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808307&fecha=21/12/2026"
+        }
+      ],
+      "ig_media_id": "17976534984198881",
+      "permalink": "https://www.instagram.com/p/DhNkXBnD0lg/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1308,7 +1324,8 @@
     "cada mes si estás en RESICO",
     "no retroactividad en auditorías",
     "plan anual de financiamiento 2027",
-    "qué régimen fiscal te conviene si empiezas un negocio"
+    "qué régimen fiscal te conviene si empiezas un negocio",
+    "días inhábiles condusef 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
