@@ -1206,6 +1206,30 @@
       "ig_media_id": "18018364643762567",
       "permalink": "https://www.instagram.com/p/DhOLjgTCU7Z/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261221-120151",
+      "fecha": "2026-12-21T15:01-06:00",
+      "tipo": "caso",
+      "tema": "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+      "titulo": "En 30 segundos: ¿por qué me retienen impuestos si vendo por internet? (LISR 113-A a 113-C)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-A, 113-B y 113-C (texto vigente, última reforma DOF 13-11-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes para personas físicas con actividad empresarial que enajenan bienes a través de plataformas tecnológicas (retención de IVA 50% / 100%)",
+          "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/PreguntasFrecuentes_pf_con_act_emp.pdf"
+        },
+        {
+          "nombre": "Anexo 2 de la Resolución Miscelánea Fiscal para 2026, ficha 1/CFF «Solicitud de inscripción en el RFC de personas físicas» (trámite gratuito)",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf"
+        }
+      ],
+      "ig_media_id": "17922970434498844",
+      "permalink": "https://www.instagram.com/p/DhOZW_wn8vX/",
+      "ig_reel_id": "17963291451318435"
     }
   ],
   "fuentes_vistas": [
@@ -1381,7 +1405,8 @@
     "qué régimen fiscal te conviene si empiezas un negocio",
     "días inhábiles condusef 2027",
     "salarios mínimos 2027",
-    "aguinaldo 2026"
+    "aguinaldo 2026",
+    "vendo en Mercado Libre: ¿por qué me retienen impuestos?"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
