@@ -1,35 +1,5 @@
 [
   {
-    "t": "2026-12-12T11:01-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)»"
-  },
-  {
-    "t": "2026-12-13T08:41-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-13T08:41-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · EN_CORTO"
-  },
-  {
-    "t": "2026-12-13T09:20-06:00",
-    "d": "bot",
-    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-13T09:20-06:00",
-    "d": "tú",
-    "x": "reh 20261213-084015"
-  },
-  {
-    "t": "2026-12-13T09:22-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-13T09:22-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
@@ -1998,5 +1968,35 @@
     "t": "2026-12-21T07:04-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-21-0651-revision.md):"
+  },
+  {
+    "t": "2026-12-21T07:05-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-21T07:05-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-21T07:05-06:00",
+    "d": "tú",
+    "x": "drvsi 3276f29416cc"
+  },
+  {
+    "t": "2026-12-21T07:05-06:00",
+    "d": "tú",
+    "x": "drvsi 2e22149f14e2"
+  },
+  {
+    "t": "2026-12-21T07:08-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-21T07:08-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-21-0651-revision.md))"
   }
 ]

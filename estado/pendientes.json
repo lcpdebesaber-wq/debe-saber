@@ -7614,5 +7614,224 @@
     "programado_para": "2026-12-20T12:00-06:00",
     "aprobado_en": "2026-12-20T08:49-06:00",
     "publicado_en": "2026-12-20T12:02-06:00"
+  },
+  "20261221-070644": {
+    "creado": "2026-12-21T07:08-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1599,
+    "publicacion": {
+      "titulo_interno": "Salarios mínimos 2027: resolución de la CONASAMI publicada en el DOF el 21/12/2026",
+      "tema": "salarios mínimos 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Sube el **salario mínimo** para 2027",
+          "subtitulo": "Nuevos mínimos: $348.12 diarios en la zona general y $462.91 en la Frontera Norte",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es una **resolución**: una decisión formal del Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos, donde se sientan personas trabajadoras, patrones y gobierno. Se publicó en el DOF el 21 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "DOF: Diario Oficial de la Federación, donde el gobierno publica lo que ya es oficial."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Cada año la Comisión fija los salarios mínimos y rigen desde el 1 de enero siguiente. En 2026 quedaron en **$315.04** (zona general) y $440.87 (Frontera Norte).\nPara 2027, en la zona general el aumento suma un MIR de $11.83 más 6.5%.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "MIR: cantidad fija en pesos que se suma primero y luego se aplica el porcentaje; busca recuperar poder de compra."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero de 2027",
+          "texto": "Zona general: de $315.04 a **$348.12** diarios (+10.5%). Frontera Norte: de $440.87 a $462.91 diarios (+5%)."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien tiene o empieza un negocio con personal: el piso de pago diario sube desde enero.",
+            "Personas trabajadoras que ganan el mínimo: su pago diario mínimo sube.",
+            "Las 61 profesiones y oficios con mínimo profesional: suben el mismo % que su zona.",
+            "Si vas empezando y no tienes personal: esta resolución no te pide nada."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Lee en el DOF el documento completo: ahí están los montos por área geográfica y los salarios mínimos profesionales. La fecha clave es el **1 de enero de 2027**. Para un caso concreto, consulta a un contador o abogado laboral."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 1 de enero de 2027 el salario mínimo diario sube: $348.12 en la zona general y $462.91 en la Frontera Norte.",
+          "fuente": "Comisión Nacional de los Salarios Mínimos, DOF 21/12/2026: Resolución que fija los salarios mínimos generales y profesionales desde el 1 de enero de 2027."
+        }
+      ],
+      "caption": "El salario mínimo cambia el 1 de enero de 2027.\n\nLa Comisión Nacional de los Salarios Mínimos publicó su resolución en el DOF.\nZona general: de $315.04 a $348.12 diarios (+10.5%).\nFrontera Norte: de $440.87 a $462.91 diarios (+5%).\nTambién se fijan los salarios mínimos profesionales por área geográfica.\nLos nuevos montos empiezan a regir el 1 de enero de 2027.\n\n📌 Fuente: DOF, 21/12/2026 — Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que fija los salarios mínimos generales y profesionales que habrán de regir a partir del 1° de enero de 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026\n\n💬 Si vas a contratar, ¿ya sabes cuál es el mínimo diario de tu zona? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#SalarioMinimo",
+        "#Salarios2027",
+        "#DerechoLaboral",
+        "#Contabilidad",
+        "#DiarioOficial",
+        "#Nomina",
+        "#Empleo",
+        "#Mexico"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 21/12/2026 — Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que fija los salarios mínimos generales y profesionales a partir del 1° de enero de 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026"
+        },
+        {
+          "nombre": "Comisión Nacional de los Salarios Mínimos (gob.mx) — Incremento a los Salarios Mínimos para 2027",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027?idiom=es"
+        },
+        {
+          "nombre": "DOF, 09/12/2025 — Resolución que fija los salarios mínimos generales y profesionales a partir del 1 de enero de 2026 (antecedente)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5775534&fecha=09%2F12%2F2025"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Resolución publicada en el DOF el 21/12/2026, código 5808309, vigente desde el 1 de enero de 2027",
+          "respaldo": "Nota de Beto (carpeta). La nota del DOF no pude abrirla con la herramienta; esto sale de la nota de Beto."
+        },
+        {
+          "afirmacion": "Zona general: de $315.04 a $348.12 diarios (+10.5%); Frontera Norte: de $440.87 a $462.91 (+5%)",
+          "respaldo": "Nota de Beto; coincide con el comunicado oficial de la Comisión en gob.mx: sube de 315.04 a 348.12 y de 440.87 a 462.91 pesos diarios."
+        },
+        {
+          "afirmacion": "61 profesiones, oficios y trabajos especiales suben el mismo porcentaje que el general de su área geográfica",
+          "respaldo": "Comunicado de la Comisión en gob.mx: los mínimos profesionales del listado de 61 se incrementan en el mismo porcentaje que los generales de su área."
+        },
+        {
+          "afirmacion": "Aumento 2027 en zona general = MIR de $11.83 + 6.5% por fijación",
+          "respaldo": "Comunicado en gob.mx: salario vigente en 2026 más un Monto Independiente de Recuperación de 11.83 pesos y un incremento por fijación de 6.5%."
+        },
+        {
+          "afirmacion": "En 2026 los mínimos quedaron en $315.04 (zona general, +13%) y $440.87 (Frontera Norte, +5%)",
+          "respaldo": "DOF 09/12/2025: incremento de 13.0% a 315.04 pesos en la ZSMG y de 5.0% a 440.87 pesos en la ZLFN."
+        },
+        {
+          "afirmacion": "El MIR busca recuperar el poder adquisitivo y se suma al salario anterior antes de aplicar el factor de fijación",
+          "respaldo": "DOF 09/12/2025 y 12/12/2023: el propósito del MIR es recuperar el poder adquisitivo; el factor se aplica a la suma del salario vigente y el MIR."
+        },
+        {
+          "afirmacion": "Los salarios mínimos se fijan cada año y rigen desde el 1 de enero siguiente; los fija la Comisión con representantes de trabajadores, patrones y gobierno",
+          "respaldo": "DOF 12/12/2023 (art. 570 LFT: se fijan cada año y comienzan a regir el 1 de enero siguiente) y DOF 09/02/2026 (art. 123 constitucional: comisión integrada por trabajadores, empleadores y gobierno)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir la nota del DOF 5808309 (la herramienta bloqueó la URL). Los datos principales salen de la nota de Beto y del comunicado oficial de la Comisión en gob.mx, que coincide en cifras y porcentajes. Revisar contra el DOF antes de aprobar: (1) que los dos porcentajes y montos coincidan con el texto de la resolución; (2) el dato de las 61 profesiones, que viene solo del comunicado de gob.mx; (3) el MIR de $11.83 y el 6.5% de 2027, que también vienen solo del comunicado; (4) si la resolución de 2027 aplica o no MIR en la Frontera Norte (no se menciona en los slides); (5) que el listado de 2027 incluya las mismas áreas geográficas. La fuente de gob.mx/conasami es del organismo que emite la resolución, pero no está en la lista literal de fuentes permitidas; confirmar que se acepte. Las frases sobre el antecedente y la fecha de inicio se apoyan en resoluciones DOF de 2023 y 2025.",
+      "pregunta_cierre": "Si vas a contratar, ¿ya sabes cuál es el mínimo diario de tu zona?",
+      "sello_fuente": "DOF · 21 dic 2026",
+      "accion_para_quien_empieza": "si",
+      "razon_accion": "Si contratas a alguien, su pago diario no puede quedar por debajo del mínimo.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "21/12/2026",
+      "de_drive": true,
+      "alertas": [],
+      "caption_final": "El salario mínimo cambia el 1 de enero de 2027.\n\nLa Comisión Nacional de los Salarios Mínimos publicó su resolución en el DOF.\nZona general: de $315.04 a $348.12 diarios (+10.5%).\nFrontera Norte: de $440.87 a $462.91 diarios (+5%).\nTambién se fijan los salarios mínimos profesionales por área geográfica.\nLos nuevos montos empiezan a regir el 1 de enero de 2027.\n\n📌 Fuente: DOF, 21/12/2026 — Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que fija los salarios mínimos generales y profesionales que habrán de regir a partir del 1° de enero de 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026\n\n💬 Si vas a contratar, ¿ya sabes cuál es el mínimo diario de tu zona? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #SalarioMinimo #Salarios2027 #DerechoLaboral #Contabilidad #DiarioOficial #Nomina #Empleo #Mexico",
+      "id": "20261221-070644",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "21 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "pop",
+        "ciclo": 3
+      },
+      "guion_video": [
+        {
+          "texto": "¿Pagas personal? *Sube* el mínimo en 2027.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Es una *resolución* de la Comisión Nacional de los Salarios Mínimos.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "DOF es el *Diario Oficial*: ahí se publica lo oficial del gobierno.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "En 2026 el mínimo general quedó en *$315.04* diarios.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Zona general: de $315.04 a *$348.12* diarios (+10.5%).",
+          "etiqueta": "VIGENCIA",
+          "voz": ""
+        },
+        {
+          "texto": "En Frontera Norte: de $440.87 a *$462.91* diarios (+5%).",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a quien tiene *personal*: el piso de pago diario sube.",
+          "etiqueta": "¿A QUIÉN?",
+          "voz": ""
+        },
+        {
+          "texto": "*Sin personal*, esta resolución no te pide nada.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para la siguiente novedad.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Sube el salario mínimo para 2027 · Nuevos mínimos: $348.12 diarios en la zona general y $462.91 en la Frontera Norte · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es una resolución: una decisión formal del Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos, donde se sientan personas trabajadoras, patrones y gobierno. Se publicó en el DOF el 21 de diciembre de 2026. · Tradúcelo · DOF: Diario Oficial de la Federación, donde el gobierno publica lo que ya es oficial.",
+        "02 · ¿De dónde viene? · Cada año la Comisión fija los salarios mínimos y rigen desde el 1 de enero siguiente. En 2026 quedaron en $315.04 (zona general) y $440.87 (Frontera Norte).\nPara 2027, en la zona general el aumento suma un MIR de $11.83 más 6.5%. · Tradúcelo · MIR: cantidad fija en pesos que se suma primero y luego se aplica el porcentaje; busca recuperar poder de compra.",
+        "Entra en vigor · 1° · de enero de 2027 · Zona general: de $315.04 a $348.12 diarios (+10.5%). Frontera Norte: de $440.87 a $462.91 diarios (+5%).",
+        "¿A quién le afecta? · Quien tiene o empieza un negocio con personal: el piso de pago diario sube desde enero. · Personas trabajadoras que ganan el mínimo: su pago diario mínimo sube. · Las 61 profesiones y oficios con mínimo profesional: suben el mismo % que su zona. · Si vas empezando y no tienes personal: esta resolución no te pide nada.",
+        "03 · ¿Qué conviene vigilar? · Lee en el DOF el documento completo: ahí están los montos por área geográfica y los salarios mínimos profesionales. La fecha clave es el 1 de enero de 2027. Para un caso concreto, consulta a un contador o abogado laboral.",
+        "Desde el 1 de enero de 2027 el salario mínimo diario sube: $348.12 en la zona general y $462.91 en la Frontera Norte. · Comisión Nacional de los Salarios Mínimos, DOF 21/12/2026: Resolución que fija los salarios mínimos generales y profesionales desde el 1 de enero de 2027."
+      ]
+    },
+    "candidato": {
+      "id": "drv3276f29416cc",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Salarios mínimos 2027, ya en DOF",
+      "fecha": "21/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026",
+      "texto_archivo": "estado/pdfs/drv3276f29416cc.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-21-0651-revision.md)"
+    }
   }
 }
