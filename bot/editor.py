@@ -375,8 +375,38 @@ Cada lámina explica: no copies la viñeta de la nota tal cual; di qué signific
 «Tradúcelo»."""
 
 
+DOF_NOTA = re.compile(r"dof\.gob\.mx/nota_detalle\.php\?codigo=(\d+)", re.I)
+
+
+def _nota_sin_tema(nota: str) -> bool:
+    """La nota solo trae fecha, código, vigencia o URL: no dice de qué trata (caso 19 dic 2026, notas 5808217/19)."""
+    meta = re.compile(r"(?i)^(publicad[oa]|en vigor|entra en vigor|vigente|fuente|url|c[oó]digo|fecha|edici[oó]n)\b")
+    for linea in (nota or "").splitlines():
+        linea = re.sub(r"https?://\S+", " ", re.sub(r"^[-*#\s]+", "", linea)).strip()
+        if linea and not meta.match(linea) and len(re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]{3,}", linea)) >= 3:
+            return False
+    return True
+
+
 def _redactar_drive(candidato: dict, nota: str, indicaciones: str = "") -> dict:
     url = candidato.get("url") or ""
+    # Las páginas nota_detalle.php del DOF están prohibidas en su robots.txt: web_fetch responde «url_not_allowed»
+    # (18 y 19 dic 2026: 6 borradores sin saber qué documento era). El texto se pide gratis al servicio SIDOF.
+    texto_dof = ""
+    m = DOF_NOTA.search(url) or DOF_NOTA.search(nota or "")
+    if m:
+        from . import fuentes
+        texto_dof = fuentes.texto_nota_dof(m.group(1), max_chars=25000)
+        if not texto_dof and _nota_sin_tema(nota):
+            # Sin texto oficial ni tema en la nota solo sale un carrusel vacío: mejor avisar y no gastar
+            raise ValueError("tu nota solo trae fecha y código, y el texto del DOF no se pudo descargar; agrega a la "
+                             "nota el título o de qué trata, o mándame el PDF por Telegram")
+    bloque_dof = (f"""TEXTO OFICIAL DEL DOF (ya descargado del servicio oficial SIDOF; es la fuente principal, NO uses
+web_fetch con la URL nota_detalle del DOF porque está bloqueada)
+<<<
+{texto_dof}
+>>>
+""" if texto_dof else "")
     pedido = f"""Redacta un carrusel sobre esta noticia que Beto eligió y guardó en su carpeta.
 
 NOTA DE BETO (dice QUÉ noticia es y qué destacar; sus datos son confiables)
@@ -384,7 +414,7 @@ NOTA DE BETO (dice QUÉ noticia es y qué destacar; sus datos son confiables)
 {nota[:12000]}
 >>>
 URL OFICIAL: {url or '(la nota no trae URL)'}
-
+{bloque_dof}
 CÓMO INVESTIGAR
 - La nota es breve a propósito: tú explicas. Lee con web_fetch la URL oficial (y, si la nota la menciona, la fuente
   oficial del antecedente) para entender el contexto, quién lo emite y qué cambia. Usa web_search solo si la nota
