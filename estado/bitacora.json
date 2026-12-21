@@ -2,16 +2,6 @@
   {
     "t": "2026-12-12T11:01-06:00",
     "d": "bot",
-    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
-  },
-  {
-    "t": "2026-12-12T11:01-06:00",
-    "d": "bot",
-    "x": "🎵 <b>SUBIR A TIKTOK</b>"
-  },
-  {
-    "t": "2026-12-12T11:01-06:00",
-    "d": "bot",
     "x": "🚀 ¡Publicado! «Checklist: antes de vender tu primer producto (RFC y primeros pasos ante el SAT)»"
   },
   {
@@ -1998,5 +1988,15 @@
     "t": "2026-12-20T20:12-06:00",
     "d": "bot",
     "x": "📈 Reporte de Instagram pendiente: falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
+  },
+  {
+    "t": "2026-12-21T07:04-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-21-0651-revision.md):"
+  },
+  {
+    "t": "2026-12-21T07:04-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-21-0651-revision.md):"
   }
 ]
