@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-14T16:06-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-14T16:06-06:00",
-    "d": "tú",
-    "x": "tts 20261214-155317r1600"
-  },
-  {
-    "t": "2026-12-15T07:01-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-15-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-15T07:02-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-15T07:02-06:00",
     "d": "tú",
     "x": "drvsi 23d092706096"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-22T07:53-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-22-0710-revision.md))"
+  },
+  {
+    "t": "2026-12-22T07:54-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-22T07:54-06:00",
+    "d": "tú",
+    "x": "pub 20261222-075223"
+  },
+  {
+    "t": "2026-12-22T07:54-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 13:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-22T07:54-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «STPS: calendario de días inhábiles y suspensión de labores 2027 (DOF 22/12/2026)»"
   }
 ]

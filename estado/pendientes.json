@@ -7006,7 +7006,7 @@
   },
   "20261222-075223": {
     "creado": "2026-12-22T07:53-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1695,
     "publicacion": {
       "titulo_interno": "STPS: calendario de días inhábiles y suspensión de labores 2027 (DOF 22/12/2026)",
@@ -7212,6 +7212,8 @@
       "texto_archivo": "estado/pdfs/drvb19ac170779d.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-22T13:00-06:00",
+    "aprobado_en": "2026-12-22T07:54-06:00"
   }
 }
