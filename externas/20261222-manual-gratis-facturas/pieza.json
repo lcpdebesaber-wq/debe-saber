@@ -1,0 +1,27 @@
+{
+  "tipo": "caso",
+  "programar_para": "2026-12-22T20:30-06:00",
+  "titulo_interno": "Manual gratis · Julián, la dentista y la colegiatura",
+  "tema": "pedir bien tus facturas antes de tu declaración anual",
+  "caption": "Julián trabaja con sueldo. Todo el año pagó la dentista de su hija y la colegiatura, y al abrir su declaración anual casi nada aparecía.\n\nEncontró tres problemas:\n1. Pagó algunas consultas en efectivo, y esas no se deducen aunque haya factura.\n2. Otras facturas traían la clave G03 en lugar de D01.\n3. La colegiatura nunca se facturó, porque nadie la pidió.\n\nAntes de que termine el año, revisa las tuyas.\n\n📗 Te regalamos el manual «Pide bien tus facturas»: 19 páginas en PDF, explicado desde cero. Está en debesaber.com.mx.\n\n💬 En Instagram, comenta FACTURAS y te llega el enlace por mensaje.\n\nResumen informativo, no es asesoría.",
+  "hashtags": ["#SAT", "#Facturas", "#DeclaraciónAnual", "#DeduccionesPersonales", "#ImpuestosMéxico"],
+  "fuentes": [{"nombre": "Ley del ISR, art. 151; decreto DOF 26/12/2013, art. 1.8; SAT: deducciones personales", "url": "https://www.sat.gob.mx"}],
+  "sello_fuente": "LISR 151 y decreto 1.8",
+  "slides": [
+    {"layout": "portada", "titulo": "**Pagó** dentista y colegiatura. Casi nada apareció", "subtitulo": "Lo que Julián descubrió al abrir su declaración anual"},
+    {"layout": "punto", "numero": "01", "pregunta": "Pagó en efectivo", "texto": "Tenía la factura de la dentista, pero una consulta pagada en efectivo **no se deduce**. Cuenta si pagas con tarjeta, transferencia o cheque nominativo."},
+    {"layout": "punto", "numero": "02", "pregunta": "La clave no era", "texto": "Otras facturas salieron con uso **G03**, de gastos en general. Para una consulta dental, la clave es **D01**."},
+    {"layout": "punto", "numero": "03", "pregunta": "Nadie la pidió", "texto": "La colegiatura **ni siquiera estaba facturada**. Sin factura, ese gasto no aparece en tu declaración y no lo puedes agregar por tu cuenta."},
+    {"layout": "lista", "titulo": "**Revisa** antes de que acabe el año", "items": ["Que tengan bien tu nombre y tu RFC", "Que el uso del CFDI sea el correcto", "Que la forma de pago sea la que usaste", "Que no te falte ninguna por pedir"]},
+    {"layout": "cierre", "en_corto": "En Instagram, comenta **FACTURAS** y te regalamos el manual «Pide bien tus facturas»", "fuente": "Ley del ISR, art. 151; decreto de beneficios fiscales (DOF 26/12/2013), art. 1.8 (colegiaturas)"}
+  ],
+  "guion_video": [
+    {"texto": "Pagó dentista y colegiatura. *Casi nada* apareció.", "etiqueta": "", "voz": ""},
+    {"texto": "Pagó en *efectivo*: no se deduce.", "etiqueta": "ERROR 1", "voz": ""},
+    {"texto": "La factura traía otra *clave*.", "etiqueta": "ERROR 2", "voz": ""},
+    {"texto": "La colegiatura *nunca se facturó*.", "etiqueta": "ERROR 3", "voz": ""},
+    {"texto": "Revisa las tuyas *antes* de tu declaración.", "etiqueta": "", "voz": ""},
+    {"texto": "Manual *gratis* en debesaber.com.mx", "etiqueta": "PIDE BIEN TUS FACTURAS", "voz": ""}
+  ],
+  "notas_para_revisor": "Pieza orgánica del manual gratis (T-2026-058). Datos tomados del manual «Pide bien tus facturas», ya revisado. Al publicar, la respuesta automática de Instagram manda el enlace a quien comente FACTURAS."
+}

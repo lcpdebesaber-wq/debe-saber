@@ -8,7 +8,7 @@ from datetime import date
 import anthropic
 import yaml
 
-from . import config, estado
+from . import cierres, config, estado
 
 _cliente = None
 
@@ -696,6 +696,7 @@ def validar(pub: dict) -> dict:
             tags.append(t)
     pub["hashtags"] = (tags + ["#DebeSaber"])[:9] if "#DebeSaber" not in tags else tags[:9]
     caption = _con_pregunta(pub.get("caption", "").strip(), pub.get("pregunta_cierre", ""))
+    caption = cierres.con_manual(caption, pub)  # mención del manual, solo si el tema coincide
     pub["caption"] = caption
     pub["caption_final"] = f"{caption}\n\n{' '.join(pub['hashtags'])}"[:2200]
     return pub
@@ -766,6 +767,10 @@ Devuelve SOLO el JSON completo del borrador con el mismo formato."""
     for k in ("tipo", "origen", "fecha_fuente", "tema", "fecha_plan"):
         if k in pub:
             nuevo[k] = pub[k]
+    # Si Beto pidió quitar la mención del manual, no se vuelve a poner
+    if pub.get("sin_manual") or (cierres.tiene_mencion(pub.get("caption", ""))
+                                 and not cierres.tiene_mencion(nuevo.get("caption", ""))):
+        nuevo["sin_manual"] = True
     return validar(nuevo)
 
 
