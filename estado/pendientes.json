@@ -7003,5 +7003,215 @@
     },
     "programado_para": "2026-12-22T11:00-06:00",
     "aprobado_en": "2026-12-22T07:51-06:00"
+  },
+  "20261222-075223": {
+    "creado": "2026-12-22T07:53-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1695,
+    "publicacion": {
+      "titulo_interno": "STPS: calendario de días inhábiles y suspensión de labores 2027 (DOF 22/12/2026)",
+      "tema": "calendario inhábiles stps 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ya hay calendario 2027 de **días inhábiles** en la STPS",
+          "subtitulo": "Sirve para saber qué días no se cuentan los plazos de trámites laborales.",
+          "cifra": "23",
+          "unidad": "de diciembre de 2026"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **acuerdo**: un documento oficial con el que una dependencia da a conocer una decisión. Lo emite la Secretaría del Trabajo y Previsión Social (STPS) y se publicó en el Diario Oficial de la Federación (DOF) el 22 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Día inhábil: día en que la oficina suspende labores y los plazos de los trámites no corren."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Cada año la STPS publica su calendario. El de 2026 salió el 22 de diciembre de 2025. Se apoya en la Ley Federal de Procedimiento Administrativo, que pide que las actuaciones se hagan en días y horas **hábiles**.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Sábados y domingos ya cuentan como inhábiles; el calendario señala los demás días."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "23",
+          "unidad": "de diciembre",
+          "texto": "Desde el 23 de diciembre de 2026 rige el calendario de la STPS y su órgano desconcentrado para **2027**. Antes aplicaba el de 2026."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien tiene un trámite abierto ante la STPS: ahí se cuentan sus plazos en días hábiles",
+            "Personas trabajadoras que acuden a la STPS: les dice qué días no habrá atención",
+            "Quien estudia o asesora en derecho y contaduría: sirve para contar plazos con precisión",
+            "Si vas empezando: no te pide nada; es un calendario de consulta"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "La lista completa de días inhábiles de 2027 está en el **DOF**. Si tienes un trámite con la STPS, ahí puedes ver qué días no cuentan para tus plazos.\nSi hay un plazo en juego, confírmalo con un contador o abogado.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Es un calendario de consulta; no es un trámite que debas presentar."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La STPS ya publicó qué días de 2027 suspende labores; ese calendario define qué días no cuentan para plazos de sus trámites.",
+          "fuente": "DOF, 22/12/2026 — Acuerdo del calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, 2027"
+        }
+      ],
+      "caption": "Ya salió el calendario 2027 de días inhábiles de la STPS.\n\nLa Secretaría del Trabajo y Previsión Social publicó un acuerdo en el DOF el 22 de diciembre de 2026.\nIncluye a su órgano administrativo desconcentrado.\nEn vigor desde el 23 de diciembre de 2026.\nUn día inhábil es aquel en que se suspenden labores y los plazos de los trámites no corren.\nSi vas empezando, no te pide ninguna acción: es un calendario de consulta.\n\n📌 Fuente: DOF, 22/12/2026 — Acuerdo por el que se da a conocer el calendario de días inhábiles y de suspensión de labores de la Secretaría del Trabajo y Previsión Social y su Órgano Administrativo Desconcentrado, para el año 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808361&fecha=22/12/2026\n\n💬 ¿Ya sabes qué días no cuentan tus plazos ante una oficina de gobierno? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberSTPS",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#STPS",
+        "#DiarioOficial",
+        "#DiasInhabiles",
+        "#Calendario2027",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Acuerdo por el que se da a conocer el calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, para el año 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808361&fecha=22/12/2026"
+        },
+        {
+          "nombre": "DOF, 22/12/2025 — Acuerdo del calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, para el año 2026 (antecedente)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5776858&fecha=22/12/2025"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Acuerdo de la STPS y su órgano desconcentrado con el calendario 2027, publicado en el DOF el 22/12/2026 (código 5808361)",
+          "respaldo": "Nota de Beto: título del acuerdo, publicado en el DOF el 22 de diciembre de 2026, código 5808361; portada del DOF lo lista bajo STPS"
+        },
+        {
+          "afirmacion": "En vigor el 23 de diciembre de 2026",
+          "respaldo": "Nota de Beto: «En vigor el 23 de diciembre de 2026»"
+        },
+        {
+          "afirmacion": "La STPS publica su calendario cada año; el de 2026 salió el 22/12/2025",
+          "respaldo": "DOF 22/12/2025, acuerdo del calendario 2026 de la STPS y su Órgano Administrativo Desconcentrado"
+        },
+        {
+          "afirmacion": "La Ley Federal de Procedimiento Administrativo pide actuar en días y horas hábiles; sábados y domingos son inhábiles",
+          "respaldo": "Considerandos del acuerdo 2026 (DOF 22/12/2025): el art. 28 dispone que las actuaciones se practican en días y horas hábiles y considera inhábiles sábados y domingos, entre otros"
+        },
+        {
+          "afirmacion": "En días inhábiles no corren plazos ni vencen términos legales",
+          "respaldo": "Acuerdo 2026 (DOF 22/12/2025): en esos días no correrán plazos ni vencerán términos legales, además de sábados y domingos"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude leer el texto del acuerdo 2027 (web_fetch bloqueó la URL del DOF y la versión de SIDOF); el slide se basa en la nota de Beto, en el listado de portada del DOF y en el acuerdo 2026 como antecedente. Por eso no se enumeran fechas concretas de 2027 ni se nombra el órgano desconcentrado, ni se dice si incluye periodos vacacionales. Conviene abrir el DOF y confirmar: (1) la lista de días de 2027, por si vale la pena un slide de calendario; (2) que la mecánica (días inhábiles = no corren plazos) se mantiene igual que en 2026; (3) cómo se llama el órgano desconcentrado; (4) que la vigencia del 23/12/2026 coincide con el texto.",
+      "pregunta_cierre": "¿Ya sabes qué días no cuentan tus plazos ante una oficina de gobierno?",
+      "sello_fuente": "DOF · 22 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es un calendario de consulta; no pide trámite ni pago a quien empieza.",
+      "tipo": "cambio",
+      "origen": "STPS",
+      "fecha_fuente": "22/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es un calendario de consulta; no pide trámite ni pago a quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Ya salió el calendario 2027 de días inhábiles de la STPS.\n\nLa Secretaría del Trabajo y Previsión Social publicó un acuerdo en el DOF el 22 de diciembre de 2026.\nIncluye a su órgano administrativo desconcentrado.\nEn vigor desde el 23 de diciembre de 2026.\nUn día inhábil es aquel en que se suspenden labores y los plazos de los trámites no corren.\nSi vas empezando, no te pide ninguna acción: es un calendario de consulta.\n\n📌 Fuente: DOF, 22/12/2026 — Acuerdo por el que se da a conocer el calendario de días inhábiles y de suspensión de labores de la Secretaría del Trabajo y Previsión Social y su Órgano Administrativo Desconcentrado, para el año 2027. https://dof.gob.mx/nota_detalle.php?codigo=5808361&fecha=22/12/2026\n\n💬 ¿Ya sabes qué días no cuentan tus plazos ante una oficina de gobierno? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSTPS #Contabilidad #DerechoLaboral #STPS #DiarioOficial #DiasInhabiles #Calendario2027 #DebeSaber",
+      "id": "20261222-075223",
+      "portada": {
+        "clase": "novedad",
+        "tag": "STPS",
+        "num": "22 dic",
+        "hashtag": "#DebeSaberSTPS"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tramitas algo ante la *STPS*?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "La STPS publicó su calendario de *días inhábiles* para 2027.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*Día inhábil*: la oficina suspende labores y los plazos no corren.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Lo emite la STPS: Secretaría del Trabajo y Previsión Social.",
+          "etiqueta": "ORIGEN",
+          "voz": ""
+        },
+        {
+          "texto": "Se publicó en el *DOF* el 22 de diciembre de 2026.",
+          "etiqueta": "FECHA",
+          "voz": ""
+        },
+        {
+          "texto": "Rige desde el 23 de diciembre de 2026, para *2027*.",
+          "etiqueta": "VIGENCIA",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a quien tiene un *trámite* abierto ante la STPS.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Sirve a quien estudia o asesora en *derecho* y contaduría.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y *síguenos* para más novedades.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Ya hay calendario 2027 de días inhábiles en la STPS · Sirve para saber qué días no se cuentan los plazos de trámites laborales. · 23 · de diciembre de 2026",
+        "01 · ¿Qué es y quién lo emite? · Es un acuerdo: un documento oficial con el que una dependencia da a conocer una decisión. Lo emite la Secretaría del Trabajo y Previsión Social (STPS) y se publicó en el Diario Oficial de la Federación (DOF) el 22 de diciembre de 2026. · Tradúcelo · Día inhábil: día en que la oficina suspende labores y los plazos de los trámites no corren.",
+        "02 · ¿De dónde viene? · Cada año la STPS publica su calendario. El de 2026 salió el 22 de diciembre de 2025. Se apoya en la Ley Federal de Procedimiento Administrativo, que pide que las actuaciones se hagan en días y horas hábiles. · Ojo · Sábados y domingos ya cuentan como inhábiles; el calendario señala los demás días.",
+        "Entra en vigor · 23 · de diciembre · Desde el 23 de diciembre de 2026 rige el calendario de la STPS y su órgano desconcentrado para 2027. Antes aplicaba el de 2026.",
+        "¿A quién le afecta? · Quien tiene un trámite abierto ante la STPS: ahí se cuentan sus plazos en días hábiles · Personas trabajadoras que acuden a la STPS: les dice qué días no habrá atención · Quien estudia o asesora en derecho y contaduría: sirve para contar plazos con precisión · Si vas empezando: no te pide nada; es un calendario de consulta",
+        "03 · ¿Qué conviene vigilar? · La lista completa de días inhábiles de 2027 está en el DOF. Si tienes un trámite con la STPS, ahí puedes ver qué días no cuentan para tus plazos.\nSi hay un plazo en juego, confírmalo con un contador o abogado. · Ojo · Es un calendario de consulta; no es un trámite que debas presentar.",
+        "La STPS ya publicó qué días de 2027 suspende labores; ese calendario define qué días no cuentan para plazos de sus trámites. · DOF, 22/12/2026 — Acuerdo del calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, 2027"
+      ]
+    },
+    "candidato": {
+      "id": "drvb19ac170779d",
+      "origen": "STPS",
+      "organismo": "",
+      "titulo": "STPS: días inhábiles 2027",
+      "fecha": "22/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808361&fecha=22/12/2026",
+      "texto_archivo": "estado/pdfs/drvb19ac170779d.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
+    }
   }
 }
