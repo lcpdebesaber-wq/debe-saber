@@ -6778,7 +6778,7 @@
   },
   "20261222-074237": {
     "creado": "2026-12-22T07:44-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1682,
     "publicacion": {
       "titulo_interno": "IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026",
@@ -7002,7 +7002,8 @@
       "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
     },
     "programado_para": "2026-12-22T11:00-06:00",
-    "aprobado_en": "2026-12-22T07:51-06:00"
+    "aprobado_en": "2026-12-22T07:51-06:00",
+    "publicado_en": "2026-12-22T11:19-06:00"
   },
   "20261222-075223": {
     "creado": "2026-12-22T07:53-06:00",

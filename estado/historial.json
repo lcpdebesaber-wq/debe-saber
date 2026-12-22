@@ -1254,6 +1254,31 @@
       "ig_media_id": "18135197483486558",
       "permalink": "https://www.instagram.com/p/DhQKRRJJVsu/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261222-074237",
+      "fecha": "2026-12-22T11:19-06:00",
+      "tipo": "cambio",
+      "tema": "cuotas ieps 2027",
+      "titulo": "IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026",
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Acuerdo por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808344&fecha=22/12/2026"
+        },
+        {
+          "nombre": "Cámara de Diputados — Ley del Impuesto Especial sobre Producción y Servicios (texto vigente y acuerdos de actualización)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc"
+        },
+        {
+          "nombre": "Cámara de Diputados — LIEPS, listado de acuerdos de actualización de cuotas (incluye DOF 22-12-2025)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm"
+        }
+      ],
+      "ig_media_id": "17959763172303685",
+      "permalink": "https://www.instagram.com/p/DhQkuRIo-3G/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18136281205864797"
     }
   ],
   "fuentes_vistas": [
@@ -1434,7 +1459,8 @@
     "salarios mínimos 2027",
     "aguinaldo 2026",
     "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
-    "ley de servicios de salud imss-bienestar"
+    "ley de servicios de salud imss-bienestar",
+    "cuotas ieps 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
