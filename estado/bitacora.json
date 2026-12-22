@@ -2,26 +2,6 @@
   {
     "t": "2026-12-14T16:04-06:00",
     "d": "tú",
-    "x": "pub 20261214-155317r1600"
-  },
-  {
-    "t": "2026-12-14T16:04-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-14T16:04-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «STPS: exhorto de cierre de año (aguinaldo al 20 de dic. y sin bajas en seguridad social para recontratar en enero)»"
-  },
-  {
-    "t": "2026-12-14T16:04-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-14T16:04-06:00",
-    "d": "tú",
     "x": "ya 20261214-155317r1600"
   },
   {
@@ -1998,5 +1978,25 @@
     "t": "2026-12-22T07:44-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-22-0710-revision.md))"
+  },
+  {
+    "t": "2026-12-22T07:51-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-22T07:51-06:00",
+    "d": "tú",
+    "x": "pub 20261222-074237"
+  },
+  {
+    "t": "2026-12-22T07:51-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 11:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-22T07:51-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026»"
   }
 ]
