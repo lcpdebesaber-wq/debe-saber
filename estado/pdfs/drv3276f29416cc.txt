@@ -1,7 +1,0 @@
-- Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que fija los salarios mínimos generales y profesionales que habrán de regir a partir del 1° de enero de 2027.
-- Publicado en el DOF el 21 de diciembre de 2026, código 5808309.
-- En vigor el 1 de enero de 2027.
-- Zona del Salario Mínimo General: $348.12 diarios, +10.5%.
-- Zona Libre de la Frontera Norte: $462.91 diarios, +5%.
-- También fija salarios mínimos profesionales por área geográfica.
-- Fuente oficial: https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026
