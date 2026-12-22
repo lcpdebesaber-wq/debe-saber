@@ -6561,7 +6561,7 @@
   },
   "20261222-072552": {
     "creado": "2026-12-22T07:27-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1665,
     "publicacion": {
       "titulo_interno": "Decreto DOF 22/12/2026: reforma a la Ley General de Salud y nueva Ley de Servicios de Salud del IMSS-Bienestar",
@@ -6771,6 +6771,8 @@
       "texto_archivo": "estado/pdfs/drvcf89e05054a7.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-22T11:00-06:00",
+    "aprobado_en": "2026-12-22T07:27-06:00"
   }
 }
