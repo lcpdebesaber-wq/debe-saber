@@ -1,0 +1,165 @@
+{
+  "titulo_interno": "Educativo: cómo darte de alta en el RFC (desde cero)",
+  "tema": "cómo darte de alta en el RFC paso a paso",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Tu primer paso fiscal: el **RFC**",
+      "subtitulo": "Qué es, para qué sirve y cómo se tramita, explicado desde cero"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es el RFC?",
+      "texto": "Es el registro donde el SAT identifica a cada contribuyente. Al inscribirte te asignan una **clave** única que usarás en tus trámites fiscales.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Contribuyente: persona que tiene que declarar o pagar impuestos."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Para qué sirve?",
+      "texto": "Para poder emitir facturas y presentar declaraciones periódicas. Es la puerta de entrada para operar un negocio de forma **formal**.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "CFDI: factura electrónica, un archivo digital que comprueba una venta."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "Un ejemplo cotidiano",
+      "texto": "Ana vende pasteles y gana $10,000 al mes. Una cafetería le pide factura por $2,000.\nPara emitirla, Ana primero debe estar inscrita en el **RFC**.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Ejemplo ilustrativo con cifras redondas."
+    },
+    {
+      "layout": "lista",
+      "titulo": "Pasos generales para inscribirte",
+      "items": [
+        "Ten a la mano tu **CURP** y un correo electrónico activo",
+        "Entra al portal oficial del SAT y busca el trámite de inscripción",
+        "Captura tus datos y, si el trámite lo pide, agenda cita",
+        "Al concluir, obtienes tu constancia con tu clave de RFC"
+      ]
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Dónde está en la ley",
+      "cifra": "Art. 27",
+      "unidad": "del CFF",
+      "texto": "El Código Fiscal de la Federación dice quién debe inscribirse en el RFC. El detalle del trámite lo fijan el reglamento y las reglas del SAT."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El RFC te identifica ante el SAT y abre la puerta a facturar y declarar. Para tu caso concreto, apóyate en un contador.",
+      "fuente": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados) y portal oficial del SAT"
+    }
+  ],
+  "caption": "¿Quieres emprender? Todo empieza con tu RFC.\n\nEl RFC es el registro con el que el SAT te identifica como contribuyente.\nSirve para emitir facturas y presentar declaraciones periódicas.\nEl Código Fiscal de la Federación (art. 27) dice quién debe inscribirse.\nEl trámite se hace en el portal oficial del SAT.\nAquí te explicamos la idea desde cero; para tu caso, apóyate en un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC o todavía vendes sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberEnCorto",
+    "#Contabilidad",
+    "#RFC",
+    "#Impuestos",
+    "#Emprender",
+    "#Contaduría",
+    "#EducaciónFiscal",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, art. 27 (texto vigente, Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Quien deba presentar declaraciones periódicas o expedir comprobantes fiscales digitales debe inscribirse en el RFC",
+      "respaldo": "CFF art. 27: las personas que deban presentar declaraciones periódicas o expedir CFDI \"deberán solicitar su inscripción\" en el RFC."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "El mensaje anterior no incluyó la investigación (solo traía el texto «Base64 PDF; decode.») y en esta sesión no se pudo consultar ni verificar ninguna fuente. El único dato legal anclado es el art. 27 del CFF, tomado de memoria: confirma el texto vigente en la URL antes de aprobar. Los pasos del slide 5 (CURP, portal del SAT, cita opcional, constancia) son generales y NO están verificados contra la ficha de trámite vigente del SAT ni contra la RMF 2026. Si se tiene la ficha o la regla, conviene agregarla en «fuentes» y ajustar los pasos (por ejemplo, si el alta es en línea o con cita, y el nombre exacto del documento que se entrega). No se incluyeron plazos, requisitos de documentos, longitud de la clave ni números de regla por no poder verificarlos.",
+  "pregunta_cierre": "¿Ya tienes RFC o todavía vendes sin él?",
+  "sello_fuente": "CFF art. 27",
+  "tipo": "en_corto",
+  "fecha_plan": "2026-12-22",
+  "caption_final": "¿Quieres emprender? Todo empieza con tu RFC.\n\nEl RFC es el registro con el que el SAT te identifica como contribuyente.\nSirve para emitir facturas y presentar declaraciones periódicas.\nEl Código Fiscal de la Federación (art. 27) dice quién debe inscribirse.\nEl trámite se hace en el portal oficial del SAT.\nAquí te explicamos la idea desde cero; para tu caso, apóyate en un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC o todavía vendes sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #RFC #Impuestos #Emprender #Contaduría #EducaciónFiscal #DebeSaber",
+  "id": "20261222-121822",
+  "portada": {
+    "clase": "encorto",
+    "tag": "En corto",
+    "num": "#06",
+    "hashtag": "#DebeSaberEnCorto"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salviac",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vendes y NO estás en el *SAT*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "El *RFC* es el registro donde el SAT te identifica.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Al inscribirte te asignan una *clave* única de RFC.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Sirve para emitir *facturas* y presentar declaraciones.",
+      "etiqueta": "PARA QUÉ",
+      "voz": ""
+    },
+    {
+      "texto": "Ana vende pasteles; para facturar debe estar en el *RFC*.",
+      "etiqueta": "EJEMPLO",
+      "voz": ""
+    },
+    {
+      "texto": "Ten a la mano tu *CURP* y un correo electrónico activo.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Entra al portal oficial del *SAT* y busca la inscripción.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "*Art. 27* del CFF dice quién debe inscribirse en el RFC.",
+      "etiqueta": "EN LA LEY",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos. Tu caso: consulta a un contador.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Tu primer paso fiscal: el RFC · Qué es, para qué sirve y cómo se tramita, explicado desde cero",
+    "01 · ¿Qué es el RFC? · Es el registro donde el SAT identifica a cada contribuyente. Al inscribirte te asignan una clave única que usarás en tus trámites fiscales. · Tradúcelo · Contribuyente: persona que tiene que declarar o pagar impuestos.",
+    "02 · ¿Para qué sirve? · Para poder emitir facturas y presentar declaraciones periódicas. Es la puerta de entrada para operar un negocio de forma formal. · Tradúcelo · CFDI: factura electrónica, un archivo digital que comprueba una venta.",
+    "03 · Un ejemplo cotidiano · Ana vende pasteles y gana $10,000 al mes. Una cafetería le pide factura por $2,000.\nPara emitirla, Ana primero debe estar inscrita en el RFC. · Ojo · Ejemplo ilustrativo con cifras redondas.",
+    "Pasos generales para inscribirte · Ten a la mano tu CURP y un correo electrónico activo · Entra al portal oficial del SAT y busca el trámite de inscripción · Captura tus datos y, si el trámite lo pide, agenda cita · Al concluir, obtienes tu constancia con tu clave de RFC",
+    "Dónde está en la ley · Art. 27 · del CFF · El Código Fiscal de la Federación dice quién debe inscribirse en el RFC. El detalle del trámite lo fijan el reglamento y las reglas del SAT.",
+    "El RFC te identifica ante el SAT y abre la puerta a facturar y declarar. Para tu caso concreto, apóyate en un contador. · Código Fiscal de la Federación, art. 27 (Cámara de Diputados) y portal oficial del SAT"
+  ]
+}

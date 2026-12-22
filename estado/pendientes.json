@@ -1,497 +1,4 @@
 {
-  "20261215-113852": {
-    "creado": "2026-12-15T11:39-06:00",
-    "estado": "publicado",
-    "mensaje_id": 1179,
-    "publicacion": {
-      "titulo_interno": "UIF: 16 personas incluidas en la LPB a solicitud de la ASF (Comunicado 104)",
-      "tema": "lista de personas bloqueadas",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "La UIF suma a **16 personas** a su lista de bloqueadas",
-          "subtitulo": "Entran a la Lista de Personas Bloqueadas por irregularidades con recursos públicos"
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Qué cambió?",
-          "texto": "La Auditoría Superior de la Federación (ASF) pidió a la Unidad de Inteligencia Financiera (UIF) incluir a 16 personas en la **Lista de Personas Bloqueadas** por irregularidades con recursos públicos. Sus servicios financieros se suspenden de inmediato.",
-          "recuadro_titulo": "Ojo",
-          "recuadro": "Es medida preventiva, no sentencia: solo aplica a esas 16 personas (8 físicas y 8 morales)."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "Medida preventiva para 16 personas señaladas por la ASF; no crea una obligación general nueva.",
-          "fuente": "SHCP/UIF, 15 dic 2026 · Comunicado No. 104, Lista de Personas Bloqueadas"
-        }
-      ],
-      "caption": "La UIF sumó a 16 personas a la Lista de Personas Bloqueadas. Esto es lo básico:\n\n• La Auditoría Superior de la Federación (ASF) detectó irregularidades en el uso de recursos públicos y pidió incluir a las personas involucradas.\n• Tras el análisis financiero, la UIF incorporó a 16: 8 físicas y 8 morales. Siete ya estaban en la lista.\n• La inclusión suspende de inmediato operaciones y servicios financieros, como cuentas, transferencias, créditos o seguros.\n• Es una medida preventiva y precautoria: no determina una responsabilidad definitiva, y las personas incluidas cuentan con mecanismos de defensa.\n• No crea una obligación general nueva.\n\n📌 Fuente: SHCP/UIF, Comunicado No. 104, Lista de Personas Bloqueadas (15/12/2026). https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es\n\n💬 ¿Sabías qué es la Lista de Personas Bloqueadas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberOficial",
-        "#Contabilidad",
-        "#UIF",
-        "#Fiscalizacion",
-        "#FinanzasPublicas",
-        "#SistemaFinanciero",
-        "#Derecho",
-        "#Mexico",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "SHCP/UIF, 15/12/2026 — Comunicado No. 104, Lista de Personas Bloqueadas",
-          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "La ASF pidió a la UIF incluir en la LPB a las personas involucradas en irregularidades con recursos públicos",
-          "respaldo": "La ASF, en labores de fiscalización, detectó irregularidades en el ejercicio de recursos públicos y solicitó a la UIF incluir en la Lista de Personas Bloqueadas (LPB) a las personas físicas y morales involucradas."
-        },
-        {
-          "afirmacion": "Se incorporaron 16 personas: 8 físicas y 8 morales; 7 ya estaban en la lista",
-          "respaldo": "Se incorporaron 16 personas (8 físicas y 8 morales), de las cuales 7 ya se encontraban incluidas en la LPB."
-        },
-        {
-          "afirmacion": "Los servicios financieros se suspenden de inmediato",
-          "respaldo": "La inclusión implica suspensión inmediata de actos, operaciones y servicios financieros conforme al artículo 115 de la Ley de Instituciones de Crédito."
-        },
-        {
-          "afirmacion": "Es medida preventiva, no determina responsabilidad definitiva, y hay mecanismos de defensa",
-          "respaldo": "Es medida preventiva y precautoria administrativa; no implica determinación de responsabilidad definitiva. Las personas incluidas cuentan con mecanismos de defensa y garantía de audiencia."
-        },
-        {
-          "afirmacion": "No crea una obligación general nueva",
-          "respaldo": "No crea obligación general nueva."
-        }
-      ],
-      "confianza": "alta",
-      "notas_para_revisor": "Versión breve de 3 slides porque la noticia no cambia nada que deba hacer quien empieza o tiene un negocio. El 15/12/2026 es la fecha de publicación del comunicado, no una fecha de entrada en vigor, por eso la portada no lleva cifra ni unidad. No se publican nombres de las personas incluidas; el contenido evita señalar a nadie. Se omitió el desglose por entidad (BC, CDMX, Guanajuato, NL, Sinaloa) y las fechas previas de inclusión (mayo y noviembre de 2026) por espacio; están en la fuente si se quiere un segundo post. Verificar que el título abreviado del cierre coincida con el que se muestra en el sitio oficial.",
-      "pregunta_cierre": "¿Sabías qué es la Lista de Personas Bloqueadas?",
-      "sello_fuente": "SHCP/UIF · 15 dic 2026",
-      "accion_para_quien_empieza": "no",
-      "razon_accion": "Medida para 16 personas señaladas por la ASF; no crea obligación general nueva.",
-      "tipo": "cambio",
-      "origen": "SHCP/UIF",
-      "fecha_fuente": "15/12/2026",
-      "alertas": [
-        "Sin acción para quien empieza un negocio (Medida para 16 personas señaladas por la ASF; no crea obligación general nueva.). Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar."
-      ],
-      "caption_final": "La UIF sumó a 16 personas a la Lista de Personas Bloqueadas. Esto es lo básico:\n\n• La Auditoría Superior de la Federación (ASF) detectó irregularidades en el uso de recursos públicos y pidió incluir a las personas involucradas.\n• Tras el análisis financiero, la UIF incorporó a 16: 8 físicas y 8 morales. Siete ya estaban en la lista.\n• La inclusión suspende de inmediato operaciones y servicios financieros, como cuentas, transferencias, créditos o seguros.\n• Es una medida preventiva y precautoria: no determina una responsabilidad definitiva, y las personas incluidas cuentan con mecanismos de defensa.\n• No crea una obligación general nueva.\n\n📌 Fuente: SHCP/UIF, Comunicado No. 104, Lista de Personas Bloqueadas (15/12/2026). https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es\n\n💬 ¿Sabías qué es la Lista de Personas Bloqueadas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #UIF #Fiscalizacion #FinanzasPublicas #SistemaFinanciero #Derecho #Mexico #DebeSaber",
-      "id": "20261215-113852",
-      "portada": {
-        "clase": "novedad",
-        "tag": "Oficial",
-        "num": "15 dic",
-        "hashtag": "#DebeSaberOficial"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "blanco",
-        "entrada": "deslizar",
-        "ciclo": 3
-      },
-      "guion_video": [
-        {
-          "texto": "¿Y si bloquean tus *servicios financieros*?",
-          "etiqueta": "",
-          "voz": ""
-        },
-        {
-          "texto": "La *UIF* (Unidad de Inteligencia Financiera) suma *16 personas*.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "Lo publicó la SHCP y la UIF el *15 dic 2026*.",
-          "etiqueta": "FECHA",
-          "voz": ""
-        },
-        {
-          "texto": "Lo pidió la *ASF* por irregularidades con *recursos públicos*.",
-          "etiqueta": "QUÉ PASÓ",
-          "voz": ""
-        },
-        {
-          "texto": "Entran a la *Lista de Personas Bloqueadas*: sus *servicios financieros* se suspenden.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "Es una *medida preventiva*, no una sentencia.",
-          "etiqueta": "CLAVE",
-          "voz": ""
-        },
-        {
-          "texto": "Solo aplica a *esas 16 personas*: 8 físicas y 8 morales.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "No crea una *obligación general* nueva para todos.",
-          "etiqueta": "CLAVE",
-          "voz": ""
-        },
-        {
-          "texto": "*Guárdalo* y síguenos para más novedades fiscales.",
-          "etiqueta": "",
-          "voz": ""
-        }
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "La UIF suma a 16 personas a su lista de bloqueadas · Entran a la Lista de Personas Bloqueadas por irregularidades con recursos públicos",
-        "01 · ¿Qué cambió? · La Auditoría Superior de la Federación (ASF) pidió a la Unidad de Inteligencia Financiera (UIF) incluir a 16 personas en la Lista de Personas Bloqueadas por irregularidades con recursos públicos. Sus servicios financieros se suspenden de inmediato. · Ojo · Es medida preventiva, no sentencia: solo aplica a esas 16 personas (8 físicas y 8 morales).",
-        "Medida preventiva para 16 personas señaladas por la ASF; no crea una obligación general nueva. · SHCP/UIF, 15 dic 2026 · Comunicado No. 104, Lista de Personas Bloqueadas"
-      ]
-    },
-    "candidato": {
-      "id": "drv7b3b1aa49823",
-      "origen": "SHCP/UIF",
-      "organismo": "",
-      "titulo": "SHCP/UIF: Comunicado No. 104, Lista de Personas Bloqueadas",
-      "fecha": "15/12/2026",
-      "url": "https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es",
-      "texto_archivo": "estado/pdfs/drv7b3b1aa49823.txt",
-      "relevancia": "—",
-      "razon": "noticia de tu carpeta (2026-12-15-1100-revision.md)"
-    },
-    "programado_para": "2026-12-15T13:00-06:00"
-  },
-  "20261215-114028": {
-    "creado": "2026-12-15T11:41-06:00",
-    "estado": "publicado",
-    "mensaje_id": 1185,
-    "publicacion": {
-      "titulo_interno": "SHCP presenta el Sexto Reporte de Asignación e Impacto de los Bonos Soberanos ODS (versión breve)",
-      "tema": "bonos ods",
-      "accion_para_quien_empieza": "no",
-      "razon_accion": "Es un informe de finanzas públicas; no crea trámites ni obligaciones.",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "Sexto reporte de los **Bonos ODS** de México",
-          "subtitulo": "La SHCP presentó el informe de en qué se asignó ese financiamiento."
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Qué cambió?",
-          "texto": "El 15 de diciembre de 2026 la SHCP presentó el **Sexto Reporte** de los Bonos ODS (deuda del gobierno para gastos sociales y verdes). Se asignaron 6,526 millones de dólares a 40 gastos, con impacto en más de 24 millones de personas.",
-          "recuadro_titulo": "Ojo",
-          "recuadro": "Es un informe: no anuncia emisión nueva ni crea obligaciones para inversionistas ni ciudadanos."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "Informe oficial sobre **Bonos ODS**: cuenta en qué se usó el dinero. No cambia trámites ni obligaciones.",
-          "fuente": "SHCP, 15 dic 2026 — Comunicado No. 105, finanzas sostenibles y Bonos ODS"
-        }
-      ],
-      "caption": "¿En qué se usa el dinero de los Bonos ODS? La SHCP ya presentó su sexto reporte.\n\nEl 15 de diciembre de 2026 se publicó el Sexto Reporte de Asignación e Impacto de los Bonos Soberanos ODS.\nSe asignaron 6,526 millones de dólares a 40 gastos elegibles: 27 sociales y 13 verdes.\nEl reporte cita impacto en más de 24 millones de personas.\nEs un informe: no anuncia una emisión nueva ni crea obligaciones.\n\n📌 Fuente: SHCP, Comunicado No. 105, finanzas sostenibles y Bonos ODS — https://www.gob.mx/shcp/prensa/comunicado-no-105?idiom=es\n\n💬 ¿Sabías que parte de la deuda pública se destina a proyectos sociales y verdes? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberSHCP",
-        "#Contabilidad",
-        "#FinanzasSostenibles",
-        "#BonosODS",
-        "#FinanzasPublicas",
-        "#Economía",
-        "#EducaciónFinanciera",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "SHCP, 15/12/2026 — Comunicado No. 105, finanzas sostenibles y Bonos ODS",
-          "url": "https://www.gob.mx/shcp/prensa/comunicado-no-105?idiom=es"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "El 15 de diciembre de 2026 se presentó el Sexto Reporte de los Bonos ODS",
-          "respaldo": "Presentación del Sexto Reporte de Asignación e Impacto de los Bonos Soberanos ODS. Fecha: 15 de diciembre de 2026."
-        },
-        {
-          "afirmacion": "6,526 millones de dólares asignados a 40 gastos (27 sociales y 13 verdes)",
-          "respaldo": "Asignación: 6,526 millones de dólares a 40 Gastos Elegibles (27 sociales y 13 verdes)"
-        },
-        {
-          "afirmacion": "Impacto en más de 24 millones de personas",
-          "respaldo": "con impacto en más de 24 millones de personas"
-        },
-        {
-          "afirmacion": "No anuncia emisión nueva ni crea obligaciones",
-          "respaldo": "No anuncia emisión nueva ni crea obligación nueva para inversionistas o ciudadanos."
-        }
-      ],
-      "confianza": "media",
-      "notas_para_revisor": "1) La explicación «deuda del gobierno para gastos sociales y verdes» es una glosa del editor para traducir «Bonos ODS»; confirmar contra el comunicado completo. 2) El texto fuente no aclara si los 3,830 millones de dólares a estados y municipios están incluidos en los 6,526 millones, por eso no se usó esa cifra. 3) La fecha del 15/12/2026 es de publicación, no de entrada en vigor; por eso la portada no lleva cifra ni unidad. 4) No se desarrolló la sigla ODS porque la fuente no la desarrolla.",
-      "pregunta_cierre": "¿Sabías que parte de la deuda pública se destina a proyectos sociales y verdes?",
-      "sello_fuente": "SHCP · 15 dic 2026",
-      "tipo": "cambio",
-      "origen": "SHCP",
-      "fecha_fuente": "15/12/2026",
-      "alertas": [
-        "Sin acción para quien empieza un negocio (Es un informe de finanzas públicas; no crea trámites ni obligaciones.). Va en versión breve (3 láminas); si no te sirve, 🗑 Descartar."
-      ],
-      "caption_final": "¿En qué se usa el dinero de los Bonos ODS? La SHCP ya presentó su sexto reporte.\n\nEl 15 de diciembre de 2026 se publicó el Sexto Reporte de Asignación e Impacto de los Bonos Soberanos ODS.\nSe asignaron 6,526 millones de dólares a 40 gastos elegibles: 27 sociales y 13 verdes.\nEl reporte cita impacto en más de 24 millones de personas.\nEs un informe: no anuncia una emisión nueva ni crea obligaciones.\n\n📌 Fuente: SHCP, Comunicado No. 105, finanzas sostenibles y Bonos ODS — https://www.gob.mx/shcp/prensa/comunicado-no-105?idiom=es\n\n💬 ¿Sabías que parte de la deuda pública se destina a proyectos sociales y verdes? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberSHCP #Contabilidad #FinanzasSostenibles #BonosODS #FinanzasPublicas #Economía #EducaciónFinanciera #DebeSaber",
-      "id": "20261215-114028",
-      "portada": {
-        "clase": "novedad",
-        "tag": "SHCP",
-        "num": "15 dic",
-        "hashtag": "#DebeSaberSHCP"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "lima",
-        "entrada": "subir",
-        "ciclo": 2
-      },
-      "guion_video": [
-        {
-          "texto": "¿En qué gasta el gobierno su *deuda*?",
-          "etiqueta": "",
-          "voz": ""
-        },
-        {
-          "texto": "Los *Bonos ODS* son deuda para gastos sociales y verdes.",
-          "etiqueta": "QUÉ ES",
-          "voz": ""
-        },
-        {
-          "texto": "Hacienda (SHCP) presentó el *Sexto Reporte* el 15 de diciembre de 2026.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "Se asignaron *6,526 millones* de dólares a 40 gastos.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "Tiene impacto en más de *24 millones* de personas.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "Es un *informe*: no anuncia emisión nueva de bonos.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "Tampoco crea obligaciones para inversionistas ni ciudadanos.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "Sirve para saber en qué se usó *el dinero*.",
-          "etiqueta": "CLAVE",
-          "voz": ""
-        },
-        {
-          "texto": "*Guárdalo* y síguenos.",
-          "etiqueta": "",
-          "voz": ""
-        }
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "Sexto reporte de los Bonos ODS de México · La SHCP presentó el informe de en qué se asignó ese financiamiento.",
-        "01 · ¿Qué cambió? · El 15 de diciembre de 2026 la SHCP presentó el Sexto Reporte de los Bonos ODS (deuda del gobierno para gastos sociales y verdes). Se asignaron 6,526 millones de dólares a 40 gastos, con impacto en más de 24 millones de personas. · Ojo · Es un informe: no anuncia emisión nueva ni crea obligaciones para inversionistas ni ciudadanos.",
-        "Informe oficial sobre Bonos ODS: cuenta en qué se usó el dinero. No cambia trámites ni obligaciones. · SHCP, 15 dic 2026 — Comunicado No. 105, finanzas sostenibles y Bonos ODS"
-      ]
-    },
-    "candidato": {
-      "id": "drvee4dc974acb9",
-      "origen": "SHCP",
-      "organismo": "",
-      "titulo": "SHCP: Comunicado No. 105, finanzas sostenibles y Bonos ODS",
-      "fecha": "15/12/2026",
-      "url": "https://www.gob.mx/shcp/prensa/comunicado-no-105?idiom=es",
-      "texto_archivo": "estado/pdfs/drvee4dc974acb9.txt",
-      "relevancia": "—",
-      "razon": "noticia de tu carpeta (2026-12-15-1100-revision.md)"
-    },
-    "programado_para": "2026-12-16T13:00-06:00"
-  },
-  "20261215-121037": {
-    "creado": "2026-12-15T12:11-06:00",
-    "estado": "descartado",
-    "mensaje_id": 1204,
-    "publicacion": {
-      "titulo_interno": "Educativo: cómo darte de alta en el RFC (persona física) paso a paso",
-      "tema": "cómo darte de alta en el RFC paso a paso",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "Cómo darte de alta en el **RFC**",
-          "subtitulo": "Qué es, para qué sirve y los pasos para empezar desde cero"
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Qué es el RFC y para qué sirve?",
-          "texto": "El RFC es el registro del SAT donde se anota a quienes tienen obligaciones fiscales. Al inscribirte, te asignan una **clave**.\nEsa clave se cita en los documentos que presentas ante las autoridades fiscales.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "Padrón: la lista oficial de contribuyentes. Contribuyente: quien debe cumplir con obligaciones fiscales."
-        },
-        {
-          "layout": "punto",
-          "numero": "02",
-          "pregunta": "Un ejemplo con números redondos",
-          "texto": "Ana hornea pasteles: vende 10 al mes a $500 y junta **$5,000** mensuales. Una cafetería le pide factura.\nSi por esa venta debe expedir facturas (CFDI), la ley le exige inscribirse en el RFC.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "CFDI: la factura electrónica. Es un ejemplo ilustrativo; cada situación es distinta."
-        },
-        {
-          "layout": "lista",
-          "titulo": "¿Quién se inscribe?",
-          "items": [
-            "Toda persona física **mayor de edad** debe solicitar su inscripción en el RFC.",
-            "Sin actividad económica: te inscribes sin deber de declarar, pagar ni recibir sanciones.",
-            "Si recibes sueldo, das tus datos a quien te paga, o le compruebas que ya estás inscrito.",
-            "Si facturas o declaras periódicamente, también aplican domicilio fiscal y e.firma."
-          ]
-        },
-        {
-          "layout": "lista",
-          "titulo": "Paso a paso (persona física)",
-          "items": [
-            "Ten tu **CURP** a la mano. Sin CURP, el SAT contempla otros documentos, como el acta.",
-            "Inicia por internet en el portal del SAT: llenas el formulario y guardas tu folio.",
-            "Agenda cita en el portal del SAT, SAT Móvil o Portal GOB.MX para concluir en oficina.",
-            "Lleva identificación oficial vigente y tu acuse; el SAT te da el acuse único con tu RFC."
-          ]
-        },
-        {
-          "layout": "dato",
-          "etiqueta": "Plazo para inscribirte",
-          "cifra": "1 mes",
-          "unidad": "después de que surja",
-          "texto": "Aplica cuando surge la obligación de presentar declaraciones o empiezas a prestar un servicio con sueldo."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "El RFC es tu registro ante el SAT: se inicia por internet, se concluye con cita y su **clave** se cita en tus trámites fiscales.",
-          "fuente": "CFF art. 27 y RCFF arts. 22, 23 y 26 (Cámara de Diputados); SAT, trámite «Realiza tu inscripción en el RFC persona física»"
-        }
-      ],
-      "caption": "¿Sabes qué es el RFC y cómo se tramita por primera vez?\n\nEl RFC es el registro del SAT donde se anota a quienes tienen obligaciones fiscales.\nLa ley dice que toda persona física mayor de edad debe solicitar su inscripción.\nSi no tienes actividad económica, te inscribes «sin actividad»: sin declaraciones, pagos ni sanciones por ello.\nEl trámite puede iniciarse por internet y concluirse en una oficina del SAT, con cita.\nSe necesita CURP e identificación oficial vigente.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf) y SAT, «Realiza tu inscripción en el RFC persona física» (https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica)\n\n💬 ¿Ya sabes si tu actividad te obliga a inscribirte en el RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberEnCorto",
-        "#RFC",
-        "#Contabilidad",
-        "#EducaciónFiscal",
-        "#PersonasFísicas",
-        "#Emprender",
-        "#CódigoFiscal",
-        "#Estudiantes",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Código Fiscal de la Federación, art. 27 (texto vigente, última reforma DOF 09-04-2026)",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
-        },
-        {
-          "nombre": "Reglamento del Código Fiscal de la Federación, arts. 22, 23 y 26",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_CFF.pdf"
-        },
-        {
-          "nombre": "SAT, Portal de trámites y servicios — «Realiza tu inscripción en el RFC persona física»",
-          "url": "https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "Toda persona física mayor de edad debe solicitar su inscripción en el RFC.",
-          "respaldo": "CFF art. 27, apartado A, último párrafo: «Las personas físicas mayores de edad deberán solicitar su inscripción al Registro Federal de Contribuyentes.»"
-        },
-        {
-          "afirmacion": "Sin actividad económica: se inscribe bajo el rubro «sin actividad económica», sin obligación de declarar ni pagar, y sin sanciones.",
-          "respaldo": "CFF art. 27, A, último párrafo: la inscripción se realiza bajo el rubro «Inscripción de personas físicas sin actividad económica» y no adquieren la obligación de presentar declaraciones o pagar contribuciones ni les aplican sanciones."
-        },
-        {
-          "afirmacion": "La clave asignada por el SAT se cita en documentos ante autoridades fiscales.",
-          "respaldo": "CFF art. 27, A: quienes presenten documentos ante autoridades fiscales y jurisdiccionales deben citar la clave que el SAT les asignó al inscribirlos en el padrón del RFC."
-        },
-        {
-          "afirmacion": "Quien debe presentar declaraciones periódicas o expedir CFDI debe cumplir con inscripción, avisos de identidad/domicilio, domicilio fiscal y e.firma.",
-          "respaldo": "CFF art. 27, A, fr. I (incisos a y b) y B, fracciones I a IV: solicitar inscripción; proporcionar información y avisos; manifestar domicilio fiscal; solicitar el certificado de firma electrónica avanzada."
-        },
-        {
-          "afirmacion": "Si recibes sueldo, das tus datos a quien te paga o le compruebas que ya estás inscrito.",
-          "respaldo": "RCFF art. 26: quienes obtengan ingresos del Capítulo I del Título IV de la LISR deben proporcionar a sus empleadores los datos para su inscripción o comprobarles que ya están inscritos. CFF art. 27, B, fr. VII."
-        },
-        {
-          "afirmacion": "Plazo de 1 mes para solicitar la inscripción cuando surge la obligación de declarar o se inicia la prestación de servicios con sueldo.",
-          "respaldo": "RCFF art. 23, último párrafo: en los demás supuestos, la solicitud se presenta dentro del mes siguiente al día en que se actualice el supuesto que dé lugar a declaraciones periódicas o inicien la prestación de sus servicios los contribuyentes del Cap. I, Título IV de la LISR."
-        },
-        {
-          "afirmacion": "El trámite puede iniciarse por internet y concluirse en cualquier oficina del SAT con cita (portal del SAT, SAT Móvil o Portal GOB.MX).",
-          "respaldo": "SAT, ficha del trámite: «Puedes iniciarlo por internet y concluirlo en cualquier oficina del SAT» y cita registrada en el Portal del SAT, SAT Móvil o Portal GOB.MX."
-        },
-        {
-          "afirmacion": "Requisitos: CURP, identificación oficial vigente y acuse de preinscripción si iniciaste en el portal; sin CURP, el acta de nacimiento es una alternativa.",
-          "respaldo": "SAT, ficha del trámite (personas físicas sin obligaciones fiscales): contar con CURP; identificación oficial vigente; acuse de preinscripción si iniciaste en el portal. Preguntas frecuentes: acta de nacimiento si no se tiene CURP."
-        },
-        {
-          "afirmacion": "Al concluir, el SAT entrega el acuse único de inscripción con cédula de identificación fiscal y código QR.",
-          "respaldo": "SAT, ficha del trámite, «Documentos que obtienes»: acuse único de inscripción al RFC que contiene cédula de identificación fiscal y código de barras bidimensional (QR)."
-        }
-      ],
-      "confianza": "media",
-      "notas_para_revisor": "1) El texto del CFF (art. 27) y del RCFF (arts. 22, 23 y 26) se verificó directamente en los PDF de diputados.gob.mx (CFF: última reforma DOF 09-04-2026). Conviene confirmar que no haya reformas posteriores, por ejemplo del paquete fiscal 2027. 2) Los pasos y requisitos del trámite salen de la ficha del SAT «Realiza tu inscripción en el RFC persona física», que consulté por resultados de búsqueda, no abrí en vivo. Conviene abrirla y confirmar que no cambió. 3) Los fundamentos de RMF 2026 (regla 2.4.10 y fichas 3/CFF y similares en el Anexo 2) aparecieron en resultados, pero no los revisé completos. Por eso no se citan reglas de la RMF ni la vía de inscripción 100 % en línea con CURP. 4) No se verificaron ni se incluyeron: estructura o longitud de la clave del RFC, plazo para tramitar e.firma o contraseña, costo del trámite y tiempos de atención. 5) El ejemplo de Ana es ilustrativo y no calcula impuestos. Su frase de obligatoriedad se limita a lo que dice el art. 27, A, fr. I, inciso b) del CFF (estar obligado a expedir CFDI). 6) Mi decisión: usé la URL de producción www.sat.gob.mx para la ficha del SAT. Esa ruta apareció en resultados con parámetros de seguimiento, que quité.",
-      "pregunta_cierre": "¿Ya sabes si tu actividad te obliga a inscribirte en el RFC?",
-      "sello_fuente": "CFF art. 27",
-      "tipo": "en_corto",
-      "fecha_plan": "2026-12-15",
-      "caption_final": "¿Sabes qué es el RFC y cómo se tramita por primera vez?\n\nEl RFC es el registro del SAT donde se anota a quienes tienen obligaciones fiscales.\nLa ley dice que toda persona física mayor de edad debe solicitar su inscripción.\nSi no tienes actividad económica, te inscribes «sin actividad»: sin declaraciones, pagos ni sanciones por ello.\nEl trámite puede iniciarse por internet y concluirse en una oficina del SAT, con cita.\nSe necesita CURP e identificación oficial vigente.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf) y SAT, «Realiza tu inscripción en el RFC persona física» (https://www.sat.gob.mx/tramites/82714/realiza-tu-inscripcion-en-el-rfc-persona-fisica)\n\n💬 ¿Ya sabes si tu actividad te obliga a inscribirte en el RFC? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #RFC #Contabilidad #EducaciónFiscal #PersonasFísicas #Emprender #CódigoFiscal #Estudiantes #DebeSaber",
-      "id": "20261215-121037",
-      "portada": {
-        "clase": "encorto",
-        "tag": "En corto",
-        "num": "#05",
-        "hashtag": "#DebeSaberEnCorto"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg",
-        "04.jpg",
-        "05.jpg",
-        "06.jpg",
-        "07.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "oscuro",
-        "entrada": "deslizar",
-        "ciclo": 0
-      },
-      "alertas": [
-        "El guion del video falló; el reel salió en formato clásico (láminas)."
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "Cómo darte de alta en el RFC · Qué es, para qué sirve y los pasos para empezar desde cero",
-        "01 · ¿Qué es el RFC y para qué sirve? · El RFC es el registro del SAT donde se anota a quienes tienen obligaciones fiscales. Al inscribirte, te asignan una clave.\nEsa clave se cita en los documentos que presentas ante las autoridades fiscales. · Tradúcelo · Padrón: la lista oficial de contribuyentes. Contribuyente: quien debe cumplir con obligaciones fiscales.",
-        "02 · Un ejemplo con números redondos · Ana hornea pasteles: vende 10 al mes a $500 y junta $5,000 mensuales. Una cafetería le pide factura.\nSi por esa venta debe expedir facturas (CFDI), la ley le exige inscribirse en el RFC. · Tradúcelo · CFDI: la factura electrónica. Es un ejemplo ilustrativo; cada situación es distinta.",
-        "¿Quién se inscribe? · Toda persona física mayor de edad debe solicitar su inscripción en el RFC. · Sin actividad económica: te inscribes sin deber de declarar, pagar ni recibir sanciones. · Si recibes sueldo, das tus datos a quien te paga, o le compruebas que ya estás inscrito. · Si facturas o declaras periódicamente, también aplican domicilio fiscal y e.firma.",
-        "Paso a paso (persona física) · Ten tu CURP a la mano. Sin CURP, el SAT contempla otros documentos, como el acta. · Inicia por internet en el portal del SAT: llenas el formulario y guardas tu folio. · Agenda cita en el portal del SAT, SAT Móvil o Portal GOB.MX para concluir en oficina. · Lleva identificación oficial vigente y tu acuse; el SAT te da el acuse único con tu RFC.",
-        "Plazo para inscribirte · 1 mes · después de que surja · Aplica cuando surge la obligación de presentar declaraciones o empiezas a prestar un servicio con sueldo.",
-        "El RFC es tu registro ante el SAT: se inicia por internet, se concluye con cita y su clave se cita en tus trámites fiscales. · CFF art. 27 y RCFF arts. 22, 23 y 26 (Cámara de Diputados); SAT, trámite «Realiza tu inscripción en el RFC persona física»"
-      ]
-    },
-    "candidato": null
-  },
   "20261215-070304r1258": {
     "creado": "2026-12-15T12:59-06:00",
     "estado": "publicado",
@@ -7351,5 +6858,176 @@
     "candidato": null,
     "programado_para": "2026-12-22T20:30-06:00",
     "aprobado_en": "2026-12-22T10:12-06:00"
+  },
+  "20261222-121822": {
+    "creado": "2026-12-22T12:19-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1718,
+    "publicacion": {
+      "titulo_interno": "Educativo: cómo darte de alta en el RFC (desde cero)",
+      "tema": "cómo darte de alta en el RFC paso a paso",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Tu primer paso fiscal: el **RFC**",
+          "subtitulo": "Qué es, para qué sirve y cómo se tramita, explicado desde cero"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es el RFC?",
+          "texto": "Es el registro donde el SAT identifica a cada contribuyente. Al inscribirte te asignan una **clave** única que usarás en tus trámites fiscales.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Contribuyente: persona que tiene que declarar o pagar impuestos."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Para qué sirve?",
+          "texto": "Para poder emitir facturas y presentar declaraciones periódicas. Es la puerta de entrada para operar un negocio de forma **formal**.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "CFDI: factura electrónica, un archivo digital que comprueba una venta."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "Un ejemplo cotidiano",
+          "texto": "Ana vende pasteles y gana $10,000 al mes. Una cafetería le pide factura por $2,000.\nPara emitirla, Ana primero debe estar inscrita en el **RFC**.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Ejemplo ilustrativo con cifras redondas."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Pasos generales para inscribirte",
+          "items": [
+            "Ten a la mano tu **CURP** y un correo electrónico activo",
+            "Entra al portal oficial del SAT y busca el trámite de inscripción",
+            "Captura tus datos y, si el trámite lo pide, agenda cita",
+            "Al concluir, obtienes tu constancia con tu clave de RFC"
+          ]
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Dónde está en la ley",
+          "cifra": "Art. 27",
+          "unidad": "del CFF",
+          "texto": "El Código Fiscal de la Federación dice quién debe inscribirse en el RFC. El detalle del trámite lo fijan el reglamento y las reglas del SAT."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El RFC te identifica ante el SAT y abre la puerta a facturar y declarar. Para tu caso concreto, apóyate en un contador.",
+          "fuente": "Código Fiscal de la Federación, art. 27 (Cámara de Diputados) y portal oficial del SAT"
+        }
+      ],
+      "caption": "¿Quieres emprender? Todo empieza con tu RFC.\n\nEl RFC es el registro con el que el SAT te identifica como contribuyente.\nSirve para emitir facturas y presentar declaraciones periódicas.\nEl Código Fiscal de la Federación (art. 27) dice quién debe inscribirse.\nEl trámite se hace en el portal oficial del SAT.\nAquí te explicamos la idea desde cero; para tu caso, apóyate en un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC o todavía vendes sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberEnCorto",
+        "#Contabilidad",
+        "#RFC",
+        "#Impuestos",
+        "#Emprender",
+        "#Contaduría",
+        "#EducaciónFiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 27 (texto vigente, Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Quien deba presentar declaraciones periódicas o expedir comprobantes fiscales digitales debe inscribirse en el RFC",
+          "respaldo": "CFF art. 27: las personas que deban presentar declaraciones periódicas o expedir CFDI \"deberán solicitar su inscripción\" en el RFC."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "El mensaje anterior no incluyó la investigación (solo traía el texto «Base64 PDF; decode.») y en esta sesión no se pudo consultar ni verificar ninguna fuente. El único dato legal anclado es el art. 27 del CFF, tomado de memoria: confirma el texto vigente en la URL antes de aprobar. Los pasos del slide 5 (CURP, portal del SAT, cita opcional, constancia) son generales y NO están verificados contra la ficha de trámite vigente del SAT ni contra la RMF 2026. Si se tiene la ficha o la regla, conviene agregarla en «fuentes» y ajustar los pasos (por ejemplo, si el alta es en línea o con cita, y el nombre exacto del documento que se entrega). No se incluyeron plazos, requisitos de documentos, longitud de la clave ni números de regla por no poder verificarlos.",
+      "pregunta_cierre": "¿Ya tienes RFC o todavía vendes sin él?",
+      "sello_fuente": "CFF art. 27",
+      "tipo": "en_corto",
+      "fecha_plan": "2026-12-22",
+      "caption_final": "¿Quieres emprender? Todo empieza con tu RFC.\n\nEl RFC es el registro con el que el SAT te identifica como contribuyente.\nSirve para emitir facturas y presentar declaraciones periódicas.\nEl Código Fiscal de la Federación (art. 27) dice quién debe inscribirse.\nEl trámite se hace en el portal oficial del SAT.\nAquí te explicamos la idea desde cero; para tu caso, apóyate en un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 — https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC o todavía vendes sin él? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #Contabilidad #RFC #Impuestos #Emprender #Contaduría #EducaciónFiscal #DebeSaber",
+      "id": "20261222-121822",
+      "portada": {
+        "clase": "encorto",
+        "tag": "En corto",
+        "num": "#06",
+        "hashtag": "#DebeSaberEnCorto"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "subir",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Vendes y NO estás en el *SAT*?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "El *RFC* es el registro donde el SAT te identifica.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Al inscribirte te asignan una *clave* única de RFC.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Sirve para emitir *facturas* y presentar declaraciones.",
+          "etiqueta": "PARA QUÉ",
+          "voz": ""
+        },
+        {
+          "texto": "Ana vende pasteles; para facturar debe estar en el *RFC*.",
+          "etiqueta": "EJEMPLO",
+          "voz": ""
+        },
+        {
+          "texto": "Ten a la mano tu *CURP* y un correo electrónico activo.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Entra al portal oficial del *SAT* y busca la inscripción.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "*Art. 27* del CFF dice quién debe inscribirse en el RFC.",
+          "etiqueta": "EN LA LEY",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos. Tu caso: consulta a un contador.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Tu primer paso fiscal: el RFC · Qué es, para qué sirve y cómo se tramita, explicado desde cero",
+        "01 · ¿Qué es el RFC? · Es el registro donde el SAT identifica a cada contribuyente. Al inscribirte te asignan una clave única que usarás en tus trámites fiscales. · Tradúcelo · Contribuyente: persona que tiene que declarar o pagar impuestos.",
+        "02 · ¿Para qué sirve? · Para poder emitir facturas y presentar declaraciones periódicas. Es la puerta de entrada para operar un negocio de forma formal. · Tradúcelo · CFDI: factura electrónica, un archivo digital que comprueba una venta.",
+        "03 · Un ejemplo cotidiano · Ana vende pasteles y gana $10,000 al mes. Una cafetería le pide factura por $2,000.\nPara emitirla, Ana primero debe estar inscrita en el RFC. · Ojo · Ejemplo ilustrativo con cifras redondas.",
+        "Pasos generales para inscribirte · Ten a la mano tu CURP y un correo electrónico activo · Entra al portal oficial del SAT y busca el trámite de inscripción · Captura tus datos y, si el trámite lo pide, agenda cita · Al concluir, obtienes tu constancia con tu clave de RFC",
+        "Dónde está en la ley · Art. 27 · del CFF · El Código Fiscal de la Federación dice quién debe inscribirse en el RFC. El detalle del trámite lo fijan el reglamento y las reglas del SAT.",
+        "El RFC te identifica ante el SAT y abre la puerta a facturar y declarar. Para tu caso concreto, apóyate en un contador. · Código Fiscal de la Federación, art. 27 (Cámara de Diputados) y portal oficial del SAT"
+      ]
+    },
+    "candidato": null
   }
 }

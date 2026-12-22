@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-15T07:05-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-15T07:05-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
-  },
-  {
     "t": "2026-12-15T07:07-06:00",
     "d": "bot",
     "x": "✅ Recibido. Lo aplico al borrador más reciente («20261215-070304r0705»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
@@ -1998,5 +1988,15 @@
     "t": "2026-12-22T11:20-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026»"
+  },
+  {
+    "t": "2026-12-22T12:19-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-22T12:19-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · EN_CORTO"
   }
 ]
