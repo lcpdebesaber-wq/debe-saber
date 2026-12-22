@@ -1279,6 +1279,26 @@
       "permalink": "https://www.instagram.com/p/DhQkuRIo-3G/",
       "fuente_comentada": true,
       "ig_reel_id": "18136281205864797"
+    },
+    {
+      "id": "20261222-075223",
+      "fecha": "2026-12-22T13:01-06:00",
+      "tipo": "cambio",
+      "tema": "calendario inhábiles stps 2027",
+      "titulo": "STPS: calendario de días inhábiles y suspensión de labores 2027 (DOF 22/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Acuerdo por el que se da a conocer el calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, para el año 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808361&fecha=22/12/2026"
+        },
+        {
+          "nombre": "DOF, 22/12/2025 — Acuerdo del calendario de días inhábiles y de suspensión de labores de la STPS y su Órgano Administrativo Desconcentrado, para el año 2026 (antecedente)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5776858&fecha=22/12/2025"
+        }
+      ],
+      "ig_media_id": "17973877887209141",
+      "permalink": "https://www.instagram.com/p/DhQwXNgjRgU/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1460,7 +1480,8 @@
     "aguinaldo 2026",
     "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
     "ley de servicios de salud imss-bienestar",
-    "cuotas ieps 2027"
+    "cuotas ieps 2027",
+    "calendario inhábiles stps 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
