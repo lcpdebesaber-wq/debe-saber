@@ -1230,6 +1230,30 @@
       "ig_media_id": "17922970434498844",
       "permalink": "https://www.instagram.com/p/DhOZW_wn8vX/",
       "ig_reel_id": "17963291451318435"
+    },
+    {
+      "id": "20261222-072552",
+      "fecha": "2026-12-22T07:28-06:00",
+      "tipo": "cambio",
+      "tema": "ley de servicios de salud imss-bienestar",
+      "titulo": "Decreto DOF 22/12/2026: reforma a la Ley General de Salud y nueva Ley de Servicios de Salud del IMSS-Bienestar",
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del IMSS para el Bienestar",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808337&fecha=22/12/2026"
+        },
+        {
+          "nombre": "DOF, 31/08/2022 — Decreto por el que se crea el organismo público descentralizado denominado Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5663064&fecha=31%2F08%2F2022"
+        },
+        {
+          "nombre": "DOF, 29/05/2023 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud (Sistema de Salud para el Bienestar)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5690282&fecha=29/05/2023"
+        }
+      ],
+      "ig_media_id": "18135197483486558",
+      "permalink": "https://www.instagram.com/p/DhQKRRJJVsu/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1407,7 +1431,8 @@
     "días inhábiles condusef 2027",
     "salarios mínimos 2027",
     "aguinaldo 2026",
-    "vendo en Mercado Libre: ¿por qué me retienen impuestos?"
+    "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
+    "ley de servicios de salud imss-bienestar"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
