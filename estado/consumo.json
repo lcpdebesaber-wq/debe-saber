@@ -747,6 +747,14 @@
       "salida": 27945,
       "busquedas": 0,
       "usd": 0.1552
+    },
+    "respaldo_lote": {
+      "llamadas": 1,
+      "entrada": 73277,
+      "cache": 0,
+      "salida": 8567,
+      "busquedas": 2,
+      "usd": 0.1261
     }
   }
 }
