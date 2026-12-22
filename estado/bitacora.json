@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-14T12:23-06:00",
-    "d": "bot",
-    "x": "🗑 Descartando…"
-  },
-  {
-    "t": "2026-12-14T12:23-06:00",
-    "d": "tú",
-    "x": "des 20261214-121506r1220"
-  },
-  {
-    "t": "2026-12-14T12:23-06:00",
-    "d": "bot",
-    "x": "🗑 Descartado. No se publicará."
-  },
-  {
-    "t": "2026-12-14T15:52-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-14-1530-revision.md):"
-  },
-  {
     "t": "2026-12-14T15:52-06:00",
     "d": "bot",
     "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-22T07:24-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-22-0710-revision.md):"
+  },
+  {
+    "t": "2026-12-22T07:24-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-22T07:24-06:00",
+    "d": "tú",
+    "x": "drvsi cf89e05054a7"
+  },
+  {
+    "t": "2026-12-22T07:27-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-22T07:27-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-22-0710-revision.md))"
   }
 ]

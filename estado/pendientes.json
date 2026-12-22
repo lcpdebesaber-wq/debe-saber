@@ -6558,5 +6558,219 @@
     "programado_para": "2026-12-21T15:00-06:00",
     "aprobado_en": "2026-12-21T12:15-06:00",
     "publicado_en": "2026-12-21T15:01-06:00"
+  },
+  "20261222-072552": {
+    "creado": "2026-12-22T07:27-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1665,
+    "publicacion": {
+      "titulo_interno": "Decreto DOF 22/12/2026: reforma a la Ley General de Salud y nueva Ley de Servicios de Salud del IMSS-Bienestar",
+      "tema": "ley de servicios de salud imss-bienestar",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "IMSS-Bienestar tendrá su propia **ley** de servicios de salud",
+          "subtitulo": "Se reforma la Ley General de Salud y se expide una ley nueva para este organismo",
+          "cifra": "23",
+          "unidad": "de diciembre de 2026"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **decreto**: un texto oficial que cambia leyes o crea nuevas. Se publicó en el Diario Oficial de la Federación (DOF) el 22 de diciembre de 2026.\nCambia la Ley General de Salud y expide una ley nueva.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Reformar es cambiar un texto; adicionar, agregarle algo; derogar, quitarlo de la ley."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "En 2022 se creó por decreto IMSS-Bienestar, el organismo federal que da atención médica gratuita a personas sin seguridad social. En 2023 se reformó la Ley General de Salud para regular ese sistema.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Sin seguridad social: personas que no están afiliadas a una institución pública de seguridad social."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "23",
+          "unidad": "de diciembre",
+          "texto": "Antes, el organismo se regía por su decreto de creación y la Ley General de Salud. Ahora tiene una **ley propia** de servicios de salud."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Personas sin seguridad social: son la población para la que existe el organismo.",
+            "Estados y unidades de salud ligados al organismo: su marco legal es el que se renueva.",
+            "Estudiantes de derecho, contaduría y administración: es una ley nueva del sector salud.",
+            "Si vas empezando un negocio: por su título, no trata de trámites de tu negocio."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Lo útil es leer el decreto completo en el DOF: ahí están los artículos nuevos y los **transitorios**.\nTambién conviene seguir cómo se aplica la ley desde su entrada en vigor.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Transitorios: artículos finales que dicen cuándo y cómo pasa la ley de lo anterior a lo nuevo."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Hay una ley nueva para los servicios de salud de IMSS-Bienestar y cambios a la Ley General de Salud, desde el 23 de diciembre de 2026.",
+          "fuente": "DOF, 22/12/2026 — Decreto que reforma la Ley General de Salud y expide la Ley de Servicios de Salud del IMSS para el Bienestar"
+        }
+      ],
+      "caption": "Una ley nueva para los servicios de salud de IMSS-Bienestar\n\nEl DOF publicó un decreto que reforma la Ley General de Salud y expide la Ley de Servicios de Salud del IMSS para el Bienestar.\nIMSS-Bienestar es el organismo federal creado en 2022 para atender sin costo a personas sin seguridad social.\nHasta ahora se regía por su decreto de creación y la Ley General de Salud.\nEl decreto se publicó el 22 de diciembre de 2026 y entra en vigor el 23 de diciembre de 2026.\nLo mejor es leer el texto completo en la fuente oficial.\n\n📌 Fuente: DOF, 22/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar. https://dof.gob.mx/nota_detalle.php?codigo=5808337&fecha=22/12/2026\n\n💬 ¿Ya sabes si tus trabajadores tienen seguridad social? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Salud",
+        "#LeyGeneralDeSalud",
+        "#DiarioOficial",
+        "#SeguridadSocial",
+        "#Derecho",
+        "#DebeSaber",
+        "#Mexico"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del IMSS para el Bienestar",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808337&fecha=22/12/2026"
+        },
+        {
+          "nombre": "DOF, 31/08/2022 — Decreto por el que se crea el organismo público descentralizado denominado Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5663064&fecha=31%2F08%2F2022"
+        },
+        {
+          "nombre": "DOF, 29/05/2023 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud (Sistema de Salud para el Bienestar)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5690282&fecha=29/05/2023"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Decreto publicado en el DOF el 22/12/2026 que reforma la Ley General de Salud y expide la Ley de Servicios de Salud del IMSS para el Bienestar",
+          "respaldo": "Nota de Beto (título del decreto, código 5808337). La URL del DOF no pudo leerse con web_fetch."
+        },
+        {
+          "afirmacion": "Entra en vigor el 23 de diciembre de 2026",
+          "respaldo": "Nota de Beto"
+        },
+        {
+          "afirmacion": "En 2022 se creó IMSS-Bienestar por decreto para dar atención gratuita a personas sin afiliación a seguridad social",
+          "respaldo": "DOF 31/08/2022: su objeto es brindar a personas sin afiliación atención integral gratuita médica y hospitalaria"
+        },
+        {
+          "afirmacion": "En 2023 se reformó la Ley General de Salud para regular el Sistema de Salud para el Bienestar",
+          "respaldo": "DOF 15/08/2025 (considerandos) cita el decreto del 29/05/2023 que reforma la LGS para regular ese sistema; DOF 29/05/2023"
+        },
+        {
+          "afirmacion": "Antes el organismo se regía por su decreto de creación, la Ley General de Salud y otras normas",
+          "respaldo": "DOF 31/08/2022, art. 5; DOF 29/05/2023: se regirá por la Ley, su Decreto de Creación y demás normatividad"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo leer el texto del decreto en el DOF (web_fetch devolvió url_not_allowed). El contenido concreto de la ley nueva y de las reformas NO está verificado. Los slides solo explican el título, la fecha de publicación y la vigencia (nota de Beto) y el contexto de 2022 y 2023 (DOF). Revisar contra el texto: (1) quién lo emite según el encabezado: la lámina 2 no lo nombra, y los slides evitan atribuirlo a un emisor concreto; (2) si hay transitorios con plazos o fechas que valga la pena añadir en la lámina 6; (3) si de verdad no impone obligaciones a empleadores o negocios: el perfil «Si vas empezando» se basa solo en el título, y por eso accion_para_quien_empieza está en «no» sin confirmar con el texto; (4) si el perfil «Estados y unidades de salud» es correcto. La lámina 4 («antes/ahora») contrasta el marco anterior (decreto de 2022 y Ley General de Salud) con la existencia de una ley propia, que se desprende del título del decreto; falta confirmar el alcance real de esa ley.",
+      "pregunta_cierre": "¿Ya sabes si tus trabajadores tienen seguridad social?",
+      "sello_fuente": "DOF · 22 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Por su título trata de servicios públicos de salud, no de trámites de negocios.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "22/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Por su título trata de servicios públicos de salud, no de trámites de negocios). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Una ley nueva para los servicios de salud de IMSS-Bienestar\n\nEl DOF publicó un decreto que reforma la Ley General de Salud y expide la Ley de Servicios de Salud del IMSS para el Bienestar.\nIMSS-Bienestar es el organismo federal creado en 2022 para atender sin costo a personas sin seguridad social.\nHasta ahora se regía por su decreto de creación y la Ley General de Salud.\nEl decreto se publicó el 22 de diciembre de 2026 y entra en vigor el 23 de diciembre de 2026.\nLo mejor es leer el texto completo en la fuente oficial.\n\n📌 Fuente: DOF, 22/12/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar. https://dof.gob.mx/nota_detalle.php?codigo=5808337&fecha=22/12/2026\n\n💬 ¿Ya sabes si tus trabajadores tienen seguridad social? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Salud #LeyGeneralDeSalud #DiarioOficial #SeguridadSocial #Derecho #DebeSaber #Mexico",
+      "id": "20261222-072552",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "22 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "subir",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Conoces la *nueva ley* de salud?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "IMSS-Bienestar tendrá su propia *ley* de servicios de salud.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Un *decreto* es un texto oficial que cambia o crea leyes.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "En 2022 se creó IMSS-Bienestar para atender a personas sin *seguridad social*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Entra en *vigor* el 23 de diciembre de 2026.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Antes se regía por decreto; ahora tiene *ley propia*.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        },
+        {
+          "texto": "Le afecta a personas sin *seguridad social* y a unidades de salud.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Si inicias un negocio, esta ley no trata de tus *trámites*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para más novedades.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "IMSS-Bienestar tendrá su propia ley de servicios de salud · Se reforma la Ley General de Salud y se expide una ley nueva para este organismo · 23 · de diciembre de 2026",
+        "01 · ¿Qué es y quién lo emite? · Es un decreto: un texto oficial que cambia leyes o crea nuevas. Se publicó en el Diario Oficial de la Federación (DOF) el 22 de diciembre de 2026.\nCambia la Ley General de Salud y expide una ley nueva. · Tradúcelo · Reformar es cambiar un texto; adicionar, agregarle algo; derogar, quitarlo de la ley.",
+        "02 · ¿De dónde viene? · En 2022 se creó por decreto IMSS-Bienestar, el organismo federal que da atención médica gratuita a personas sin seguridad social. En 2023 se reformó la Ley General de Salud para regular ese sistema. · Tradúcelo · Sin seguridad social: personas que no están afiliadas a una institución pública de seguridad social.",
+        "Entra en vigor · 23 · de diciembre · Antes, el organismo se regía por su decreto de creación y la Ley General de Salud. Ahora tiene una ley propia de servicios de salud.",
+        "¿A quién le afecta? · Personas sin seguridad social: son la población para la que existe el organismo. · Estados y unidades de salud ligados al organismo: su marco legal es el que se renueva. · Estudiantes de derecho, contaduría y administración: es una ley nueva del sector salud. · Si vas empezando un negocio: por su título, no trata de trámites de tu negocio.",
+        "03 · ¿Qué conviene vigilar? · Lo útil es leer el decreto completo en el DOF: ahí están los artículos nuevos y los transitorios.\nTambién conviene seguir cómo se aplica la ley desde su entrada en vigor. · Tradúcelo · Transitorios: artículos finales que dicen cuándo y cómo pasa la ley de lo anterior a lo nuevo.",
+        "Hay una ley nueva para los servicios de salud de IMSS-Bienestar y cambios a la Ley General de Salud, desde el 23 de diciembre de 2026. · DOF, 22/12/2026 — Decreto que reforma la Ley General de Salud y expide la Ley de Servicios de Salud del IMSS para el Bienestar"
+      ]
+    },
+    "candidato": {
+      "id": "drvcf89e05054a7",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Ley IMSS-Bienestar, ya publicada",
+      "fecha": "22/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808337&fecha=22/12/2026",
+      "texto_archivo": "estado/pdfs/drvcf89e05054a7.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
+    }
   }
 }
