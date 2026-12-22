@@ -6775,5 +6775,231 @@
     "programado_para": "2026-12-22T11:00-06:00",
     "aprobado_en": "2026-12-22T07:27-06:00",
     "publicado_en": "2026-12-22T07:28-06:00"
+  },
+  "20261222-074237": {
+    "creado": "2026-12-22T07:44-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1682,
+    "publicacion": {
+      "titulo_interno": "IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026",
+      "tema": "cuotas ieps 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Cambian las cuotas del **IEPS** para 2027",
+          "subtitulo": "Impuesto especial a gasolinas, bebidas y más: sus montos fijos suben 3.87%",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **acuerdo**: un documento oficial que actualiza montos que la ley ya prevé. Se publicó en el DOF (Diario Oficial de la Federación) el 22 de diciembre de 2026.\nLa ley encarga a Hacienda publicar el factor cada diciembre.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "IEPS: impuesto especial que se cobra sobre ciertos productos, como combustibles y bebidas."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "La Ley del IEPS manda ajustar ciertas cuotas cada año, desde el 1 de enero. El **factor** va de diciembre de 2025 a diciembre de 2026, según el art. 17-A del Código Fiscal de la Federación.\nAntes regían las cuotas del acuerdo del 22-12-2025.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Factor de actualización: número por el que se multiplica un monto para ajustarlo con el paso del tiempo."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero 2027",
+          "texto": "Factor 1.0387: un ajuste de 3.87%. Ejemplo: gasolina menor a 91 octanos, $6.9593 por litro. Cuota = monto fijo, no porcentaje."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien produce, vende o importa combustibles o bebidas con cuota: paga con montos nuevos",
+            "Si vas empezando y no manejas esos productos: no te pide nada",
+            "Estudiantes y contadores: cambian las cifras para calcular este impuesto desde 2027"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué haces tú?",
+          "texto": "Si te aplica, desde el **1 de enero de 2027** el impuesto se calcula con las cuotas nuevas.\nCada producto tiene su propia cuota. La tabla completa está en el acuerdo del DOF; un contador puede ayudarte a ubicar la que corresponde.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "La gasolina menor a 91 octanos es solo un ejemplo; revisa la tabla completa en el acuerdo."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 1 de enero de 2027 las cuotas del IEPS se ajustan con el factor 1.0387; la tabla completa está en el DOF.",
+          "fuente": "DOF, 22/12/2026: Acuerdo por el que se actualizan las cuotas que se especifican en materia del IEPS para 2027."
+        }
+      ],
+      "caption": "Las cuotas del IEPS cambian el 1 de enero de 2027.\n\nSe publicó en el DOF un acuerdo que actualiza montos fijos del impuesto especial sobre producción y servicios.\nEl factor de actualización es 1.0387, es decir, un ajuste de 3.87%.\nIncluye cuotas de combustibles y de bebidas.\nEjemplo: gasolina menor a 91 octanos, $6.9593 por litro.\nCada producto tiene su propia cuota: la tabla completa está en el documento oficial.\n\n📌 Fuente: DOF, 22/12/2026, «Acuerdo por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2027». https://dof.gob.mx/nota_detalle.php?codigo=5808344&fecha=22/12/2026\n\n💬 ¿Ya sabes si lo que vendes paga IEPS o aún no lo has revisado? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#IEPS",
+        "#Impuestos",
+        "#Contabilidad",
+        "#DOF",
+        "#EducacionFiscal",
+        "#Contaduria",
+        "#Fiscal2027",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 22/12/2026 — Acuerdo por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808344&fecha=22/12/2026"
+        },
+        {
+          "nombre": "Cámara de Diputados — Ley del Impuesto Especial sobre Producción y Servicios (texto vigente y acuerdos de actualización)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/LIEPS.doc"
+        },
+        {
+          "nombre": "Cámara de Diputados — LIEPS, listado de acuerdos de actualización de cuotas (incluye DOF 22-12-2025)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Acuerdo publicado en el DOF el 22/12/2026, código 5808344",
+          "respaldo": "Nota de Beto (carpeta); no se pudo abrir la URL del DOF desde la herramienta"
+        },
+        {
+          "afirmacion": "Entra en vigor el 1 de enero de 2027",
+          "respaldo": "Nota de Beto; la LIEPS dice que las cuotas actualizadas entran en vigor a partir del 1 de enero de cada año"
+        },
+        {
+          "afirmacion": "Factor 1.0387 (ajuste de 3.87%)",
+          "respaldo": "Nota de Beto; 3.87% es la lectura aritmética del factor"
+        },
+        {
+          "afirmacion": "Gasolina menor a 91 octanos: $6.9593 por litro; incluye cuotas de combustibles y bebidas",
+          "respaldo": "Nota de Beto"
+        },
+        {
+          "afirmacion": "La ley manda actualizar las cuotas cada año con un factor de dic. del penúltimo año a dic. del año previo, según art. 17-A del CFF",
+          "respaldo": "LIEPS: «se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año… artículo 17-A del Código Fiscal de la Federación»"
+        },
+        {
+          "afirmacion": "Hacienda publica el factor en el DOF cada diciembre",
+          "respaldo": "LIEPS: la Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el DOF durante el mes de diciembre de cada año"
+        },
+        {
+          "afirmacion": "Antes regían las cuotas del acuerdo del 22-12-2025",
+          "respaldo": "Diputados, LIEPS: «Cuotas actualizadas por Acuerdo DOF 22-12-2025»"
+        },
+        {
+          "afirmacion": "Pagan el impuesto quienes enajenan o importan los bienes señalados en la ley",
+          "respaldo": "LIEPS art. 1o.: obligadas las personas físicas y morales que enajenen o importen los bienes señalados"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo abrir la URL del DOF (la herramienta la bloqueó), así que no se leyó el texto del acuerdo 2027. Las cifras y la fecha salen de la nota de Beto; el contexto sale de la LIEPS (Cámara de Diputados). Revisar en el DOF: (1) quién firma el acuerdo (se asume SHCP por la LIEPS y los acuerdos previos); (2) que la cuota de $6.9593 corresponda a combustibles automotrices (art. 2o. fr. I inc. D) y que 'bebidas' sea bebidas saborizadas; (3) si el acuerdo incluye otras cuotas (tabacos, combustibles fósiles, art. 2o.-A en centavos) por si se quiere mencionarlas; (4) no se dio cifra 'antes' porque no se leyó la tabla 2026. Portada y slide 'dato' dicen 'ajuste de 3.87%' como lectura aritmética del factor.",
+      "pregunta_cierre": "¿Ya sabes si lo que vendes paga IEPS o aún no lo has revisado?",
+      "sello_fuente": "DOF · 22 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Solo aplica a quien produce, vende o importa esos productos.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "22/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Solo aplica a quien produce, vende o importa esos productos). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Las cuotas del IEPS cambian el 1 de enero de 2027.\n\nSe publicó en el DOF un acuerdo que actualiza montos fijos del impuesto especial sobre producción y servicios.\nEl factor de actualización es 1.0387, es decir, un ajuste de 3.87%.\nIncluye cuotas de combustibles y de bebidas.\nEjemplo: gasolina menor a 91 octanos, $6.9593 por litro.\nCada producto tiene su propia cuota: la tabla completa está en el documento oficial.\n\n📌 Fuente: DOF, 22/12/2026, «Acuerdo por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios para 2027». https://dof.gob.mx/nota_detalle.php?codigo=5808344&fecha=22/12/2026\n\n💬 ¿Ya sabes si lo que vendes paga IEPS o aún no lo has revisado? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #IEPS #Impuestos #Contabilidad #DOF #EducacionFiscal #Contaduria #Fiscal2027 #DebeSaber",
+      "id": "20261222-074237",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "22 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "deslizar",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Vendes *gasolina* o *bebidas*? Ojo con 2027",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Las *cuotas* fijas del IEPS suben 3.87% desde enero de 2027.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es un *acuerdo*: documento oficial que actualiza montos previstos en la ley.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "La ley manda ajustarlas cada año con un *factor*.",
+          "etiqueta": "ORIGEN",
+          "voz": ""
+        },
+        {
+          "texto": "*Factor*: número que *multiplica* un monto para ajustarlo con el tiempo.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a quien *produce, vende o importa* combustibles o bebidas con cuota.",
+          "etiqueta": "APLICA",
+          "voz": ""
+        },
+        {
+          "texto": "Si no manejas esos productos, no te pide nada.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Desde el *1 de enero de 2027* se usan las cuotas nuevas.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Cambian las cuotas del IEPS para 2027 · Impuesto especial a gasolinas, bebidas y más: sus montos fijos suben 3.87% · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es un acuerdo: un documento oficial que actualiza montos que la ley ya prevé. Se publicó en el DOF (Diario Oficial de la Federación) el 22 de diciembre de 2026.\nLa ley encarga a Hacienda publicar el factor cada diciembre. · Tradúcelo · IEPS: impuesto especial que se cobra sobre ciertos productos, como combustibles y bebidas.",
+        "02 · ¿De dónde viene? · La Ley del IEPS manda ajustar ciertas cuotas cada año, desde el 1 de enero. El factor va de diciembre de 2025 a diciembre de 2026, según el art. 17-A del Código Fiscal de la Federación.\nAntes regían las cuotas del acuerdo del 22-12-2025. · Tradúcelo · Factor de actualización: número por el que se multiplica un monto para ajustarlo con el paso del tiempo.",
+        "Entra en vigor · 1° · de enero 2027 · Factor 1.0387: un ajuste de 3.87%. Ejemplo: gasolina menor a 91 octanos, $6.9593 por litro. Cuota = monto fijo, no porcentaje.",
+        "¿A quién le afecta? · Quien produce, vende o importa combustibles o bebidas con cuota: paga con montos nuevos · Si vas empezando y no manejas esos productos: no te pide nada · Estudiantes y contadores: cambian las cifras para calcular este impuesto desde 2027",
+        "03 · ¿Qué haces tú? · Si te aplica, desde el 1 de enero de 2027 el impuesto se calcula con las cuotas nuevas.\nCada producto tiene su propia cuota. La tabla completa está en el acuerdo del DOF; un contador puede ayudarte a ubicar la que corresponde. · Ojo · La gasolina menor a 91 octanos es solo un ejemplo; revisa la tabla completa en el acuerdo.",
+        "Desde el 1 de enero de 2027 las cuotas del IEPS se ajustan con el factor 1.0387; la tabla completa está en el DOF. · DOF, 22/12/2026: Acuerdo por el que se actualizan las cuotas que se especifican en materia del IEPS para 2027."
+      ]
+    },
+    "candidato": {
+      "id": "drv7516ce877027",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Cuotas IEPS 2027",
+      "fecha": "22/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808344&fecha=22/12/2026",
+      "texto_archivo": "estado/pdfs/drv7516ce877027.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-22-0710-revision.md)"
+    }
   }
 }

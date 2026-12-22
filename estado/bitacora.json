@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-14T16:00-06:00",
-    "d": "tú",
-    "x": "reh 20261214-155317r1555 Muestra mas del origen de la información; quien y que propone"
-  },
-  {
-    "t": "2026-12-14T16:01-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-14T16:01-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-14-1530-revision.md))"
-  },
-  {
-    "t": "2026-12-14T16:04-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-14T16:04-06:00",
     "d": "tú",
     "x": "pub 20261214-155317r1600"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-22T07:29-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Decreto DOF 22/12/2026: reforma a la Ley General de Salud y nueva Ley de Servicios de Salud del IMSS-Bienestar»"
+  },
+  {
+    "t": "2026-12-22T07:41-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-22T07:41-06:00",
+    "d": "tú",
+    "x": "drvsi 7516ce877027"
+  },
+  {
+    "t": "2026-12-22T07:44-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-22T07:44-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-22-0710-revision.md))"
   }
 ]
