@@ -211,6 +211,9 @@ def texto_manual(caption: str) -> str:
             break
         cuerpo += l + "\n"
     cuerpo = re.sub(r"https?://\S+", "", cuerpo).strip()
+    mencion = next((l.strip() for l in caption.splitlines() if l.strip().startswith("📗")), "")
+    if mencion and mencion not in cuerpo:
+        cuerpo = f"{cuerpo}\n\n{mencion}"  # el manual del tema, también en TikTok
     pregunta = next((l.strip() for l in caption.splitlines() if l.strip().startswith("💬")), "")
     if pregunta and pregunta not in cuerpo:
         cuerpo = f"{cuerpo}\n\n{pregunta}"  # la pregunta de cierre también va en TikTok
