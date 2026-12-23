@@ -1332,6 +1332,25 @@
       "permalink": "https://www.instagram.com/p/DhTS02FEkmq/",
       "fuente_comentada": true,
       "ig_reel_id": "18444169195195746"
+    },
+    {
+      "id": "20261223-120445",
+      "fecha": "2026-12-23T15:02-06:00",
+      "tipo": "paso",
+      "tema": "cómo tramitar tu e.firma por primera vez",
+      "titulo": "Cómo funciona: tramitar tu e.firma por primera vez (persona física)",
+      "fuentes": [
+        {
+          "nombre": "SAT — Portal de trámites y servicios: «Obtén tu certificado de e.firma» (CFF art. 17-D; RMF regla 2.2.14; ficha 105/CFF)",
+          "url": "https://wwwmat.sat.gob.mx/tramites/16703/obten-tu-certificado-de-e.firma"
+        },
+        {
+          "nombre": "Código Fiscal de la Federación, art. 17-D (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf"
+        }
+      ],
+      "ig_media_id": "18135214963877497",
+      "permalink": "https://www.instagram.com/p/DhTi_JFDUDJ/"
     }
   ],
   "fuentes_vistas": [
@@ -1517,7 +1536,8 @@
     "cuotas ieps 2027",
     "calendario inhábiles stps 2027",
     "pedir bien tus facturas antes de tu declaración anual",
-    "reforma seguros médicos"
+    "reforma seguros médicos",
+    "cómo tramitar tu e.firma por primera vez"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

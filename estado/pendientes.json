@@ -6145,7 +6145,7 @@
   },
   "20261223-120445": {
     "creado": "2026-12-23T12:06-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1746,
     "publicacion": {
       "titulo_interno": "Cómo funciona: tramitar tu e.firma por primera vez (persona física)",
@@ -6360,6 +6360,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-23T15:00-06:00",
-    "aprobado_en": "2026-12-23T12:41-06:00"
+    "aprobado_en": "2026-12-23T12:41-06:00",
+    "publicado_en": "2026-12-23T15:02-06:00"
   }
 }
