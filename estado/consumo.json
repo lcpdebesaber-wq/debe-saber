@@ -801,12 +801,12 @@
       "usd": 0.2502
     },
     "guion_video": {
-      "llamadas": 2,
-      "entrada": 4275,
-      "cache": 1030,
-      "salida": 12000,
+      "llamadas": 4,
+      "entrada": 8708,
+      "cache": 2060,
+      "salida": 20732,
       "busquedas": 0,
-      "usd": 0.0647
+      "usd": 0.1132
     }
   }
 }
