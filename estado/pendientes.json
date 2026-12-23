@@ -6707,7 +6707,7 @@
   },
   "20261222-121822": {
     "creado": "2026-12-22T12:19-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 1718,
     "publicacion": {
       "titulo_interno": "Educativo: cómo darte de alta en el RFC (desde cero)",

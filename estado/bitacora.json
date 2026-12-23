@@ -2,11 +2,6 @@
   {
     "t": "2026-12-15T07:10-06:00",
     "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-15T07:10-06:00",
-    "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-15-0630-revision.md))"
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-22T20:32-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Manual gratis · Julián, la dentista y la colegiatura»"
+  },
+  {
+    "t": "2026-12-23T02:30-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261222-121822 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]
