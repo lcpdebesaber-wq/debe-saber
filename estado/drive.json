@@ -175,6 +175,10 @@
     "1tZ7WjmiL3hzuWOAHeMdod5ceu59zyBuQ": {
       "nombre": "2026-12-22-0710-revision.md",
       "visto": "2026-12-22T07:24-06:00"
+    },
+    "1UrKySb0vrn1S1wmpQsfOoaYYoFzcX3X6": {
+      "nombre": "2026-12-23-0612-revision.md",
+      "visto": "2026-12-23T06:36-06:00"
     }
   },
   "noticias": [
@@ -241,7 +245,9 @@
     "24bd08f808f5",
     "cf89e05054a7",
     "7516ce877027",
-    "b19ac170779d"
+    "b19ac170779d",
+    "2f78e2198787",
+    "b5653c46d528"
   ],
   "ultima_hora": "2026-12-01T12:07-06:00"
 }
