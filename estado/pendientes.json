@@ -5981,7 +5981,7 @@
   },
   "20261223-065046": {
     "creado": "2026-12-23T06:51-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1737,
     "publicacion": {
       "titulo_interno": "Reforma a leyes de seguros, consumo, servicios financieros y salud: libre elección de médico y hospital, portabilidad y tarifas públicas (DOF 23/12/2026)",
@@ -6140,7 +6140,8 @@
       "razon": "noticia de tu carpeta (2026-12-23-0612-revision.md)"
     },
     "programado_para": "2026-12-23T13:00-06:00",
-    "aprobado_en": "2026-12-23T12:40-06:00"
+    "aprobado_en": "2026-12-23T12:40-06:00",
+    "publicado_en": "2026-12-23T12:40-06:00"
   },
   "20261223-120445": {
     "creado": "2026-12-23T12:06-06:00",
