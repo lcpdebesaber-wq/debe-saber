@@ -1299,6 +1299,22 @@
       "ig_media_id": "17973877887209141",
       "permalink": "https://www.instagram.com/p/DhQwXNgjRgU/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261222-101130x",
+      "fecha": "2026-12-22T20:32-06:00",
+      "tipo": "caso",
+      "tema": "pedir bien tus facturas antes de tu declaración anual",
+      "titulo": "Manual gratis · Julián, la dentista y la colegiatura",
+      "fuentes": [
+        {
+          "nombre": "Ley del ISR, art. 151; decreto DOF 26/12/2013, art. 1.8; SAT: deducciones personales",
+          "url": "https://www.sat.gob.mx"
+        }
+      ],
+      "ig_media_id": "18122474135595271",
+      "permalink": "https://www.instagram.com/p/DhRj-6ZDUwj/",
+      "ig_reel_id": "18142013446749346"
     }
   ],
   "fuentes_vistas": [
@@ -1481,7 +1497,8 @@
     "vendo en Mercado Libre: ¿por qué me retienen impuestos?",
     "ley de servicios de salud imss-bienestar",
     "cuotas ieps 2027",
-    "calendario inhábiles stps 2027"
+    "calendario inhábiles stps 2027",
+    "pedir bien tus facturas antes de tu declaración anual"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
