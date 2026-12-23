@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-22",
-    "id": "msgbatch_015bjbGUB5RPYwsc2E1icY1t",
-    "estado": "recogido",
+    "fecha": "2026-12-23",
+    "id": "msgbatch_015w1Q6RmpwYGGEBKCiAxE4W",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
-        "fecha": "2026-12-22"
+        "tipo": "paso",
+        "tema": "cómo tramitar tu e.firma por primera vez",
+        "fecha": "2026-12-23"
       }
     }
   },
