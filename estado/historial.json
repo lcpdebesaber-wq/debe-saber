@@ -1380,6 +1380,7 @@
     "drv24bd08f808f5",
     "drv2d1afa55a79c",
     "drv2e22149f14e2",
+    "drv2f78e2198787",
     "drv3276f29416cc",
     "drv3498034b88dc",
     "drv39bc93ce2daa",
@@ -1547,6 +1548,7 @@
     "dof:5808337",
     "dof:5808344",
     "dof:5808361",
+    "dof:5808800",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
@@ -1630,7 +1632,8 @@
     "condusef dias inhabiles 2027",
     "revision fiscal 21 de diciembre de 2026 11 00",
     "ley imss bienestar ya publicada",
-    "stps dias inhabiles 2027"
+    "stps dias inhabiles 2027",
+    "reforma de seguros de gastos medicos ya publicada"
   ],
   "vistos_sembrados": true
 }
