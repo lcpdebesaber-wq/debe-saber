@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-16T07:23-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-16-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-16T07:30-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-16T07:30-06:00",
-    "d": "tú",
-    "x": "pub 20261216-072053"
-  },
-  {
     "t": "2026-12-16T07:30-06:00",
     "d": "bot",
     "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
@@ -1998,5 +1983,20 @@
     "t": "2026-12-24T12:11-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)»"
+  },
+  {
+    "t": "2026-12-24T13:02-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-24T13:02-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-24T13:02-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)»"
   }
 ]

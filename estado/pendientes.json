@@ -5769,7 +5769,7 @@
   },
   "20261224-120954": {
     "creado": "2026-12-24T12:11-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1794,
     "publicacion": {
       "titulo_interno": "Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)",
@@ -5938,6 +5938,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-24T13:00-06:00",
-    "aprobado_en": "2026-12-24T12:11-06:00"
+    "aprobado_en": "2026-12-24T12:11-06:00",
+    "publicado_en": "2026-12-24T13:01-06:00"
   }
 }

@@ -1376,6 +1376,22 @@
       "permalink": "https://www.instagram.com/p/DhVsKaikbtx/",
       "fuente_comentada": true,
       "ig_reel_id": "18175677400480384"
+    },
+    {
+      "id": "20261224-120954",
+      "fecha": "2026-12-24T13:01-06:00",
+      "tipo": "error",
+      "tema": "pensar que si vendes poco no tienes que declarar",
+      "titulo": "Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 1, 21, 31, 73, 81 y 82 (texto vigente, Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        }
+      ],
+      "ig_media_id": "18126380393059668",
+      "permalink": "https://www.instagram.com/p/DhV5-U0H5b6/",
+      "ig_reel_id": "18201157573404785"
     }
   ],
   "fuentes_vistas": [
@@ -1565,7 +1581,8 @@
     "pedir bien tus facturas antes de tu declaración anual",
     "reforma seguros médicos",
     "cómo tramitar tu e.firma por primera vez",
-    "fovissste reconoce tu pago"
+    "fovissste reconoce tu pago",
+    "pensar que si vendes poco no tienes que declarar"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
