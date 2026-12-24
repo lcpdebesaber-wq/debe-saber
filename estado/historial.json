@@ -1351,6 +1351,31 @@
       ],
       "ig_media_id": "18135214963877497",
       "permalink": "https://www.instagram.com/p/DhTi_JFDUDJ/"
+    },
+    {
+      "id": "20261224-071605",
+      "fecha": "2026-12-24T11:00-06:00",
+      "tipo": "cambio",
+      "tema": "fovissste reconoce tu pago",
+      "titulo": "FOVISSSTE Reconoce tu Pago: acuerdo 3.02.E.2026 publicado en el DOF (24/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 24/12/2026 — Acuerdo 3.02.E.2026 por el que se aprueba el Programa FOVISSSTE Reconoce tu Pago",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808924&fecha=24/12/2026"
+        },
+        {
+          "nombre": "FOVISSSTE, 11/11/2026 — Fovissste publica en el DOF programas de reestructura de créditos y descuentos por pago anticipado",
+          "url": "https://fovissste.gob.mx/noticias-fovissste/fovissste-publica-en-el-dof-programas-de-reestructura-de-creditos-y-descuentos-por-pago-anticipado/"
+        },
+        {
+          "nombre": "FOVISSSTE — ¿Tienes un crédito en FOVISSSTE? Te decimos cómo acceder a los beneficios",
+          "url": "https://fovissste.gob.mx/noticias/notas/actualiza-tus-datos-y-accede-a-los-beneficios/"
+        }
+      ],
+      "ig_media_id": "18123984833093862",
+      "permalink": "https://www.instagram.com/p/DhVsKaikbtx/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18175677400480384"
     }
   ],
   "fuentes_vistas": [
@@ -1539,7 +1564,8 @@
     "calendario inhábiles stps 2027",
     "pedir bien tus facturas antes de tu declaración anual",
     "reforma seguros médicos",
-    "cómo tramitar tu e.firma por primera vez"
+    "cómo tramitar tu e.firma por primera vez",
+    "fovissste reconoce tu pago"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
