@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-23",
-    "id": "msgbatch_015w1Q6RmpwYGGEBKCiAxE4W",
-    "estado": "recogido",
+    "fecha": "2026-12-24",
+    "id": "msgbatch_014hV9ZQ8h46oqeeALyKCHF2",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "paso",
-        "tema": "cómo tramitar tu e.firma por primera vez",
-        "fecha": "2026-12-23"
+        "tipo": "error",
+        "tema": "pensar que si vendes poco no tienes que declarar",
+        "fecha": "2026-12-24"
       }
     }
   },
