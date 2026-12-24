@@ -6365,7 +6365,7 @@
   },
   "20261223-153108": {
     "creado": "2026-12-23T15:32-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 1769,
     "publicacion": {
       "titulo_interno": "Actualización 2027 de montos y multas de la Ley Federal de Protección al Consumidor (DOF 23/12/2026)",
