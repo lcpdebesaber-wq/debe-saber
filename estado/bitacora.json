@@ -1,16 +1,6 @@
 [
   {
     "t": "2026-12-16T07:20-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-16T07:20-06:00",
-    "d": "tú",
-    "x": "drvsi 8a5bf5348850"
-  },
-  {
-    "t": "2026-12-16T07:20-06:00",
     "d": "tú",
     "x": "drvsi 465e0379c890"
   },
@@ -1998,5 +1988,15 @@
     "t": "2026-12-24T11:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «FOVISSSTE Reconoce tu Pago: acuerdo 3.02.E.2026 publicado en el DOF (24/12/2026)»"
+  },
+  {
+    "t": "2026-12-24T12:11-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-24T12:11-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · ERROR"
   }
 ]

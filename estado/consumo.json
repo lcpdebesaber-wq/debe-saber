@@ -827,12 +827,12 @@
       "usd": 0.2583
     },
     "guion_video": {
-      "llamadas": 1,
-      "entrada": 2648,
-      "cache": 0,
-      "salida": 3802,
+      "llamadas": 3,
+      "entrada": 6493,
+      "cache": 1030,
+      "salida": 12059,
       "busquedas": 0,
-      "usd": 0.0219
+      "usd": 0.0674
     }
   }
 }
