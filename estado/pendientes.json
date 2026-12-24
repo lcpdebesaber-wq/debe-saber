@@ -5961,7 +5961,7 @@
   },
   "20261224-120954": {
     "creado": "2026-12-24T12:11-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1794,
     "publicacion": {
       "titulo_interno": "Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)",
@@ -6128,6 +6128,8 @@
         "Vender poco puede significar pagar poco, pero por sí solo no quita la obligación de presentar lo que la ley fiscal exija. · Código Fiscal de la Federación, arts. 1, 21, 31, 73, 81 y 82. Texto vigente, Cámara de Diputados (última reforma DOF 09-04-2026)."
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-24T13:00-06:00",
+    "aprobado_en": "2026-12-24T12:11-06:00"
   }
 }
