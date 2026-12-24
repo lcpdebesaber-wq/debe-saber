@@ -6232,7 +6232,7 @@
   },
   "20261224-071605": {
     "creado": "2026-12-24T07:17-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1781,
     "publicacion": {
       "titulo_interno": "FOVISSSTE Reconoce tu Pago: acuerdo 3.02.E.2026 publicado en el DOF (24/12/2026)",
@@ -6446,6 +6446,8 @@
       "texto_archivo": "estado/pdfs/drv6c937b5549cf.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-24-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-24T11:00-06:00",
+    "aprobado_en": "2026-12-24T07:17-06:00"
   }
 }

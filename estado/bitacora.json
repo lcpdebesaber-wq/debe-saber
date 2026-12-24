@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-15T13:02-06:00",
-    "d": "bot",
-    "x": "🎵 <b>SUBIR A TIKTOK</b>"
-  },
-  {
-    "t": "2026-12-15T13:02-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «UIF: 16 personas incluidas en la LPB a solicitud de la ASF (Comunicado 104)»"
-  },
-  {
-    "t": "2026-12-16T07:18-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-16T07:18-06:00",
-    "d": "tú",
-    "x": "tts 20261215-113852"
-  },
-  {
     "t": "2026-12-16T07:20-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-16-0630-revision.md):"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-24T07:17-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-24-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-24T07:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-24T07:17-06:00",
+    "d": "tú",
+    "x": "pub 20261224-071605"
+  },
+  {
+    "t": "2026-12-24T07:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 11:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-24T07:17-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «FOVISSSTE Reconoce tu Pago: acuerdo 3.02.E.2026 publicado en el DOF (24/12/2026)»"
   }
 ]
