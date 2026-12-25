@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-24",
-    "id": "msgbatch_014hV9ZQ8h46oqeeALyKCHF2",
-    "estado": "recogido",
+    "fecha": "2026-12-25",
+    "id": "msgbatch_01SQZjemfa9ub6pTrWcZxATa",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "error",
-        "tema": "pensar que si vendes poco no tienes que declarar",
-        "fecha": "2026-12-24"
+        "tipo": "caso",
+        "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
+        "fecha": "2026-12-25"
       }
     }
   },
