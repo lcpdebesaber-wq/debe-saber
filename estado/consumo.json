@@ -843,6 +843,22 @@
       "salida": 9899,
       "busquedas": 2,
       "usd": 0.1514
+    },
+    "redactar_respaldo": {
+      "llamadas": 2,
+      "entrada": 48832,
+      "cache": 50309,
+      "salida": 14047,
+      "busquedas": 2,
+      "usd": 0.2899
+    },
+    "guion_video": {
+      "llamadas": 2,
+      "entrada": 4025,
+      "cache": 1030,
+      "salida": 9456,
+      "busquedas": 0,
+      "usd": 0.0516
     }
   }
 }

@@ -1,0 +1,176 @@
+{
+  "titulo_interno": "En 30 segundos: doy clases particulares o asesorías, ¿cómo me doy de alta? (RFC, edad, plazo e IVA)",
+  "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Doy clases particulares: ¿cómo me **doy de alta**?",
+      "subtitulo": "Lo básico para empezar tu registro, desde cero y sin tecnicismos",
+      "cifra": "1 mes",
+      "unidad": "de plazo para el RFC"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué te toca, en general?",
+      "texto": "Si das clases o asesorías por tu cuenta y cobras, prestas un **servicio independiente**: no tienes patrón ni sueldo.\nPor eso te inscribes en el RFC, donde queda tu actividad y tu régimen. Cuál régimen te toca depende de tu caso.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "RFC: tu registro ante el SAT. Régimen: la forma en que calculas y pagas tus impuestos."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Edad mínima",
+      "cifra": "18",
+      "unidad": "años",
+      "texto": "Desde los 16 hay un registro, pero solo para trabajar con **sueldo** (salarios). Para dar clases por tu cuenta, el trámite es desde los 18."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "Lo primero para empezar",
+      "texto": "El trámite de inscripción en el RFC es **gratuito**. Puedes iniciarlo por internet y terminarlo en una oficina del SAT, con cita previa.\nEl plazo cuenta desde que empiezas: es dentro del mes siguiente.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Preinscripción: llenas tus datos en línea y luego completas el trámite en persona."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "El error más común",
+      "texto": "Dar por hecho que enseñar siempre está libre de **IVA**. La ley exenta la enseñanza de instituciones públicas y de escuelas particulares con autorización o reconocimiento de validez oficial.\nSi tu caso entra ahí, lo confirma un contador.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "IVA: impuesto que se suma al precio. Exento: la ley dice que ese servicio no lo paga."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Primer paso: el RFC, gratis y dentro del mes siguiente a empezar. Qué régimen e IVA te tocan lo define un contador con tu caso.",
+      "fuente": "SAT, trámite «Realiza tu inscripción en el RFC» (persona física); CFF art. 27; LIVA art. 15, fracc. X"
+    }
+  ],
+  "caption": "Das clases o asesorías por tu cuenta y no sabes por dónde empezar con el SAT.\n\nEl primer paso es inscribirte en el RFC, tu registro ante el SAT.\nEl trámite es gratuito y se puede iniciar por internet.\nEl plazo es dentro del mes siguiente a que empiezas.\nEl IVA no siempre aplica igual: la ley exenta cierta enseñanza, y si tu caso entra ahí conviene confirmarlo.\nQué régimen te toca depende de cada situación, y ahí te orienta un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf); Ley del IVA, art. 15, fracc. X (https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf); SAT, trámite de inscripción en el RFC para personas físicas (https://www.sat.gob.mx)\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes tu RFC para cobrar tus clases? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#RFC",
+    "#SAT",
+    "#Impuestos",
+    "#EmprendeDesdeCero",
+    "#ClasesParticulares",
+    "#FinanzasParaJovenes",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, art. 27 (inscripción en el RFC y plazo)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "Ley del Impuesto al Valor Agregado, art. 15, fracc. X (exención de servicios de enseñanza)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
+    },
+    {
+      "nombre": "SAT, trámite «Realiza tu inscripción en el RFC» (persona física)",
+      "url": "https://www.sat.gob.mx"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "El plazo para inscribirse en el RFC es dentro del mes siguiente a que empiezas actividades.",
+      "respaldo": "CFF art. 27: las personas físicas que deban declarar o emitir CFDI se inscriben «dentro del mes siguiente al día en que inicien actividades»."
+    },
+    {
+      "afirmacion": "El trámite de inscripción en el RFC es gratuito y puede iniciarse en línea y concluirse en oficina del SAT con cita.",
+      "respaldo": "Ficha del trámite de inscripción en el RFC del SAT: sin costo, con preinscripción por internet y cita para concluir."
+    },
+    {
+      "afirmacion": "Desde los 16 años hay registro solo para salarios; para actividades por cuenta propia el trámite es desde los 18.",
+      "respaldo": "Ficha del trámite del SAT: la inscripción de 16 a 17 años aplica solo para ingresos por salarios."
+    },
+    {
+      "afirmacion": "La enseñanza de instituciones públicas y de escuelas particulares con autorización o reconocimiento de validez oficial está exenta de IVA.",
+      "respaldo": "LIVA art. 15, fracc. X, inciso b: exención de servicios de enseñanza de la Federación, estados y municipios y de establecimientos particulares con autorización o RVOE."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "Reemplazar la URL genérica del SAT por la de la ficha exacta del trámite de inscripción en el RFC de persona física y confirmar su título oficial. Confirmar en esa ficha el límite de edad (16 años solo salarios, 18 para actividades por cuenta propia), la gratuidad y el esquema de preinscripción más cita. Confirmar que la fracción X, inciso b, del art. 15 de la LIVA se mantiene vigente con ese numeral. La frase de la ley se parafrasea, no se cita. La publicación no nombra regímenes concretos a propósito, porque dependen del caso.",
+  "pregunta_cierre": "¿Ya tienes tu RFC para cobrar tus clases?",
+  "sello_fuente": "CFF art. 27 · LIVA art. 15",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-25",
+  "caption_final": "Das clases o asesorías por tu cuenta y no sabes por dónde empezar con el SAT.\n\nEl primer paso es inscribirte en el RFC, tu registro ante el SAT.\nEl trámite es gratuito y se puede iniciar por internet.\nEl plazo es dentro del mes siguiente a que empiezas.\nEl IVA no siempre aplica igual: la ley exenta cierta enseñanza, y si tu caso entra ahí conviene confirmarlo.\nQué régimen te toca depende de cada situación, y ahí te orienta un contador.\n\n📌 Fuente: Código Fiscal de la Federación, art. 27 (https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf); Ley del IVA, art. 15, fracc. X (https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf); SAT, trámite de inscripción en el RFC para personas físicas (https://www.sat.gob.mx)\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes tu RFC para cobrar tus clases? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #RFC #SAT #Impuestos #EmprendeDesdeCero #ClasesParticulares #FinanzasParaJovenes #DebeSaber",
+  "id": "20261225-120948",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#07",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "subir",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Das clases particulares sin *RFC*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Cobras por enseñar: prestas un *servicio independiente*, sin patrón ni sueldo.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Te inscribes en el *RFC*: ahí queda tu actividad y tu régimen.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Tu *régimen* depende de tu caso: es cómo pagas impuestos.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Dar clases por tu cuenta: trámite desde los *18 años*.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Es *gratuito*: empiezas por internet y terminas en oficina del SAT.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "Tienes el *mes siguiente* para inscribirte desde que empiezas.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Enseñar no siempre está libre de *IVA*: depende de la escuela.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y *síguenos* para no perderlo.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Doy clases particulares: ¿cómo me doy de alta? · Lo básico para empezar tu registro, desde cero y sin tecnicismos · 1 mes · de plazo para el RFC",
+    "01 · ¿Qué te toca, en general? · Si das clases o asesorías por tu cuenta y cobras, prestas un servicio independiente: no tienes patrón ni sueldo.\nPor eso te inscribes en el RFC, donde queda tu actividad y tu régimen. Cuál régimen te toca depende de tu caso. · Tradúcelo · RFC: tu registro ante el SAT. Régimen: la forma en que calculas y pagas tus impuestos.",
+    "Edad mínima · 18 · años · Desde los 16 hay un registro, pero solo para trabajar con sueldo (salarios). Para dar clases por tu cuenta, el trámite es desde los 18.",
+    "02 · Lo primero para empezar · El trámite de inscripción en el RFC es gratuito. Puedes iniciarlo por internet y terminarlo en una oficina del SAT, con cita previa.\nEl plazo cuenta desde que empiezas: es dentro del mes siguiente. · Tradúcelo · Preinscripción: llenas tus datos en línea y luego completas el trámite en persona.",
+    "03 · El error más común · Dar por hecho que enseñar siempre está libre de IVA. La ley exenta la enseñanza de instituciones públicas y de escuelas particulares con autorización o reconocimiento de validez oficial.\nSi tu caso entra ahí, lo confirma un contador. · Tradúcelo · IVA: impuesto que se suma al precio. Exento: la ley dice que ese servicio no lo paga.",
+    "Primer paso: el RFC, gratis y dentro del mes siguiente a empezar. Qué régimen e IVA te tocan lo define un contador con tu caso. · SAT, trámite «Realiza tu inscripción en el RFC» (persona física); CFF art. 27; LIVA art. 15, fracc. X"
+  ]
+}
