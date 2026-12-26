@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-25",
-    "id": "msgbatch_01SQZjemfa9ub6pTrWcZxATa",
-    "estado": "recogido",
+    "fecha": "2026-12-26",
+    "id": "msgbatch_01PuSE1c16WgGrzEzSv5uxLQ",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "doy clases particulares o asesorías: ¿cómo me doy de alta?",
-        "fecha": "2026-12-25"
+        "tipo": "checklist",
+        "tema": "para emitir una factura sin errores",
+        "fecha": "2026-12-26"
       }
     }
   },
