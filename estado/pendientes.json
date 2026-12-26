@@ -3152,7 +3152,7 @@
   },
   "20261226-084318": {
     "creado": "2026-12-26T08:44-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1817,
     "publicacion": {
       "titulo_interno": "Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)",
@@ -3334,6 +3334,8 @@
         "Una factura sin errores se revisa antes de emitirla: datos, contenido y operación real. Guarda esta publicación. · Código Fiscal de la Federación, arts. 29 y 29-A, texto vigente (última reforma DOF 09-04-2026). Cámara de Diputados"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-26T11:00-06:00",
+    "aprobado_en": "2026-12-26T08:45-06:00"
   }
 }
