@@ -837,12 +837,12 @@
   },
   "2026-12-25": {
     "respaldo_lote": {
-      "llamadas": 1,
-      "entrada": 91935,
+      "llamadas": 2,
+      "entrada": 482009,
       "cache": 0,
-      "salida": 9899,
-      "busquedas": 2,
-      "usd": 0.1514
+      "salida": 19922,
+      "busquedas": 4,
+      "usd": 0.6016
     },
     "redactar_respaldo": {
       "llamadas": 2,

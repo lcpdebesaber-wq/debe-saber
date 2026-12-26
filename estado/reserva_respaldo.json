@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "titulo_interno": "Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)",
+    "tema": "para emitir una factura sin errores",
+    "slides": [
+      {
+        "layout": "portada",
+        "titulo": "Checklist: factura sin errores",
+        "subtitulo": "Siete puntos para revisar antes de emitir tu factura electrónica, desde cero"
+      },
+      {
+        "layout": "lista",
+        "titulo": "Antes de emitir: los **datos**",
+        "items": [
+          "Tus datos: RFC, nombre y régimen fiscal correctos",
+          "Datos de tu cliente: RFC, nombre y código postal fiscal",
+          "Indica para qué usará tu cliente la factura"
+        ]
+      },
+      {
+        "layout": "lista",
+        "titulo": "Después: el **contenido**",
+        "items": [
+          "Elige clave y descripción en los catálogos del SAT",
+          "Cantidad, unidad de medida y valor unitario",
+          "Total, impuestos por separado y forma de pago",
+          "Factura solo operaciones que sí ocurrieron"
+        ]
+      },
+      {
+        "layout": "punto",
+        "numero": "01",
+        "pregunta": "¿Qué es lo más importante?",
+        "texto": "Si a una factura le falta un requisito del artículo 29-A, las cantidades que ampara no se pueden **deducir** ni acreditar fiscalmente.\nCorregirla tampoco es borrar: se cancela indicando un motivo y, si se sustituye, se registra el folio de la nueva.",
+        "recuadro_titulo": "Tradúcelo",
+        "recuadro": "Deducir: restar un gasto al calcular tu impuesto. Acreditar: descontar un impuesto ya pagado."
+      },
+      {
+        "layout": "cierre",
+        "en_corto": "Una factura sin errores se revisa antes de emitirla: datos, contenido y operación real. **Guarda** esta publicación.",
+        "fuente": "Código Fiscal de la Federación, arts. 29 y 29-A, texto vigente (última reforma DOF 09-04-2026). Cámara de Diputados"
+      }
+    ],
+    "caption": "Antes de dar clic en «emitir», revisa esto. ✅\n\nChecklist para quien empieza a facturar:\n• Tus datos y los de tu cliente, bien escritos.\n• Producto o servicio descrito con los catálogos del SAT.\n• Cantidad, valor unitario, total, impuestos y forma de pago.\n• Solo operaciones que realmente ocurrieron.\n• Un error no se borra: se corrige con pasos y un motivo de cancelación.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29 y 29-A (Cámara de Diputados) https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\nCancelación: SAT, «Preguntas frecuentes y escenarios de cancelación 2026» https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf\n\n📗 El manual «Factura sin miedo» te explica este tema desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya revisas los datos de tu cliente antes de emitir una factura? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+    "hashtags": [
+      "#Contabilidad",
+      "#Facturación",
+      "#FacturaElectrónica",
+      "#Fiscal",
+      "#Emprendedores",
+      "#Checklist",
+      "#México",
+      "#DebeSaber"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Código Fiscal de la Federación, arts. 29 y 29-A (texto vigente, última reforma DOF 09-04-2026) — Cámara de Diputados",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+      },
+      {
+        "nombre": "SAT — Preguntas frecuentes y escenarios de cancelación 2026 (25/08/2026)",
+        "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf"
+      }
+    ],
+    "verificacion": [
+      {
+        "afirmacion": "La factura debe llevar RFC, nombre y régimen fiscal de quien la expide",
+        "respaldo": "CFF art. 29-A, fr. I: RFC, nombre o razón social del emisor y régimen fiscal conforme a la LISR."
+      },
+      {
+        "afirmacion": "Debe llevar RFC, nombre, código postal fiscal del cliente y el uso que dará a la factura",
+        "respaldo": "CFF art. 29-A, fr. IV: RFC, nombre o razón social, código postal del domicilio fiscal y clave del uso fiscal del receptor."
+      },
+      {
+        "afirmacion": "Cantidad, unidad de medida y descripción con catálogos del SAT",
+        "respaldo": "CFF art. 29-A, fr. V: datos asentados «usando los catálogos incluidos en las especificaciones tecnológicas»."
+      },
+      {
+        "afirmacion": "Valor unitario",
+        "respaldo": "CFF art. 29-A, fr. VI: «El valor unitario consignado en número»."
+      },
+      {
+        "afirmacion": "Total, impuestos desglosados y forma de pago",
+        "respaldo": "CFF art. 29-A, fr. VII, incisos a) y c): importe total, impuestos trasladados desglosados por tasa cuando proceda y forma en que se realizó el pago."
+      },
+      {
+        "afirmacion": "La factura debe amparar operaciones que sí ocurrieron",
+        "respaldo": "CFF art. 29-A, fr. IX (adicionada DOF 07-11-2025): amparar operaciones existentes, verdaderas o actos jurídicos reales."
+      },
+      {
+        "afirmacion": "Sin un requisito del 29-A, las cantidades no se pueden deducir ni acreditar",
+        "respaldo": "CFF art. 29-A, párrafo posterior a la fr. X: cantidades en comprobantes que no reúnan algún requisito no podrán deducirse o acreditarse."
+      },
+      {
+        "afirmacion": "Al cancelar se debe indicar un motivo y, si hay sustitución, el folio de la factura nueva",
+        "respaldo": "SAT, Preguntas frecuentes de cancelación 2026: todas las solicitudes manifiestan el motivo; con sustitución se usa la clave 01 y el folio de la nueva factura."
+      }
+    ],
+    "confianza": "alta",
+    "notas_para_revisor": "1) El layout «lista» admite máx. 4 elementos y el brief pedía 5 a 7 puntos en un slide: se dividió en 2 slides «lista» (3 + 4 = 7 puntos, todos ≤60 caracteres). Si el sistema admite 7 en un solo slide, se pueden unir. 2) El layout «portada» no tiene campo de fecha: la fecha «26 dic 2026» y la etiqueta «Checklist» deben ponerlas el sistema. 3) No se incluyó el plazo para cancelar (el art. 29-A vigente lo liga al mes de la declaración anual y a la aceptación del receptor; reglas de la RMF no verificadas en esta sesión) ni el catálogo de claves del Anexo 20. 4) No se confirmó el DOF del 07-11-2025 directamente; se tomó de las anotaciones de reforma del texto de la Cámara de Diputados. 5) Los items del checklist son informativos; revisar que el tono imperativo corto no se lea como asesoría personalizada.",
+    "pregunta_cierre": "¿Ya revisas los datos de tu cliente antes de emitir una factura?",
+    "sello_fuente": "CFF art. 29-A",
+    "tipo": "checklist",
+    "fecha_plan": "2026-12-26",
+    "caption_final": "Antes de dar clic en «emitir», revisa esto. ✅\n\nChecklist para quien empieza a facturar:\n• Tus datos y los de tu cliente, bien escritos.\n• Producto o servicio descrito con los catálogos del SAT.\n• Cantidad, valor unitario, total, impuestos y forma de pago.\n• Solo operaciones que realmente ocurrieron.\n• Un error no se borra: se corrige con pasos y un motivo de cancelación.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29 y 29-A (Cámara de Diputados) https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\nCancelación: SAT, «Preguntas frecuentes y escenarios de cancelación 2026» https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf\n\n📗 El manual «Factura sin miedo» te explica este tema desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya revisas los datos de tu cliente antes de emitir una factura? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#Contabilidad #Facturación #FacturaElectrónica #Fiscal #Emprendedores #Checklist #México #DebeSaber"
+  }
+]
