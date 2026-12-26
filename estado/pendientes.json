@@ -1,180 +1,4 @@
 {
-  "20261219-083745": {
-    "creado": "2026-12-19T08:38-06:00",
-    "estado": "publicado",
-    "mensaje_id": 1554,
-    "publicacion": {
-      "titulo_interno": "Checklist mensual para quien empieza en RESICO (personas físicas)",
-      "tema": "cada mes si estás en RESICO",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "Checklist: cada mes si estás en **RESICO**",
-          "subtitulo": "Lo básico que revisa cada mes una persona física que apenas empieza en este régimen",
-          "cifra": "17",
-          "unidad": "de cada mes"
-        },
-        {
-          "layout": "lista",
-          "titulo": "Cada mes, revisa esto",
-          "items": [
-            "Emite factura por cada cobro del mes",
-            "Suma lo cobrado con factura, sin IVA",
-            "Ubica la tasa que marca la tabla mensual",
-            "Paga a más tardar el **día 17** del mes siguiente"
-          ]
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Qué es lo más importante?",
-          "texto": "Cada mes calculas el ISR sobre lo que **cobraste** con factura, sin IVA y sin restar gastos. Pagas a más tardar el **día 17** del mes siguiente.\nOmitir tres o más pagos mensuales en un año, seguidos o no, saca a la persona del régimen.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "ISR es el impuesto sobre la renta. «Cobrado» es dinero que ya recibiste, no solo lo facturado."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "Cada mes en RESICO: factura lo que cobras, calcula con la tabla y paga el **día 17**. Guarda esta publicación para repasarla.",
-          "fuente": "LISR, arts. 113-E, 113-G y 113-I (Cámara de Diputados), texto con última reforma DOF 13-11-2026"
-        }
-      ],
-      "caption": "Tu checklist de cada mes si estás en RESICO ✅\n\nEl pago mensual se presenta a más tardar el día 17 del mes siguiente.\nSe calcula sobre lo que cobraste con factura, sin IVA y sin restar gastos.\nTambién hay que guardar las facturas de tus gastos y mantener activos la e.firma y el Buzón Tributario.\nLa ley dice que omitir tres o más pagos mensuales en un año saca a la persona del régimen.\nEsto es solo un punto de partida: para tu caso concreto, lo ideal es platicarlo con un contador o contadora.\n\nGuarda esta publicación para tenerla a la mano cada mes. 🔖\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes activos tu e.firma y tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberChecklist",
-        "#RESICO",
-        "#Contabilidad",
-        "#Impuestos",
-        "#ISR",
-        "#Emprendedores",
-        "#PersonasFisicas",
-        "#EducacionFiscal",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I (Cámara de Diputados, última reforma DOF 13-11-2026)",
-          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
-        },
-        {
-          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "El pago mensual en RESICO se presenta a más tardar el día 17 del mes siguiente",
-          "respaldo": "LISR art. 113-E: «calcularán y pagarán el impuesto en forma mensual a más tardar el día 17 del mes inmediato posterior»; art. 113-G, fracc. VI, repite la obligación."
-        },
-        {
-          "afirmacion": "El cálculo parte de lo cobrado con factura, sin IVA y sin deducciones",
-          "respaldo": "LISR art. 113-E: ingresos amparados por CFDI «efectivamente cobrados, sin incluir el impuesto al valor agregado, y sin aplicar deducción alguna», según la tabla mensual."
-        },
-        {
-          "afirmacion": "Hay que emitir factura por los ingresos cobrados",
-          "respaldo": "LISR art. 113-G, fracc. III y V: contar con CFDI por la totalidad de ingresos efectivamente cobrados y expedirlos y entregarlos a los clientes."
-        },
-        {
-          "afirmacion": "Hay que guardar las facturas de los gastos",
-          "respaldo": "LISR art. 113-G, fracc. IV: obtener y conservar CFDI que amparen sus gastos e inversiones."
-        },
-        {
-          "afirmacion": "Se requiere e.firma y Buzón Tributario activo",
-          "respaldo": "LISR art. 113-G, fracc. II: contar con firma electrónica avanzada y buzón tributario activo."
-        },
-        {
-          "afirmacion": "Omitir tres o más pagos mensuales en un año saca a la persona del régimen",
-          "respaldo": "LISR art. 113-I: quienes omitan tres o más pagos mensuales en un año calendario, consecutivos o no, dejarán de tributar conforme a esta Sección."
-        },
-        {
-          "afirmacion": "La tabla mensual existe y se aplica sobre lo cobrado (sin citar tasas ni topes)",
-          "respaldo": "LISR art. 113-E incluye «TABLA MENSUAL» con tasas por monto de ingresos cobrados; el decreto DOF 13-11-2026 la reforma y entra en vigor el 1 de enero de 2027."
-        }
-      ],
-      "confianza": "alta",
-      "notas_para_revisor": "1) El decreto DOF 13-11-2026 reforma el art. 113-E (límite de ingresos, tabla mensual) y el 113-F (tabla anual), y entra en vigor el 1 de enero de 2027. Por eso el checklist NO cita montos, límites ni tasas; solo dice que existe una tabla mensual. Si se quieren agregar cifras, hay que distinguir 2026 de 2027. 2) El slide «lista» lleva 6 puntos (el formato Checklist pide 5 a 7), pero la especificación general del layout dice máx. 4 elementos. Confirmar que el diseño admite 6 o recortar a 4. 3) No se pudo verificar en fuente oficial (se omitió): el IVA mensual del RESICO, el procedimiento y el prellenado de la declaración mensual en la RMF vigente, y posibles prórrogas del día 17 por el sexto dígito del RFC. 4) El texto vigente de la LISR en diputados.gob.mx ya muestra las reformas de 2026, que entran en vigor en 2027. Revisar al publicar que el enlace siga apuntando al texto consolidado. 5) La palabra «cobrado» en el recuadro es una explicación didáctica de «efectivamente cobrados».",
-      "pregunta_cierre": "¿Ya tienes activos tu e.firma y tu Buzón Tributario?",
-      "sello_fuente": "LISR arts. 113-E y 113-G",
-      "tipo": "checklist",
-      "fecha_plan": "2026-12-19",
-      "caption_final": "Tu checklist de cada mes si estás en RESICO ✅\n\nEl pago mensual se presenta a más tardar el día 17 del mes siguiente.\nSe calcula sobre lo que cobraste con factura, sin IVA y sin restar gastos.\nTambién hay que guardar las facturas de tus gastos y mantener activos la e.firma y el Buzón Tributario.\nLa ley dice que omitir tres o más pagos mensuales en un año saca a la persona del régimen.\nEsto es solo un punto de partida: para tu caso concreto, lo ideal es platicarlo con un contador o contadora.\n\nGuarda esta publicación para tenerla a la mano cada mes. 🔖\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E, 113-G y 113-I — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n💬 ¿Ya tienes activos tu e.firma y tu Buzón Tributario? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #RESICO #Contabilidad #Impuestos #ISR #Emprendedores #PersonasFisicas #EducacionFiscal #DebeSaber",
-      "id": "20261219-083745",
-      "portada": {
-        "clase": "checklist",
-        "tag": "Checklist",
-        "num": "#03",
-        "hashtag": "#DebeSaberChecklist"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg",
-        "04.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "salviac",
-        "entrada": "subir",
-        "ciclo": 3
-      },
-      "guion_video": [
-        {
-          "texto": "¿Estás en *RESICO*? Revisa esto *cada mes*.",
-          "etiqueta": "",
-          "voz": ""
-        },
-        {
-          "texto": "Emite factura por cada cobro del mes.",
-          "etiqueta": "PASO 1",
-          "voz": ""
-        },
-        {
-          "texto": "Suma lo cobrado con factura, sin IVA.",
-          "etiqueta": "PASO 2",
-          "voz": ""
-        },
-        {
-          "texto": "Ubica la tasa que marca la tabla mensual.",
-          "etiqueta": "PASO 3",
-          "voz": ""
-        },
-        {
-          "texto": "Paga a más tardar el *día 17* del mes siguiente.",
-          "etiqueta": "PASO 4",
-          "voz": ""
-        },
-        {
-          "texto": "Sin restar gastos, el ISR va sobre lo *cobrado* con factura.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "*Cobrado* es dinero ya recibido, no solo facturado.",
-          "etiqueta": "TRADÚCELO",
-          "voz": ""
-        },
-        {
-          "texto": "Omitir *tres o más pagos* en un año saca del régimen.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "*Guárdalo* y síguenos para repasarlo cada mes.",
-          "etiqueta": "",
-          "voz": ""
-        }
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "Checklist: cada mes si estás en RESICO · Lo básico que revisa cada mes una persona física que apenas empieza en este régimen · 17 · de cada mes",
-        "Cada mes, revisa esto · Emite factura por cada cobro del mes · Suma lo cobrado con factura, sin IVA · Ubica la tasa que marca la tabla mensual · Paga a más tardar el día 17 del mes siguiente",
-        "01 · ¿Qué es lo más importante? · Cada mes calculas el ISR sobre lo que cobraste con factura, sin IVA y sin restar gastos. Pagas a más tardar el día 17 del mes siguiente.\nOmitir tres o más pagos mensuales en un año, seguidos o no, saca a la persona del régimen. · Tradúcelo · ISR es el impuesto sobre la renta. «Cobrado» es dinero que ya recibiste, no solo lo facturado.",
-        "Cada mes en RESICO: factura lo que cobras, calcula con la tabla y paga el día 17. Guarda esta publicación para repasarla. · LISR, arts. 113-E, 113-G y 113-I (Cámara de Diputados), texto con última reforma DOF 13-11-2026"
-      ]
-    },
-    "candidato": null,
-    "programado_para": "2026-12-19T11:00-06:00",
-    "aprobado_en": "2026-12-19T10:50-06:00",
-    "publicado_en": "2026-12-19T11:01-06:00"
-  },
   "20261220-083901": {
     "creado": "2026-12-20T08:41-06:00",
     "estado": "publicado",
@@ -3322,6 +3146,192 @@
         "02 · Lo primero para empezar · El trámite de inscripción en el RFC es gratuito. Puedes iniciarlo por internet y terminarlo en una oficina del SAT, con cita previa.\nEl plazo cuenta desde que empiezas: es dentro del mes siguiente. · Tradúcelo · Preinscripción: llenas tus datos en línea y luego completas el trámite en persona.",
         "03 · El error más común · Dar por hecho que enseñar siempre está libre de IVA. La ley exenta la enseñanza de instituciones públicas y de escuelas particulares con autorización o reconocimiento de validez oficial.\nSi tu caso entra ahí, lo confirma un contador. · Tradúcelo · IVA: impuesto que se suma al precio. Exento: la ley dice que ese servicio no lo paga.",
         "Primer paso: el RFC, gratis y dentro del mes siguiente a empezar. Qué régimen e IVA te tocan lo define un contador con tu caso. · SAT, trámite «Realiza tu inscripción en el RFC» (persona física); CFF art. 27; LIVA art. 15, fracc. X"
+      ]
+    },
+    "candidato": null
+  },
+  "20261226-084318": {
+    "creado": "2026-12-26T08:44-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1817,
+    "publicacion": {
+      "titulo_interno": "Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)",
+      "tema": "para emitir una factura sin errores",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Checklist: factura sin errores",
+          "subtitulo": "Siete puntos para revisar antes de emitir tu factura electrónica, desde cero"
+        },
+        {
+          "layout": "lista",
+          "titulo": "Antes de emitir: los **datos**",
+          "items": [
+            "Tus datos: RFC, nombre y régimen fiscal correctos",
+            "Datos de tu cliente: RFC, nombre y código postal fiscal",
+            "Indica para qué usará tu cliente la factura"
+          ]
+        },
+        {
+          "layout": "lista",
+          "titulo": "Después: el **contenido**",
+          "items": [
+            "Elige clave y descripción en los catálogos del SAT",
+            "Cantidad, unidad de medida y valor unitario",
+            "Total, impuestos por separado y forma de pago",
+            "Factura solo operaciones que sí ocurrieron"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es lo más importante?",
+          "texto": "Si a una factura le falta un requisito del artículo 29-A, las cantidades que ampara no se pueden **deducir** ni acreditar fiscalmente.\nCorregirla tampoco es borrar: se cancela indicando un motivo y, si se sustituye, se registra el folio de la nueva.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Deducir: restar un gasto al calcular tu impuesto. Acreditar: descontar un impuesto ya pagado."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Una factura sin errores se revisa antes de emitirla: datos, contenido y operación real. **Guarda** esta publicación.",
+          "fuente": "Código Fiscal de la Federación, arts. 29 y 29-A, texto vigente (última reforma DOF 09-04-2026). Cámara de Diputados"
+        }
+      ],
+      "caption": "Antes de dar clic en «emitir», revisa esto. ✅\n\nChecklist para quien empieza a facturar:\n• Tus datos y los de tu cliente, bien escritos.\n• Producto o servicio descrito con los catálogos del SAT.\n• Cantidad, valor unitario, total, impuestos y forma de pago.\n• Solo operaciones que realmente ocurrieron.\n• Un error no se borra: se corrige con pasos y un motivo de cancelación.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29 y 29-A (Cámara de Diputados) https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\nCancelación: SAT, «Preguntas frecuentes y escenarios de cancelación 2026» https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf\n\n📗 El manual «Factura sin miedo» te explica este tema desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya revisas los datos de tu cliente antes de emitir una factura? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberChecklist",
+        "#Contabilidad",
+        "#Facturación",
+        "#FacturaElectrónica",
+        "#Fiscal",
+        "#Emprendedores",
+        "#Checklist",
+        "#México",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 29 y 29-A (texto vigente, última reforma DOF 09-04-2026) — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes y escenarios de cancelación 2026 (25/08/2026)",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La factura debe llevar RFC, nombre y régimen fiscal de quien la expide",
+          "respaldo": "CFF art. 29-A, fr. I: RFC, nombre o razón social del emisor y régimen fiscal conforme a la LISR."
+        },
+        {
+          "afirmacion": "Debe llevar RFC, nombre, código postal fiscal del cliente y el uso que dará a la factura",
+          "respaldo": "CFF art. 29-A, fr. IV: RFC, nombre o razón social, código postal del domicilio fiscal y clave del uso fiscal del receptor."
+        },
+        {
+          "afirmacion": "Cantidad, unidad de medida y descripción con catálogos del SAT",
+          "respaldo": "CFF art. 29-A, fr. V: datos asentados «usando los catálogos incluidos en las especificaciones tecnológicas»."
+        },
+        {
+          "afirmacion": "Valor unitario",
+          "respaldo": "CFF art. 29-A, fr. VI: «El valor unitario consignado en número»."
+        },
+        {
+          "afirmacion": "Total, impuestos desglosados y forma de pago",
+          "respaldo": "CFF art. 29-A, fr. VII, incisos a) y c): importe total, impuestos trasladados desglosados por tasa cuando proceda y forma en que se realizó el pago."
+        },
+        {
+          "afirmacion": "La factura debe amparar operaciones que sí ocurrieron",
+          "respaldo": "CFF art. 29-A, fr. IX (adicionada DOF 07-11-2025): amparar operaciones existentes, verdaderas o actos jurídicos reales."
+        },
+        {
+          "afirmacion": "Sin un requisito del 29-A, las cantidades no se pueden deducir ni acreditar",
+          "respaldo": "CFF art. 29-A, párrafo posterior a la fr. X: cantidades en comprobantes que no reúnan algún requisito no podrán deducirse o acreditarse."
+        },
+        {
+          "afirmacion": "Al cancelar se debe indicar un motivo y, si hay sustitución, el folio de la factura nueva",
+          "respaldo": "SAT, Preguntas frecuentes de cancelación 2026: todas las solicitudes manifiestan el motivo; con sustitución se usa la clave 01 y el folio de la nueva factura."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) El layout «lista» admite máx. 4 elementos y el brief pedía 5 a 7 puntos en un slide: se dividió en 2 slides «lista» (3 + 4 = 7 puntos, todos ≤60 caracteres). Si el sistema admite 7 en un solo slide, se pueden unir. 2) El layout «portada» no tiene campo de fecha: la fecha «26 dic 2026» y la etiqueta «Checklist» deben ponerlas el sistema. 3) No se incluyó el plazo para cancelar (el art. 29-A vigente lo liga al mes de la declaración anual y a la aceptación del receptor; reglas de la RMF no verificadas en esta sesión) ni el catálogo de claves del Anexo 20. 4) No se confirmó el DOF del 07-11-2025 directamente; se tomó de las anotaciones de reforma del texto de la Cámara de Diputados. 5) Los items del checklist son informativos; revisar que el tono imperativo corto no se lea como asesoría personalizada.",
+      "pregunta_cierre": "¿Ya revisas los datos de tu cliente antes de emitir una factura?",
+      "sello_fuente": "CFF art. 29-A",
+      "tipo": "checklist",
+      "fecha_plan": "2026-12-26",
+      "caption_final": "Antes de dar clic en «emitir», revisa esto. ✅\n\nChecklist para quien empieza a facturar:\n• Tus datos y los de tu cliente, bien escritos.\n• Producto o servicio descrito con los catálogos del SAT.\n• Cantidad, valor unitario, total, impuestos y forma de pago.\n• Solo operaciones que realmente ocurrieron.\n• Un error no se borra: se corrige con pasos y un motivo de cancelación.\n\nGuarda esta publicación para tenerla a la mano.\n\n📌 Fuente: Código Fiscal de la Federación, arts. 29 y 29-A (Cámara de Diputados) https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\nCancelación: SAT, «Preguntas frecuentes y escenarios de cancelación 2026» https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf\n\n📗 El manual «Factura sin miedo» te explica este tema desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya revisas los datos de tu cliente antes de emitir una factura? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #Contabilidad #Facturación #FacturaElectrónica #Fiscal #Emprendedores #Checklist #México #DebeSaber",
+      "id": "20261226-084318",
+      "portada": {
+        "clase": "checklist",
+        "tag": "Checklist",
+        "num": "#04",
+        "hashtag": "#DebeSaberChecklist"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tu factura tiene *errores* antes de emitirla?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Revisa tus *datos*: RFC, nombre y régimen fiscal correctos.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Del cliente: RFC, nombre, *código postal fiscal* y para qué la usará.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Elige *clave* y descripción en los catálogos del SAT.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "Pon la *cantidad*, unidad de medida y valor unitario.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Total, *impuestos* por separado y forma de pago.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Si falta un requisito, esas cantidades no se *deducen*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Corregir no es borrar: se *cancela* con un motivo.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Factura solo lo que sí pasó. *Guárdalo* y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Checklist: factura sin errores · Siete puntos para revisar antes de emitir tu factura electrónica, desde cero",
+        "Antes de emitir: los datos · Tus datos: RFC, nombre y régimen fiscal correctos · Datos de tu cliente: RFC, nombre y código postal fiscal · Indica para qué usará tu cliente la factura",
+        "Después: el contenido · Elige clave y descripción en los catálogos del SAT · Cantidad, unidad de medida y valor unitario · Total, impuestos por separado y forma de pago · Factura solo operaciones que sí ocurrieron",
+        "01 · ¿Qué es lo más importante? · Si a una factura le falta un requisito del artículo 29-A, las cantidades que ampara no se pueden deducir ni acreditar fiscalmente.\nCorregirla tampoco es borrar: se cancela indicando un motivo y, si se sustituye, se registra el folio de la nueva. · Tradúcelo · Deducir: restar un gasto al calcular tu impuesto. Acreditar: descontar un impuesto ya pagado.",
+        "Una factura sin errores se revisa antes de emitirla: datos, contenido y operación real. Guarda esta publicación. · Código Fiscal de la Federación, arts. 29 y 29-A, texto vigente (última reforma DOF 09-04-2026). Cámara de Diputados"
       ]
     },
     "candidato": null
