@@ -3152,7 +3152,7 @@
   },
   "20261226-084318": {
     "creado": "2026-12-26T08:44-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1817,
     "publicacion": {
       "titulo_interno": "Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)",
@@ -3336,6 +3336,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-26T11:00-06:00",
-    "aprobado_en": "2026-12-26T08:45-06:00"
+    "aprobado_en": "2026-12-26T08:45-06:00",
+    "publicado_en": "2026-12-26T11:01-06:00"
   }
 }

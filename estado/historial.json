@@ -1392,6 +1392,25 @@
       "ig_media_id": "18126380393059668",
       "permalink": "https://www.instagram.com/p/DhV5-U0H5b6/",
       "ig_reel_id": "18201157573404785"
+    },
+    {
+      "id": "20261226-084318",
+      "fecha": "2026-12-26T11:01-06:00",
+      "tipo": "checklist",
+      "tema": "para emitir una factura sin errores",
+      "titulo": "Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 29 y 29-A (texto vigente, última reforma DOF 09-04-2026) — Cámara de Diputados",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes y escenarios de cancelación 2026 (25/08/2026)",
+          "url": "https://www.sat.gob.mx/minisitio/Factura/documentos/PreguntasFrecuentes_CancelacionFactura25082026.pdf"
+        }
+      ],
+      "ig_media_id": "18105993530079280",
+      "permalink": "https://www.instagram.com/p/Dha1xyZjbcZ/"
     }
   ],
   "fuentes_vistas": [
@@ -1582,7 +1601,8 @@
     "reforma seguros médicos",
     "cómo tramitar tu e.firma por primera vez",
     "fovissste reconoce tu pago",
-    "pensar que si vendes poco no tienes que declarar"
+    "pensar que si vendes poco no tienes que declarar",
+    "para emitir una factura sin errores"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
