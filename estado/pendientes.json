@@ -3341,7 +3341,7 @@
   },
   "20261227-083155": {
     "creado": "2026-12-27T08:32-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1832,
     "publicacion": {
       "titulo_interno": "Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT",
@@ -3567,6 +3567,8 @@
         "La e.firma es tu firma digital con valor legal; la Contraseña es tu llave de acceso al portal del SAT. · Código Fiscal de la Federación, arts. 17-D y 18 (Cámara de Diputados); RMF, regla 2.2.1 (SAT)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-27T12:00-06:00",
+    "aprobado_en": "2026-12-27T08:33-06:00"
   }
 }

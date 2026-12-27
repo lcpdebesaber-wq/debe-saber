@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-16T07:48-06:00",
-    "d": "tú",
-    "x": "pub 20261216-072244r0735"
-  },
-  {
-    "t": "2026-12-16T07:48-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica mañana a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-16T07:48-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «DOF 16/12/2026: Comisión Nacional Antimonopolio inicia investigación IEBC-004-2026 (hospitales privados y seguros GMM)»"
-  },
-  {
-    "t": "2026-12-16T07:59-06:00",
-    "d": "tú",
-    "x": "(mensaje sin borrador) Publicalo a las 9 am hoy"
-  },
-  {
     "t": "2026-12-16T07:59-06:00",
     "d": "bot",
     "x": "ℹ️ Recibí tu mensaje, pero no hay ningún borrador en espera al que aplicarlo."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-27T08:32-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · EN_CORTO"
+  },
+  {
+    "t": "2026-12-27T08:33-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-27T08:33-06:00",
+    "d": "tú",
+    "x": "pub 20261227-083155"
+  },
+  {
+    "t": "2026-12-27T08:33-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 12:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-27T08:33-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT»"
   }
 ]
