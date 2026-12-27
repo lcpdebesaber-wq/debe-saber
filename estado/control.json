@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-51",
   "lote": {
-    "fecha": "2026-12-26",
-    "id": "msgbatch_01PuSE1c16WgGrzEzSv5uxLQ",
-    "estado": "recogido",
+    "fecha": "2026-12-27",
+    "id": "msgbatch_01DvLomR88wnL79Z3tFpcyw8",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "checklist",
-        "tema": "para emitir una factura sin errores",
-        "fecha": "2026-12-26"
+        "tipo": "en_corto",
+        "tema": "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
+        "fecha": "2026-12-27"
       }
     }
   },
