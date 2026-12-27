@@ -1411,6 +1411,37 @@
       ],
       "ig_media_id": "18105993530079280",
       "permalink": "https://www.instagram.com/p/Dha1xyZjbcZ/"
+    },
+    {
+      "id": "20261227-083155",
+      "fecha": "2026-12-27T12:02-06:00",
+      "tipo": "en_corto",
+      "tema": "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
+      "titulo": "Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, arts. 17-D y 18 (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Fiscal_de_la_Federacion.pdf"
+        },
+        {
+          "nombre": "SAT — Valida tu Contraseña (fundamento: CFF art. 17-D y RMF regla 2.2.1 «Valor probatorio de la Contraseña»)",
+          "url": "https://wwwmat.sat.gob.mx/tramites/38519/valida-tu-contrasena"
+        },
+        {
+          "nombre": "SAT — Genera la Contraseña de tu empresa (requiere e.firma vigente y activa)",
+          "url": "https://wwwmat.sat.gob.mx/tramites/38429/generacion-de-contrasena-con-e.firma-para-pm"
+        },
+        {
+          "nombre": "DOF, 28/10/2025 — Cuarta Modificación al Anexo 1-A de la RMF (archivos .cer y .key de la e.firma)",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2025/rmf/anexos/Cuarta_Modificacion_Anexo1A_DOF-28102025.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes e.firma (composición de la e.firma y diferencia con la Contraseña)",
+          "url": "http://omawww.sat.gob.mx/informacion_fiscal/preguntas_frecuentes/Paginas/firma_electronica_preguntas.aspx"
+        }
+      ],
+      "ig_media_id": "18138856258843866",
+      "permalink": "https://www.instagram.com/p/DhdhnNkDyCG/"
     }
   ],
   "fuentes_vistas": [
@@ -1602,7 +1633,8 @@
     "cómo tramitar tu e.firma por primera vez",
     "fovissste reconoce tu pago",
     "pensar que si vendes poco no tienes que declarar",
-    "para emitir una factura sin errores"
+    "para emitir una factura sin errores",
+    "qué es la e.firma y en qué se diferencia de la contraseña del SAT"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

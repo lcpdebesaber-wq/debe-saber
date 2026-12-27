@@ -3182,7 +3182,7 @@
   },
   "20261227-083155": {
     "creado": "2026-12-27T08:32-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1832,
     "publicacion": {
       "titulo_interno": "Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT",
@@ -3410,6 +3410,7 @@
     },
     "candidato": null,
     "programado_para": "2026-12-27T12:00-06:00",
-    "aprobado_en": "2026-12-27T08:33-06:00"
+    "aprobado_en": "2026-12-27T08:33-06:00",
+    "publicado_en": "2026-12-27T12:02-06:00"
   }
 }
