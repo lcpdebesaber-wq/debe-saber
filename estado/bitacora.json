@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-16T07:36-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-16-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-16T07:48-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-16T07:48-06:00",
     "d": "tú",
     "x": "pub 20261216-072244r0735"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-26T11:01-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)»"
+  },
+  {
+    "t": "2026-12-27T08:32-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-27T08:32-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · EN_CORTO"
   }
 ]
