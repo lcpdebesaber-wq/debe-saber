@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-16T08:00-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-16T08:00-06:00",
-    "d": "tú",
-    "x": "ya 20261216-072244r0735"
-  },
-  {
     "t": "2026-12-16T08:01-06:00",
     "d": "bot",
     "x": "📲 Para TikTok: mantén presionado el video → Guardar"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-27T12:04-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT»"
+  },
+  {
+    "t": "2026-12-27T20:12-06:00",
+    "d": "bot",
+    "x": "💰 Consumo de IA, últimos 7 días: 5.25 USD (≈ 0.75 al día)"
+  },
+  {
+    "t": "2026-12-27T20:12-06:00",
+    "d": "bot",
+    "x": "📈 Reporte de Instagram pendiente: falta el permiso de estadísticas (instagram_manage_insights) en el token de Meta."
   }
 ]

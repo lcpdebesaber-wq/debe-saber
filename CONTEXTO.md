@@ -389,23 +389,23 @@ Se lanzan desde GitHub (Actions → Tareas manuales → Run workflow) o con
 ## Estado actual (automático)
 
 <!-- AUTO:INICIO -->
-_Actualizado por el bot el 20/12/2026 20:12. No edites esta sección a mano: se reescribe cada domingo._
+_Actualizado por el bot el 27/12/2026 20:12. No edites esta sección a mano: se reescribe cada domingo._
 
 - **Seguidores en Instagram:** 72 (al 2026-12-10), +0 en la semana
-- **Publicado en los últimos 7 días:** 21 · **subidos a TikTok:** 8
-  - 2026-12-17 · Noticia · Quinta Resolución de Modificaciones a la RMF 2026: vacaciones del SAT, inscripci
-  - 2026-12-17 · Noticia · Buen Fin 2026: balance oficial de ventas (versión En corto)
-  - 2026-12-17 · Error común · Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas
-  - 2026-12-17 · Noticia · SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1
-  - 2026-12-17 · Noticia · SHCP Comunicado 106: México concluye favorablemente la Evaluación Mutua del GAFI
-  - 2026-12-17 · Noticia · Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)
-  - 2026-12-18 · Noticia · Conservación documental (microfilmación/grabación, nube/SSD, NOM-151): bancos, c
-  - 2026-12-18 · Noticia · DOF 18/12/2026 — Calendario de días inhábiles y suspensión de labores para 2027 
-  - 2026-12-19 · Checklist · Checklist mensual para quien empieza en RESICO (personas físicas)
-  - 2026-12-19 · Noticia · SAT y Hacienda refrendan no retroactividad de criterios en auditorías (comunicad
-  - 2026-12-19 · Noticia · SHCP presenta el Plan Anual de Financiamiento 2027 y el programa de subastas del
-  - 2026-12-20 · En corto · Educativo: qué es un régimen fiscal (RESICO, Sección I y personas morales) para 
+- **Publicado en los últimos 7 días:** 14 · **subidos a TikTok:** 1
+  - 2026-12-21 · Noticia · PROFEDET llama a reclamar el aguinaldo 2026 tras vencer el plazo legal (21 dic 2
+  - 2026-12-21 · Para quien va empezando · En 30 segundos: ¿por qué me retienen impuestos si vendo por internet? (LISR 113-
+  - 2026-12-22 · Noticia · Decreto DOF 22/12/2026: reforma a la Ley General de Salud y nueva Ley de Servici
+  - 2026-12-22 · Noticia · IEPS: actualización de cuotas para 2027 (factor 1.0387) – DOF 22/12/2026
+  - 2026-12-22 · Noticia · STPS: calendario de días inhábiles y suspensión de labores 2027 (DOF 22/12/2026)
+  - 2026-12-22 · Para quien va empezando · Manual gratis · Julián, la dentista y la colegiatura
+  - 2026-12-23 · Noticia · Reforma a leyes de seguros, consumo, servicios financieros y salud: libre elecci
+  - 2026-12-23 · Cómo funciona · Cómo funciona: tramitar tu e.firma por primera vez (persona física)
+  - 2026-12-24 · Noticia · FOVISSSTE Reconoce tu Pago: acuerdo 3.02.E.2026 publicado en el DOF (24/12/2026)
+  - 2026-12-24 · Error común · Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 7
+  - 2026-12-26 · Checklist · Checklist: 7 puntos para emitir una factura sin errores (CFF 29 y 29-A)
+  - 2026-12-27 · En corto · Educativo: qué es la e.firma y en qué se diferencia de la Contraseña del SAT
 - **Horarios vigentes:** L-V 09:00, 13:00 · sáb 11:00 · dom 12:00
-- **Gasto en la API de Claude (7 días):** ~9.55 USD
+- **Gasto en la API de Claude (7 días):** ~6.23 USD
 - **En cola:** 0 borrador(es) esperando aprobación · 0 programado(s)
 <!-- AUTO:FIN -->
