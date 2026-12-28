@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2026-12-27",
-    "id": "msgbatch_01DvLomR88wnL79Z3tFpcyw8",
-    "estado": "recogido",
+    "fecha": "2026-12-28",
+    "id": "msgbatch_019x9Bd1XUhyaXPMRBQ4x3FN",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
-        "fecha": "2026-12-27"
+        "tipo": "caso",
+        "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
+        "fecha": "2026-12-28"
       }
     }
   },
