@@ -1,0 +1,208 @@
+{
+  "titulo_interno": "STPS Boletín 141/2026: la jornada máxima baja a 46 horas el 1 de enero de 2027",
+  "tema": "jornada laboral 40 horas",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Tu jornada máxima baja a **46 horas**",
+      "subtitulo": "Primer paso hacia la semana de 40 horas, sin recorte de salarios ni prestaciones",
+      "cifra": "1°",
+      "unidad": "de enero de 2027"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es un comunicado (boletín 141/2026) de la **Secretaría del Trabajo** (STPS), publicado el 28 de diciembre de 2026 en gob.mx.\nAvisa un calendario ya establecido; no crea una obligación nueva.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Jornada máxima: el tope de horas que se puede trabajar a la semana en horario ordinario, sin contar horas extra."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "El 3 de marzo de 2026 se publicó en el **DOF** un decreto que reforma la Constitución y fija la jornada en 40 horas.\nAntes: 8 horas al día y 1 día de descanso por cada 6, o sea 48 a la semana. El cambio será por etapas.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "DOF: Diario Oficial de la Federación, donde se publican leyes y decretos para que tengan efecto."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Primera baja",
+      "cifra": "46 h",
+      "unidad": "por semana",
+      "texto": "Antes: 48 horas. Desde el 1 de enero de 2027: 46. Después, 44 (2028), 42 (2029) y 40 (2030), sin bajar sueldos."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Personas empleadoras: el tope semanal de turnos baja a 46 horas desde enero de 2027.",
+        "Personas trabajadoras: su jornada máxima baja sin recorte de salario ni prestaciones.",
+        "Quien lleva la nómina: turnos, horas extra y costos de 2027 parten del nuevo tope.",
+        "Si vas empezando y no tienes personal: por ahora no te pide nada."
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "El calendario: cada ajuste de dos horas se hace efectivo el **1 de enero** de cada año. Sigue 44 horas en 2028, 42 en 2029 y 40 en 2030.\nPara tu caso, consulta la fuente de la STPS y a un profesional laboral.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "El límite diario se mantiene en 8 horas; lo que baja por etapas es el tope de la semana."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Desde el 1 de enero de 2027 la jornada máxima semanal baja de 48 a 46 horas; en 2030 llegará a 40.",
+      "fuente": "STPS, Boletín 141/2026, 28 dic 2026: «Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias…»"
+    }
+  ],
+  "caption": "Tu semana laboral máxima empieza a bajar el 1 de enero de 2027.\n\nLa jornada máxima pasa de 48 a 46 horas por semana, sin recortar salarios ni prestaciones.\nDespués seguirán 44 horas en 2028, 42 en 2029 y 40 en 2030.\nEl cambio sale de la reforma constitucional publicada en el DOF el 3 de marzo de 2026.\nEl comunicado de la STPS del 28 de diciembre de 2026 recuerda este calendario; no crea una obligación nueva.\nLa jornada diaria máxima se mantiene en 8 horas.\n\n📌 Fuente: Secretaría del Trabajo y Previsión Social, Boletín 141/2026, «Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias y el mercado interno: Secretaría del Trabajo» https://www.gob.mx/stps/prensa/reducir-la-jornada-laboral-a-40-horas-fortalecera-el-bienestar-de-las-familias-y-el-mercado-interno-secretaria-del-trabajo?idiom=es\n\n💬 ¿Ya sabes cuál será la jornada máxima semanal de quien contrates en 2027? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#JornadaLaboral",
+    "#Semana40Horas",
+    "#DerechoLaboral",
+    "#Nomina",
+    "#Mexico",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "STPS, 28/12/2026 — Boletín 141/2026: Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias y el mercado interno",
+      "url": "https://www.gob.mx/stps/prensa/reducir-la-jornada-laboral-a-40-horas-fortalecera-el-bienestar-de-las-familias-y-el-mercado-interno-secretaria-del-trabajo?idiom=es"
+    },
+    {
+      "nombre": "STPS, 25/03/2026 — Reducción de la jornada laboral a 40 horas: Preguntas frecuentes",
+      "url": "https://www.gob.mx/stps/documentos/reduccion-de-la-jornada-laboral-a-40-horas-preguntas-frecuentes?state=published"
+    },
+    {
+      "nombre": "STPS — Boletín 91/26: En el segundo año de gobierno, México avanza hacia la jornada laboral de 40 horas",
+      "url": "https://www.gob.mx/stps/prensa/en-el-segundo-ano-de-gobierno-de-la-presidenta-claudia-sheinbaum-mexico-avanza-hacia-la-jornada-laboral-de-40-horas?idiom=es"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Comunicado de la STPS, boletín 141/2026, publicado el 28 de diciembre de 2026",
+      "respaldo": "Nota de Beto: «STPS Boletín 141/2026… Publicado el 28 de diciembre de 2026». No pude abrir la página oficial."
+    },
+    {
+      "afirmacion": "Es la difusión de un calendario ya establecido, no una obligación nueva",
+      "respaldo": "Nota de Beto: comunicado oficial de difusión de un calendario ya establecido, no una iniciativa ni una obligación nueva distinta."
+    },
+    {
+      "afirmacion": "Decreto de reforma constitucional publicado en el DOF el 3 de marzo de 2026",
+      "respaldo": "STPS Boletín 91/26: «El 3 de marzo de 2026 se publicó en el Diario Oficial de la Federación el decreto de reforma constitucional»"
+    },
+    {
+      "afirmacion": "Antes: 8 horas diarias y un día de descanso por cada seis = 48 horas semanales",
+      "respaldo": "STPS, Preguntas frecuentes (25/03/2026): la jornada se entendía de forma indirecta, con 8 horas diarias y un día de descanso por cada seis trabajados, lo que daba 48 horas."
+    },
+    {
+      "afirmacion": "46 horas desde el 1 de enero de 2027; 44 en 2028, 42 en 2029 y 40 en 2030; cada ajuste el 1 de enero",
+      "respaldo": "STPS, Preguntas frecuentes: reducción de dos horas por año, cada ajuste efectivo el 1° de enero. Nota de Beto: de 48 a 46 horas desde el 1 de enero de 2027."
+    },
+    {
+      "afirmacion": "Sin disminución de salarios ni prestaciones",
+      "respaldo": "Nota de Beto y STPS Boletín 91/26: la reducción es sin disminuir salarios, prestaciones ni derechos laborales."
+    },
+    {
+      "afirmacion": "La jornada diaria máxima se mantiene en 8 horas",
+      "respaldo": "STPS, Preguntas frecuentes: «La jornada diaria será de máximo 8 horas»."
+    },
+    {
+      "afirmacion": "Importa para turnos, horas extra, costos y nómina 2027",
+      "respaldo": "Nota de Beto: importa para planear turnos, horas extra, costos y contratos de nómina 2027."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No pude abrir la URL del Boletín 141/2026 (web_fetch devolvió url_not_accessible). El título, la fecha y los datos de ese boletín salen de la nota de Beto. El contexto (decreto del DOF del 3/mar/2026, antecedente de 48 horas, calendario 2027-2030, jornada diaria de 8 horas) sale de otras publicaciones oficiales de la STPS: el Boletín 91/26 y las Preguntas frecuentes del 25/03/2026. Conviene confirmar con el boletín original que el texto sea coherente con el resto. No incluí las horas extra (tope de 12 dobles y 4 triples, conteo desde la hora 41), el registro electrónico de la jornada ni la Ley Federal del Trabajo. Las fuentes consultadas no dejan claro cómo ni cuándo aplican esos puntos durante la transición, y no quise afirmar nada sin respaldo. Tampoco confirmé cuál es la fecha exacta del decreto ni su número de artículos transitorios en el DOF, porque no leí el decreto directamente. Si se quiere citar el artículo 123 constitucional o los transitorios, hay que leer el decreto en el DOF.",
+  "pregunta_cierre": "¿Ya sabes cuál será la jornada máxima semanal de quien contrates en 2027?",
+  "sello_fuente": "STPS · 28 dic 2026",
+  "accion_para_quien_empieza": "si",
+  "razon_accion": "Si contratas personal, su jornada máxima semanal baja desde enero de 2027.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "28/12/2026",
+  "de_drive": true,
+  "alertas": [],
+  "caption_final": "Tu semana laboral máxima empieza a bajar el 1 de enero de 2027.\n\nLa jornada máxima pasa de 48 a 46 horas por semana, sin recortar salarios ni prestaciones.\nDespués seguirán 44 horas en 2028, 42 en 2029 y 40 en 2030.\nEl cambio sale de la reforma constitucional publicada en el DOF el 3 de marzo de 2026.\nEl comunicado de la STPS del 28 de diciembre de 2026 recuerda este calendario; no crea una obligación nueva.\nLa jornada diaria máxima se mantiene en 8 horas.\n\n📌 Fuente: Secretaría del Trabajo y Previsión Social, Boletín 141/2026, «Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias y el mercado interno: Secretaría del Trabajo» https://www.gob.mx/stps/prensa/reducir-la-jornada-laboral-a-40-horas-fortalecera-el-bienestar-de-las-familias-y-el-mercado-interno-secretaria-del-trabajo?idiom=es\n\n💬 ¿Ya sabes cuál será la jornada máxima semanal de quien contrates en 2027? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #JornadaLaboral #Semana40Horas #DerechoLaboral #Nomina #Mexico #DebeSaber",
+  "id": "20261228-121333",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "28 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¿Tienes empleados? *Ojo* con 2027",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Desde el *1 de enero de 2027* baja la jornada.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Jornada máxima: el *tope semanal* de horas, sin contar extras.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "DOF: Diario Oficial donde se publican leyes y decretos.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Decreto publicado el 3 de marzo de 2026 fija *40 horas* semanales.",
+      "etiqueta": "ORIGEN",
+      "voz": ""
+    },
+    {
+      "texto": "De 48 a 46 horas en 2027, luego 44, 42 y 40.",
+      "etiqueta": "CALENDARIO",
+      "voz": ""
+    },
+    {
+      "texto": "La jornada baja *sin recorte* de salarios ni prestaciones.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "Personas empleadoras: el tope semanal baja desde 2027.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y síguenos.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Tu jornada máxima baja a 46 horas · Primer paso hacia la semana de 40 horas, sin recorte de salarios ni prestaciones · 1° · de enero de 2027",
+    "01 · ¿Qué es y quién lo emite? · Es un comunicado (boletín 141/2026) de la Secretaría del Trabajo (STPS), publicado el 28 de diciembre de 2026 en gob.mx.\nAvisa un calendario ya establecido; no crea una obligación nueva. · Tradúcelo · Jornada máxima: el tope de horas que se puede trabajar a la semana en horario ordinario, sin contar horas extra.",
+    "02 · ¿De dónde viene? · El 3 de marzo de 2026 se publicó en el DOF un decreto que reforma la Constitución y fija la jornada en 40 horas.\nAntes: 8 horas al día y 1 día de descanso por cada 6, o sea 48 a la semana. El cambio será por etapas. · Tradúcelo · DOF: Diario Oficial de la Federación, donde se publican leyes y decretos para que tengan efecto.",
+    "Primera baja · 46 h · por semana · Antes: 48 horas. Desde el 1 de enero de 2027: 46. Después, 44 (2028), 42 (2029) y 40 (2030), sin bajar sueldos.",
+    "¿A quién le afecta? · Personas empleadoras: el tope semanal de turnos baja a 46 horas desde enero de 2027. · Personas trabajadoras: su jornada máxima baja sin recorte de salario ni prestaciones. · Quien lleva la nómina: turnos, horas extra y costos de 2027 parten del nuevo tope. · Si vas empezando y no tienes personal: por ahora no te pide nada.",
+    "03 · ¿Qué conviene vigilar? · El calendario: cada ajuste de dos horas se hace efectivo el 1 de enero de cada año. Sigue 44 horas en 2028, 42 en 2029 y 40 en 2030.\nPara tu caso, consulta la fuente de la STPS y a un profesional laboral. · Ojo · El límite diario se mantiene en 8 horas; lo que baja por etapas es el tope de la semana.",
+    "Desde el 1 de enero de 2027 la jornada máxima semanal baja de 48 a 46 horas; en 2030 llegará a 40. · STPS, Boletín 141/2026, 28 dic 2026: «Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias…»"
+  ]
+}
