@@ -3206,7 +3206,7 @@
   },
   "20261228-082206": {
     "creado": "2026-12-28T08:23-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1865,
     "publicacion": {
       "titulo_interno": "Código de Comercio: actualización de montos de cuantía para 2027 (DOF 28/12/2026)",
@@ -3412,6 +3412,8 @@
       "texto_archivo": "estado/pdfs/drv3c1b2e564787.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-28-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-28T13:00-06:00",
+    "aprobado_en": "2026-12-28T08:23-06:00"
   }
 }
