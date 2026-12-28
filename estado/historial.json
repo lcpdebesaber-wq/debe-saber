@@ -1488,6 +1488,31 @@
       "permalink": "https://www.instagram.com/p/Dhf_kK5j7zq/",
       "fuente_comentada": true,
       "ig_reel_id": "18134010079911113"
+    },
+    {
+      "id": "20261228-121333",
+      "fecha": "2026-12-28T12:21-06:00",
+      "tipo": "cambio",
+      "tema": "jornada laboral 40 horas",
+      "titulo": "STPS Boletín 141/2026: la jornada máxima baja a 46 horas el 1 de enero de 2027",
+      "fuentes": [
+        {
+          "nombre": "STPS, 28/12/2026 — Boletín 141/2026: Reducir la jornada laboral a 40 horas fortalecerá el bienestar de las familias y el mercado interno",
+          "url": "https://www.gob.mx/stps/prensa/reducir-la-jornada-laboral-a-40-horas-fortalecera-el-bienestar-de-las-familias-y-el-mercado-interno-secretaria-del-trabajo?idiom=es"
+        },
+        {
+          "nombre": "STPS, 25/03/2026 — Reducción de la jornada laboral a 40 horas: Preguntas frecuentes",
+          "url": "https://www.gob.mx/stps/documentos/reduccion-de-la-jornada-laboral-a-40-horas-preguntas-frecuentes?state=published"
+        },
+        {
+          "nombre": "STPS — Boletín 91/26: En el segundo año de gobierno, México avanza hacia la jornada laboral de 40 horas",
+          "url": "https://www.gob.mx/stps/prensa/en-el-segundo-ano-de-gobierno-de-la-presidenta-claudia-sheinbaum-mexico-avanza-hacia-la-jornada-laboral-de-40-horas?idiom=es"
+        }
+      ],
+      "ig_media_id": "17955920043055895",
+      "permalink": "https://www.instagram.com/p/DhgImSNFw7U/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17895934434689126"
     }
   ],
   "fuentes_vistas": [
@@ -1685,7 +1710,8 @@
     "para emitir una factura sin errores",
     "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
     "montos código de comercio 2027",
-    "tope de ingresos sas 2027"
+    "tope de ingresos sas 2027",
+    "jornada laboral 40 horas"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
