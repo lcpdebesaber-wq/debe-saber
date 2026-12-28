@@ -1,0 +1,181 @@
+{
+  "titulo_interno": "En 30 segundos: diseño o fotografía por cuenta propia, qué régimen le toca (LISR, RESICO)",
+  "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Hago diseño y fotos por mi cuenta: ¿qué régimen me conviene?",
+      "subtitulo": "Lo básico para empezar a cobrar por tu cuenta, explicado desde cero",
+      "cifra": "1-2.5%",
+      "unidad": "de ISR en el RESICO"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué te toca, en general?",
+      "texto": "Si diseñas o fotografías para tus propios clientes, en general haces actividades **profesionales o empresariales**. Puedes optar por el RESICO, un régimen simplificado, si el año anterior cobraste hasta $5 millones (tope desde 2027; antes, $3.5 millones).",
+      "recuadro_titulo": "Ejemplo ilustrativo",
+      "recuadro": "Ejemplo ilustrativo: cobras $20,000 en un mes, con factura. A tasa de 1%, el ISR (impuesto sobre la renta) sería de $200."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Lo primero para empezar?",
+      "texto": "Te inscribes en el **RFC** (tu registro ante el SAT), tienes e.firma y buzón tributario activo, y das factura por todo lo que cobras.\nEl pago es mensual, a más tardar el día 17 del mes siguiente; la declaración anual va en abril.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "e.firma: tu firma electrónica ante el SAT. Buzón tributario: tu medio electrónico para recibir avisos del SAT."
+    },
+    {
+      "layout": "mito",
+      "afirmacion": "Si cobro sin factura, no pasa nada: el régimen me lo respeta igual",
+      "veredicto": "MITO",
+      "texto": "En el RESICO el impuesto se calcula con tus facturas cobradas. Si la autoridad detecta ingresos **sin comprobante**, sales del régimen. Omitir 3 pagos mensuales en un año también te saca."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Diseño o foto por tu cuenta: en general es actividad profesional o empresarial, con el RESICO como opción. Tu caso lo revisa un contador.",
+      "fuente": "LISR arts. 113-E, 113-G, 113-I y 113-J; DOF 13/11/2026, vigente desde el 1 de enero de 2027"
+    }
+  ],
+  "caption": "Hago diseño o fotos por mi cuenta: ¿qué régimen me toca? 🤔\n\nSi empiezas a cobrar por tu cuenta, esto es lo básico:\n• Quien da servicios de diseño o foto a sus propios clientes suele hacer actividades profesionales o empresariales.\n• El RESICO es una opción simplificada, con tasas de 1% a 2.5% sobre lo cobrado.\n• A partir del 1 de enero de 2027 el tope de ingresos del año anterior para optar es de $5 millones (antes, $3.5 millones).\n• Se necesita RFC, e.firma, buzón tributario activo y factura por lo que cobras.\n• Cobrar sin comprobante u omitir pagos puede sacarte del régimen.\n\nEjemplo ilustrativo: $20,000 cobrados en un mes con factura, a tasa de 1%, darían $200 de ISR.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 100, 113-E, 113-G, 113-I y 113-J, y Decreto publicado en el DOF el 13/11/2026 — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC y e.firma, o apenas vas a empezar el trámite? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCaso",
+    "#Contabilidad",
+    "#ImpuestosMéxico",
+    "#RESICO",
+    "#Emprendedores",
+    "#Freelancer",
+    "#Diseñadores",
+    "#Fotógrafos",
+    "#EducaciónFiscal"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Ley del Impuesto sobre la Renta (texto vigente, última reforma DOF 13-11-2026): art. 100 (actividades empresariales y servicios profesionales) y arts. 113-E, 113-G, 113-I y 113-J (Régimen Simplificado de Confianza); Transitorio Único del Decreto DOF 13/11/2026 (vigencia 1 de enero de 2027)",
+      "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    {
+      "nombre": "SAT — Artículo 113-E de la LISR (texto previo a la reforma, tope de $3.5 millones)",
+      "url": "https://www.sat.gob.mx/articulo/58780/articulo-113-e"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Quien presta servicios independientes o realiza actividades empresariales tributa en el capítulo de actividades empresariales y profesionales",
+      "respaldo": "LISR art. 100: están obligadas las personas físicas que perciban ingresos por actividades empresariales o servicios profesionales."
+    },
+    {
+      "afirmacion": "Puede optar por el RESICO si el año anterior cobró hasta $5 millones (desde 2027)",
+      "respaldo": "LISR art. 113-E, párrafo primero (reformado DOF 13-11-2026): ingresos del ejercicio anterior que no excedan de cinco millones de pesos. Transitorio Único: el Decreto entra en vigor el 1 de enero de 2027."
+    },
+    {
+      "afirmacion": "Antes de 2027 el tope era de $3.5 millones",
+      "respaldo": "Texto previo del art. 113-E publicado por el SAT: no hubieran excedido de tres millones quinientos mil pesos."
+    },
+    {
+      "afirmacion": "Tasas de 1% a 2.5% sobre ingresos cobrados con factura, sin deducciones; 1% para hasta $25,000 al mes",
+      "respaldo": "LISR art. 113-E, tabla mensual: hasta 25,000.00 → 1.00%; hasta 5,000,000.00 → 2.50%. Ingresos amparados por CFDI efectivamente cobrados, sin aplicar deducción alguna."
+    },
+    {
+      "afirmacion": "Obligaciones para empezar: RFC, e.firma, buzón tributario activo y factura por todo lo cobrado",
+      "respaldo": "LISR art. 113-G, fracciones I, II, III y V: inscribirse en el RFC, contar con firma electrónica avanzada y buzón tributario activo, y expedir comprobantes por sus operaciones."
+    },
+    {
+      "afirmacion": "Pago mensual a más tardar el día 17 del mes siguiente y declaración anual en abril",
+      "respaldo": "LISR art. 113-E (pago mensual a más tardar el día 17 del mes inmediato posterior) y art. 113-G, fracción VII (declaración anual en el mes de abril)."
+    },
+    {
+      "afirmacion": "Si la autoridad detecta ingresos sin comprobantes, el contribuyente deja de tributar en el RESICO",
+      "respaldo": "LISR art. 113-G, fracción VI, último párrafo: si se detecta que percibió ingresos sin emitir los comprobantes, dejará de tributar en esta Sección."
+    },
+    {
+      "afirmacion": "Omitir 3 o más pagos mensuales en un año saca del RESICO",
+      "respaldo": "LISR art. 113-I: quienes omitan tres o más pagos mensuales en un año calendario dejarán de tributar conforme a esta Sección."
+    },
+    {
+      "afirmacion": "Ejemplo ilustrativo: $20,000 al mes a tasa de 1% da $200",
+      "respaldo": "Cálculo aritmético con la tasa del primer tramo de la tabla mensual del art. 113-E (hasta $25,000 → 1.00%)."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) La ley no nombra a diseñadores ni fotógrafos: la frase «en general actividades profesionales o empresariales» es una ubicación general basada en el art. 100 LISR; revisar que el matiz sea suficiente. 2) No se pudo verificar la Ley del IVA ni el CFF (inscripción al RFC, facturación): por eso el post no habla de IVA más allá de que el ejemplo es solo de ISR. 3) No se incluyó la retención de 1.25% que hacen las personas morales a quienes están en RESICO (art. 113-J), por espacio; revisar si se quiere añadir. 4) La URL del DOF del Decreto del 13/11/2026 no se verificó; se cita la compilación de la Cámara de Diputados, que incluye el decreto y su vigencia (1 de enero de 2027). 5) Una nota de prensa del SAT de 2025 decía que el RESICO no presentaba declaración anual; la ley vigente (arts. 113-F y 113-G, fracc. VII) la exige en abril, y eso es lo que se publica. 6) Una página del SAT sobre Buzón Tributario menciona un plazo para quienes se inscriban en RESICO (31 dic 2026 / 1 ene 2027); no se incluyó por ser dato secundario y con fechas distintas. 7) «Error más común» es criterio editorial; se presenta como mito sin afirmar frecuencia. 8) El tope de 2027 se mide con los ingresos de 2026; confirmar el redactado si hay reglas misceláneas posteriores.",
+  "pregunta_cierre": "¿Ya tienes RFC y e.firma, o apenas vas a empezar el trámite?",
+  "sello_fuente": "LISR art. 113-E",
+  "tipo": "caso",
+  "fecha_plan": "2026-12-28",
+  "caption_final": "Hago diseño o fotos por mi cuenta: ¿qué régimen me toca? 🤔\n\nSi empiezas a cobrar por tu cuenta, esto es lo básico:\n• Quien da servicios de diseño o foto a sus propios clientes suele hacer actividades profesionales o empresariales.\n• El RESICO es una opción simplificada, con tasas de 1% a 2.5% sobre lo cobrado.\n• A partir del 1 de enero de 2027 el tope de ingresos del año anterior para optar es de $5 millones (antes, $3.5 millones).\n• Se necesita RFC, e.firma, buzón tributario activo y factura por lo que cobras.\n• Cobrar sin comprobante u omitir pagos puede sacarte del régimen.\n\nEjemplo ilustrativo: $20,000 cobrados en un mes con factura, a tasa de 1%, darían $200 de ISR.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 100, 113-E, 113-G, 113-I y 113-J, y Decreto publicado en el DOF el 13/11/2026 — http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes RFC y e.firma, o apenas vas a empezar el trámite? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #ImpuestosMéxico #RESICO #Emprendedores #Freelancer #Diseñadores #Fotógrafos #EducaciónFiscal",
+  "id": "20261228-121046",
+  "portada": {
+    "clase": "caso",
+    "tag": "Caso",
+    "num": "#07",
+    "hashtag": "#DebeSaberCaso"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "pop",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "¿Cobras por tu *diseño* o *fotos*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "En general es actividad *profesional* o *empresarial*.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "RESICO: si el año anterior cobraste hasta *$5 millones* (desde 2027).",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Ejemplo: cobras $20,000 con factura. A 1%, el *ISR* sería *$200*.",
+      "etiqueta": "EJEMPLO",
+      "voz": ""
+    },
+    {
+      "texto": "Inscríbete en el *RFC* y da factura por todo lo que cobras.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "*e.firma*: tu firma electrónica ante el SAT. *Buzón tributario*: avisos del SAT.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Pagas cada mes, a más tardar el día *17* del mes siguiente.",
+      "etiqueta": "PAGO",
+      "voz": ""
+    },
+    {
+      "texto": "Si cobras *sin factura* y se detecta, sales del RESICO.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos para más novedades fiscales.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Hago diseño y fotos por mi cuenta: ¿qué régimen me conviene? · Lo básico para empezar a cobrar por tu cuenta, explicado desde cero · 1-2.5% · de ISR en el RESICO",
+    "01 · ¿Qué te toca, en general? · Si diseñas o fotografías para tus propios clientes, en general haces actividades profesionales o empresariales. Puedes optar por el RESICO, un régimen simplificado, si el año anterior cobraste hasta $5 millones (tope desde 2027; antes, $3.5 millones). · Ejemplo ilustrativo · Ejemplo ilustrativo: cobras $20,000 en un mes, con factura. A tasa de 1%, el ISR (impuesto sobre la renta) sería de $200.",
+    "02 · ¿Lo primero para empezar? · Te inscribes en el RFC (tu registro ante el SAT), tienes e.firma y buzón tributario activo, y das factura por todo lo que cobras.\nEl pago es mensual, a más tardar el día 17 del mes siguiente; la declaración anual va en abril. · Tradúcelo · e.firma: tu firma electrónica ante el SAT. Buzón tributario: tu medio electrónico para recibir avisos del SAT.",
+    "Si cobro sin factura, no pasa nada: el régimen me lo respeta igual · MITO · En el RESICO el impuesto se calcula con tus facturas cobradas. Si la autoridad detecta ingresos sin comprobante, sales del régimen. Omitir 3 pagos mensuales en un año también te saca.",
+    "Diseño o foto por tu cuenta: en general es actividad profesional o empresarial, con el RESICO como opción. Tu caso lo revisa un contador. · LISR arts. 113-E, 113-G, 113-I y 113-J; DOF 13/11/2026, vigente desde el 1 de enero de 2027"
+  ]
+}
