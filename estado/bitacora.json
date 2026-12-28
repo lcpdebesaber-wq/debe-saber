@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-16T12:13-06:00",
-    "d": "tú",
-    "x": "pub 20261216-121131"
-  },
-  {
-    "t": "2026-12-16T12:13-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 12:23, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-16T12:13-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Cómo funciona: descargar tu Constancia de Situación Fiscal (orientación para quien empieza)»"
-  },
-  {
-    "t": "2026-12-16T12:24-06:00",
-    "d": "bot",
-    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
-  },
-  {
     "t": "2026-12-16T12:24-06:00",
     "d": "bot",
     "x": "🎵 <b>SUBIR A TIKTOK</b>"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-28T08:13-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-28-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-28T08:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-28T08:17-06:00",
+    "d": "tú",
+    "x": "pub 20261228-081242"
+  },
+  {
+    "t": "2026-12-28T08:17-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 11:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-28T08:17-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Tope de ingresos de las SAS para 2027: factor 1.0387 y nuevo monto de $7,976,021.43 (DOF 28/12/2026)»"
   }
 ]

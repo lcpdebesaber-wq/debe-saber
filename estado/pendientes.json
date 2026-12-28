@@ -2978,7 +2978,7 @@
   },
   "20261228-081242": {
     "creado": "2026-12-28T08:13-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1852,
     "publicacion": {
       "titulo_interno": "Tope de ingresos de las SAS para 2027: factor 1.0387 y nuevo monto de $7,976,021.43 (DOF 28/12/2026)",
@@ -3200,6 +3200,8 @@
       "texto_archivo": "estado/pdfs/drv7355b87ba3e9.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-28-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-28T11:00-06:00",
+    "aprobado_en": "2026-12-28T08:17-06:00"
   }
 }
