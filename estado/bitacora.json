@@ -2,11 +2,6 @@
   {
     "t": "2026-12-17T07:08-06:00",
     "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-17T07:08-06:00",
-    "d": "bot",
     "x": "¿Lo quieres antes? «SCJN: Acuerdo General 17/2026-LAG sobre IVA y retorno virtual (en vigor 18/12/2026)»"
   },
   {
@@ -1998,5 +1993,10 @@
     "t": "2026-12-28T11:03-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Tope de ingresos de las SAS para 2027: factor 1.0387 y nuevo monto de $7,976,021.43 (DOF 28/12/2026)»"
+  },
+  {
+    "t": "2026-12-28T12:08-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-28-1100-revision.md):"
   }
 ]
