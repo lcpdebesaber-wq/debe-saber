@@ -2975,5 +2975,231 @@
     "programado_para": "2026-12-27T12:00-06:00",
     "aprobado_en": "2026-12-27T08:33-06:00",
     "publicado_en": "2026-12-27T12:02-06:00"
+  },
+  "20261228-081242": {
+    "creado": "2026-12-28T08:13-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1852,
+    "publicacion": {
+      "titulo_interno": "Tope de ingresos de las SAS para 2027: factor 1.0387 y nuevo monto de $7,976,021.43 (DOF 28/12/2026)",
+      "tema": "tope de ingresos sas 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Sube el tope de ingresos de las SAS en 2027",
+          "subtitulo": "Nuevo límite anual: $7,976,021.43. Así cambia frente a 2026.",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **acuerdo**: un documento oficial que da a conocer un dato. Aquí, el número para subir el tope de ingresos de una SAS. Lo publica la Secretaría de Economía en el Diario Oficial de la Federación (DOF) el 28 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "SAS: Sociedad por Acciones Simplificada, un tipo de empresa que se puede constituir en línea."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "El artículo 260 de la Ley General de Sociedades Mercantiles fija un **tope de ingresos** para las SAS: 5 millones de pesos al inicio. Ese monto se actualiza cada 1 de enero, con un factor que Economía publica en diciembre.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Factor de actualización: número por el que se multiplica el tope para ajustarlo a la inflación."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero 2027",
+          "texto": "Antes: $7,678,849.94 (2026).\nAhora: **$7,976,021.43** de ingresos totales anuales en 2027, tras aplicar el factor 1.0387."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Una **SAS**: su límite anual de ingresos sube desde el 1 de enero de 2027.",
+            "Contadores y asesores de SAS: es la cifra para comparar el ingreso de cada cliente.",
+            "Si vas empezando: no te pide ningún trámite; solo muestra el límite de una SAS."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Los **ingresos totales anuales** de la SAS frente al nuevo tope. La ley prevé que, si se rebasa, la sociedad debe transformarse en otro tipo de sociedad mercantil.\nEl tope se vuelve a actualizar cada enero.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Consulta el acuerdo en el DOF y confirma cada caso con un contador o abogado."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 1 de enero de 2027, una SAS puede tener hasta $7,976,021.43 de ingresos totales anuales.",
+          "fuente": "Secretaría de Economía, DOF 28/12/2026 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (art. 260 LGSM)"
+        }
+      ],
+      "caption": "El tope de ingresos de las SAS sube en 2027.\n\nEl 28 de diciembre de 2026 se publicó en el DOF el factor de actualización: 1.0387.\nCon él, los ingresos totales anuales de una SAS no podrán rebasar $7,976,021.43 en 2027.\nEn 2026 el límite era de $7,678,849.94.\nEntra en vigor el 1 de enero de 2027.\nSAS = Sociedad por Acciones Simplificada, un tipo de empresa que se constituye en línea.\n\n📌 Fuente: DOF, 28/12/2026 — Acuerdo por el que se da a conocer el factor de actualización a los ingresos totales anuales de una sociedad por acciones simplificada (art. 260 LGSM). https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026\n\n💬 ¿Ya sabes si tu empresa es una SAS u otro tipo de sociedad? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#SAS",
+        "#SociedadesMercantiles",
+        "#DOF",
+        "#Emprender",
+        "#Derecho",
+        "#Administración",
+        "#Fiscal"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 28/12/2026 — Acuerdo del factor de actualización a los ingresos totales anuales de una sociedad por acciones simplificada (art. 260 LGSM)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026"
+        },
+        {
+          "nombre": "DOF, 26/12/2025 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (aplicable a 2026)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/ref/lgsm/LGSM_cant04_26dic25.pdf"
+        },
+        {
+          "nombre": "DOF, 27/12/2022 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (contexto del art. 260 LGSM)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5675775&fecha=27%2F12%2F2022"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Publicado en el DOF el 28/12/2026, código 5809032; entra en vigor el 1 de enero de 2027",
+          "respaldo": "Nota de Beto (confiable). No pude abrir la nota del DOF 2026; el patrón anual coincide con el acuerdo del 26/12/2025, que entró en vigor el 1 de enero del año que aplica."
+        },
+        {
+          "afirmacion": "Factor 1.0387 y tope 2027 de $7,976,021.43",
+          "respaldo": "Nota de Beto. Revisé la cuenta: $7,678,849.94 × 1.0387 = $7,976,021.43."
+        },
+        {
+          "afirmacion": "El tope de 2026 era $7,678,849.94",
+          "respaldo": "DOF 26/12/2025: los ingresos totales anuales de una SAS «no podrán rebasar de $7,678,849.94» (aplicable a 2026, factor 1.0379)."
+        },
+        {
+          "afirmacion": "El art. 260 LGSM fijó 5 millones de pesos como tope inicial, actualizable cada 1 de enero",
+          "respaldo": "DOF 27/12/2022: el artículo 260 establece que no podrán ser mayores a 5 millones de pesos y que el monto se actualiza cada 1 de enero."
+        },
+        {
+          "afirmacion": "Economía publica el factor cada diciembre",
+          "respaldo": "DOF 27/12/2022 y 26/12/2025: la Secretaría de Economía publica el factor en el DOF durante el mes de diciembre de cada año."
+        },
+        {
+          "afirmacion": "El factor ajusta el tope por inflación",
+          "respaldo": "DOF 27/12/2022: el factor se obtiene conforme al art. 17-A del CFF, dividiendo el INPC de dos fechas."
+        },
+        {
+          "afirmacion": "Si se rebasa el tope, la SAS debe transformarse en otro tipo de sociedad mercantil",
+          "respaldo": "Texto del art. 260 LGSM (ordenjuridico.gob.mx): en caso de rebasar el monto, la SAS deberá transformarse en otro régimen societario de la Ley."
+        },
+        {
+          "afirmacion": "SAS se constituye en línea",
+          "respaldo": "Gob.mx (Secretaría de Economía): el trámite de constitución de una SAS se puede realizar en línea."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude leer la nota oficial del DOF 5809032 (web_fetch devolvió «url_not_allowed»). Los datos de 2027 (factor 1.0387, monto de $7,976,021.43, vigencia del 1 de enero de 2027 y publicación del 28/12/2026) vienen solo de la nota de Beto. El monto de 2026 y el contexto salen del DOF 26/12/2025 y del DOF 27/12/2022. Confirmar contra el DOF: (1) que la emisora es la Secretaría de Economía, porque lo inferí del patrón de años anteriores; (2) el título exacto del acuerdo, porque el de la lámina de cierre y del caption sigue el de años anteriores; (3) que el texto no traiga algo adicional, como transitorios u otro monto. Los datos de los slides son los que sí se pueden decir sin la lectura directa. En la lámina 3 dice «5 millones de pesos al inicio», que sale del DOF 2022 y no de la nota de 2027. Los slides dicen la consecuencia de rebasar el tope (transformarse en otra sociedad) según el texto del art. 260 en ordenjuridico.gob.mx. Conviene confirmarlo en la versión vigente de la LGSM en la Cámara de Diputados.",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Solo actualiza un tope; no exige trámite ni acción a quien empieza.",
+      "pregunta_cierre": "¿Ya sabes si tu empresa es una SAS u otro tipo de sociedad?",
+      "sello_fuente": "DOF · 28 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "28/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Solo actualiza un tope; no exige trámite ni acción a quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "El tope de ingresos de las SAS sube en 2027.\n\nEl 28 de diciembre de 2026 se publicó en el DOF el factor de actualización: 1.0387.\nCon él, los ingresos totales anuales de una SAS no podrán rebasar $7,976,021.43 en 2027.\nEn 2026 el límite era de $7,678,849.94.\nEntra en vigor el 1 de enero de 2027.\nSAS = Sociedad por Acciones Simplificada, un tipo de empresa que se constituye en línea.\n\n📌 Fuente: DOF, 28/12/2026 — Acuerdo por el que se da a conocer el factor de actualización a los ingresos totales anuales de una sociedad por acciones simplificada (art. 260 LGSM). https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026\n\n💬 ¿Ya sabes si tu empresa es una SAS u otro tipo de sociedad? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #SAS #SociedadesMercantiles #DOF #Emprender #Derecho #Administración #Fiscal",
+      "id": "20261228-081242",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "28 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "blanco",
+        "entrada": "deslizar",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tu *SAS* cambia de tope en 2027?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Desde el 1 de enero de 2027 sube el *tope*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Nuevo límite: *$7,976,021.43* de ingresos totales anuales.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Antes: $7,678,849.94 en 2026. Ahora sube por el *factor* 1.0387.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Un *acuerdo* es un documento oficial que da a conocer un dato.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "*Economía* lo publicó en el DOF el 28 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a toda *SAS*: su límite anual de ingresos sube.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Si los ingresos *rebasan* el tope, la ley prevé transformar la sociedad.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Sube el tope de ingresos de las SAS en 2027 · Nuevo límite anual: $7,976,021.43. Así cambia frente a 2026. · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es un acuerdo: un documento oficial que da a conocer un dato. Aquí, el número para subir el tope de ingresos de una SAS. Lo publica la Secretaría de Economía en el Diario Oficial de la Federación (DOF) el 28 de diciembre de 2026. · Tradúcelo · SAS: Sociedad por Acciones Simplificada, un tipo de empresa que se puede constituir en línea.",
+        "02 · ¿De dónde viene? · El artículo 260 de la Ley General de Sociedades Mercantiles fija un tope de ingresos para las SAS: 5 millones de pesos al inicio. Ese monto se actualiza cada 1 de enero, con un factor que Economía publica en diciembre. · Tradúcelo · Factor de actualización: número por el que se multiplica el tope para ajustarlo a la inflación.",
+        "Entra en vigor · 1° · de enero 2027 · Antes: $7,678,849.94 (2026).\nAhora: $7,976,021.43 de ingresos totales anuales en 2027, tras aplicar el factor 1.0387.",
+        "¿A quién le afecta? · Una SAS: su límite anual de ingresos sube desde el 1 de enero de 2027. · Contadores y asesores de SAS: es la cifra para comparar el ingreso de cada cliente. · Si vas empezando: no te pide ningún trámite; solo muestra el límite de una SAS.",
+        "03 · ¿Qué conviene vigilar? · Los ingresos totales anuales de la SAS frente al nuevo tope. La ley prevé que, si se rebasa, la sociedad debe transformarse en otro tipo de sociedad mercantil.\nEl tope se vuelve a actualizar cada enero. · Ojo · Consulta el acuerdo en el DOF y confirma cada caso con un contador o abogado.",
+        "Desde el 1 de enero de 2027, una SAS puede tener hasta $7,976,021.43 de ingresos totales anuales. · Secretaría de Economía, DOF 28/12/2026 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (art. 260 LGSM)"
+      ]
+    },
+    "candidato": {
+      "id": "drv7355b87ba3e9",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Sociedad por acciones simplificada (SAS), nuevo límite de ingresos para 2027",
+      "fecha": "28/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026",
+      "texto_archivo": "estado/pdfs/drv7355b87ba3e9.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-28-0630-revision.md)"
+    }
   }
 }
