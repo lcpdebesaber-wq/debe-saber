@@ -1463,6 +1463,31 @@
       "permalink": "https://www.instagram.com/p/Dhftc3GGg8K/",
       "fuente_comentada": true,
       "ig_reel_id": "18113195690264443"
+    },
+    {
+      "id": "20261228-081242",
+      "fecha": "2026-12-28T11:02-06:00",
+      "tipo": "cambio",
+      "tema": "tope de ingresos sas 2027",
+      "titulo": "Tope de ingresos de las SAS para 2027: factor 1.0387 y nuevo monto de $7,976,021.43 (DOF 28/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 28/12/2026 — Acuerdo del factor de actualización a los ingresos totales anuales de una sociedad por acciones simplificada (art. 260 LGSM)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026"
+        },
+        {
+          "nombre": "DOF, 26/12/2025 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (aplicable a 2026)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/ref/lgsm/LGSM_cant04_26dic25.pdf"
+        },
+        {
+          "nombre": "DOF, 27/12/2022 — Acuerdo del factor de actualización a los ingresos totales anuales de una SAS (contexto del art. 260 LGSM)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5675775&fecha=27%2F12%2F2022"
+        }
+      ],
+      "ig_media_id": "18102831110118637",
+      "permalink": "https://www.instagram.com/p/Dhf_kK5j7zq/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18134010079911113"
     }
   ],
   "fuentes_vistas": [
@@ -1658,7 +1683,8 @@
     "pensar que si vendes poco no tienes que declarar",
     "para emitir una factura sin errores",
     "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
-    "montos código de comercio 2027"
+    "montos código de comercio 2027",
+    "tope de ingresos sas 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
