@@ -183,6 +183,10 @@
     "1zIr7GSR7gQGMcZs5QgdUnzThlmx3I88Z": {
       "nombre": "2026-12-24-0630-revision.md",
       "visto": "2026-12-24T07:14-06:00"
+    },
+    "1SxLFqtLHIOFFj0Y1nP79qHXPandXzLvD": {
+      "nombre": "2026-12-28-0630-revision.md",
+      "visto": "2026-12-28T08:00-06:00"
     }
   },
   "noticias": [
@@ -252,7 +256,9 @@
     "b19ac170779d",
     "2f78e2198787",
     "b5653c46d528",
-    "6c937b5549cf"
+    "6c937b5549cf",
+    "7355b87ba3e9",
+    "3c1b2e564787"
   ],
   "ultima_hora": "2026-12-01T12:07-06:00"
 }
