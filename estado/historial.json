@@ -1513,6 +1513,30 @@
       "permalink": "https://www.instagram.com/p/DhgImSNFw7U/",
       "fuente_comentada": true,
       "ig_reel_id": "17895934434689126"
+    },
+    {
+      "id": "20261228-221753",
+      "fecha": "2026-12-28T22:30-06:00",
+      "tipo": "cambio",
+      "tema": "estímulos fronterizos y combustibles 2027",
+      "titulo": "Decreto DOF 28/12/2026: estímulos fronterizos y de combustibles se extienden hasta el 31 de diciembre de 2027",
+      "fuentes": [
+        {
+          "nombre": "DOF, 28/12/2026 (ed. vespertina) — Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte, el de región fronteriza sur y los de combustibles",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026"
+        },
+        {
+          "nombre": "DOF, 31/12/2025 — Decreto que modifica los diversos de estímulos fiscales región fronteriza norte, sur y combustibles (vigencia anterior)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31%2F12%2F2025"
+        },
+        {
+          "nombre": "DOF, 09/01/2026 — Acuerdo 3/2026, montos de estímulos a gasolinas en la frontera con Guatemala (ejemplo de acuerdos por periodo)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5778059&fecha=09/01/2026"
+        }
+      ],
+      "ig_media_id": "18122252090032977",
+      "permalink": "https://www.instagram.com/p/DhhOOhjjmQX/",
+      "fuente_comentada": true
     }
   ],
   "fuentes_vistas": [
@@ -1712,7 +1736,8 @@
     "qué es la e.firma y en qué se diferencia de la contraseña del SAT",
     "montos código de comercio 2027",
     "tope de ingresos sas 2027",
-    "jornada laboral 40 horas"
+    "jornada laboral 40 horas",
+    "estímulos fronterizos y combustibles 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
