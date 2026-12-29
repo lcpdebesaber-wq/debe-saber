@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-17T13:07-06:00",
-    "d": "tú",
-    "x": "drvsi 9a92e2039df3"
-  },
-  {
-    "t": "2026-12-17T13:08-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-17T13:08-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-1230-revision.md))"
-  },
-  {
-    "t": "2026-12-17T13:09-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-17T13:09-06:00",
     "d": "tú",
     "x": "pub 20261217-130754"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-29T08:24-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «RGCE 2027: salen los Anexos 13 (multas) y 22 (pedimento) en el DOF del 29/12/2026»"
+  },
+  {
+    "t": "2026-12-29T08:25-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-29T08:25-06:00",
+    "d": "tú",
+    "x": "drvsi 2f4f96bff0a7"
+  },
+  {
+    "t": "2026-12-29T08:27-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-29T08:27-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-29-0630-revision.md))"
   }
 ]

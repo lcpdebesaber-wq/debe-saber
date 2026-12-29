@@ -1,0 +1,215 @@
+{
+  "titulo_interno": "STPS: nuevos factores máximos de exclusión (Disposición Quinta) para el ingreso neto en plataformas digitales, vigentes 1 ene 2027",
+  "tema": "ingreso neto plataformas digitales 2027",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Aplica a personas trabajadoras y empresas de plataformas digitales, no a negocios que empiezan.",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Cambia cómo se mide el ingreso de repartidores",
+      "subtitulo": "Esto marca quién queda asegurado en el IMSS desde el 1 de enero de 2027",
+      "cifra": "1°",
+      "unidad": "de enero de 2027"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Modifica reglas de la **STPS** (Secretaría del Trabajo y Previsión Social), publicada el 29 de diciembre de 2026 en el Diario Oficial (donde salen las reglas oficiales).\nToca la Disposición Quinta: cómo se calcula el ingreso neto en plataformas.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Ingreso neto: lo que queda del ingreso del mes tras aplicar la exclusión. Con él se revisa si alcanza para el aseguramiento."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "La reforma a la Ley Federal del Trabajo (DOF, 24 dic 2024) regula el trabajo en plataformas. En junio de 2025 la STPS fijó cómo calcular el ingreso neto y luego ajustó los porcentajes.\nLos del 26 de diciembre de 2025 regían desde el 1 de enero de 2026.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Factor de exclusión: porcentaje del ingreso que no se cuenta en el cálculo. No es un descuento a lo que cobras."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "1°",
+      "unidad": "de enero de 2027",
+      "texto": "Antes → ahora (tope de exclusión): 4+ ruedas 48% → 44.5%; 2 ruedas 32% → 27.5%; sin motor 3% → 0%. Los de dic 2025 quedan sin efectos."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Repartidores y conductores con vehículo de 4 o más ruedas: su tope baja a 44.5%",
+        "Quienes usan moto u otro vehículo de 2 ruedas: el tope queda en 27.5%",
+        "Quienes trabajan sin vehículo motorizado: el tope pasa a 0%",
+        "Si vas empezando un negocio: no te pide nada; son reglas para plataformas y su personal"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "El cambio aplica desde el **1 de enero de 2027**. Qué revisar: el texto completo en el DOF y cómo lo aplican el IMSS y las plataformas, con el salario mínimo de 2027 como referencia.\nPara un caso concreto, consulta a un profesional.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Los porcentajes son máximos: marcan hasta cuánto se puede excluir, no un descuento fijo."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Desde el 1 de enero de 2027 bajan los topes de exclusión del ingreso de quienes trabajan en plataformas; con él se mide su aseguramiento al IMSS.",
+      "fuente": "STPS, DOF 29 dic 2026: modificación a la Disposición Quinta del cálculo del ingreso neto de personas trabajadoras de plataformas digitales."
+    }
+  ],
+  "caption": "Cambia el porcentaje que se excluye del ingreso de repartidores y conductores de plataforma para medir su aseguramiento.\n\nLa STPS modificó la Disposición Quinta de las reglas para calcular el ingreso neto.\nLos nuevos topes de exclusión: 44.5% (4 o más ruedas), 27.5% (2 ruedas) y 0% (sin vehículo motorizado).\nAplican desde el 1 de enero de 2027 y dejan sin efectos los del acuerdo del 26 de diciembre de 2025.\nEse ingreso neto se compara con el salario mínimo para el aseguramiento en el IMSS.\n\n📌 Fuente: DOF, 29/12/2026, STPS, modificación a la Disposición Quinta del cálculo del ingreso neto de las personas trabajadoras de plataformas digitales. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809173&fecha=29/12/2026\n\n💬 ¿Ya sabes si tu negocio depende de repartidores o conductores de plataforma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#DerechoLaboral",
+    "#SeguridadSocial",
+    "#TrabajoEnPlataformas",
+    "#DiarioOficial",
+    "#SalarioMinimo",
+    "#Laboral",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 29/12/2026 — STPS: modificación a la Disposición Quinta del cálculo del ingreso neto de personas trabajadoras de plataformas digitales",
+      "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809173&fecha=29/12/2026"
+    },
+    {
+      "nombre": "DOF, 26/12/2025 — Acuerdo por el que se modifican las Disposiciones segunda y quinta (cálculo del ingreso neto, plataformas digitales)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777156&fecha=26%2F12%2F2025"
+    },
+    {
+      "nombre": "DOF, 27/06/2025 — Disposiciones de carácter general que determinan los procedimientos relativos al cálculo del ingreso neto de las personas trabajadoras de plataformas digitales",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5761360&amp=&fecha=27/06/2025"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "STPS modifica la Disposición Quinta; publicado el 29 dic 2026; en vigor el 1 ene 2027",
+      "respaldo": "Nota de Beto (confiable). No pude abrir la URL del DOF 2026 con web_fetch (url_not_allowed)."
+    },
+    {
+      "afirmacion": "Nuevos factores máximos: 44.5% (4 o más ruedas), 27.5% (2 ruedas), 0% (sin vehículo motorizado)",
+      "respaldo": "Nota de Beto (confiable)."
+    },
+    {
+      "afirmacion": "Quedan sin efectos los factores del acuerdo del 26 dic 2025",
+      "respaldo": "Nota de Beto (confiable)."
+    },
+    {
+      "afirmacion": "Antes: 48% (4 o más ruedas), 32% (2 ruedas), 3% (no motorizados o sin medio de transporte); regían desde el 1 de enero de 2026",
+      "respaldo": "DOF 26/12/2025: factores A 48%, B 32%, C 3%; «El presente Acuerdo entrará en vigor el 1 de enero de 2026» (leído en resultado de búsqueda del DOF)."
+    },
+    {
+      "afirmacion": "La STPS emite estas reglas; en junio de 2025 fijó cómo calcular el ingreso neto",
+      "respaldo": "DOF 27/06/2025: Disposiciones de la Secretaría del Trabajo y Previsión Social sobre el cálculo del ingreso neto de personas trabajadoras de plataformas digitales."
+    },
+    {
+      "afirmacion": "Reforma a la LFT en materia de plataformas digitales, DOF 24 dic 2024",
+      "respaldo": "DOF 26/12/2025, considerandos: «el 24 de diciembre de 2024, se publicó en el DOF el Decreto por el que se adicionan diversas disposiciones de la LFT»."
+    },
+    {
+      "afirmacion": "El factor de exclusión no es un descuento a lo que cobra la persona; el ingreso neto resulta de aplicar exclusiones",
+      "respaldo": "DOF 27/06/2025: Ingreso Neto Mensual es el monto con exclusiones aplicadas, «sin afectar el Ingreso Bruto Mensual que recibe la persona trabajadora»."
+    },
+    {
+      "afirmacion": "Los porcentajes son factores máximos",
+      "respaldo": "DOF 27/06/2025 y 26/12/2025: columna «Factor máximo de exclusión por uso de plataforma digital»."
+    },
+    {
+      "afirmacion": "El ingreso neto se compara con un salario mínimo para el aseguramiento al IMSS; ajustado al salario mínimo 2027",
+      "respaldo": "DOF 27/06/2025 (Disposición Sexta): ingresos netos de por lo menos un salario mínimo mensual de la CDMX hacen sujetas de aseguramiento al IMSS. Referencia al salario mínimo 2027: nota de Beto."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No pude abrir con web_fetch la nota oficial del DOF del 29/12/2026 (url_not_allowed), así que las cifras 44.5%/27.5%/0%, la fecha de publicación, la vigencia del 1 ene 2027 y la derogación de los factores de dic 2025 salen de la nota de Beto. Confirmar en el DOF: (1) título exacto del documento (no lo cito como «Acuerdo» por no haberlo visto; el titular y la fuente lo describen como modificación a la Disposición Quinta); (2) que la categoría de 0% corresponda a «sin vehículo motorizado» y cómo queda redactada la categoría C (en 2025 decía «transportes no motorizados o sin medio de transporte»); (3) si el texto menciona el salario mínimo 2027 o su monto: no puse cifra; (4) si la fuente trae más cambios (p. ej. a la Disposición Segunda, como el acuerdo de dic 2025) que convenga mencionar. Los datos de «antes» (48/32/3%) vienen del DOF del 26/12/2025 leído vía resultados de búsqueda. El salario mínimo 2027 no se cita con cifra por no estar en las fuentes leídas.",
+  "pregunta_cierre": "¿Ya sabes si tu negocio depende de repartidores o conductores de plataforma?",
+  "sello_fuente": "DOF · 29 dic 2026",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "29/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Aplica a personas trabajadoras y empresas de plataformas digitales, no a negocios que empiezan). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Cambia el porcentaje que se excluye del ingreso de repartidores y conductores de plataforma para medir su aseguramiento.\n\nLa STPS modificó la Disposición Quinta de las reglas para calcular el ingreso neto.\nLos nuevos topes de exclusión: 44.5% (4 o más ruedas), 27.5% (2 ruedas) y 0% (sin vehículo motorizado).\nAplican desde el 1 de enero de 2027 y dejan sin efectos los del acuerdo del 26 de diciembre de 2025.\nEse ingreso neto se compara con el salario mínimo para el aseguramiento en el IMSS.\n\n📌 Fuente: DOF, 29/12/2026, STPS, modificación a la Disposición Quinta del cálculo del ingreso neto de las personas trabajadoras de plataformas digitales. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809173&fecha=29/12/2026\n\n💬 ¿Ya sabes si tu negocio depende de repartidores o conductores de plataforma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DerechoLaboral #SeguridadSocial #TrabajoEnPlataformas #DiarioOficial #SalarioMinimo #Laboral #DebeSaber",
+  "id": "20261229-082633",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "29 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "lima",
+    "entrada": "subir",
+    "ciclo": 2
+  },
+  "guion_video": [
+    {
+      "texto": "¿Repartes por app? Cambian los *topes*",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Cambia cómo se mide el *ingreso neto* de repartidores.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Aplica desde el *1 de enero de 2027*.",
+      "etiqueta": "VIGENCIA",
+      "voz": ""
+    },
+    {
+      "texto": "*STPS* publicó en el Diario Oficial el 29 de diciembre de 2026.",
+      "etiqueta": "ORIGEN",
+      "voz": ""
+    },
+    {
+      "texto": "*Factor de exclusión*: porcentaje del ingreso que no se cuenta.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Con 4+ ruedas, el tope baja de 48% a *44.5%*.",
+      "etiqueta": "CAMBIO",
+      "voz": ""
+    },
+    {
+      "texto": "Dos ruedas: tope de 32% a *27.5%*. Sin motor: 3% a 0%.",
+      "etiqueta": "CAMBIO",
+      "voz": ""
+    },
+    {
+      "texto": "Los porcentajes son *máximos*: marcan hasta cuánto se puede excluir.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Guárdalo y *síguenos*.",
+      "etiqueta": "CIERRE",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Cambia cómo se mide el ingreso de repartidores · Esto marca quién queda asegurado en el IMSS desde el 1 de enero de 2027 · 1° · de enero de 2027",
+    "01 · ¿Qué es y quién lo emite? · Modifica reglas de la STPS (Secretaría del Trabajo y Previsión Social), publicada el 29 de diciembre de 2026 en el Diario Oficial (donde salen las reglas oficiales).\nToca la Disposición Quinta: cómo se calcula el ingreso neto en plataformas. · Tradúcelo · Ingreso neto: lo que queda del ingreso del mes tras aplicar la exclusión. Con él se revisa si alcanza para el aseguramiento.",
+    "02 · ¿De dónde viene? · La reforma a la Ley Federal del Trabajo (DOF, 24 dic 2024) regula el trabajo en plataformas. En junio de 2025 la STPS fijó cómo calcular el ingreso neto y luego ajustó los porcentajes.\nLos del 26 de diciembre de 2025 regían desde el 1 de enero de 2026. · Tradúcelo · Factor de exclusión: porcentaje del ingreso que no se cuenta en el cálculo. No es un descuento a lo que cobras.",
+    "Entra en vigor · 1° · de enero de 2027 · Antes → ahora (tope de exclusión): 4+ ruedas 48% → 44.5%; 2 ruedas 32% → 27.5%; sin motor 3% → 0%. Los de dic 2025 quedan sin efectos.",
+    "¿A quién le afecta? · Repartidores y conductores con vehículo de 4 o más ruedas: su tope baja a 44.5% · Quienes usan moto u otro vehículo de 2 ruedas: el tope queda en 27.5% · Quienes trabajan sin vehículo motorizado: el tope pasa a 0% · Si vas empezando un negocio: no te pide nada; son reglas para plataformas y su personal",
+    "03 · ¿Qué conviene vigilar? · El cambio aplica desde el 1 de enero de 2027. Qué revisar: el texto completo en el DOF y cómo lo aplican el IMSS y las plataformas, con el salario mínimo de 2027 como referencia.\nPara un caso concreto, consulta a un profesional. · Ojo · Los porcentajes son máximos: marcan hasta cuánto se puede excluir, no un descuento fijo.",
+    "Desde el 1 de enero de 2027 bajan los topes de exclusión del ingreso de quienes trabajan en plataformas; con él se mide su aseguramiento al IMSS. · STPS, DOF 29 dic 2026: modificación a la Disposición Quinta del cálculo del ingreso neto de personas trabajadoras de plataformas digitales."
+  ]
+}
