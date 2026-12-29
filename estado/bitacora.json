@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-17T10:29-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-0930-revision.md):"
-  },
-  {
-    "t": "2026-12-17T10:30-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
     "t": "2026-12-17T10:30-06:00",
     "d": "tú",
     "x": "drvsi c19c69552ac6"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-28T12:22-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «STPS Boletín 141/2026: la jornada máxima baja a 46 horas el 1 de enero de 2027»"
+  },
+  {
+    "t": "2026-12-28T22:15-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-28-2207-revision.md):"
+  },
+  {
+    "t": "2026-12-28T22:15-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-28-2211-revision.md):"
   }
 ]
