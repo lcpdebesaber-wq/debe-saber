@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-17T13:09-06:00",
-    "d": "tú",
-    "x": "pub 20261217-130754"
-  },
-  {
-    "t": "2026-12-17T13:09-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica el sábado a las 12:00, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-17T13:09-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «Buen Fin 2026: balance oficial de ventas (versión En corto)»"
-  },
-  {
-    "t": "2026-12-17T13:11-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
     "t": "2026-12-17T13:11-06:00",
     "d": "bot",
     "x": "🚀 Publicando ahora… te confirmo en un momento."
@@ -1998,5 +1978,25 @@
     "t": "2026-12-29T08:27-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-29-0630-revision.md))"
+  },
+  {
+    "t": "2026-12-29T08:28-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2026-12-29T08:28-06:00",
+    "d": "tú",
+    "x": "pub 20261229-082633"
+  },
+  {
+    "t": "2026-12-29T08:28-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 15:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2026-12-29T08:28-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «STPS: nuevos factores máximos de exclusión (Disposición Quinta) para el ingreso neto en plataformas digitales, vigentes 1 ene 2027»"
   }
 ]
