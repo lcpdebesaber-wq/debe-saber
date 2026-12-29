@@ -2347,7 +2347,7 @@
   },
   "20261228-121046": {
     "creado": "2026-12-28T12:12-06:00",
-    "estado": "caducado",
+    "estado": "programado",
     "mensaje_id": 1883,
     "publicacion": {
       "titulo_interno": "En 30 segundos: diseño o fotografía por cuenta propia, qué régimen le toca (LISR, RESICO)",
@@ -2530,7 +2530,9 @@
         "Diseño o foto por tu cuenta: en general es actividad profesional o empresarial, con el RESICO como opción. Tu caso lo revisa un contador. · LISR arts. 113-E, 113-G, 113-I y 113-J; DOF 13/11/2026, vigente desde el 1 de enero de 2027"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-29T11:00-06:00",
+    "aprobado_en": "2026-12-29T08:13-06:00"
   },
   "20261228-121333": {
     "creado": "2026-12-28T12:14-06:00",
