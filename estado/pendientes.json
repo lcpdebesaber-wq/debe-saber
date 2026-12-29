@@ -3206,7 +3206,7 @@
   },
   "20261229-082633": {
     "creado": "2026-12-29T08:27-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1949,
     "publicacion": {
       "titulo_interno": "STPS: nuevos factores máximos de exclusión (Disposición Quinta) para el ingreso neto en plataformas digitales, vigentes 1 ene 2027",
@@ -3435,6 +3435,7 @@
       "razon": "noticia de tu carpeta (2026-12-29-0630-revision.md)"
     },
     "programado_para": "2026-12-29T15:00-06:00",
-    "aprobado_en": "2026-12-29T08:28-06:00"
+    "aprobado_en": "2026-12-29T08:28-06:00",
+    "publicado_en": "2026-12-29T08:29-06:00"
   }
 }

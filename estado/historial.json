@@ -1537,6 +1537,31 @@
       "ig_media_id": "18122252090032977",
       "permalink": "https://www.instagram.com/p/DhhOOhjjmQX/",
       "fuente_comentada": true
+    },
+    {
+      "id": "20261229-082633",
+      "fecha": "2026-12-29T08:29-06:00",
+      "tipo": "cambio",
+      "tema": "ingreso neto plataformas digitales 2027",
+      "titulo": "STPS: nuevos factores máximos de exclusión (Disposición Quinta) para el ingreso neto en plataformas digitales, vigentes 1 ene 2027",
+      "fuentes": [
+        {
+          "nombre": "DOF, 29/12/2026 — STPS: modificación a la Disposición Quinta del cálculo del ingreso neto de personas trabajadoras de plataformas digitales",
+          "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809173&fecha=29/12/2026"
+        },
+        {
+          "nombre": "DOF, 26/12/2025 — Acuerdo por el que se modifican las Disposiciones segunda y quinta (cálculo del ingreso neto, plataformas digitales)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777156&fecha=26%2F12%2F2025"
+        },
+        {
+          "nombre": "DOF, 27/06/2025 — Disposiciones de carácter general que determinan los procedimientos relativos al cálculo del ingreso neto de las personas trabajadoras de plataformas digitales",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5761360&amp=&fecha=27/06/2025"
+        }
+      ],
+      "ig_media_id": "18150564841594252",
+      "permalink": "https://www.instagram.com/p/DhiSxjdGPq_/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18117027641090367"
     }
   ],
   "fuentes_vistas": [
@@ -1739,7 +1764,8 @@
     "montos código de comercio 2027",
     "tope de ingresos sas 2027",
     "jornada laboral 40 horas",
-    "estímulos fronterizos y combustibles 2027"
+    "estímulos fronterizos y combustibles 2027",
+    "ingreso neto plataformas digitales 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
