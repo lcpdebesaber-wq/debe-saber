@@ -3364,7 +3364,7 @@
   },
   "20261229-163729": {
     "creado": "2026-12-29T16:38-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1990,
     "publicacion": {
       "titulo_interno": "Resico 2027: sube el tope de ingresos, IVA simplificado y pago trimestral de ISR (SAT, 29/12/2026)",
@@ -3583,6 +3583,8 @@
       "texto_archivo": "estado/pdfs/drv44968ba2ed42.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-29-1530-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-29T17:00-06:00",
+    "aprobado_en": "2026-12-29T16:39-06:00"
   }
 }
