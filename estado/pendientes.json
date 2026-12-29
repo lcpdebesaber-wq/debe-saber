@@ -2986,5 +2986,220 @@
     "programado_para": "2026-12-28T22:29-06:00",
     "aprobado_en": "2026-12-28T22:19-06:00",
     "publicado_en": "2026-12-28T22:30-06:00"
+  },
+  "20261229-082315": {
+    "creado": "2026-12-29T08:24-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1936,
+    "publicacion": {
+      "titulo_interno": "RGCE 2027: salen los Anexos 13 (multas) y 22 (pedimento) en el DOF del 29/12/2026",
+      "tema": "anexos rgce 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ya salieron los **anexos 13 y 22** del comercio exterior 2027",
+          "subtitulo": "Dos piezas del marco aduanal 2027 ya están en el DOF; las demás llegan después.",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Son los **Anexos 13 y 22** de las Reglas Generales de Comercio Exterior (RGCE), las reglas anuales del SAT para importar y exportar.\nSe publicaron el 29 de diciembre de 2026 en el Diario Oficial de la Federación (DOF).",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Anexo 13: multas y cantidades actualizadas. Anexo 22: guía para llenar el pedimento, el formato para declarar en aduana."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Las RGCE se publican **cada año**, con sus anexos. Las de 2026 salieron el 27 de diciembre de 2025, junto con el Anexo 13.\nAhora sale el primer bloque de anexos para 2027.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Marco aduanal: el conjunto de reglas que ordena cómo entra y sale mercancía del país."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero de 2027",
+          "texto": "Estos dos anexos rigen del 1 de enero al 31 de diciembre de 2027. Los demás saldrán después; mientras, aplican los de 2026."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Importadores: el pedimento se llena con el Anexo 22 y las multas se miden con el 13",
+            "Exportadores: operan bajo el mismo marco aduanal durante todo 2027",
+            "Agentes aduanales y equipos de comercio exterior: preparan pedimentos y revisan multas",
+            "Si vas empezando y no importas ni exportas: no te pide nada"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Que se publiquen **los demás anexos** de 2027. Mientras salen, siguen aplicando los de 2026.\nQuien opera en aduanas puede consultar la nota completa en el DOF y apoyarse en su agente aduanal o contador.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Estos dos anexos ya son de 2027; el resto sigue en su versión 2026 por ahora."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Los anexos 13 y 22 de comercio exterior ya salieron y rigen todo 2027; los demás anexos llegan después.",
+          "fuente": "DOF, 29 de diciembre de 2026 — Anexos 13 y 22 de las Reglas Generales de Comercio Exterior para 2027"
+        }
+      ],
+      "caption": "Comercio exterior 2027: ya salieron dos anexos clave.\n\nEl 29 de diciembre de 2026 se publicaron en el DOF los Anexos 13 y 22 de las Reglas Generales de Comercio Exterior.\nEl 13 trae las multas y cantidades actualizadas; el 22 es la guía para llenar el pedimento.\nRigen del 1 de enero al 31 de diciembre de 2027.\nLos demás anexos se darán a conocer después; mientras tanto aplican los de 2026.\nImportan sobre todo a quien importa o exporta y a quienes le llevan sus trámites aduanales.\n\n📌 Fuente: Diario Oficial de la Federación, 29/12/2026 — Anexos 13 y 22 de las Reglas Generales de Comercio Exterior para 2027. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026\n\n💬 ¿Tu negocio importa o exporta, o todavía solo vende en México? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#ComercioExterior",
+        "#Aduanas",
+        "#RGCE",
+        "#Importaciones",
+        "#Exportaciones",
+        "#Fiscal2027",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 29/12/2026 — Anexos 13 y 22 de las Reglas Generales de Comercio Exterior para 2027 (nota enviada por Beto)",
+          "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026"
+        },
+        {
+          "nombre": "DOF, 27/12/2025 — Reglas Generales de Comercio Exterior para 2026 y Anexo 13 (antecedente)",
+          "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5777199"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Publicación el 29 de diciembre de 2026; vigencia del 1 de enero al 31 de diciembre de 2027",
+          "respaldo": "Nota de Beto: «Publicadas el 29 de diciembre de 2026; en vigor del 1 de enero al 31 de diciembre de 2027». No pude abrir la URL del DOF."
+        },
+        {
+          "afirmacion": "Hoy se publican los Anexos 13 y 22; los demás se darán a conocer después y mientras aplican los de 2026",
+          "respaldo": "Nota de Beto: «Hoy salen los Anexos 13 y 22… Los demás anexos se darán a conocer después; mientras tanto aplican los de 2026»."
+        },
+        {
+          "afirmacion": "El Anexo 13 señala multas y cantidades actualizadas; el Anexo 22 es el instructivo para llenar el pedimento",
+          "respaldo": "RGCE 2026 (DOF 27/12/2025), regla 1.1.5: «Anexo 13, que señala las multas y cantidades actualizadas…»; «Anexo 22, que contiene el instructivo para el llenado del pedimento»."
+        },
+        {
+          "afirmacion": "Las RGCE se publican cada año con anexos; las de 2026 salieron el 27/12/2025 junto con el Anexo 13",
+          "respaldo": "RGCE 2026, regla 1.1.1: se dan a conocer «mediante una publicación anual»; título en SIDOF/DOF: «REGLAS Generales de Comercio Exterior para 2026 y Anexo 13», edición del sábado 27 de diciembre de 2025."
+        },
+        {
+          "afirmacion": "Las RGCE son reglas del SAT",
+          "respaldo": "Encabezado de la RGCE 2026 en SIDOF: «Hacienda.- Secretaría de Hacienda y Crédito Público.- Servicio de Administración Tributaria»."
+        },
+        {
+          "afirmacion": "Importa a importadores, exportadores y quienes operan en aduanas",
+          "respaldo": "Nota de Beto: «Importa como marco aduanal 2027 para clientes importadores y exportadores»; el pedimento es el formato de operaciones de comercio exterior (Anexo 22)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir la URL oficial del DOF (web_fetch devolvió «url_not_allowed»), así que el contenido de la nota de 2027 se redactó con los datos de Beto y con el antecedente oficial de 2026 (DOF 27/12/2025). Revisar antes de aprobar: 1) Que el emisor sea el SAT (inferido de la RGCE 2026; no lo leí en la nota de 2027). 2) El título oficial exacto de la nota de 2027; en el cierre puse una descripción abreviada, no una cita. 3) No sé qué cambió en el contenido del Anexo 13 (montos de multas) ni del Anexo 22 (formato del pedimento) frente a 2026, por eso la lámina «¿Qué cambia?» solo habla de vigencia y de que los demás anexos siguen en su versión 2026. 4) No encontré fecha para los demás anexos. 5) La lista de perfiles (agentes aduanales, equipos de comercio exterior) es una descripción general: confirmar que quede bien.",
+      "pregunta_cierre": "¿Tu negocio importa o exporta, o todavía solo vende en México?",
+      "sello_fuente": "DOF · 29 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Solo aplica a quien importa o exporta; si no, no pide nada.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "29/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Solo aplica a quien importa o exporta; si no, no pide nada). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Comercio exterior 2027: ya salieron dos anexos clave.\n\nEl 29 de diciembre de 2026 se publicaron en el DOF los Anexos 13 y 22 de las Reglas Generales de Comercio Exterior.\nEl 13 trae las multas y cantidades actualizadas; el 22 es la guía para llenar el pedimento.\nRigen del 1 de enero al 31 de diciembre de 2027.\nLos demás anexos se darán a conocer después; mientras tanto aplican los de 2026.\nImportan sobre todo a quien importa o exporta y a quienes le llevan sus trámites aduanales.\n\n📌 Fuente: Diario Oficial de la Federación, 29/12/2026 — Anexos 13 y 22 de las Reglas Generales de Comercio Exterior para 2027. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026\n\n💬 ¿Tu negocio importa o exporta, o todavía solo vende en México? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #ComercioExterior #Aduanas #RGCE #Importaciones #Exportaciones #Fiscal2027 #DebeSaber",
+      "id": "20261229-082315",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "29 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "deslizar",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Importas o exportas? *Esto* cambia en 2027",
+          "etiqueta": "ALERTA",
+          "voz": ""
+        },
+        {
+          "texto": "Salieron los *anexos* 13 y 22 de comercio exterior 2027.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*RGCE*: Reglas Generales de Comercio Exterior del SAT.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "*Anexo 13*: multas y cantidades actualizadas.",
+          "etiqueta": "ANEXO 13",
+          "voz": ""
+        },
+        {
+          "texto": "*Anexo 22*: guía para llenar el pedimento de aduana.",
+          "etiqueta": "ANEXO 22",
+          "voz": ""
+        },
+        {
+          "texto": "Rigen del *1 de enero al 31 de diciembre de 2027*.",
+          "etiqueta": "EN VIGOR",
+          "voz": ""
+        },
+        {
+          "texto": "*Importadores* y exportadores operan con este marco todo 2027.",
+          "etiqueta": "¿A QUIÉN?",
+          "voz": ""
+        },
+        {
+          "texto": "Los demás anexos llegan después; mientras, aplican los de *2026*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos para más novedades fiscales.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Ya salieron los anexos 13 y 22 del comercio exterior 2027 · Dos piezas del marco aduanal 2027 ya están en el DOF; las demás llegan después. · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Son los Anexos 13 y 22 de las Reglas Generales de Comercio Exterior (RGCE), las reglas anuales del SAT para importar y exportar.\nSe publicaron el 29 de diciembre de 2026 en el Diario Oficial de la Federación (DOF). · Tradúcelo · Anexo 13: multas y cantidades actualizadas. Anexo 22: guía para llenar el pedimento, el formato para declarar en aduana.",
+        "02 · ¿De dónde viene? · Las RGCE se publican cada año, con sus anexos. Las de 2026 salieron el 27 de diciembre de 2025, junto con el Anexo 13.\nAhora sale el primer bloque de anexos para 2027. · Tradúcelo · Marco aduanal: el conjunto de reglas que ordena cómo entra y sale mercancía del país.",
+        "Entra en vigor · 1° · de enero de 2027 · Estos dos anexos rigen del 1 de enero al 31 de diciembre de 2027. Los demás saldrán después; mientras, aplican los de 2026.",
+        "¿A quién le afecta? · Importadores: el pedimento se llena con el Anexo 22 y las multas se miden con el 13 · Exportadores: operan bajo el mismo marco aduanal durante todo 2027 · Agentes aduanales y equipos de comercio exterior: preparan pedimentos y revisan multas · Si vas empezando y no importas ni exportas: no te pide nada",
+        "03 · ¿Qué conviene vigilar? · Que se publiquen los demás anexos de 2027. Mientras salen, siguen aplicando los de 2026.\nQuien opera en aduanas puede consultar la nota completa en el DOF y apoyarse en su agente aduanal o contador. · Ojo · Estos dos anexos ya son de 2027; el resto sigue en su versión 2026 por ahora.",
+        "Los anexos 13 y 22 de comercio exterior ya salieron y rigen todo 2027; los demás anexos llegan después. · DOF, 29 de diciembre de 2026 — Anexos 13 y 22 de las Reglas Generales de Comercio Exterior para 2027"
+      ]
+    },
+    "candidato": {
+      "id": "drva4a13de12c6f",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Reglas Generales de Comercio Exterior 2027 — DOF 5809155",
+      "fecha": "29/12/2026",
+      "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026",
+      "texto_archivo": "estado/pdfs/drva4a13de12c6f.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-29-0630-revision.md)"
+    }
   }
 }
