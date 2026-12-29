@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2026-12-28",
-    "id": "msgbatch_019x9Bd1XUhyaXPMRBQ4x3FN",
-    "estado": "recogido",
+    "fecha": "2026-12-29",
+    "id": "msgbatch_012Lox6EpweYbtzU1EmCrfBy",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
-        "fecha": "2026-12-28"
+        "tipo": "en_corto",
+        "tema": "qué es el RESICO",
+        "fecha": "2026-12-29"
       }
     }
   },
