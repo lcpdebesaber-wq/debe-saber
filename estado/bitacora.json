@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-17T16:03-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-1530-revision.md))"
-  },
-  {
-    "t": "2026-12-17T16:06-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-17T16:06-06:00",
-    "d": "tú",
-    "x": "pub 20261217-160156"
-  },
-  {
-    "t": "2026-12-17T16:06-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 21:00, repartido en el día con las demás publicaciones."
-  },
-  {
     "t": "2026-12-17T16:06-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)»"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-29T16:30-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-29-1530-revision.md):"
+  },
+  {
+    "t": "2026-12-29T16:36-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-29T16:36-06:00",
+    "d": "tú",
+    "x": "drvsi 44968ba2ed42"
+  },
+  {
+    "t": "2026-12-29T16:38-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-29T16:38-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-29-1530-revision.md))"
   }
 ]

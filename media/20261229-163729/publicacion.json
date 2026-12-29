@@ -1,0 +1,207 @@
+{
+  "titulo_interno": "Resico 2027: sube el tope de ingresos, IVA simplificado y pago trimestral de ISR (SAT, 29/12/2026)",
+  "tema": "resico 2027",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Resico sube su **tope** de ingresos desde 2027",
+      "subtitulo": "Cambian el límite, el cálculo del IVA y la forma de pagar ISR. Va desde cero.",
+      "cifra": "1°",
+      "unidad": "de enero de 2027"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y de dónde viene?",
+      "texto": "Es un comunicado del **SAT**, la autoridad que recauda impuestos federales, publicado el 29 de diciembre de 2026 en gob.mx.\nHabla del Resico, un régimen para pagar impuestos con tasas bajas y trámites más sencillos.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Resico: Régimen Simplificado de Confianza. Tope: el ingreso máximo al año para poder estar en él."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Empieza a aplicar",
+      "cifra": "1°",
+      "unidad": "de enero de 2027",
+      "texto": "El **tope** anual sube: personas, de $3.5 a $5 millones; empresas, de $35 a $50 millones. Siguen las tasas bajas de 1% a 2.5% para personas."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué más cambia?",
+      "texto": "**IVA**: cálculo simplificado, con tasa efectiva de 7% mensual sobre los ingresos con IVA ya cobrados.\n**ISR**: habrá opción de pagarlo cada trimestre. Campo y pesca: exento hasta $1 millón al año (antes, $900 mil).",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "IVA: impuesto sobre ventas. ISR: impuesto sobre ingresos. Cobrado: dinero que ya te pagaron, no lo facturado."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Personas físicas con ingresos de $3.5 a $5 millones al año: ahora caben en el tope",
+        "Empresas con ingresos de $35 a $50 millones al año: también quedan dentro",
+        "Quien dejó de tributar en Resico: podrá volver si cumple requisitos y está al corriente",
+        "Si vas empezando: no te pide ningún trámite hoy; es para que conozcas el régimen"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Revisar el comunicado completo del **SAT** para ver los requisitos de cada cambio, sobre todo para volver al Resico.\nUn contador puede explicar cómo se aplican a cada situación.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "Los cambios aplican desde el 1 de enero de 2027."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "El Resico sube su tope de ingresos y simplifica IVA e ISR desde el 1 de enero de 2027.",
+      "fuente": "SAT, comunicado del 29 de diciembre de 2026: «Resico amplía beneficios para 2027 e impulsa la formalidad»."
+    }
+  ],
+  "caption": "El tope de ingresos del Resico sube desde el 1 de enero de 2027.\nEl SAT informó cambios en este régimen de impuestos simplificado:\n• Personas físicas: el límite anual pasa de $3.5 a $5 millones.\n• Empresas: de $35 a $50 millones al año.\n• IVA con cálculo simplificado: 7% mensual sobre lo ya cobrado.\n• ISR: opción de pago trimestral.\n• Quien dejó el Resico podrá volver si cumple requisitos y está al corriente.\n📌 Fuente: SAT, «Resico amplía beneficios para 2027 e impulsa la formalidad», 29/12/2026. https://www.gob.mx/sat/prensa/resico-amplia-beneficios-para-2027-e-impulsa-la-formalidad\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué régimen fiscal quedaría tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Resico",
+    "#Impuestos2027",
+    "#EducaciónFiscal",
+    "#Emprender",
+    "#PYMES",
+    "#Fiscal",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, 29/12/2026 — Resico amplía beneficios para 2027 e impulsa la formalidad",
+      "url": "https://www.gob.mx/sat/prensa/resico-amplia-beneficios-para-2027-e-impulsa-la-formalidad"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Publicado el 29 de diciembre de 2026; cambios aplicables desde el 1 de enero de 2027",
+      "respaldo": "Nota de Beto (fuente oficial no accesible para lectura directa)"
+    },
+    {
+      "afirmacion": "Tope de ingresos: personas físicas de $3.5 a $5 millones; empresas de $35 a $50 millones al año",
+      "respaldo": "Nota de Beto: umbral de $3.5 a $5 millones (personas) y $35 a $50 millones (empresas)"
+    },
+    {
+      "afirmacion": "IVA con cálculo simplificado, tasa efectiva de 7% mensual sobre ingresos gravados efectivamente cobrados",
+      "respaldo": "Nota de Beto: tasa efectiva de 7% mensual sobre ingresos gravados efectivamente cobrados"
+    },
+    {
+      "afirmacion": "Opción de pagar ISR trimestralmente",
+      "respaldo": "Nota de Beto: opción de pagar el ISR de manera trimestral"
+    },
+    {
+      "afirmacion": "Monto exento en actividades del campo y pesca de $900 mil a $1 millón al año",
+      "respaldo": "Nota de Beto: de $900 mil a $1 millón al año"
+    },
+    {
+      "afirmacion": "Se conservan tasas reducidas de 1% a 2.5% para personas",
+      "respaldo": "Nota de Beto: tasas reducidas de ISR para personas, de 1% a 2.5%"
+    },
+    {
+      "afirmacion": "Quien dejó Resico puede reincorporarse si cumple requisitos y está al corriente",
+      "respaldo": "Nota de Beto: podrán reincorporarse si cumplen requisitos y están al corriente"
+    },
+    {
+      "afirmacion": "El documento es un comunicado del SAT en gob.mx",
+      "respaldo": "URL oficial: gob.mx/sat/prensa/... (sección de prensa del SAT)"
+    },
+    {
+      "afirmacion": "Resico = Régimen Simplificado de Confianza; ISR e IVA explicados",
+      "respaldo": "Conocimiento general, sin cifras ni artículos"
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No pude leer la URL oficial (web_fetch: url_not_accessible). Los datos salen de la nota de Beto; las explicaciones (qué es Resico, IVA, ISR, 'cobrado') son conocimiento general sin cifras. Conviene verificar contra el comunicado: (1) título oficial exacto (lo tomé de la URL); (2) si el 7% de IVA es opcional u obligatorio y a quién aplica (personas, empresas o ambos); (3) si el monto exento de $1 millón del sector primario es de ISR; (4) si el pago trimestral de ISR aplica a personas, empresas o ambos; (5) requisitos y trámite para reincorporarse; (6) si las cifras de tope son para personas morales dentro del Resico PM. La nota no trae el antecedente normativo (ley o reforma); por eso la lámina de contexto es general y se unieron las láminas 2 y 3. Una búsqueda mostró boletines oficiales de gob.mx (STPS) que coinciden con el aumento de tope y el 7% de IVA sobre lo cobrado, pero no son la fuente base.",
+  "pregunta_cierre": "¿Ya sabes en qué régimen fiscal quedaría tu negocio?",
+  "sello_fuente": "SAT · 29 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Es información sobre un régimen; no exige trámite inmediato a quien empieza.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "29/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Es información sobre un régimen; no exige trámite inmediato a quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "El tope de ingresos del Resico sube desde el 1 de enero de 2027.\nEl SAT informó cambios en este régimen de impuestos simplificado:\n• Personas físicas: el límite anual pasa de $3.5 a $5 millones.\n• Empresas: de $35 a $50 millones al año.\n• IVA con cálculo simplificado: 7% mensual sobre lo ya cobrado.\n• ISR: opción de pago trimestral.\n• Quien dejó el Resico podrá volver si cumple requisitos y está al corriente.\n📌 Fuente: SAT, «Resico amplía beneficios para 2027 e impulsa la formalidad», 29/12/2026. https://www.gob.mx/sat/prensa/resico-amplia-beneficios-para-2027-e-impulsa-la-formalidad\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué régimen fiscal quedaría tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Resico #Impuestos2027 #EducaciónFiscal #Emprender #PYMES #Fiscal #DebeSaber",
+  "id": "20261229-163729",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "29 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¿Tu *tope* de ingresos cambia en 2027?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "El SAT publicó el 29 de diciembre de 2026 cambios al Resico.",
+      "etiqueta": "FUENTE",
+      "voz": ""
+    },
+    {
+      "texto": "Desde el 1 de enero de 2027 el *tope* sube.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Resico: Régimen Simplificado de Confianza. *Tope*: ingreso máximo al año.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Personas: el tope sube de $3.5 a *$5 millones* al año.",
+      "etiqueta": "PERSONAS",
+      "voz": ""
+    },
+    {
+      "texto": "Empresas: el tope sube de $35 a *$50 millones* al año.",
+      "etiqueta": "EMPRESAS",
+      "voz": ""
+    },
+    {
+      "texto": "Tasa efectiva de *7% mensual* sobre ingresos ya cobrados.",
+      "etiqueta": "IVA",
+      "voz": ""
+    },
+    {
+      "texto": "ISR: habrá opción de pagarlo *cada trimestre*.",
+      "etiqueta": "ISR",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos para no perderte los cambios.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Resico sube su tope de ingresos desde 2027 · Cambian el límite, el cálculo del IVA y la forma de pagar ISR. Va desde cero. · 1° · de enero de 2027",
+    "01 · ¿Qué es y de dónde viene? · Es un comunicado del SAT, la autoridad que recauda impuestos federales, publicado el 29 de diciembre de 2026 en gob.mx.\nHabla del Resico, un régimen para pagar impuestos con tasas bajas y trámites más sencillos. · Tradúcelo · Resico: Régimen Simplificado de Confianza. Tope: el ingreso máximo al año para poder estar en él.",
+    "Empieza a aplicar · 1° · de enero de 2027 · El tope anual sube: personas, de $3.5 a $5 millones; empresas, de $35 a $50 millones. Siguen las tasas bajas de 1% a 2.5% para personas.",
+    "02 · ¿Qué más cambia? · IVA: cálculo simplificado, con tasa efectiva de 7% mensual sobre los ingresos con IVA ya cobrados.\nISR: habrá opción de pagarlo cada trimestre. Campo y pesca: exento hasta $1 millón al año (antes, $900 mil). · Tradúcelo · IVA: impuesto sobre ventas. ISR: impuesto sobre ingresos. Cobrado: dinero que ya te pagaron, no lo facturado.",
+    "¿A quién le afecta? · Personas físicas con ingresos de $3.5 a $5 millones al año: ahora caben en el tope · Empresas con ingresos de $35 a $50 millones al año: también quedan dentro · Quien dejó de tributar en Resico: podrá volver si cumple requisitos y está al corriente · Si vas empezando: no te pide ningún trámite hoy; es para que conozcas el régimen",
+    "03 · ¿Qué conviene vigilar? · Revisar el comunicado completo del SAT para ver los requisitos de cada cambio, sobre todo para volver al Resico.\nUn contador puede explicar cómo se aplican a cada situación. · Ojo · Los cambios aplican desde el 1 de enero de 2027.",
+    "El Resico sube su tope de ingresos y simplifica IVA e ISR desde el 1 de enero de 2027. · SAT, comunicado del 29 de diciembre de 2026: «Resico amplía beneficios para 2027 e impulsa la formalidad»."
+  ]
+}
