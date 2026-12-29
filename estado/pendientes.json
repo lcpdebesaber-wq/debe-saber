@@ -3006,7 +3006,7 @@
   },
   "20261228-121046": {
     "creado": "2026-12-28T12:12-06:00",
-    "estado": "esperando",
+    "estado": "caducado",
     "mensaje_id": 1883,
     "publicacion": {
       "titulo_interno": "En 30 segundos: diseño o fotografía por cuenta propia, qué régimen le toca (LISR, RESICO)",

@@ -1,10 +1,5 @@
 [
   {
-    "t": "2026-12-17T12:54-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-17-1230-revision.md):"
-  },
-  {
     "t": "2026-12-17T13:02-06:00",
     "d": "bot",
     "x": "📲 Para TikTok: mantén presionado el video → Guardar"
@@ -1998,5 +1993,10 @@
     "t": "2026-12-28T22:30-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Decreto DOF 28/12/2026: estímulos fronterizos y de combustibles se extienden hasta el 31 de diciembre de 2027»"
+  },
+  {
+    "t": "2026-12-29T02:26-06:00",
+    "d": "bot",
+    "x": "⌛ El borrador 20261228-121046 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
   }
 ]
