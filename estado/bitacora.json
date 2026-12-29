@@ -1,16 +1,6 @@
 [
   {
     "t": "2026-12-17T13:02-06:00",
-    "d": "tú",
-    "x": "pub 20261217-121350"
-  },
-  {
-    "t": "2026-12-17T13:02-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:12, el horario de mayor alcance disponible."
-  },
-  {
-    "t": "2026-12-17T13:02-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Error común: cobrar en cuenta personal sin estar dado de alta (RFC, CFDI, multas CFF)»"
   },
@@ -1998,5 +1988,15 @@
     "t": "2026-12-29T08:13-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «En 30 segundos: diseño o fotografía por cuenta propia, qué régimen le toca (LISR, RESICO)»"
+  },
+  {
+    "t": "2026-12-29T08:19-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-29-0630-revision.md):"
+  },
+  {
+    "t": "2026-12-29T08:19-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-29-0630-revision.md):"
   }
 ]

@@ -199,6 +199,10 @@
     "1xrEZRKtpSv4fYQf7vVupoOkfkyiPqshN": {
       "nombre": "2026-12-28-2211-revision.md",
       "visto": "2026-12-28T22:15-06:00"
+    },
+    "14gixppwhYcyn6lS3y_rEHyvDKVuFWKNz": {
+      "nombre": "2026-12-29-0630-revision.md",
+      "visto": "2026-12-29T08:19-06:00"
     }
   },
   "noticias": [
@@ -272,7 +276,9 @@
     "7355b87ba3e9",
     "3c1b2e564787",
     "9f0b25ee6014",
-    "891b4e2d9b25"
+    "891b4e2d9b25",
+    "a4a13de12c6f",
+    "2f4f96bff0a7"
   ],
   "ultima_hora": "2026-12-01T12:07-06:00"
 }
