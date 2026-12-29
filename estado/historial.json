@@ -1603,6 +1603,34 @@
       "permalink": "https://www.instagram.com/p/Dhix8HWnIg2/",
       "fuente_comentada": true,
       "ig_reel_id": "18074024312790014"
+    },
+    {
+      "id": "20261229-121353",
+      "fecha": "2026-12-29T15:01-06:00",
+      "tipo": "en_corto",
+      "tema": "qué es el RESICO",
+      "titulo": "Educativo: qué es el RESICO (personas físicas) — LISR arts. 113-E a 113-J",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-F y 113-G (texto vigente, última reforma DOF 13-11-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
+        },
+        {
+          "nombre": "SCJN — Amparo directo en revisión 1442/2025 (transcribe el art. 113-E con el límite anterior de 3.5 millones)",
+          "url": "https://www2.scjn.gob.mx/juridica/engroses/3/2025/10/2_347028_7362_firmado.pdf"
+        },
+        {
+          "nombre": "SAT — ¿Sabes a quién beneficiará el nuevo Régimen Simplificado de Confianza?",
+          "url": "https://www.gob.mx/sat/articulos/sabes-a-quien-beneficiara-el-nuevo-regimen-simplificado-de-confianza?idiom=es"
+        }
+      ],
+      "ig_media_id": "17964593685330406",
+      "permalink": "https://www.instagram.com/p/Dhi_uiyj2nS/",
+      "ig_reel_id": "18664709320034527"
     }
   ],
   "fuentes_vistas": [
@@ -1808,7 +1836,8 @@
     "estímulos fronterizos y combustibles 2027",
     "ingreso neto plataformas digitales 2027",
     "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
-    "anexos rgce 2027"
+    "anexos rgce 2027",
+    "qué es el RESICO"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
