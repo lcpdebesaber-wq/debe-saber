@@ -3302,5 +3302,231 @@
     "programado_para": "2026-12-29T15:00-06:00",
     "aprobado_en": "2026-12-29T08:28-06:00",
     "publicado_en": "2026-12-29T08:29-06:00"
+  },
+  "20261229-121353": {
+    "creado": "2026-12-29T12:15-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1969,
+    "publicacion": {
+      "titulo_interno": "Educativo: qué es el RESICO (personas físicas) — LISR arts. 113-E a 113-J",
+      "tema": "qué es el RESICO",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "¿Qué es el **RESICO**? Empieza desde cero",
+          "subtitulo": "Una opción para pagar el ISR de forma más sencilla si trabajas por tu cuenta",
+          "cifra": "1–2.5%",
+          "unidad": "de ISR sobre lo cobrado"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y dónde está?",
+          "texto": "**RESICO** significa Régimen Simplificado de Confianza. Es una opción para pagar ISR si eres persona física y solo tienes actividad empresarial, profesional o rentas bienes.\nVive en la Ley del ISR: arts. 113-E a 113-J.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "ISR: el impuesto sobre la renta, el que se paga por lo que ganas. Persona física: tú como individuo, no una empresa."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Para qué sirve?",
+          "texto": "Sirve para pagar ISR de forma más sencilla: aplicas una tasa de **1% a 2.5%** a lo que cobraste con factura, sin IVA y sin restar gastos.\nSe paga cada mes, a más tardar el día 17 del mes siguiente. La declaración anual va en abril.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Tasa: el porcentaje que se aplica a tus ingresos. Si cobras más en el mes, la tasa sube."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "Un ejemplo cotidiano",
+          "texto": "Ana diseña logotipos por su cuenta. En un mes cobra **$20,000** (sin IVA) con factura. En la tabla mensual de la ley, ese monto cae en la tasa de 1.00%.\nSu ISR de ese mes: $200.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "«Efectivamente cobrados» = cuenta lo que ya te pagaron, no lo que solo facturaste. Ejemplo ilustrativo, no es un caso real."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Tope de ingresos desde 2027",
+          "cifra": "$5 mill",
+          "unidad": "de pesos al año",
+          "texto": "Para optar, tus ingresos del año anterior no deben pasar de ese monto. Antes de la reforma, el límite era de 3.5 millones."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Lo que debe cumplir quien está en RESICO",
+          "items": [
+            "Estar inscrito en el RFC y mantener tus datos actualizados",
+            "Tener firma electrónica (e.firma) y buzón tributario activo",
+            "Facturar (CFDI) todo lo que cobras y guardar las facturas de tus gastos",
+            "Hacer pagos mensuales y la declaración anual"
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El RESICO es una opción de la Ley del ISR: tasas de 1% a 2.5% sobre lo que cobras con factura, sin restar gastos.",
+          "fuente": "Ley del ISR, Título IV, Cap. II, Sec. IV, arts. 113-E a 113-J (última reforma DOF 13-11-2026)"
+        }
+      ],
+      "caption": "¿Has oído hablar del RESICO pero nadie te lo explicó desde cero? Aquí va lo básico.\n\nRESICO = Régimen Simplificado de Confianza.\nEs una opción para pagar ISR (el impuesto sobre la renta) si eres persona física con actividad empresarial, profesional o si rentas bienes.\nSe aplica una tasa de 1% a 2.5% a lo que cobras con factura, sin IVA y sin restar gastos.\nA partir del 1 de enero de 2027, el tope de ingresos del año anterior es de 5 millones de pesos.\nEs solo el punto de partida: cada caso tiene matices y vale la pena platicarlo con un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E a 113-J (Cámara de Diputados): https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué régimen fiscal está dado de alta tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberEnCorto",
+        "#RESICO",
+        "#Contabilidad",
+        "#ImpuestosMexico",
+        "#ISR",
+        "#PersonasFisicas",
+        "#EducacionFiscal",
+        "#Emprender",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, arts. 113-E, 113-F y 113-G (texto vigente, última reforma DOF 13-11-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "DOF, 13/11/2026 — Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
+        },
+        {
+          "nombre": "SCJN — Amparo directo en revisión 1442/2025 (transcribe el art. 113-E con el límite anterior de 3.5 millones)",
+          "url": "https://www2.scjn.gob.mx/juridica/engroses/3/2025/10/2_347028_7362_firmado.pdf"
+        },
+        {
+          "nombre": "SAT — ¿Sabes a quién beneficiará el nuevo Régimen Simplificado de Confianza?",
+          "url": "https://www.gob.mx/sat/articulos/sabes-a-quien-beneficiara-el-nuevo-regimen-simplificado-de-confianza?idiom=es"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "El RESICO de personas físicas está en la LISR, Título IV, Capítulo II, Sección IV, arts. 113-E a 113-J",
+          "respaldo": "Texto vigente de la LISR: «Sección IV. Del Régimen Simplificado de Confianza», art. 113-E y siguientes; SCJN: en la LISR quedó contenido en los artículos 113-E a 113-J para personas físicas."
+        },
+        {
+          "afirmacion": "Es opcional y aplica a personas físicas que realizan únicamente actividades empresariales, profesionales u otorgan uso o goce temporal de bienes",
+          "respaldo": "Art. 113-E, párrafo 1: personas físicas que realicen únicamente actividades empresariales, profesionales u otorguen el uso o goce temporal de bienes «podrán optar por pagar el impuesto»."
+        },
+        {
+          "afirmacion": "Tope de 5 millones de pesos de ingresos del ejercicio anterior",
+          "respaldo": "Art. 113-E, párrafo 1: ingresos del ejercicio inmediato anterior «no hubieran excedido de la cantidad de cinco millones de pesos» (párrafo reformado DOF 13-11-2026)."
+        },
+        {
+          "afirmacion": "El tope de 5 millones rige desde el 1 de enero de 2027",
+          "respaldo": "DOF 13-11-2026, Transitorio Único: «El presente Decreto entrará en vigor el 1 de enero de 2027»; sin transitorio específico para el art. 113-E."
+        },
+        {
+          "afirmacion": "Antes de la reforma el límite era de 3.5 millones",
+          "respaldo": "SCJN, ADR 1442/2025: el 113-E exige ingresos del ejercicio anterior que no excedan de tres millones quinientos mil pesos."
+        },
+        {
+          "afirmacion": "Tasas de 1.00% a 2.50%; con $20,000 mensuales aplica 1.00%",
+          "respaldo": "Art. 113-E, tabla mensual: hasta 25,000.00 → 1.00%; hasta 50,000.00 → 1.10%; hasta 83,333.33 → 1.50%; hasta 208,333.33 → 2.00%; hasta 5,000,000.00 → 2.50%."
+        },
+        {
+          "afirmacion": "Se calcula sobre ingresos efectivamente cobrados con CFDI, sin IVA y sin deducciones",
+          "respaldo": "Art. 113-E: ingresos «amparados por los comprobantes fiscales digitales por Internet efectivamente cobrados, sin incluir el impuesto al valor agregado, y sin aplicar deducción alguna»."
+        },
+        {
+          "afirmacion": "Pago mensual a más tardar el día 17 del mes siguiente",
+          "respaldo": "Art. 113-E: calcularán y pagarán el impuesto en forma mensual a más tardar el día 17 del mes inmediato posterior; art. 113-G fr. VI."
+        },
+        {
+          "afirmacion": "Declaración anual en abril",
+          "respaldo": "Art. 113-F, párrafo 1: obligados a presentar su declaración anual en el mes de abril del año siguiente; art. 113-G fr. VII."
+        },
+        {
+          "afirmacion": "Obligaciones: RFC actualizado, e.firma y buzón activo, CFDI de ingresos y gastos, pagos mensuales y anual",
+          "respaldo": "Art. 113-G, fracciones I a VII: inscripción y actualización en RFC; firma electrónica avanzada y buzón tributario activo; CFDI por ingresos cobrados; obtener y conservar CFDI de gastos; pago mensual; declaración anual."
+        },
+        {
+          "afirmacion": "Sirve para cumplir de forma más sencilla con las obligaciones fiscales",
+          "respaldo": "SAT: el régimen es una alternativa sencilla para el cumplimiento de las obligaciones fiscales."
+        }
+      ],
+      "confianza": "alta",
+      "notas_para_revisor": "1) El tope de 5 millones y la tabla actualizada vienen del decreto DOF 13-11-2026, con entrada en vigor el 1 de enero de 2027 (hoy es 29 dic 2026, así que aún aplica el tope anterior hasta el 31 dic). Confirma que el slide «dato» se lea como vigencia desde 2027. 2) El dato de 3.5 millones previo se sustenta en una sentencia de la SCJN y no en el texto anterior de la ley en diputados.gob.mx; si prefieres, quita esa frase del slide 5. 3) El ejemplo de Ana es ilustrativo y solo calcula ISR; no se habla de IVA ni de otras obligaciones. 4) No se cubre el RESICO de personas morales (Título VII-A) ni las exclusiones del art. 113-E (socios de personas morales, partes relacionadas, etc.), para no sobrecargar un post de nivel inicial. 5) No se verificó una regla de la RMF 2027 sobre el RESICO, por lo que no se cita ninguna. 6) La cifra de portada «1–2.5%» usa un guion largo; si el diseño no lo soporta, cambia a «1-2.5%».",
+      "pregunta_cierre": "¿Ya sabes en qué régimen fiscal está dado de alta tu negocio?",
+      "sello_fuente": "LISR arts. 113-E a 113-J",
+      "tipo": "en_corto",
+      "fecha_plan": "2026-12-29",
+      "caption_final": "¿Has oído hablar del RESICO pero nadie te lo explicó desde cero? Aquí va lo básico.\n\nRESICO = Régimen Simplificado de Confianza.\nEs una opción para pagar ISR (el impuesto sobre la renta) si eres persona física con actividad empresarial, profesional o si rentas bienes.\nSe aplica una tasa de 1% a 2.5% a lo que cobras con factura, sin IVA y sin restar gastos.\nA partir del 1 de enero de 2027, el tope de ingresos del año anterior es de 5 millones de pesos.\nEs solo el punto de partida: cada caso tiene matices y vale la pena platicarlo con un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, arts. 113-E a 113-J (Cámara de Diputados): https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf\n\n📗 El manual «Elige bien tu régimen» te ayuda a comparar opciones. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué régimen fiscal está dado de alta tu negocio? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberEnCorto #RESICO #Contabilidad #ImpuestosMexico #ISR #PersonasFisicas #EducacionFiscal #Emprender #DebeSaber",
+      "id": "20261229-121353",
+      "portada": {
+        "clase": "encorto",
+        "tag": "En corto",
+        "num": "#08",
+        "hashtag": "#DebeSaberEnCorto"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salvia",
+        "entrada": "pop",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Trabajas por tu cuenta? Conoce el *RESICO*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "*RESICO*: régimen simplificado de confianza para personas físicas.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "ISR: *1% a 2.5%* sobre lo cobrado con factura, sin IVA.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Ana cobra *$20,000* sin IVA en un mes: paga $200 de ISR.",
+          "etiqueta": "EJEMPLO",
+          "voz": ""
+        },
+        {
+          "texto": "Pagas cada mes, a más tardar el *día 17* del mes siguiente.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Desde 2027, tus ingresos del año anterior no pasan de *$5 millones*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Requisitos: RFC actualizado, *e.firma* y buzón tributario activo.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Factura (*CFDI*) todo lo que cobras; guarda facturas de gastos.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos para más novedades fiscales.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "¿Qué es el RESICO? Empieza desde cero · Una opción para pagar el ISR de forma más sencilla si trabajas por tu cuenta · 1–2.5% · de ISR sobre lo cobrado",
+        "01 · ¿Qué es y dónde está? · RESICO significa Régimen Simplificado de Confianza. Es una opción para pagar ISR si eres persona física y solo tienes actividad empresarial, profesional o rentas bienes.\nVive en la Ley del ISR: arts. 113-E a 113-J. · Tradúcelo · ISR: el impuesto sobre la renta, el que se paga por lo que ganas. Persona física: tú como individuo, no una empresa.",
+        "02 · ¿Para qué sirve? · Sirve para pagar ISR de forma más sencilla: aplicas una tasa de 1% a 2.5% a lo que cobraste con factura, sin IVA y sin restar gastos.\nSe paga cada mes, a más tardar el día 17 del mes siguiente. La declaración anual va en abril. · Tradúcelo · Tasa: el porcentaje que se aplica a tus ingresos. Si cobras más en el mes, la tasa sube.",
+        "03 · Un ejemplo cotidiano · Ana diseña logotipos por su cuenta. En un mes cobra $20,000 (sin IVA) con factura. En la tabla mensual de la ley, ese monto cae en la tasa de 1.00%.\nSu ISR de ese mes: $200. · Tradúcelo · «Efectivamente cobrados» = cuenta lo que ya te pagaron, no lo que solo facturaste. Ejemplo ilustrativo, no es un caso real.",
+        "Tope de ingresos desde 2027 · $5 mill · de pesos al año · Para optar, tus ingresos del año anterior no deben pasar de ese monto. Antes de la reforma, el límite era de 3.5 millones.",
+        "Lo que debe cumplir quien está en RESICO · Estar inscrito en el RFC y mantener tus datos actualizados · Tener firma electrónica (e.firma) y buzón tributario activo · Facturar (CFDI) todo lo que cobras y guardar las facturas de tus gastos · Hacer pagos mensuales y la declaración anual",
+        "El RESICO es una opción de la Ley del ISR: tasas de 1% a 2.5% sobre lo que cobras con factura, sin restar gastos. · Ley del ISR, Título IV, Cap. II, Sec. IV, arts. 113-E a 113-J (última reforma DOF 13-11-2026)"
+      ]
+    },
+    "candidato": null
   }
 }
