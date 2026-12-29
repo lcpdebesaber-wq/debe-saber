@@ -1,15 +1,5 @@
 [
   {
-    "t": "2026-12-17T16:00-06:00",
-    "d": "tú",
-    "x": "drvsi 99399ffce63a"
-  },
-  {
-    "t": "2026-12-17T16:03-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-17T16:03-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-1530-revision.md))"
@@ -1998,5 +1988,15 @@
     "t": "2026-12-29T15:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Educativo: qué es el RESICO (personas físicas) — LISR arts. 113-E a 113-J»"
+  },
+  {
+    "t": "2026-12-29T16:30-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-29-1530-revision.md):"
+  },
+  {
+    "t": "2026-12-29T16:30-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-29-1530-revision.md):"
   }
 ]
