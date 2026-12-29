@@ -933,12 +933,12 @@
   },
   "2026-12-29": {
     "redactar_novedad": {
-      "llamadas": 3,
-      "entrada": 134922,
-      "cache": 217779,
-      "salida": 32274,
-      "busquedas": 5,
-      "usd": 0.7484
+      "llamadas": 4,
+      "entrada": 174569,
+      "cache": 247012,
+      "salida": 40665,
+      "busquedas": 7,
+      "usd": 0.9555
     },
     "guion_video": {
       "llamadas": 7,
