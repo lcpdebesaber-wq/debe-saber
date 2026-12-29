@@ -2683,7 +2683,7 @@
   },
   "20261229-082315": {
     "creado": "2026-12-29T08:24-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 1936,
     "publicacion": {
       "titulo_interno": "RGCE 2027: salen los Anexos 13 (multas) y 22 (pedimento) en el DOF del 29/12/2026",
@@ -2896,7 +2896,8 @@
       "razon": "noticia de tu carpeta (2026-12-29-0630-revision.md)"
     },
     "programado_para": "2026-12-29T13:00-06:00",
-    "aprobado_en": "2026-12-29T08:24-06:00"
+    "aprobado_en": "2026-12-29T08:24-06:00",
+    "publicado_en": "2026-12-29T13:01-06:00"
   },
   "20261229-082633": {
     "creado": "2026-12-29T08:27-06:00",

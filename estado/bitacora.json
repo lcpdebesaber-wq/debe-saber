@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-17T13:15-06:00",
-    "d": "tú",
-    "x": "pub 20261217-130611r1313"
-  },
-  {
-    "t": "2026-12-17T13:15-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 17:00, el siguiente horario libre del día, separado de las demás publicaciones."
-  },
-  {
-    "t": "2026-12-17T13:15-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «SAT mantiene atención presencial en vacaciones 2026-2027 (solo cierra 25 dic y 1 ene)»"
-  },
-  {
     "t": "2026-12-17T13:28-06:00",
     "d": "bot",
     "x": "🗓 Repartí en el día lo que estaba encimado:"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-29T12:15-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Educativo: qué es el RESICO (personas físicas) — LISR arts. 113-E a 113-J»"
+  },
+  {
+    "t": "2026-12-29T13:02-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-29T13:02-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-29T13:02-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «RGCE 2027: salen los Anexos 13 (multas) y 22 (pedimento) en el DOF del 29/12/2026»"
   }
 ]
