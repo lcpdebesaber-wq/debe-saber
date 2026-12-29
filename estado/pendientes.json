@@ -3417,5 +3417,228 @@
     "programado_para": "2026-12-28T13:00-06:00",
     "aprobado_en": "2026-12-28T12:20-06:00",
     "publicado_en": "2026-12-28T12:21-06:00"
+  },
+  "20261228-221753": {
+    "creado": "2026-12-28T22:19-06:00",
+    "estado": "esperando",
+    "mensaje_id": 1912,
+    "publicacion": {
+      "titulo_interno": "Decreto DOF 28/12/2026: estímulos fronterizos y de combustibles se extienden hasta el 31 de diciembre de 2027",
+      "tema": "estímulos fronterizos y combustibles 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Estímulos de frontera y gasolinas siguen en **2027**",
+          "subtitulo": "Un decreto del DOF alarga su vigencia un año más",
+          "cifra": "31 dic",
+          "unidad": "de 2027: nueva vigencia"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **decreto**: una orden del presidente de la República, publicada en el DOF (el diario donde las normas se vuelven oficiales).\nModifica cinco decretos de estímulos: frontera norte, frontera sur y combustibles.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Estímulo fiscal: beneficio que reduce el impuesto a pagar o lo cubre en parte."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "El decreto de frontera norte nació el 31 de diciembre de 2018 y se ha ido ampliando. La ampliación anterior, del 31 de diciembre de 2025, los dejaba **vigentes** hasta el 31 de diciembre de 2026.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "IEPS: impuesto especial que se aplica, entre otros productos, a gasolinas y diésel."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "28 dic",
+          "unidad": "de 2026",
+          "texto": "Antes: estímulos hasta el 31 de diciembre de 2026. Ahora: hasta el 31 de diciembre de 2027."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Negocios en la franja fronteriza norte o sur: su decreto regional sigue vigente en 2027",
+            "Quien importa o vende gasolina y diésel: los estímulos del IEPS siguen en 2027",
+            "Quien compra en la frontera o carga combustible: hay estímulos que influyen en el precio",
+            "Si vas empezando: este decreto, por sí solo, no te pide ningún trámite"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Lo que sigue es leer el texto completo en el DOF. Los montos por litro de gasolina se dan a conocer por periodos, en acuerdos de la Secretaría de **Hacienda**.\nUn contador puede explicarte cómo aplica a cada caso.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Cada región (norte y sur) tiene su propio decreto."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Los estímulos de frontera norte, frontera sur y combustibles tienen nueva fecha: 31 de diciembre de 2027.",
+          "fuente": "Presidencia de la República, DOF, 28/12/2026 (ed. vespertina): Decreto que modifica los de estímulos fiscales región fronteriza norte y sur y combustibles"
+        }
+      ],
+      "caption": "Los estímulos de frontera y combustibles ya tienen nueva fecha: 31 de diciembre de 2027.\n\nEl 28 de diciembre de 2026 salió en el DOF un decreto que modifica cinco decretos de estímulos fiscales.\nSon los de frontera norte, frontera sur y tres de combustibles (IEPS, complementarios y venta en la frontera sur).\nEntra en vigor el día de su publicación.\nAntes, la vigencia llegaba al 31 de diciembre de 2026.\nImporta para negocios y clientes en franjas fronterizas, y para los estímulos a combustibles en 2027.\n\n📌 Fuente: DOF, 28/12/2026 (ed. vespertina), Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte y otros. https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026\n\n💬 ¿Tu negocio está en un municipio de la franja fronteriza? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#Fiscal",
+        "#DOF",
+        "#FronteraNorte",
+        "#FronteraSur",
+        "#IEPS",
+        "#Combustibles",
+        "#Impuestos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 28/12/2026 (ed. vespertina) — Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte, el de región fronteriza sur y los de combustibles",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026"
+        },
+        {
+          "nombre": "DOF, 31/12/2025 — Decreto que modifica los diversos de estímulos fiscales región fronteriza norte, sur y combustibles (vigencia anterior)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31%2F12%2F2025"
+        },
+        {
+          "nombre": "DOF, 09/01/2026 — Acuerdo 3/2026, montos de estímulos a gasolinas en la frontera con Guatemala (ejemplo de acuerdos por periodo)",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5778059&fecha=09/01/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Decreto de Presidencia publicado el 28/12/2026 que modifica los decretos fronterizos y de combustibles",
+          "respaldo": "Nota de Beto; listado DOF 28/12/2026: «PRESIDENCIA DE LA REPUBLICA Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte…»"
+        },
+        {
+          "afirmacion": "Edición vespertina; entra en vigor el día de su publicación",
+          "respaldo": "Nota de Beto (DOF 5809123)"
+        },
+        {
+          "afirmacion": "Nueva vigencia hasta el 31 de diciembre de 2027 (norte, sur, complementarios, frontera sur; IEPS ejercicios 2021 a 2027)",
+          "respaldo": "Nota de Beto, viñetas de vigencia"
+        },
+        {
+          "afirmacion": "Vigencia anterior hasta el 31 de diciembre de 2026",
+          "respaldo": "DOF 31/12/2025: «estará vigente hasta el 31 de diciembre de 2026»; IEPS: ejercicios 2021 a 2026"
+        },
+        {
+          "afirmacion": "Decreto de frontera norte publicado el 31 de diciembre de 2018",
+          "respaldo": "DOF 31/12/2025 (considerandos): decreto de región fronteriza norte publicado en el DOF el 31/12/2018"
+        },
+        {
+          "afirmacion": "Los montos por litro de gasolina se dan a conocer por periodos en acuerdos de Hacienda",
+          "respaldo": "DOF 09/01/2026, Acuerdo 3/2026, firmado por el Subsecretario de Ingresos de la SHCP: montos para el periodo del 10 al 16 de enero de 2026"
+        },
+        {
+          "afirmacion": "Importa a clientes en franjas fronterizas y a precios y estímulos de combustibles en 2027",
+          "respaldo": "Nota de Beto"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir con web_fetch la nota DOF 5809123 (URL no permitida). Título, fecha y emisor se confirmaron en el listado del DOF del 28/12/2026; las vigencias y la entrada en vigor salen de la nota de Beto. El antecedente (vigencia hasta 2026) se leyó en extractos del DOF 31/12/2025. Conviene abrir el decreto y confirmar: (1) si cambia algo más que la vigencia (tasas, montos, requisitos, municipios); (2) que la entrada en vigor el día de la publicación aplique a los cinco decretos; (3) la frase «no te pide ningún trámite» y los perfiles de la lámina 5. No incluí tasas de ISR ni de IVA porque no pude confirmarlas para 2027.",
+      "pregunta_cierre": "¿Tu negocio está en un municipio de la franja fronteriza?",
+      "sello_fuente": "DOF · 28 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "El decreto amplía vigencias; no establece un trámite nuevo para quien empieza.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "28/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (El decreto amplía vigencias; no establece un trámite nuevo para quien empieza). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Los estímulos de frontera y combustibles ya tienen nueva fecha: 31 de diciembre de 2027.\n\nEl 28 de diciembre de 2026 salió en el DOF un decreto que modifica cinco decretos de estímulos fiscales.\nSon los de frontera norte, frontera sur y tres de combustibles (IEPS, complementarios y venta en la frontera sur).\nEntra en vigor el día de su publicación.\nAntes, la vigencia llegaba al 31 de diciembre de 2026.\nImporta para negocios y clientes en franjas fronterizas, y para los estímulos a combustibles en 2027.\n\n📌 Fuente: DOF, 28/12/2026 (ed. vespertina), Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte y otros. https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026\n\n💬 ¿Tu negocio está en un municipio de la franja fronteriza? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fiscal #DOF #FronteraNorte #FronteraSur #IEPS #Combustibles #Impuestos",
+      "id": "20261228-221753",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "28 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿*Estímulos fiscales* llegan hasta *2027*?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Un decreto del DOF alarga su *vigencia* un año más.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es una *orden* del presidente, publicada en el DOF.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "El DOF es el *diario oficial* donde se publican las normas.",
+          "etiqueta": "TÉRMINO",
+          "voz": ""
+        },
+        {
+          "texto": "Modifica cinco decretos: frontera norte, sur y *combustibles*.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "*Estímulo fiscal*: beneficio que reduce o cubre en parte un impuesto.",
+          "etiqueta": "TÉRMINO",
+          "voz": ""
+        },
+        {
+          "texto": "Quien importa o vende gasolina y diésel: estímulos hasta *2027*.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Antes *31 dic 2026*, ahora *31 dic 2027*.",
+          "etiqueta": "CAMBIO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y *síguenos*.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Estímulos de frontera y gasolinas siguen en 2027 · Un decreto del DOF alarga su vigencia un año más · 31 dic · de 2027: nueva vigencia",
+        "01 · ¿Qué es y quién lo emite? · Es un decreto: una orden del presidente de la República, publicada en el DOF (el diario donde las normas se vuelven oficiales).\nModifica cinco decretos de estímulos: frontera norte, frontera sur y combustibles. · Tradúcelo · Estímulo fiscal: beneficio que reduce el impuesto a pagar o lo cubre en parte.",
+        "02 · ¿De dónde viene? · El decreto de frontera norte nació el 31 de diciembre de 2018 y se ha ido ampliando. La ampliación anterior, del 31 de diciembre de 2025, los dejaba vigentes hasta el 31 de diciembre de 2026. · Tradúcelo · IEPS: impuesto especial que se aplica, entre otros productos, a gasolinas y diésel.",
+        "Entra en vigor · 28 dic · de 2026 · Antes: estímulos hasta el 31 de diciembre de 2026. Ahora: hasta el 31 de diciembre de 2027.",
+        "¿A quién le afecta? · Negocios en la franja fronteriza norte o sur: su decreto regional sigue vigente en 2027 · Quien importa o vende gasolina y diésel: los estímulos del IEPS siguen en 2027 · Quien compra en la frontera o carga combustible: hay estímulos que influyen en el precio · Si vas empezando: este decreto, por sí solo, no te pide ningún trámite",
+        "03 · ¿Qué conviene vigilar? · Lo que sigue es leer el texto completo en el DOF. Los montos por litro de gasolina se dan a conocer por periodos, en acuerdos de la Secretaría de Hacienda.\nUn contador puede explicarte cómo aplica a cada caso. · Ojo · Cada región (norte y sur) tiene su propio decreto.",
+        "Los estímulos de frontera norte, frontera sur y combustibles tienen nueva fecha: 31 de diciembre de 2027. · Presidencia de la República, DOF, 28/12/2026 (ed. vespertina): Decreto que modifica los de estímulos fiscales región fronteriza norte y sur y combustibles"
+      ]
+    },
+    "candidato": {
+      "id": "drv891b4e2d9b25",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 28 de diciembre de 2026, edición vespertina DOF",
+      "fecha": "28/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026",
+      "texto_archivo": "estado/pdfs/drv891b4e2d9b25.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-28-2211-revision.md)"
+    }
   }
 }

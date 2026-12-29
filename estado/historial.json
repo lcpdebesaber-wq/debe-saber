@@ -1602,6 +1602,7 @@
     "drv82a23f6cbaef",
     "drv83f54acd5ba9",
     "drv83f6563171a1",
+    "drv891b4e2d9b25",
     "drv8a5bf5348850",
     "drv8f51bd183d30",
     "drv8f928975e434",
@@ -1765,6 +1766,7 @@
     "dof:5808924",
     "dof:5809032",
     "dof:5809033",
+    "dof:5809123",
     "expansion.mx/economia/2026/12/01/simulador-sat-empresas-declaracion-2026-personas-morales",
     "gaceta.diputados.gob.mx",
     "gaceta.diputados.gob.mx/pdf/66/2026/dic/20261210-i-1.pdf",
@@ -1855,7 +1857,8 @@
     "revision fiscal 24 de diciembre de 2026 06 30",
     "sociedad por acciones simplificada sas nuevo limite de ingresos para 2027",
     "montos actualizados del codigo de comercio para 2027",
-    "revision fiscal 28 de diciembre de 2026 11 00"
+    "revision fiscal 28 de diciembre de 2026 11 00",
+    "revision fiscal 28 de diciembre de 2026 edicion vespertina dof"
   ],
   "vistos_sembrados": true
 }

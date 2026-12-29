@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-17T10:30-06:00",
-    "d": "tú",
-    "x": "drvsi c19c69552ac6"
-  },
-  {
-    "t": "2026-12-17T10:31-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-17T10:31-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-17-0930-revision.md))"
-  },
-  {
-    "t": "2026-12-17T11:00-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261217-103043»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
-  },
-  {
     "t": "2026-12-17T11:00-06:00",
     "d": "tú",
     "x": "reh 20261217-103043 Explica mas el contexto"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-28T22:15-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-28-2211-revision.md):"
+  },
+  {
+    "t": "2026-12-28T22:16-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-28T22:16-06:00",
+    "d": "tú",
+    "x": "drvsi 891b4e2d9b25"
+  },
+  {
+    "t": "2026-12-28T22:19-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-28T22:19-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-28-2211-revision.md))"
   }
 ]
