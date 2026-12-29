@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-17T21:03-06:00",
-    "d": "bot",
-    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
-  },
-  {
-    "t": "2026-12-17T21:03-06:00",
-    "d": "bot",
-    "x": "🎵 <b>SUBIR A TIKTOK</b>"
-  },
-  {
-    "t": "2026-12-17T21:03-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «Banxico mantiene la tasa objetivo en 6.25% (17/12/2026)»"
-  },
-  {
     "t": "2026-12-18T06:33-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-18-0630-revision.md):"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-29T16:41-06:00",
     "d": "bot",
     "x": "❌ No pude redactar «STPS Boletín 144/2026 — Ingreso neto en plataformas digitales» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para rein"
+  },
+  {
+    "t": "2026-12-29T17:02-06:00",
+    "d": "bot",
+    "x": "📲 Para TikTok: mantén presionado el video → Guardar"
+  },
+  {
+    "t": "2026-12-29T17:02-06:00",
+    "d": "bot",
+    "x": "🎵 <b>SUBIR A TIKTOK</b>"
+  },
+  {
+    "t": "2026-12-29T17:02-06:00",
+    "d": "bot",
+    "x": "🚀 ¡Publicado! «Resico 2027: sube el tope de ingresos, IVA simplificado y pago trimestral de ISR (SAT, 29/12/2026)»"
   }
 ]
