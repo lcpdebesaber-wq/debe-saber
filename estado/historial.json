@@ -1562,6 +1562,26 @@
       "permalink": "https://www.instagram.com/p/DhiSxjdGPq_/",
       "fuente_comentada": true,
       "ig_reel_id": "18117027641090367"
+    },
+    {
+      "id": "20261228-121046",
+      "fecha": "2026-12-29T11:01-06:00",
+      "tipo": "caso",
+      "tema": "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?",
+      "titulo": "En 30 segundos: diseño o fotografía por cuenta propia, qué régimen le toca (LISR, RESICO)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta (texto vigente, última reforma DOF 13-11-2026): art. 100 (actividades empresariales y servicios profesionales) y arts. 113-E, 113-G, 113-I y 113-J (Régimen Simplificado de Confianza); Transitorio Único del Decreto DOF 13/11/2026 (vigencia 1 de enero de 2027)",
+          "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT — Artículo 113-E de la LISR (texto previo a la reforma, tope de $3.5 millones)",
+          "url": "https://www.sat.gob.mx/articulo/58780/articulo-113-e"
+        }
+      ],
+      "ig_media_id": "18363882679175202",
+      "permalink": "https://www.instagram.com/p/DhikPhjHY5R/",
+      "ig_reel_id": "17935610238431705"
     }
   ],
   "fuentes_vistas": [
@@ -1765,7 +1785,8 @@
     "tope de ingresos sas 2027",
     "jornada laboral 40 horas",
     "estímulos fronterizos y combustibles 2027",
-    "ingreso neto plataformas digitales 2027"
+    "ingreso neto plataformas digitales 2027",
+    "hago diseño o fotos por mi cuenta: ¿qué régimen me conviene?"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
