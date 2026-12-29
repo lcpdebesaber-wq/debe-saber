@@ -3305,7 +3305,7 @@
   },
   "20261229-121353": {
     "creado": "2026-12-29T12:15-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 1969,
     "publicacion": {
       "titulo_interno": "Educativo: qué es el RESICO (personas físicas) — LISR arts. 113-E a 113-J",
@@ -3527,6 +3527,8 @@
         "El RESICO es una opción de la Ley del ISR: tasas de 1% a 2.5% sobre lo que cobras con factura, sin restar gastos. · Ley del ISR, Título IV, Cap. II, Sec. IV, arts. 113-E a 113-J (última reforma DOF 13-11-2026)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-29T15:00-06:00",
+    "aprobado_en": "2026-12-29T12:15-06:00"
   }
 }
