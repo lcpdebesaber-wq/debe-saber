@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-18T06:45-06:00",
-    "d": "bot",
-    "x": "✅ Recibido. Lo aplico al borrador más reciente («20261218-063451»); la nueva versión llega en 1 a 3 minutos. Si era para otro, responde a su ficha."
-  },
-  {
-    "t": "2026-12-18T06:45-06:00",
-    "d": "tú",
-    "x": "reh 20261218-063451 Continua"
-  },
-  {
-    "t": "2026-12-18T06:47-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
     "t": "2026-12-18T06:47-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-18-0630-revision.md))"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-29T18:36-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Resolución Miscelánea Fiscal para 2027 y anexos 3, 4, 5, 6, 7, 8, 15 y 25 — DOF 29/12/2026 (vespertina)»"
+  },
+  {
+    "t": "2026-12-30T07:12-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-30-0630-revision.md):"
+  },
+  {
+    "t": "2026-12-30T07:12-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-30-0630-revision.md):"
+  },
+  {
+    "t": "2026-12-30T07:12-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-30-0630-revision.md):"
   }
 ]
