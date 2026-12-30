@@ -1732,6 +1732,30 @@
       "permalink": "https://www.instagram.com/p/DhlkgL3jQ4Z/",
       "fuente_comentada": true,
       "ig_reel_id": "17957177367359410"
+    },
+    {
+      "id": "20261230-121150",
+      "fecha": "2026-12-30T17:01-06:00",
+      "tipo": "paso",
+      "tema": "cómo generar o renovar tu contraseña del SAT",
+      "titulo": "Cómo funciona: generar o renovar tu contraseña del SAT (orientación para quien empieza)",
+      "fuentes": [
+        {
+          "nombre": "SAT, Portal de trámites y servicios — «Genera, actualiza o renueva tu Contraseña» (fundamento citado por el SAT: CFF arts. 17-D y 19; RMF regla 2.2.1)",
+          "url": "https://www.sat.gob.mx/tramites/38517/generacion-y-actualizacion-de-contrasena"
+        },
+        {
+          "nombre": "SAT, Portal de trámites y servicios — «Solicitud de generación o actualización de Contraseña a través de SAT ID» (CFF art. 17-D; RMF regla 2.2.1)",
+          "url": "https://wwwmat.sat.gob.mx/tramites/28486/solicitud-de-generacion-o-actualizacion-de-contrasena-a-traves-de-sat-id"
+        },
+        {
+          "nombre": "DOF, 29/12/2025 (Edición Vespertina) — Anexo 2 de la Resolución Miscelánea Fiscal para 2026, ficha 12/CFF «Solicitud de generación, actualización o renovación de la Contraseña para personas físicas»",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf"
+        }
+      ],
+      "ig_media_id": "18354628561252347",
+      "permalink": "https://www.instagram.com/p/DhlyMszI1Tg/",
+      "ig_reel_id": "18054892172826529"
     }
   ],
   "fuentes_vistas": [
@@ -1950,7 +1974,8 @@
     "miscelánea fiscal 2027",
     "anexo rmf 2027",
     "reportes de operación inusual fintech",
-    "servicio nacional de empleo 2027"
+    "servicio nacional de empleo 2027",
+    "cómo generar o renovar tu contraseña del SAT"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

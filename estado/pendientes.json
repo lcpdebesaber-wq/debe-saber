@@ -4119,7 +4119,7 @@
   },
   "20261230-121150": {
     "creado": "2026-12-30T12:13-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2085,
     "publicacion": {
       "titulo_interno": "Cómo funciona: generar o renovar tu contraseña del SAT (orientación para quien empieza)",
@@ -4338,7 +4338,8 @@
     },
     "candidato": null,
     "programado_para": "2026-12-30T17:00-06:00",
-    "aprobado_en": "2026-12-30T12:13-06:00"
+    "aprobado_en": "2026-12-30T12:13-06:00",
+    "publicado_en": "2026-12-30T17:01-06:00"
   },
   "20261230-125252": {
     "creado": "2026-12-30T12:53-06:00",
