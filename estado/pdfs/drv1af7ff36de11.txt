@@ -1,6 +1,0 @@
-- Publicado el 29 de diciembre de 2026; comunicado explicativo de la actualización publicada en el DOF código 5809173, no una norma distinta.
-- Entrada en vigor: 1 de enero de 2027.
-- Factores de exclusión: auto 44.5% (antes 48%), moto 27.5% (antes 32%), bicicleta o a pie 0% (antes 3%).
-- Ingreso bruto mensual necesario para alcanzar subordinación/IMSS en 2027: auto $19,079, moto $14,605, bicicleta o a pie $10,589.
-- Importa para nómina y seguridad social de plataformas y para asesorar a repartidores y conductores en 2027.
-- Fuente oficial: https://www.gob.mx/stps/prensa/stps-actualiza-las-disposiciones-para-calcular-el-ingreso-neto-de-las-personas-trabajadoras-de-plataformas-digitales?idiom=es
