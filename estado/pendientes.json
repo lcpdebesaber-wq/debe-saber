@@ -3590,7 +3590,7 @@
   },
   "20261229-181637": {
     "creado": "2026-12-29T18:18-06:00",
-    "estado": "esperando",
+    "estado": "descartado",
     "mensaje_id": 2011,
     "publicacion": {
       "titulo_interno": "STPS: nuevos factores de exclusión para plataformas digitales desde el 1 de enero de 2027",
@@ -3821,6 +3821,241 @@
       "texto_archivo": "estado/pdfs/drv1af7ff36de11.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-29-1530-revision.md)"
+    }
+  },
+  "20261229-182604": {
+    "creado": "2026-12-29T18:27-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2023,
+    "publicacion": {
+      "titulo_interno": "Resolución Miscelánea Fiscal para 2027 y anexos 3, 4, 5, 6, 7, 8, 15 y 25 — DOF 29/12/2026 (vespertina)",
+      "tema": "miscelánea fiscal 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Ya salió la **Miscelánea Fiscal** de 2027",
+          "subtitulo": "Las reglas fiscales generales del año ya están publicadas y rigen desde enero",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es una **resolución**: un documento oficial con reglas generales para cumplir las leyes fiscales federales (menos las de comercio exterior).\nSe publicó el 29 de diciembre de 2026 en el Diario Oficial de la Federación (DOF), edición vespertina.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "«Miscelánea» = muchos temas fiscales juntos. Los «anexos» son documentos que la acompañan: trámites, cifras y criterios."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "La ley fiscal ordena publicar estas reglas **cada año**, agrupadas. La Resolución Miscelánea Fiscal (RMF) de 2026 salió el 28 de diciembre de 2025 y se ajustó con varias resoluciones de modificaciones.\nLa de 2027 toma su lugar.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Los anexos que aún no se publiquen siguen con la versión de la RMF 2026 hasta que salgan los nuevos."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero",
+          "texto": "Rige todo 2027, hasta el 31 de diciembre. Antes regía la de 2026. Algunas reglas tienen su propia fecha de arranque."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Quien paga impuestos o derechos federales: es su marco general, salvo comercio exterior.",
+            "Sector de cigarros y nicotina: reglas y códigos de seguridad en cajetillas desde el 1 de julio.",
+            "Quien ya aplicó estímulos fiscales del Plan México o similares: sigue con reglas de 2026.",
+            "Si vas empezando: son las reglas del año; tu caso concreto lo aterriza un contador."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Hay fechas escalonadas: **1 de julio de 2027** (cigarros y nicotina), 15 de septiembre (un criterio del Anexo 7) y 1 de enero de 2028 (buzón y e.firma de RESICO; subastas).\nOtras arrancan cuando el SAT, la autoridad fiscal, libere sistemas.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "RESICO: Régimen Simplificado de Confianza. e.firma: firma electrónica para trámites fiscales."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La Miscelánea Fiscal 2027 rige del 1 de enero al 31 de diciembre de 2027; varias reglas arrancan después.",
+          "fuente": "DOF, 29/12/2026 (ed. vespertina): Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25."
+        }
+      ],
+      "caption": "Ya salió la Miscelánea Fiscal de 2027 📚\n\nEs el paquete de reglas fiscales generales del año (impuestos y derechos federales, salvo comercio exterior).\nSe publicó el 29 de diciembre de 2026 en el DOF, edición vespertina.\nRige del 1 de enero al 31 de diciembre de 2027.\nAlgunas reglas arrancan después: 1 de julio de 2027 (cigarros y nicotina), 15 de septiembre (criterio del Anexo 7) y otras cuando el SAT libere sistemas.\nLos anexos aún no publicados siguen con la versión de 2026.\n\n📌 Fuente: DOF, 29/12/2026 — Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809324&fecha=29/12/2026\n\n💬 ¿Ya sabes en qué régimen fiscal tributas o todavía lo estás averiguando? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#MiscelaneaFiscal",
+        "#RMF2027",
+        "#Impuestos",
+        "#DOF",
+        "#Fiscal",
+        "#Contaduria",
+        "#México"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 29/12/2026 — Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25",
+          "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809324&fecha=29/12/2026"
+        },
+        {
+          "nombre": "DOF, 28/12/2025 — Resolución Miscelánea Fiscal para 2026 (antecedente)",
+          "url": "https://dof.gob.mx/2025/SHCP/SHCP_281225_01.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Publicada el 29/12/2026 en edición vespertina del DOF",
+          "respaldo": "Nota de Beto: único ítem de esa edición, DOF 5809324"
+        },
+        {
+          "afirmacion": "Rige del 1 de enero al 31 de diciembre de 2027",
+          "respaldo": "Nota de Beto: Transitorio Primero"
+        },
+        {
+          "afirmacion": "Aplica a impuestos y derechos federales, salvo comercio exterior",
+          "respaldo": "Nota de Beto; coincide con el considerando de la RMF 2026 (DOF 28/12/2025)"
+        },
+        {
+          "afirmacion": "La ley ordena publicarlas cada año, agrupadas",
+          "respaldo": "RMF 2026: art. 33, fracc. I, inciso g) del CFF — publicarse anualmente, agrupándolas"
+        },
+        {
+          "afirmacion": "RMF 2026 salió el 28/12/2025 y se ajustó con resoluciones de modificaciones",
+          "respaldo": "DOF 28-12-2025; DOF 01/10/2026 «Segunda Resolución de Modificaciones…»; DOF 29/12/2026 «Quinta Resolución de Modificaciones…»"
+        },
+        {
+          "afirmacion": "Anexos pendientes siguen con los de RMF 2026",
+          "respaldo": "Nota de Beto, vigencias diferidas (anexos)"
+        },
+        {
+          "afirmacion": "1 de julio de 2027: Anexo 26 (códigos en cajetillas) y reglas de nicotina/cigarros",
+          "respaldo": "Nota de Beto, vigencias diferidas"
+        },
+        {
+          "afirmacion": "15 de septiembre de 2027: Anexo 7, criterio normativo 59/ISR/N",
+          "respaldo": "Nota de Beto, vigencias diferidas"
+        },
+        {
+          "afirmacion": "Buzón/e.firma RESICO y subasta/remate: desde el día siguiente al 31/12/2027 (1 ene 2028)",
+          "respaldo": "Nota de Beto: reglas 2.2.22, 3.13.35 y 2.13.2 a 2.13.6"
+        },
+        {
+          "afirmacion": "Otras reglas arrancan al liberarse sistemas o publicarse el complemento del SAT",
+          "respaldo": "Nota de Beto: reglas 2.7.1.12, 3.3.1.10, 3.3.1.19 y 2.1.36 num. 11 y 12"
+        },
+        {
+          "afirmacion": "Quienes aplicaron estímulos (Plan México, PODEBI, etc.) siguen con reglas 2026 hasta concluir el proyecto",
+          "respaldo": "Nota de Beto, vigencias diferidas"
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo leer la URL del DOF (web_fetch: url_not_allowed). El contenido sale de la nota de Beto y del antecedente RMF 2026 (DOF 28/12/2025), no del texto de la RMF 2027. En los slides no puse qué dependencia la emite (la RMF 2026 aparece bajo Hacienda/SHCP); confirmarlo para 2027 antes de añadirlo, porque la lámina 2 pregunta «quién lo emite». Las explicaciones de «anexo», «RESICO», «e.firma» y «SAT» son conocimiento general. No expliqué las siglas PODEBI, POINBI, PODECOBI y PODECIBI porque la nota no las desarrolla; en el slide solo se cita Plan México y «similares». Tampoco se dice qué contienen los anexos 3, 4, 5, 6, 7, 8, 15 y 25 ni qué cambió de fondo frente a 2026; conviene leer el texto para un posible carrusel de seguimiento. «1 de enero de 2028» se dedujo de «día siguiente al 31 de diciembre de 2027». Al leer el texto completo, confirmar los perfiles de la lámina «¿A quién le afecta?» y que quien empieza no tenga una acción específica (accion_para_quien_empieza = no).",
+      "pregunta_cierre": "¿Ya sabes en qué régimen fiscal tributas o todavía lo estás averiguando?",
+      "sello_fuente": "DOF · 29 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es marco general del año; los pasos de cada caso dependen de su situación.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "29/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es marco general del año; los pasos de cada caso dependen de su situación). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Ya salió la Miscelánea Fiscal de 2027 📚\n\nEs el paquete de reglas fiscales generales del año (impuestos y derechos federales, salvo comercio exterior).\nSe publicó el 29 de diciembre de 2026 en el DOF, edición vespertina.\nRige del 1 de enero al 31 de diciembre de 2027.\nAlgunas reglas arrancan después: 1 de julio de 2027 (cigarros y nicotina), 15 de septiembre (criterio del Anexo 7) y otras cuando el SAT libere sistemas.\nLos anexos aún no publicados siguen con la versión de 2026.\n\n📌 Fuente: DOF, 29/12/2026 — Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25. https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809324&fecha=29/12/2026\n\n💬 ¿Ya sabes en qué régimen fiscal tributas o todavía lo estás averiguando? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #MiscelaneaFiscal #RMF2027 #Impuestos #DOF #Fiscal #Contaduria #México",
+      "id": "20261229-182604",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "29 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "pop",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¡Alerta! Ya salió la *Miscelánea Fiscal* 2027",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "*Miscelánea* = muchos temas fiscales juntos. Es una *resolución* oficial.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Se publicó el *29 de diciembre de 2026* en el Diario Oficial.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Rige *todo 2027*: del 1 de enero al 31 de diciembre.",
+          "etiqueta": "CUÁNDO",
+          "voz": ""
+        },
+        {
+          "texto": "La ley ordena publicarlas *cada año*, agrupadas.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Si pagas impuestos federales: es tu *marco general*, salvo comercio exterior.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Cigarros y nicotina: *códigos* en cajetillas desde *1 de julio de 2027*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Si ya usaste estímulos del *Plan México*: sigues con reglas de 2026.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Ya salió la Miscelánea Fiscal de 2027 · Las reglas fiscales generales del año ya están publicadas y rigen desde enero · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es una resolución: un documento oficial con reglas generales para cumplir las leyes fiscales federales (menos las de comercio exterior).\nSe publicó el 29 de diciembre de 2026 en el Diario Oficial de la Federación (DOF), edición vespertina. · Tradúcelo · «Miscelánea» = muchos temas fiscales juntos. Los «anexos» son documentos que la acompañan: trámites, cifras y criterios.",
+        "02 · ¿De dónde viene? · La ley fiscal ordena publicar estas reglas cada año, agrupadas. La Resolución Miscelánea Fiscal (RMF) de 2026 salió el 28 de diciembre de 2025 y se ajustó con varias resoluciones de modificaciones.\nLa de 2027 toma su lugar. · Ojo · Los anexos que aún no se publiquen siguen con la versión de la RMF 2026 hasta que salgan los nuevos.",
+        "Entra en vigor · 1° · de enero · Rige todo 2027, hasta el 31 de diciembre. Antes regía la de 2026. Algunas reglas tienen su propia fecha de arranque.",
+        "¿A quién le afecta? · Quien paga impuestos o derechos federales: es su marco general, salvo comercio exterior. · Sector de cigarros y nicotina: reglas y códigos de seguridad en cajetillas desde el 1 de julio. · Quien ya aplicó estímulos fiscales del Plan México o similares: sigue con reglas de 2026. · Si vas empezando: son las reglas del año; tu caso concreto lo aterriza un contador.",
+        "03 · ¿Qué conviene vigilar? · Hay fechas escalonadas: 1 de julio de 2027 (cigarros y nicotina), 15 de septiembre (un criterio del Anexo 7) y 1 de enero de 2028 (buzón y e.firma de RESICO; subastas).\nOtras arrancan cuando el SAT, la autoridad fiscal, libere sistemas. · Tradúcelo · RESICO: Régimen Simplificado de Confianza. e.firma: firma electrónica para trámites fiscales.",
+        "La Miscelánea Fiscal 2027 rige del 1 de enero al 31 de diciembre de 2027; varias reglas arrancan después. · DOF, 29/12/2026 (ed. vespertina): Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25."
+      ]
+    },
+    "candidato": {
+      "id": "drv55533388d90a",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 29 de diciembre de 2026, 17:30",
+      "fecha": "29/12/2026",
+      "url": "https://diariooficial.segob.gob.mx/nota_detalle.php?codigo=5809324&fecha=29/12/2026",
+      "texto_archivo": "estado/pdfs/drv55533388d90a.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-29-1730-revision.md)"
     }
   }
 }
