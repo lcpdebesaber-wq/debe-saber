@@ -3899,7 +3899,7 @@
   },
   "20261230-071425": {
     "creado": "2026-12-30T07:15-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2043,
     "publicacion": {
       "titulo_interno": "DOF 30/12/2026 – Anexo de la RMF 2027 (vigencia 1 ene–31 dic 2027)",
@@ -4100,7 +4100,8 @@
       "razon": "noticia de tu carpeta (2026-12-30-0630-revision.md)"
     },
     "programado_para": "2026-12-30T11:00-06:00",
-    "aprobado_en": "2026-12-30T07:16-06:00"
+    "aprobado_en": "2026-12-30T07:16-06:00",
+    "publicado_en": "2026-12-30T11:02-06:00"
   },
   "20261230-071800": {
     "creado": "2026-12-30T07:19-06:00",
