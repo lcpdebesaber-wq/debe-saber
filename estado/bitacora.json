@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-18T12:03-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-18T12:03-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CASO"
-  },
-  {
-    "t": "2026-12-19T02:04-06:00",
-    "d": "bot",
-    "x": "⌛ El borrador 20261218-120234 lleva 14 h sin aprobarse y no se publicó. Si aún lo quieres, toca «Publicar» en su ficha: sigue disponible 7 días."
-  },
-  {
-    "t": "2026-12-19T07:30-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-19-0630-revision.md):"
-  },
-  {
     "t": "2026-12-19T07:30-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-19-0630-revision.md):"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-30T07:16-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «DOF 30/12/2026 – Anexo de la RMF 2027 (vigencia 1 ene–31 dic 2027)»"
+  },
+  {
+    "t": "2026-12-30T07:16-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-30T07:16-06:00",
+    "d": "tú",
+    "x": "drvsi 08a71493f0e1"
+  },
+  {
+    "t": "2026-12-30T07:19-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-30T07:19-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-30-0630-revision.md))"
   }
 ]

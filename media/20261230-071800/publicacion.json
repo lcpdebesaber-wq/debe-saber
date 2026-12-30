@@ -1,0 +1,207 @@
+{
+  "titulo_interno": "Fintech: reportes de 24 horas por la Lista de Personas Bloqueadas llevarán clave 06 y Anexo D (DOF 30/12/2026, vigencia 1/12/2027)",
+  "tema": "reportes de operación inusual fintech",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Reportes de 24 horas: clave 06 y nuevo Anexo D",
+      "subtitulo": "Cambio para fintech que reportan por la Lista de Personas Bloqueadas",
+      "cifra": "1°",
+      "unidad": "de diciembre de 2027"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Qué es y quién lo emite?",
+      "texto": "Es un cambio publicado el 30 de diciembre de 2026 en el **DOF**, el diario donde se publican las normas. Toca las reglas de prevención de lavado de dinero (PLD) de las fintech, que emite Hacienda (SHCP).",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Fintech aquí = instituciones de tecnología financiera: plataformas de financiamiento colectivo y de fondos de pago electrónico."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿De dónde viene?",
+      "texto": "Las fintech deben avisar a la autoridad en máximo 24 horas cuando una operación se relaciona con la **Lista de Personas Bloqueadas**. Hasta ahora, ese reporte se marcaba con una leyenda escrita en su descripción.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Lista de Personas Bloqueadas: relación de personas con las que las entidades financieras deben frenar operaciones y reportar."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Entra en vigor",
+      "cifra": "1°",
+      "unidad": "dic 2027",
+      "texto": "Desde ese día, el reporte de 24 horas por la Lista usa la **clave 06** y se envía junto con el nuevo Anexo D."
+    },
+    {
+      "layout": "lista",
+      "titulo": "¿A quién le afecta?",
+      "items": [
+        "Plataformas de financiamiento colectivo: conectan a quien presta con quien pide dinero",
+        "Fondos de pago electrónico: instituciones que llevan cuentas electrónicas de clientes",
+        "Sus áreas de cumplimiento: quienes preparan y envían estos reportes",
+        "Si vas empezando un negocio común: este cambio no te pide nada"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Qué conviene vigilar?",
+      "texto": "Vigila la fecha: el cambio aplica desde el **1 de diciembre de 2027**. Lo que sigue es leer el texto completo en el DOF, donde está el detalle de la clave 06 y del Anexo D.",
+      "recuadro_titulo": "Antes del",
+      "recuadro": "1 de diciembre de 2027: desde ese día aplican la clave 06 y el Anexo D en estos reportes."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Desde el 1 de diciembre de 2027, los reportes de 24 horas por la Lista de Personas Bloqueadas llevan clave 06 y nuevo Anexo D.",
+      "fuente": "DOF, 30/12/2026. Cambio a reportes de operación inusual de 24 horas de las fintech (nota 5809922)."
+    }
+  ],
+  "caption": "Un reporte de 24 horas de las fintech cambia de forma desde diciembre de 2027.\n\nEl DOF publicó el 30 de diciembre de 2026 un cambio para fintech de financiamiento colectivo y de fondos de pago electrónico.\nSi reportan una operación inusual de 24 horas ligada a la Lista de Personas Bloqueadas, se usará la clave 06.\nAdemás, deberán remitir el nuevo Anexo D.\nEl cambio entra en vigor el 1 de diciembre de 2027.\nSi estás empezando un negocio común, no te pide nada.\n\n📌 Fuente: DOF, 30/12/2026, nota 5809922. https://dof.gob.mx/nota_detalle.php?codigo=5809922&fecha=30/12/2026\n\n💬 ¿Tu negocio es una fintech o solo cobra por sus propias ventas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberOficial",
+    "#Contabilidad",
+    "#Fintech",
+    "#PrevencionDeLavadoDeDinero",
+    "#DOF",
+    "#Cumplimiento",
+    "#Derecho",
+    "#Administracion",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "DOF, 30/12/2026 — nota 5809922 (reportes de operación inusual de 24 horas, clave 06 y Anexo D)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809922&fecha=30/12/2026"
+    },
+    {
+      "nombre": "DOF (vía SIDOF) — Disposiciones de carácter general a que se refiere el Artículo 58 de la Ley para Regular las Instituciones de Tecnología Financiera (contexto)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5537449"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Publicado el 30/12/2026; entra en vigor el 1/12/2027",
+      "respaldo": "Nota de Beto: publicado el 30 de diciembre de 2026; entra en vigor el 1 de diciembre de 2027."
+    },
+    {
+      "afirmacion": "Reportes de 24 horas derivados de la Lista de Personas Bloqueadas llevan clave 06 y se remite el nuevo Anexo D",
+      "respaldo": "Nota de Beto: se usa la clave 06 y se remite además el nuevo Anexo D."
+    },
+    {
+      "afirmacion": "Importa a fintech de financiamiento colectivo y fondos de pago electrónico",
+      "respaldo": "Nota de Beto. Ley Fintech: las ITF son las instituciones de financiamiento colectivo y las de fondos de pago electrónico."
+    },
+    {
+      "afirmacion": "Las fintech deben mandar un reporte de operación inusual en 24 horas por la Lista de Personas Bloqueadas",
+      "respaldo": "Disposiciones art. 58 LRITF (SIDOF): remitir en veinticuatro horas un reporte de Operación Inusual."
+    },
+    {
+      "afirmacion": "Hasta ahora el reporte se marcaba con una leyenda en la descripción",
+      "respaldo": "Mismas disposiciones: en la columna de descripción de la Operación se debe insertar una leyenda."
+    },
+    {
+      "afirmacion": "Las reglas de PLD de las fintech las emite Hacienda (SHCP)",
+      "respaldo": "Encabezado de las disposiciones art. 58 LRITF en SIDOF: Secretaría de Hacienda y Crédito Público."
+    },
+    {
+      "afirmacion": "Lista de Personas Bloqueadas: se frenan operaciones y se reporta",
+      "respaldo": "DOF/UIF: instrumento preventivo y cautelar; reglas de PLD: suspender de inmediato actos, operaciones o servicios."
+    },
+    {
+      "afirmacion": "El área de cumplimiento prepara y envía los reportes",
+      "respaldo": "Manual ejemplificativo de instituciones de financiamiento colectivo (gob.mx): atribuye al Oficial de Cumplimiento la gestión de los reportes. Confirmar antes de publicar."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "No se pudo leer el texto de la nota 5809922 del DOF (publicación de 30/12/2026); los datos de fecha, clave 06 y Anexo D salen de la nota de Beto. El contexto (reportes de 24 horas, leyenda en la descripción, SHCP como emisor) viene de las disposiciones del art. 58 de la Ley Fintech en SIDOF. Conviene confirmar en el DOF: 1) el tipo exacto de documento y quién lo emite; 2) si la clave 06 sustituye a la leyenda anterior (la lámina 03 no lo afirma); 3) qué contiene el Anexo D; 4) la atribución al área de cumplimiento, cuya fuente (manual en gob.mx) no está en la lista de fuentes oficiales de la marca.",
+  "pregunta_cierre": "¿Tu negocio es una fintech o solo cobra por sus propias ventas?",
+  "sello_fuente": "DOF · 30 dic 2026",
+  "accion_para_quien_empieza": "no",
+  "razon_accion": "Solo aplica a fintech de financiamiento colectivo y fondos de pago electrónico.",
+  "tipo": "cambio",
+  "origen": "Oficial",
+  "fecha_fuente": "30/12/2026",
+  "de_drive": true,
+  "alertas": [
+    "Sin acción para quien empieza un negocio (Solo aplica a fintech de financiamiento colectivo y fondos de pago electrónico). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+  ],
+  "caption_final": "Un reporte de 24 horas de las fintech cambia de forma desde diciembre de 2027.\n\nEl DOF publicó el 30 de diciembre de 2026 un cambio para fintech de financiamiento colectivo y de fondos de pago electrónico.\nSi reportan una operación inusual de 24 horas ligada a la Lista de Personas Bloqueadas, se usará la clave 06.\nAdemás, deberán remitir el nuevo Anexo D.\nEl cambio entra en vigor el 1 de diciembre de 2027.\nSi estás empezando un negocio común, no te pide nada.\n\n📌 Fuente: DOF, 30/12/2026, nota 5809922. https://dof.gob.mx/nota_detalle.php?codigo=5809922&fecha=30/12/2026\n\n💬 ¿Tu negocio es una fintech o solo cobra por sus propias ventas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fintech #PrevencionDeLavadoDeDinero #DOF #Cumplimiento #Derecho #Administracion #DebeSaber",
+  "id": "20261230-071800",
+  "portada": {
+    "clase": "novedad",
+    "tag": "Oficial",
+    "num": "30 dic",
+    "hashtag": "#DebeSaberOficial"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "blanco",
+    "entrada": "deslizar",
+    "ciclo": 3
+  },
+  "guion_video": [
+    {
+      "texto": "¿Empiezas un negocio? *Ojo* con esta norma.",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Publicado el 30 de diciembre de 2026 en el *DOF*, diario oficial.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Las fintech avisan en *24 horas* operaciones ligadas a la Lista.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "Lista de Personas Bloqueadas: personas con las que hay que *frenar* operaciones.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Antes, el reporte se marcaba con una *leyenda* en su descripción.",
+      "etiqueta": "CAMBIO",
+      "voz": ""
+    },
+    {
+      "texto": "Desde el *1 de diciembre de 2027*: clave 06 y Anexo D.",
+      "etiqueta": "FECHA",
+      "voz": ""
+    },
+    {
+      "texto": "Aplica a *fintech*: plataformas de financiamiento colectivo y fondos de pago.",
+      "etiqueta": "A QUIÉN",
+      "voz": ""
+    },
+    {
+      "texto": "Si tu negocio es común, este cambio no te pide *nada*.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y síguenos.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Reportes de 24 horas: clave 06 y nuevo Anexo D · Cambio para fintech que reportan por la Lista de Personas Bloqueadas · 1° · de diciembre de 2027",
+    "01 · ¿Qué es y quién lo emite? · Es un cambio publicado el 30 de diciembre de 2026 en el DOF, el diario donde se publican las normas. Toca las reglas de prevención de lavado de dinero (PLD) de las fintech, que emite Hacienda (SHCP). · Tradúcelo · Fintech aquí = instituciones de tecnología financiera: plataformas de financiamiento colectivo y de fondos de pago electrónico.",
+    "02 · ¿De dónde viene? · Las fintech deben avisar a la autoridad en máximo 24 horas cuando una operación se relaciona con la Lista de Personas Bloqueadas. Hasta ahora, ese reporte se marcaba con una leyenda escrita en su descripción. · Tradúcelo · Lista de Personas Bloqueadas: relación de personas con las que las entidades financieras deben frenar operaciones y reportar.",
+    "Entra en vigor · 1° · dic 2027 · Desde ese día, el reporte de 24 horas por la Lista usa la clave 06 y se envía junto con el nuevo Anexo D.",
+    "¿A quién le afecta? · Plataformas de financiamiento colectivo: conectan a quien presta con quien pide dinero · Fondos de pago electrónico: instituciones que llevan cuentas electrónicas de clientes · Sus áreas de cumplimiento: quienes preparan y envían estos reportes · Si vas empezando un negocio común: este cambio no te pide nada",
+    "03 · ¿Qué conviene vigilar? · Vigila la fecha: el cambio aplica desde el 1 de diciembre de 2027. Lo que sigue es leer el texto completo en el DOF, donde está el detalle de la clave 06 y del Anexo D. · Antes del · 1 de diciembre de 2027: desde ese día aplican la clave 06 y el Anexo D en estos reportes.",
+    "Desde el 1 de diciembre de 2027, los reportes de 24 horas por la Lista de Personas Bloqueadas llevan clave 06 y nuevo Anexo D. · DOF, 30/12/2026. Cambio a reportes de operación inusual de 24 horas de las fintech (nota 5809922)."
+  ]
+}
