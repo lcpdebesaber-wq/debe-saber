@@ -1,11 +1,6 @@
 [
   {
     "t": "2026-12-19T07:40-06:00",
-    "d": "bot",
-    "x": "🔁 Rehaciendo el borrador… llega en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-19T07:40-06:00",
     "d": "tú",
     "x": "reh 20261219-073828"
   },
@@ -1998,5 +1993,10 @@
     "t": "2026-12-30T12:13-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Cómo funciona: generar o renovar tu contraseña del SAT (orientación para quien empieza)»"
+  },
+  {
+    "t": "2026-12-30T12:46-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-30-1230-revision.md):"
   }
 ]
