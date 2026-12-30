@@ -1,25 +1,5 @@
 [
   {
-    "t": "2026-12-19T07:31-06:00",
-    "d": "tú",
-    "x": "drvsi 95e9ff3ace62"
-  },
-  {
-    "t": "2026-12-19T07:34-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-19T07:34-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-19-0630-revision.md))"
-  },
-  {
-    "t": "2026-12-19T07:34-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
     "t": "2026-12-19T07:34-06:00",
     "d": "tú",
     "x": "pub 20261219-073243"
@@ -1998,5 +1978,25 @@
     "t": "2026-12-30T07:20-06:00",
     "d": "bot",
     "x": "¿Lo quieres antes? «Fintech: reportes de 24 horas por la Lista de Personas Bloqueadas llevarán clave 06 y Anexo D (DOF 30/12/2026, vigencia 1/12/2027)»"
+  },
+  {
+    "t": "2026-12-30T07:20-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-30T07:20-06:00",
+    "d": "tú",
+    "x": "drvsi 075fa803dc74"
+  },
+  {
+    "t": "2026-12-30T07:22-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-30T07:22-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-30-0630-revision.md))"
   }
 ]
