@@ -4331,7 +4331,7 @@
   },
   "20261230-121150": {
     "creado": "2026-12-30T12:13-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2085,
     "publicacion": {
       "titulo_interno": "Cómo funciona: generar o renovar tu contraseña del SAT (orientación para quien empieza)",
@@ -4548,6 +4548,8 @@
         "Al terminar obtienes un comprobante o acuse de generación o actualización de tu contraseña. Las fichas oficiales piden conservarlo. · SAT, «Genera, actualiza o renueva tu Contraseña»; DOF 29/12/2025 (Ed. Vespertina), Anexo 2 de la RMF 2026, ficha 12/CFF"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-30T17:00-06:00",
+    "aprobado_en": "2026-12-30T12:13-06:00"
   }
 }
