@@ -4329,7 +4329,7 @@
   },
   "20261230-072121": {
     "creado": "2026-12-30T07:22-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2069,
     "publicacion": {
       "titulo_interno": "DOF 30/12/2026 – Servicio Nacional de Empleo 2027: intermediación laboral, ferias de empleo y consejeros laborales",
@@ -4544,6 +4544,8 @@
       "texto_archivo": "estado/pdfs/drv075fa803dc74.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-30-0630-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-30T15:00-06:00",
+    "aprobado_en": "2026-12-30T07:23-06:00"
   }
 }
