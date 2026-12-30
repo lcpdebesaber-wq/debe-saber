@@ -2,16 +2,6 @@
   {
     "t": "2026-12-19T07:37-06:00",
     "d": "bot",
-    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
-  },
-  {
-    "t": "2026-12-19T07:37-06:00",
-    "d": "tú",
-    "x": "pub 20261219-073632"
-  },
-  {
-    "t": "2026-12-19T07:37-06:00",
-    "d": "bot",
     "x": "📅 Aprobado. Se publica hoy a las 15:00, repartido en el día con las demás publicaciones."
   },
   {
@@ -1998,5 +1988,15 @@
     "t": "2026-12-30T11:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «DOF 30/12/2026 – Anexo de la RMF 2027 (vigencia 1 ene–31 dic 2027)»"
+  },
+  {
+    "t": "2026-12-30T11:05-06:00",
+    "d": "bot",
+    "x": "✅ Anotado: ya está en TikTok."
+  },
+  {
+    "t": "2026-12-30T11:05-06:00",
+    "d": "tú",
+    "x": "tts 20261230-071425"
   }
 ]
