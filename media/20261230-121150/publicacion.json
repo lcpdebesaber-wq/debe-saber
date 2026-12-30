@@ -1,0 +1,215 @@
+{
+  "titulo_interno": "Cómo funciona: generar o renovar tu contraseña del SAT (orientación para quien empieza)",
+  "tema": "cómo generar o renovar tu contraseña del SAT",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Cómo funciona generar o renovar tu contraseña del SAT",
+      "subtitulo": "Para entender el trámite desde cero antes de abrir el portal.",
+      "cifra": "8",
+      "unidad": "caracteres de largo"
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Por qué camino se hace?",
+      "texto": "Hay varios caminos y cambian según tu caso. Con **e.firma** vigente se puede en el portal. Si eres persona física mayor de 18 años, existe **SAT ID**. La oficina aplica solo en ciertos casos.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "e.firma: tu firma electrónica. SAT ID: validación de identidad con foto y video, desde celular o computadora."
+    },
+    {
+      "layout": "punto",
+      "numero": "02",
+      "pregunta": "¿Qué necesitas a la mano?",
+      "texto": "Tu **RFC**, un correo personal al que sí tengas acceso y una identificación oficial vigente. Si vas por e.firma, también sus archivos (.cer y .key) y la contraseña de tu clave privada.",
+      "recuadro_titulo": "Ojo",
+      "recuadro": "La contraseña de tu clave privada (de la e.firma) es otra cosa distinta a la contraseña del SAT que estás tramitando."
+    },
+    {
+      "layout": "punto",
+      "numero": "03",
+      "pregunta": "¿Cómo entras al servicio?",
+      "texto": "En el portal, la ruta pasa por Trámites y servicios, Más trámites y servicios y **Herramientas de cumplimiento**; ahí está el apartado Contraseña. Para enviar, se pide escribir el texto de un captcha.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Captcha: una imagen con texto que escribes para comprobar que eres una persona y no un programa."
+    },
+    {
+      "layout": "punto",
+      "numero": "04",
+      "pregunta": "¿Y si vas por SAT ID?",
+      "texto": "Subes foto de tu identificación, grabas un video con la frase que te indique la aplicación y firmas en pantalla. Guardas tu folio. La respuesta llega por correo en un máximo de **5 días hábiles**.",
+      "recuadro_titulo": "Dos respuestas posibles",
+      "recuadro": "Si es positiva, recibes una liga para crear tu contraseña. Si es negativa, se inicia de nuevo corrigiendo lo detectado."
+    },
+    {
+      "layout": "punto",
+      "numero": "05",
+      "pregunta": "¿Cómo debe ser la contraseña?",
+      "texto": "Debe tener **8 caracteres**, solo letras y números, y no puede ser tu RFC. La confirmas y registras un correo personal. Al actualizar, SAT ID indica que sea distinta a tus últimas tres.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "Actualizar o renovar: cambiar la contraseña que ya tienes por una nueva."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Al terminar obtienes un comprobante o acuse de generación o actualización de tu contraseña. Las fichas oficiales piden conservarlo.",
+      "fuente": "SAT, «Genera, actualiza o renueva tu Contraseña»; DOF 29/12/2025 (Ed. Vespertina), Anexo 2 de la RMF 2026, ficha 12/CFF"
+    }
+  ],
+  "caption": "¿Primera vez con tu contraseña del SAT, o te toca renovarla? Así funciona el trámite.\n\nLa contraseña sirve para entrar a los servicios electrónicos del SAT.\nHay varios caminos: portal con e.firma, SAT ID u oficina en ciertos casos.\nPrepara tu RFC, un correo personal y una identificación oficial vigente.\nDebe tener 8 caracteres (letras y números) y no puede ser tu RFC.\nAl final obtienes un comprobante o acuse. Conserva ese documento.\n\nEl trámite puede variar según tu caso: aquí solo lo entiendes desde cero, y un contador puede orientarte en tu situación.\n\n📌 Fuente: SAT, «Genera, actualiza o renueva tu Contraseña» https://www.sat.gob.mx/tramites/38517/generacion-y-actualizacion-de-contrasena | SAT, «Solicitud de generación o actualización de Contraseña a través de SAT ID» https://wwwmat.sat.gob.mx/tramites/28486/solicitud-de-generacion-o-actualizacion-de-contrasena-a-traves-de-sat-id | DOF 29/12/2025 (Ed. Vespertina), Anexo 2 de la RMF 2026, ficha 12/CFF https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes tu contraseña del SAT o todavía no la generas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberCómoFunciona",
+    "#Contabilidad",
+    "#Fiscal",
+    "#Emprender",
+    "#EducaciónFiscal",
+    "#Contaduría",
+    "#Impuestos",
+    "#México",
+    "#DebeSaber"
+  ],
+  "fuentes": [
+    {
+      "nombre": "SAT, Portal de trámites y servicios — «Genera, actualiza o renueva tu Contraseña» (fundamento citado por el SAT: CFF arts. 17-D y 19; RMF regla 2.2.1)",
+      "url": "https://www.sat.gob.mx/tramites/38517/generacion-y-actualizacion-de-contrasena"
+    },
+    {
+      "nombre": "SAT, Portal de trámites y servicios — «Solicitud de generación o actualización de Contraseña a través de SAT ID» (CFF art. 17-D; RMF regla 2.2.1)",
+      "url": "https://wwwmat.sat.gob.mx/tramites/28486/solicitud-de-generacion-o-actualizacion-de-contrasena-a-traves-de-sat-id"
+    },
+    {
+      "nombre": "DOF, 29/12/2025 (Edición Vespertina) — Anexo 2 de la Resolución Miscelánea Fiscal para 2026, ficha 12/CFF «Solicitud de generación, actualización o renovación de la Contraseña para personas físicas»",
+      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "La contraseña sirve para ingresar a los servicios electrónicos del SAT",
+      "respaldo": "Ficha 12/CFF: «Te permite generar, actualizar o renovar tu Contraseña para ingresar a los servicios electrónicos del SAT»."
+    },
+    {
+      "afirmacion": "Debe tener 8 caracteres, solo letras y números, y no puede ser el RFC",
+      "respaldo": "Portal SAT y ficha 12/CFF: 8 caracteres, «únicamente se aceptan letras y números», no se acepta el RFC como Contraseña."
+    },
+    {
+      "afirmacion": "Con e.firma vigente y activa se hace en el portal; se usan los archivos .cer y .key y la contraseña de la clave privada",
+      "respaldo": "Ficha 12/CFF: contar con e.firma vigente y activa; ingresar contraseña de la clave privada, clave privada (.key) y certificado (.cer)."
+    },
+    {
+      "afirmacion": "Ruta en el portal: Trámites y servicios > Más trámites y servicios > Herramientas de cumplimiento > Contraseña",
+      "respaldo": "Ficha 12/CFF: «Selecciona Herramientas de cumplimiento y da clic en el apartado Contraseña»."
+    },
+    {
+      "afirmacion": "Se escribe el texto de un captcha",
+      "respaldo": "Ficha 12/CFF: «Escribe el texto de la imagen del código captcha que aparece en la pantalla»."
+    },
+    {
+      "afirmacion": "SAT ID está disponible para persona física mayor de 18 años",
+      "respaldo": "Portal SAT (SAT ID): «cualquier persona física mayor de 18 años, puede solicitar su Contraseña a través de SAT ID»."
+    },
+    {
+      "afirmacion": "SAT ID: foto de identificación, video con frase indicada, firma en pantalla, folio",
+      "respaldo": "Ficha 7/CFF/portal SAT ID: adjuntar foto de identificación por ambos lados, grabar video con la frase indicada, firmar en el recuadro, guardar el número de folio."
+    },
+    {
+      "afirmacion": "Respuesta de SAT ID por correo en máximo 5 días hábiles; liga si es positiva; reinicio si es negativa",
+      "respaldo": "Portal SAT ID: respuesta «en un máximo de 5 días hábiles»; si es positiva se envía la liga; ficha: si es negativa, «Inicia nuevamente el procedimiento subsanando las inconsistencias»."
+    },
+    {
+      "afirmacion": "Al actualizar, la nueva contraseña debe ser diferente a las últimas tres",
+      "respaldo": "Portal SAT ID, información adicional: «la nueva Contraseña deberá ser diferente a las últimas tres»."
+    },
+    {
+      "afirmacion": "Se pide correo electrónico personal al que se tenga acceso e identificación oficial vigente",
+      "respaldo": "Ficha 12/CFF y portal SAT: «correo electrónico personal al que tengas acceso»; identificación oficial vigente en oficina y SAT ID."
+    },
+    {
+      "afirmacion": "Al final se obtiene comprobante/acuse de generación o actualización",
+      "respaldo": "Portal SAT: documento que obtienes, acuse de generación o actualización; ficha 12/CFF: conservar o descargar el comprobante."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) No pude abrir el texto de CFF art. 17-D en diputados.gob.mx; por eso los slides no afirman nada del contenido del artículo y solo se cita como fundamento según lo indica el portal del SAT. Conviene validarlo contra la ley vigente si se quiere citar en la fuente. 2) Hoy es 29/12/2026: la ficha usada es la 12/CFF del Anexo 2 de la RMF 2026 (DOF 29/12/2025). Si ya se publicó la RMF 2027 o su anexo de trámites, confirmar que la numeración de la ficha y la ruta del portal no cambiaron. 3) El texto del DOF indica que la atención en oficina aplica solo a ciertos casos (extranjeros, adultos mayores, gestantes o personas con discapacidad, según el fragmento consultado, que estaba parcialmente fragmentado); por eso el slide 01 lo dice de forma general. 4) Los requisitos exactos de identificación por canal varían (la página de SAT ID lista identificaciones específicas); el slide lo mantiene general. 5) La URL de SAT ID está en el subdominio wwwmat.sat.gob.mx tal como salió de la búsqueda; verificar que el enlace público sea el de www.sat.gob.mx antes de publicar. 6) No se afirma gratuidad del trámite por no haberla confirmado en la ficha vigente.",
+  "pregunta_cierre": "¿Ya tienes tu contraseña del SAT o todavía no la generas?",
+  "sello_fuente": "SAT · Genera tu Contraseña",
+  "tipo": "paso",
+  "fecha_plan": "2026-12-30",
+  "caption_final": "¿Primera vez con tu contraseña del SAT, o te toca renovarla? Así funciona el trámite.\n\nLa contraseña sirve para entrar a los servicios electrónicos del SAT.\nHay varios caminos: portal con e.firma, SAT ID u oficina en ciertos casos.\nPrepara tu RFC, un correo personal y una identificación oficial vigente.\nDebe tener 8 caracteres (letras y números) y no puede ser tu RFC.\nAl final obtienes un comprobante o acuse. Conserva ese documento.\n\nEl trámite puede variar según tu caso: aquí solo lo entiendes desde cero, y un contador puede orientarte en tu situación.\n\n📌 Fuente: SAT, «Genera, actualiza o renueva tu Contraseña» https://www.sat.gob.mx/tramites/38517/generacion-y-actualizacion-de-contrasena | SAT, «Solicitud de generación o actualización de Contraseña a través de SAT ID» https://wwwmat.sat.gob.mx/tramites/28486/solicitud-de-generacion-o-actualizacion-de-contrasena-a-traves-de-sat-id | DOF 29/12/2025 (Ed. Vespertina), Anexo 2 de la RMF 2026, ficha 12/CFF https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-2-RMF-2026_DOF-28122025.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya tienes tu contraseña del SAT o todavía no la generas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCómoFunciona #Contabilidad #Fiscal #Emprender #EducaciónFiscal #Contaduría #Impuestos #México #DebeSaber",
+  "id": "20261230-121150",
+  "portada": {
+    "clase": "paso",
+    "tag": "Cómo funciona",
+    "num": "#05",
+    "hashtag": "#DebeSaberCómoFunciona"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "oscuro",
+    "entrada": "subir",
+    "ciclo": 0
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vas a generar tu *contraseña* del *SAT*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Hay varios caminos: con tu *e.firma* vigente, en el portal.",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Si eres persona física mayor de 18, existe *SAT ID*.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "*SAT ID*: validar identidad con foto y video, desde celular o computadora.",
+      "etiqueta": "TRADÚCELO",
+      "voz": ""
+    },
+    {
+      "texto": "Ten a mano tu *RFC*, correo personal e identificación oficial vigente.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "La *contraseña* de tu clave privada no es la del SAT.",
+      "etiqueta": "OJO",
+      "voz": ""
+    },
+    {
+      "texto": "Ruta: Trámites y servicios, Más trámites y servicios y *Herramientas de cumplimiento*.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "Debe tener *8 caracteres*, solo letras y números; no tu RFC.",
+      "etiqueta": "CLAVE",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* y *síguenos* para más novedades.",
+      "etiqueta": "",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Cómo funciona generar o renovar tu contraseña del SAT · Para entender el trámite desde cero antes de abrir el portal. · 8 · caracteres de largo",
+    "01 · ¿Por qué camino se hace? · Hay varios caminos y cambian según tu caso. Con e.firma vigente se puede en el portal. Si eres persona física mayor de 18 años, existe SAT ID. La oficina aplica solo en ciertos casos. · Tradúcelo · e.firma: tu firma electrónica. SAT ID: validación de identidad con foto y video, desde celular o computadora.",
+    "02 · ¿Qué necesitas a la mano? · Tu RFC, un correo personal al que sí tengas acceso y una identificación oficial vigente. Si vas por e.firma, también sus archivos (.cer y .key) y la contraseña de tu clave privada. · Ojo · La contraseña de tu clave privada (de la e.firma) es otra cosa distinta a la contraseña del SAT que estás tramitando.",
+    "03 · ¿Cómo entras al servicio? · En el portal, la ruta pasa por Trámites y servicios, Más trámites y servicios y Herramientas de cumplimiento; ahí está el apartado Contraseña. Para enviar, se pide escribir el texto de un captcha. · Tradúcelo · Captcha: una imagen con texto que escribes para comprobar que eres una persona y no un programa.",
+    "04 · ¿Y si vas por SAT ID? · Subes foto de tu identificación, grabas un video con la frase que te indique la aplicación y firmas en pantalla. Guardas tu folio. La respuesta llega por correo en un máximo de 5 días hábiles. · Dos respuestas posibles · Si es positiva, recibes una liga para crear tu contraseña. Si es negativa, se inicia de nuevo corrigiendo lo detectado.",
+    "05 · ¿Cómo debe ser la contraseña? · Debe tener 8 caracteres, solo letras y números, y no puede ser tu RFC. La confirmas y registras un correo personal. Al actualizar, SAT ID indica que sea distinta a tus últimas tres. · Tradúcelo · Actualizar o renovar: cambiar la contraseña que ya tienes por una nueva.",
+    "Al terminar obtienes un comprobante o acuse de generación o actualización de tu contraseña. Las fichas oficiales piden conservarlo. · SAT, «Genera, actualiza o renueva tu Contraseña»; DOF 29/12/2025 (Ed. Vespertina), Anexo 2 de la RMF 2026, ficha 12/CFF"
+  ]
+}
