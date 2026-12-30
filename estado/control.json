@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2026-12-29",
-    "id": "msgbatch_012Lox6EpweYbtzU1EmCrfBy",
-    "estado": "recogido",
+    "fecha": "2026-12-30",
+    "id": "msgbatch_01RhR7H1U8iJPH6SjhxDiYmn",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "en_corto",
-        "tema": "qué es el RESICO",
-        "fecha": "2026-12-29"
+        "tipo": "paso",
+        "tema": "cómo generar o renovar tu contraseña del SAT",
+        "fecha": "2026-12-30"
       }
     }
   },
