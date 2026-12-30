@@ -3896,5 +3896,208 @@
     "programado_para": "2026-12-29T19:00-06:00",
     "aprobado_en": "2026-12-29T18:29-06:00",
     "publicado_en": "2026-12-29T18:36-06:00"
+  },
+  "20261230-071425": {
+    "creado": "2026-12-30T07:15-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2043,
+    "publicacion": {
+      "titulo_interno": "DOF 30/12/2026 – Anexo de la RMF 2027 (vigencia 1 ene–31 dic 2027)",
+      "tema": "anexo rmf 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Sale un anexo de la RMF 2027",
+          "subtitulo": "Complementa las reglas fiscales del SAT que rigen todo 2027",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **anexo**: un documento que acompaña a la Resolución Miscelánea Fiscal (RMF) 2027, las reglas generales del SAT. Se publicó en el DOF el 30 de diciembre de 2026, edición matutina.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "DOF: el diario donde el gobierno publica lo oficial. Anexo: la parte de la RMF donde van formatos, tablas y detalles."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Las reglas generales del SAT se publican **cada año**, agrupadas en un solo paquete. La RMF 2027 salió el 29 de diciembre de 2026, edición vespertina.\nEste anexo llegó un día después, como parte de ese paquete.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Edición vespertina: la que el DOF publica por la tarde. Matutina: la de la mañana."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Vigencia",
+          "cifra": "1°",
+          "unidad": "de enero",
+          "texto": "El anexo aplica del 1 de enero al 31 de diciembre de 2027, igual que la RMF a la que acompaña."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Si vas empezando: esta nota, por sí sola, no te pide ninguna acción.",
+            "Estudiantes de contaduría y derecho: sirve de consulta para entender la RMF.",
+            "Contadores y asesores: los anexos ayudan a ubicar formatos y detalles de las reglas.",
+            "Quien hace trámites ante el SAT: puede aplicarle según lo que traiga el anexo en el DOF."
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Lo siguiente es leer el **documento completo** en el DOF: ahí está el contenido del anexo.\nTambién conviene ubicar la RMF 2027 del 29 de diciembre y tener presente que rige desde el 1 de enero. Para tu caso concreto, consulta a un contador.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Un anexo no se lee suelto: se entiende junto con la regla de la RMF que lo menciona."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "El DOF publicó un anexo de la RMF 2027, vigente del 1 de enero al 31 de diciembre de 2027.",
+          "fuente": "DOF, 30/12/2026 — Anexo de la Resolución Miscelánea Fiscal para 2027 (RMF publicada el 29/12/2026)."
+        }
+      ],
+      "caption": "Ya salió un anexo de la RMF 2027 en el DOF.\n\nSe publicó el 30 de diciembre de 2026, edición matutina.\nAcompaña a la Resolución Miscelánea Fiscal (RMF) 2027, las reglas generales del SAT, que salió el 29 de diciembre en la edición vespertina.\nAplica del 1 de enero al 31 de diciembre de 2027.\nUn anexo es la parte de la RMF donde van formatos, tablas y detalles.\nEl contenido completo está en el DOF.\n\n📌 Fuente: DOF, 30/12/2026 — Anexo de la Resolución Miscelánea Fiscal para 2027. https://dof.gob.mx/nota_detalle.php?codigo=5809916&fecha=30/12/2026\n\n💬 ¿Ya sabes dónde consultar las reglas fiscales que te tocan este 2027? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#Fiscal",
+        "#RMF2027",
+        "#ResoluciónMiscelánea",
+        "#DOF",
+        "#Impuestos",
+        "#Contaduría",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 30/12/2026 — Anexo de la Resolución Miscelánea Fiscal para 2027",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809916&fecha=30/12/2026"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Publicado en el DOF el 30 de diciembre de 2026, edición matutina",
+          "respaldo": "Nota de Beto: «Publicado el 30 de diciembre de 2026 en el DOF, edición matutina». No pude abrir la URL del DOF (web_fetch: url_not_allowed)."
+        },
+        {
+          "afirmacion": "La RMF 2027 se publicó el 29 de diciembre de 2026, edición vespertina; el anexo rige del 1 de enero al 31 de diciembre de 2027",
+          "respaldo": "Nota de Beto: «Anexo de la RMF 2027 publicada el 29 de diciembre de 2026 en edición vespertina, vigente del 1 de enero al 31 de diciembre de 2027»."
+        },
+        {
+          "afirmacion": "Las reglas generales se publican cada año, agrupadas",
+          "respaldo": "DOF (RMF 2026, 28/12/2025): el CFF art. 33, fracc. I, inciso g) dice que las resoluciones de carácter general se publicarán anualmente, agrupándolas. Leído en un fragmento de resultados de búsqueda, no en el documento completo."
+        },
+        {
+          "afirmacion": "Los anexos contienen formatos, tablas y detalles que las reglas de la RMF remiten",
+          "respaldo": "DOF/SAT (RMF 2025 y 2026): los anexos incluyen formas oficiales, tablas y catálogos, y las reglas los citan. Fragmentos de búsqueda."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir la URL oficial del DOF (web_fetch devolvió url_not_allowed), así que no leí el documento. El carrusel se basa en la nota de Beto y en fragmentos oficiales de la RMF 2025 y 2026 que salieron en la búsqueda. Pendientes: (1) confirmar el título exacto del anexo y su número; no lo mencioné ni afirmé qué cambia en él, porque Beto indica que el contenido tabular no se extrajo. (2) Confirmar quién emite el anexo y la dependencia que aparece en la nota del DOF; el carrusel dice «las reglas generales del SAT» por conocimiento general. (3) Un resultado de búsqueda del sitio SIDOF lista «Resolución Miscelánea Fiscal para 2027 y sus anexos 3, 4, 5, 6, 7, 8, 15 y 25», pero no lo usé: su fecha no es confiable y no sé si corresponde a esta nota. (4) El día de diferencia entre la RMF (29/12) y el anexo (30/12) viene de las fechas de Beto. (5) Los perfiles de la lámina de «A quién» son generales, porque no se conoce el contenido del anexo.",
+      "pregunta_cierre": "¿Ya sabes dónde consultar las reglas fiscales que te tocan este 2027?",
+      "sello_fuente": "DOF · 30 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "La nota no pide ningún trámite ni pago por sí sola.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "30/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (La nota no pide ningún trámite ni pago por sí sola). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Ya salió un anexo de la RMF 2027 en el DOF.\n\nSe publicó el 30 de diciembre de 2026, edición matutina.\nAcompaña a la Resolución Miscelánea Fiscal (RMF) 2027, las reglas generales del SAT, que salió el 29 de diciembre en la edición vespertina.\nAplica del 1 de enero al 31 de diciembre de 2027.\nUn anexo es la parte de la RMF donde van formatos, tablas y detalles.\nEl contenido completo está en el DOF.\n\n📌 Fuente: DOF, 30/12/2026 — Anexo de la Resolución Miscelánea Fiscal para 2027. https://dof.gob.mx/nota_detalle.php?codigo=5809916&fecha=30/12/2026\n\n💬 ¿Ya sabes dónde consultar las reglas fiscales que te tocan este 2027? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #Fiscal #RMF2027 #ResoluciónMiscelánea #DOF #Impuestos #Contaduría #DebeSaber",
+      "id": "20261230-071425",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "30 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "subir",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Ya viste el anexo nuevo del SAT?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Cada año el SAT publica sus *reglas* generales.",
+          "etiqueta": "CONTEXTO",
+          "voz": ""
+        },
+        {
+          "texto": "La *RMF* 2027 salió el 29 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es un *anexo*: documento que acompaña a la RMF.",
+          "etiqueta": "QUÉ ES",
+          "voz": ""
+        },
+        {
+          "texto": "El *DOF*, diario oficial, publicó el 30 de diciembre de 2026.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Vigencia: del 1 de enero al 31 de diciembre de *2027*.",
+          "etiqueta": "VIGENCIA",
+          "voz": ""
+        },
+        {
+          "texto": "Aplica a quien hace trámites ante el *SAT*; depende del contenido.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Un *anexo* se entiende junto con la regla que lo menciona.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Sale un anexo de la RMF 2027 · Complementa las reglas fiscales del SAT que rigen todo 2027 · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es un anexo: un documento que acompaña a la Resolución Miscelánea Fiscal (RMF) 2027, las reglas generales del SAT. Se publicó en el DOF el 30 de diciembre de 2026, edición matutina. · Tradúcelo · DOF: el diario donde el gobierno publica lo oficial. Anexo: la parte de la RMF donde van formatos, tablas y detalles.",
+        "02 · ¿De dónde viene? · Las reglas generales del SAT se publican cada año, agrupadas en un solo paquete. La RMF 2027 salió el 29 de diciembre de 2026, edición vespertina.\nEste anexo llegó un día después, como parte de ese paquete. · Tradúcelo · Edición vespertina: la que el DOF publica por la tarde. Matutina: la de la mañana.",
+        "Vigencia · 1° · de enero · El anexo aplica del 1 de enero al 31 de diciembre de 2027, igual que la RMF a la que acompaña.",
+        "¿A quién le afecta? · Si vas empezando: esta nota, por sí sola, no te pide ninguna acción. · Estudiantes de contaduría y derecho: sirve de consulta para entender la RMF. · Contadores y asesores: los anexos ayudan a ubicar formatos y detalles de las reglas. · Quien hace trámites ante el SAT: puede aplicarle según lo que traiga el anexo en el DOF.",
+        "03 · ¿Qué conviene vigilar? · Lo siguiente es leer el documento completo en el DOF: ahí está el contenido del anexo.\nTambién conviene ubicar la RMF 2027 del 29 de diciembre y tener presente que rige desde el 1 de enero. Para tu caso concreto, consulta a un contador. · Ojo · Un anexo no se lee suelto: se entiende junto con la regla de la RMF que lo menciona.",
+        "El DOF publicó un anexo de la RMF 2027, vigente del 1 de enero al 31 de diciembre de 2027. · DOF, 30/12/2026 — Anexo de la Resolución Miscelánea Fiscal para 2027 (RMF publicada el 29/12/2026)."
+      ]
+    },
+    "candidato": {
+      "id": "drv22480ab39d22",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Anexo 1 de la Resolución Miscelánea Fiscal para 2027 — DOF 5809916",
+      "fecha": "30/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809916&fecha=30/12/2026",
+      "texto_archivo": "estado/pdfs/drv22480ab39d22.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-30-0630-revision.md)"
+    }
   }
 }
