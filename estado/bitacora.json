@@ -1,40 +1,5 @@
 [
   {
-    "t": "2026-12-18T06:33-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-18-0630-revision.md):"
-  },
-  {
-    "t": "2026-12-18T06:34-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-18T06:34-06:00",
-    "d": "bot",
-    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
-  },
-  {
-    "t": "2026-12-18T06:34-06:00",
-    "d": "tú",
-    "x": "drvsi 83f6563171a1"
-  },
-  {
-    "t": "2026-12-18T06:34-06:00",
-    "d": "tú",
-    "x": "drvsi 82a23f6cbaef"
-  },
-  {
-    "t": "2026-12-18T06:36-06:00",
-    "d": "bot",
-    "x": "🎬 Reel de esta publicación"
-  },
-  {
-    "t": "2026-12-18T06:36-06:00",
-    "d": "bot",
-    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-18-0630-revision.md))"
-  },
-  {
     "t": "2026-12-18T06:38-06:00",
     "d": "bot",
     "x": "🎬 Reel de esta publicación"
@@ -1998,5 +1963,40 @@
     "t": "2026-12-29T18:11-06:00",
     "d": "bot",
     "x": "📂 Nueva noticia en tu carpeta (2026-12-29-1730-revision.md):"
+  },
+  {
+    "t": "2026-12-29T18:11-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-29T18:11-06:00",
+    "d": "tú",
+    "x": "drvsi 55533388d90a"
+  },
+  {
+    "t": "2026-12-29T18:11-06:00",
+    "d": "bot",
+    "x": "❌ No pude redactar «Revisión fiscal — 29 de diciembre de 2026, 17:30» (SIN SALDO en la API de Claude: recarga en console.anthropic.com → Billing). Vuelve a tocar «📝 Desarrollar» para reintentar."
+  },
+  {
+    "t": "2026-12-29T18:15-06:00",
+    "d": "bot",
+    "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
+  },
+  {
+    "t": "2026-12-29T18:15-06:00",
+    "d": "tú",
+    "x": "drvsi 1af7ff36de11"
+  },
+  {
+    "t": "2026-12-29T18:18-06:00",
+    "d": "bot",
+    "x": "🎬 Reel de esta publicación"
+  },
+  {
+    "t": "2026-12-29T18:18-06:00",
+    "d": "bot",
+    "x": "📝 BORRADOR · CAMBIO · relevancia —/5 (noticia de tu carpeta (2026-12-29-1530-revision.md))"
   }
 ]

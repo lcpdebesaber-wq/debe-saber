@@ -3587,5 +3587,240 @@
     "programado_para": "2026-12-29T17:00-06:00",
     "aprobado_en": "2026-12-29T16:39-06:00",
     "publicado_en": "2026-12-29T17:02-06:00"
+  },
+  "20261229-181637": {
+    "creado": "2026-12-29T18:18-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2011,
+    "publicacion": {
+      "titulo_interno": "STPS: nuevos factores de exclusión para plataformas digitales desde el 1 de enero de 2027",
+      "tema": "plataformas digitales 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Plataformas: cambia el **cálculo** del ingreso neto",
+          "subtitulo": "Bajan los porcentajes que se restan para medir quién llega al IMSS",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **comunicado** de la STPS (Secretaría del Trabajo y Previsión Social), del 29 de diciembre de 2026. Explica la actualización ya publicada en el Diario Oficial de la Federación (DOF), código 5809173. No es una norma distinta.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "DOF: el periódico donde el gobierno publica oficialmente leyes y acuerdos para que tengan efecto."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Desde la reforma a la Ley Federal del Trabajo de 2024, la STPS define cómo se calcula el **ingreso neto** de quien trabaja en plataformas. Si llega a un salario mínimo mensual de la CDMX, queda asegurado en el IMSS.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Ingreso neto: lo que queda al restar un porcentaje (factor de exclusión) al bruto. Es solo un cálculo, no un descuento al pago."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entra en vigor",
+          "cifra": "1°",
+          "unidad": "de enero",
+          "texto": "Antes → ahora: auto 48% → 44.5%; moto 32% → 27.5%; bicicleta o a pie 3% → 0%. Son porcentajes **máximos**."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Personas repartidoras y conductoras: su ingreso neto se calcula con porcentajes menores",
+            "Quien va en bici o a pie: ya no se le resta nada (0%) para calcular su ingreso neto",
+            "Plataformas y áreas de nómina: aplican estos factores en su seguridad social",
+            "Si vas empezando un negocio propio fuera de plataformas: no te pide nada"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Para llegar a la **subordinación** (relación de trabajo bajo mando de la plataforma) y al IMSS, el ingreso bruto mensual en 2027 debe ser de: auto $19,079; moto $14,605; bici o a pie $10,589. Revisa el DOF 5809173.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Bruto: lo que se gana antes de restar el porcentaje. El neto resultante debe igualar un salario mínimo mensual de la CDMX."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 1 de enero de 2027 bajan los porcentajes que se restan al ingreso de quien trabaja en plataformas para calcular su ingreso neto.",
+          "fuente": "STPS, comunicado del 29 dic 2026: actualización de las disposiciones para calcular el ingreso neto de personas trabajadoras de plataformas digitales"
+        }
+      ],
+      "caption": "Desde el 1 de enero de 2027 cambian los porcentajes con los que se calcula el ingreso neto en plataformas digitales.\nLa STPS publicó un comunicado que explica la actualización ya publicada en el DOF.\nAuto: 48% → 44.5%. Moto: 32% → 27.5%. Bicicleta o a pie: 3% → 0%.\nIngreso bruto mensual necesario en 2027: auto $19,079; moto $14,605; bici o a pie $10,589.\nImporta para la nómina y la seguridad social de las plataformas, y para quien asesora a repartidores y conductores.\n📌 Fuente: STPS, «STPS actualiza las disposiciones para calcular el ingreso neto de las personas trabajadoras de plataformas digitales», 29/12/2026. https://www.gob.mx/stps/prensa/stps-actualiza-las-disposiciones-para-calcular-el-ingreso-neto-de-las-personas-trabajadoras-de-plataformas-digitales?idiom=es\n💬 ¿Ya sabes qué es el ingreso neto en plataformas digitales? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#SeguridadSocial",
+        "#PlataformasDigitales",
+        "#Nomina",
+        "#TrabajoEnPlataformas",
+        "#STPS2027",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "STPS, 29/12/2026 — STPS actualiza las disposiciones para calcular el ingreso neto de las personas trabajadoras de plataformas digitales",
+          "url": "https://www.gob.mx/stps/prensa/stps-actualiza-las-disposiciones-para-calcular-el-ingreso-neto-de-las-personas-trabajadoras-de-plataformas-digitales?idiom=es"
+        },
+        {
+          "nombre": "DOF, 26/12/2025 — Acuerdo por el que se modifican las Disposiciones segunda y quinta (cálculo del ingreso neto, plataformas digitales)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777156&fecha=26%2F12%2F2025"
+        },
+        {
+          "nombre": "DOF, 27/06/2025 — Disposiciones de carácter general que determinan los procedimientos relativos al cálculo del ingreso neto de las personas trabajadoras de plataformas digitales",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5761360&fecha=27%2F06%2F2025"
+        },
+        {
+          "nombre": "DOF, 24/12/2024 — Decreto que adiciona disposiciones a la Ley Federal del Trabajo en materia de plataformas digitales",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/iniclave/66/CD-LXVI-I-1P-019/03_dof_019_24dic24.pdf"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Comunicado de la STPS del 29 de diciembre de 2026 que explica la actualización publicada en el DOF código 5809173; no es una norma distinta",
+          "respaldo": "Nota de Beto (datos confiables). No se pudo abrir la URL de gob.mx ni el DOF 5809173."
+        },
+        {
+          "afirmacion": "Entrada en vigor el 1 de enero de 2027",
+          "respaldo": "Nota de Beto."
+        },
+        {
+          "afirmacion": "Porcentajes 2027: auto 44.5%, moto 27.5%, bicicleta o a pie 0%",
+          "respaldo": "Nota de Beto."
+        },
+        {
+          "afirmacion": "Porcentajes anteriores: auto 48%, moto 32%, bicicleta o a pie 3%",
+          "respaldo": "Nota de Beto; coincide con DOF 26/12/2025: «48%», «32%», «3%» para categorías A, B y C."
+        },
+        {
+          "afirmacion": "Ingreso bruto mensual necesario en 2027: auto $19,079, moto $14,605, bici o a pie $10,589",
+          "respaldo": "Nota de Beto."
+        },
+        {
+          "afirmacion": "La STPS define el cálculo del ingreso neto desde la reforma a la LFT de 2024",
+          "respaldo": "DOF 24/12/2024, art. 291-F: la STPS expedirá las disposiciones que determinen los procedimientos del cálculo del ingreso neto del 291-C."
+        },
+        {
+          "afirmacion": "Con un ingreso neto de al menos un salario mínimo mensual de la CDMX, la persona queda sujeta de aseguramiento en el IMSS",
+          "respaldo": "DOF 27/06/2025, disposición sexta: quienes generen ingresos netos equivalentes a por lo menos un salario mínimo mensual de la CDMX serán sujetas de aseguramiento al IMSS."
+        },
+        {
+          "afirmacion": "El factor de exclusión es solo un método de cálculo, no un descuento al pago",
+          "respaldo": "DOF 27/06/2025: la exclusión se aplica sin afectar el Ingreso Bruto Mensual que recibe la persona trabajadora."
+        },
+        {
+          "afirmacion": "Importa para nómina y seguridad social de plataformas y para quien asesora a repartidores y conductores",
+          "respaldo": "Nota de Beto."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude abrir con web_fetch la URL de gob.mx ni el DOF 5809173. Los datos de 2027 (porcentajes, montos, vigencia, código DOF, fecha del comunicado) salen de la nota de Beto. El contexto (reforma LFT de 2024, disposiciones del 27/06/2025, acuerdo del 26/12/2025 con 48/32/3%) lo verifiqué en DOF y STPS. Conviene confirmar contra el comunicado y el DOF 5809173: (1) título oficial exacto y fecha de publicación en el DOF de la actualización, porque no la di y usé «actualización» de forma genérica; (2) que «porcentajes máximos» siga siendo el término de la actualización; (3) que el umbral de ingreso neto siga siendo un salario mínimo mensual de la CDMX; (4) los montos de $19,079, $14,605 y $10,589 son consistentes con ese umbral y con los porcentajes de 2027. Los apliqué como vienen en la nota. No cité el valor del salario mínimo 2027. La explicación de «subordinación» se apoya en el art. 291-C LFT (DOF 24/12/2024). El enlace del DOF 5809173 no lo incluí en «fuentes» porque no lo leí; si quieres, añádelo.",
+      "pregunta_cierre": "¿Ya sabes qué es el ingreso neto en plataformas digitales?",
+      "sello_fuente": "STPS · 29 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Aplica a plataformas y a sus repartidores o conductores, no a negocios nuevos.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "29/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Aplica a plataformas y a sus repartidores o conductores, no a negocios nuevos). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "Desde el 1 de enero de 2027 cambian los porcentajes con los que se calcula el ingreso neto en plataformas digitales.\nLa STPS publicó un comunicado que explica la actualización ya publicada en el DOF.\nAuto: 48% → 44.5%. Moto: 32% → 27.5%. Bicicleta o a pie: 3% → 0%.\nIngreso bruto mensual necesario en 2027: auto $19,079; moto $14,605; bici o a pie $10,589.\nImporta para la nómina y la seguridad social de las plataformas, y para quien asesora a repartidores y conductores.\n📌 Fuente: STPS, «STPS actualiza las disposiciones para calcular el ingreso neto de las personas trabajadoras de plataformas digitales», 29/12/2026. https://www.gob.mx/stps/prensa/stps-actualiza-las-disposiciones-para-calcular-el-ingreso-neto-de-las-personas-trabajadoras-de-plataformas-digitales?idiom=es\n💬 ¿Ya sabes qué es el ingreso neto en plataformas digitales? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DerechoLaboral #SeguridadSocial #PlataformasDigitales #Nomina #TrabajoEnPlataformas #STPS2027 #DebeSaber",
+      "id": "20261229-181637",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "29 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "subir",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Trabajas en *plataformas* digitales?",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Desde 1 de enero de 2027 bajan los *porcentajes* a restar.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es un *comunicado* de la STPS del 29 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*Ingreso neto*: lo que queda tras restar un porcentaje.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Auto: de 48% a *44.5%*. Moto: de 32% a *27.5%*.",
+          "etiqueta": "CAMBIO",
+          "voz": ""
+        },
+        {
+          "texto": "Bicicleta o a pie: de 3% a *0%*. Son porcentajes máximos.",
+          "etiqueta": "CAMBIO",
+          "voz": ""
+        },
+        {
+          "texto": "Para IMSS, *bruto* mensual 2027: auto $19,079, moto $14,605, bici $10,589.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Afecta a *repartidores* y conductores de plataformas.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para más novedades fiscales.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Plataformas: cambia el cálculo del ingreso neto · Bajan los porcentajes que se restan para medir quién llega al IMSS · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Es un comunicado de la STPS (Secretaría del Trabajo y Previsión Social), del 29 de diciembre de 2026. Explica la actualización ya publicada en el Diario Oficial de la Federación (DOF), código 5809173. No es una norma distinta. · Tradúcelo · DOF: el periódico donde el gobierno publica oficialmente leyes y acuerdos para que tengan efecto.",
+        "02 · ¿De dónde viene? · Desde la reforma a la Ley Federal del Trabajo de 2024, la STPS define cómo se calcula el ingreso neto de quien trabaja en plataformas. Si llega a un salario mínimo mensual de la CDMX, queda asegurado en el IMSS. · Tradúcelo · Ingreso neto: lo que queda al restar un porcentaje (factor de exclusión) al bruto. Es solo un cálculo, no un descuento al pago.",
+        "Entra en vigor · 1° · de enero · Antes → ahora: auto 48% → 44.5%; moto 32% → 27.5%; bicicleta o a pie 3% → 0%. Son porcentajes máximos.",
+        "¿A quién le afecta? · Personas repartidoras y conductoras: su ingreso neto se calcula con porcentajes menores · Quien va en bici o a pie: ya no se le resta nada (0%) para calcular su ingreso neto · Plataformas y áreas de nómina: aplican estos factores en su seguridad social · Si vas empezando un negocio propio fuera de plataformas: no te pide nada",
+        "03 · ¿Qué conviene vigilar? · Para llegar a la subordinación (relación de trabajo bajo mando de la plataforma) y al IMSS, el ingreso bruto mensual en 2027 debe ser de: auto $19,079; moto $14,605; bici o a pie $10,589. Revisa el DOF 5809173. · Tradúcelo · Bruto: lo que se gana antes de restar el porcentaje. El neto resultante debe igualar un salario mínimo mensual de la CDMX.",
+        "Desde el 1 de enero de 2027 bajan los porcentajes que se restan al ingreso de quien trabaja en plataformas para calcular su ingreso neto. · STPS, comunicado del 29 dic 2026: actualización de las disposiciones para calcular el ingreso neto de personas trabajadoras de plataformas digitales"
+      ]
+    },
+    "candidato": {
+      "id": "drv1af7ff36de11",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "STPS Boletín 144/2026 — Ingreso neto en plataformas digitales",
+      "fecha": "29/12/2026",
+      "url": "https://www.gob.mx/stps/prensa/stps-actualiza-las-disposiciones-para-calcular-el-ingreso-neto-de-las-personas-trabajadoras-de-plataformas-digitales?idiom=es",
+      "texto_archivo": "estado/pdfs/drv1af7ff36de11.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-29-1530-revision.md)"
+    }
   }
 }
