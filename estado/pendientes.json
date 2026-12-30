@@ -3885,7 +3885,7 @@
   },
   "20261230-071800": {
     "creado": "2026-12-30T07:19-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2056,
     "publicacion": {
       "titulo_interno": "Fintech: reportes de 24 horas por la Lista de Personas Bloqueadas llevarán clave 06 y Anexo D (DOF 30/12/2026, vigencia 1/12/2027)",
@@ -4106,7 +4106,8 @@
       "razon": "noticia de tu carpeta (2026-12-30-0630-revision.md)"
     },
     "programado_para": "2026-12-30T13:00-06:00",
-    "aprobado_en": "2026-12-30T07:20-06:00"
+    "aprobado_en": "2026-12-30T07:20-06:00",
+    "publicado_en": "2026-12-30T13:00-06:00"
   },
   "20261230-072121": {
     "creado": "2026-12-30T07:22-06:00",

@@ -1686,6 +1686,27 @@
       "permalink": "https://www.instagram.com/p/DhlJGd7D7mz/",
       "fuente_comentada": true,
       "ig_reel_id": "18103818716426770"
+    },
+    {
+      "id": "20261230-071800",
+      "fecha": "2026-12-30T13:00-06:00",
+      "tipo": "cambio",
+      "tema": "reportes de operación inusual fintech",
+      "titulo": "Fintech: reportes de 24 horas por la Lista de Personas Bloqueadas llevarán clave 06 y Anexo D (DOF 30/12/2026, vigencia 1/12/2027)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 30/12/2026 — nota 5809922 (reportes de operación inusual de 24 horas, clave 06 y Anexo D)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809922&fecha=30/12/2026"
+        },
+        {
+          "nombre": "DOF (vía SIDOF) — Disposiciones de carácter general a que se refiere el Artículo 58 de la Ley para Regular las Instituciones de Tecnología Financiera (contexto)",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5537449"
+        }
+      ],
+      "ig_media_id": "18048207776637186",
+      "permalink": "https://www.instagram.com/p/DhlWqxfmzBy/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18188544772429833"
     }
   ],
   "fuentes_vistas": [
@@ -1902,7 +1923,8 @@
     "qué es el RESICO",
     "resico 2027",
     "miscelánea fiscal 2027",
-    "anexo rmf 2027"
+    "anexo rmf 2027",
+    "reportes de operación inusual fintech"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
