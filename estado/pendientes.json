@@ -4551,5 +4551,206 @@
     "candidato": null,
     "programado_para": "2026-12-30T17:00-06:00",
     "aprobado_en": "2026-12-30T12:13-06:00"
+  },
+  "20261230-125252": {
+    "creado": "2026-12-30T12:53-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2099,
+    "publicacion": {
+      "titulo_interno": "STPS Boletín 145/26 — Balance laboral de cierre 2026 (sin obligación nueva)",
+      "tema": "balance laboral 2026",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "La STPS cierra 2026 con su balance laboral",
+          "subtitulo": "Es un resumen oficial del año: no te pide ningún trámite nuevo"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Es un **boletín**: un comunicado de prensa de la Secretaría del Trabajo y Previsión Social (STPS), la dependencia federal que atiende los temas de trabajo.\nSe publicó el 30 de diciembre de 2026 en su sitio oficial, gob.mx.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Boletín: comunicado oficial que informa o resume algo. No es una ley ni una regla nueva."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "Nace del cierre del año. La STPS junta en un solo texto lo que presenta como resultados en tres temas: **justicia laboral**, recuperación salarial y ampliación de derechos.\nEs un recuento de lo ya hecho, no una reforma.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Justicia laboral: las vías para resolver conflictos entre quien trabaja y quien emplea."
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué cambia?",
+          "texto": "Antes: las reglas laborales vigentes ya estaban en marcha.\nAhora: siguen igual. El boletín **no crea** ninguna obligación nueva ni trae una fecha de entrada en vigor distinta.\nLo que sí hay es el balance oficial de 2026.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Recuperación salarial: que el sueldo recupere poder de compra. Aquí es un resultado que la STPS reporta."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Si vas empezando un negocio: no te pide nada, ni trámite ni plazo nuevo",
+            "Estudiantes: sirve como fuente oficial para ver cómo la autoridad reporta resultados",
+            "Quien trabaja o emplea: es información; sus derechos y obligaciones no cambian"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "04",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Leer el boletín completo en el sitio de la STPS y fijarte a qué periodo corresponde cada resultado que presenta.\nSi después se publica una reforma o un acuerdo en el **DOF**, ahí sí podrían cambiar reglas.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "DOF (Diario Oficial de la Federación): el diario donde el gobierno publica leyes, acuerdos y reglas."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La STPS publicó su balance de cierre de 2026: es un resumen oficial, **no** una regla nueva.",
+          "fuente": "STPS, 30 dic 2026, Boletín 145/26: «Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos»."
+        }
+      ],
+      "caption": "La Secretaría del Trabajo hizo su balance de 2026. ¿Cambia algo para ti?\n\nLa STPS publicó el 30 de diciembre de 2026 un boletín con el balance de cierre del año.\nHabla de tres temas: justicia laboral, recuperación salarial y ampliación de derechos.\nEs un recuento oficial de resultados.\nNo crea obligaciones nuevas ni tiene una fecha de entrada en vigor distinta.\nSirve para conocer cómo presenta la autoridad lo que reporta del año.\n\n📌 Fuente: STPS, Boletín 145/26, «Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos». https://www.gob.mx/stps/prensa/secretaria-del-trabajo-cierra-2026-con-resultados-en-justicia-laboral-recuperacion-salarial-y-ampliacion-de-derechos?idiom=es\n\n💬 ¿Ya sabes dónde consultar los comunicados oficiales de la STPS? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#STPS",
+        "#JusticiaLaboral",
+        "#SalarioMinimo",
+        "#Mexico",
+        "#Estudiantes",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "STPS, 30/12/2026 — Boletín 145/26: Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos",
+          "url": "https://www.gob.mx/stps/prensa/secretaria-del-trabajo-cierra-2026-con-resultados-en-justicia-laboral-recuperacion-salarial-y-ampliacion-de-derechos?idiom=es"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Es un boletín de la STPS publicado el 30 de diciembre de 2026",
+          "respaldo": "Nota de Beto: STPS Boletín 145/26, publicado el 30 de diciembre de 2026 en la página oficial."
+        },
+        {
+          "afirmacion": "Es el balance de cierre de 2026 en justicia laboral, recuperación salarial y ampliación de derechos",
+          "respaldo": "Nota de Beto: balance oficial de cierre de 2026 en justicia laboral, recuperación salarial y ampliación de derechos."
+        },
+        {
+          "afirmacion": "No crea obligación nueva ni fecha de entrada en vigor distinta",
+          "respaldo": "Nota de Beto: no crea una obligación nueva ni tiene fecha de entrada en vigor distinta."
+        },
+        {
+          "afirmacion": "Definiciones de boletín, justicia laboral, recuperación salarial y DOF",
+          "respaldo": "Explicación de conocimiento general, sin cifras ni artículos. No proviene de la fuente."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No pude leer la página oficial del Boletín 145/26 (web_fetch devolvió url_not_accessible). Todo el contenido sale de la nota de Beto y de explicaciones generales, sin cifras, fechas ni artículos. Revisar el boletín antes de aprobar. Si trae cifras o logros concretos, se pueden añadir a la lámina 03. La búsqueda sí mostró otros boletines oficiales de la STPS (115/26, 140/26 y 94/2026) con cifras de salario mínimo y conciliación. No confirmé que esas cifras estén en el 145/26, así que no las usé. Hay que verificar la hora de publicación: la página no la muestra. Las definiciones de «justicia laboral», «recuperación salarial» y «DOF» son de conocimiento general. Confirmar que el sentido de «recuperación salarial» coincide con el del boletín.",
+      "pregunta_cierre": "¿Ya sabes dónde consultar los comunicados oficiales de la STPS?",
+      "sello_fuente": "STPS · 30 dic 2026",
+      "accion_para_quien_empieza": "no",
+      "razon_accion": "Es un balance informativo; no crea trámites ni obligaciones nuevas.",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "30/12/2026",
+      "de_drive": true,
+      "alertas": [
+        "Sin acción para quien empieza un negocio (Es un balance informativo; no crea trámites ni obligaciones nuevas). Sale completa porque la elegiste en Drive; si la quieres breve, responde «en corto»."
+      ],
+      "caption_final": "La Secretaría del Trabajo hizo su balance de 2026. ¿Cambia algo para ti?\n\nLa STPS publicó el 30 de diciembre de 2026 un boletín con el balance de cierre del año.\nHabla de tres temas: justicia laboral, recuperación salarial y ampliación de derechos.\nEs un recuento oficial de resultados.\nNo crea obligaciones nuevas ni tiene una fecha de entrada en vigor distinta.\nSirve para conocer cómo presenta la autoridad lo que reporta del año.\n\n📌 Fuente: STPS, Boletín 145/26, «Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos». https://www.gob.mx/stps/prensa/secretaria-del-trabajo-cierra-2026-con-resultados-en-justicia-laboral-recuperacion-salarial-y-ampliacion-de-derechos?idiom=es\n\n💬 ¿Ya sabes dónde consultar los comunicados oficiales de la STPS? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Contabilidad #DerechoLaboral #STPS #JusticiaLaboral #SalarioMinimo #Mexico #Estudiantes #DebeSaber",
+      "id": "20261230-125252",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "30 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "pop",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Empiezas un negocio? *Ojo* con este boletín",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "La STPS publicó un *boletín* el 30 de diciembre de 2026.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Es un comunicado de la STPS, la dependencia federal de trabajo.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Resume resultados de 2026 en *justicia laboral* y recuperación salarial.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Es un recuento de lo ya hecho, no una reforma nueva.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*No crea* obligaciones nuevas ni cambia fechas de entrada en vigor.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Si vas empezando: no te pide trámite ni plazo nuevo.",
+          "etiqueta": "PARA TI",
+          "voz": ""
+        },
+        {
+          "texto": "Si se publica una reforma en el *DOF*, ahí podrían cambiar reglas.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos para leerlo después.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "La STPS cierra 2026 con su balance laboral · Es un resumen oficial del año: no te pide ningún trámite nuevo",
+        "01 · ¿Qué es y quién lo emite? · Es un boletín: un comunicado de prensa de la Secretaría del Trabajo y Previsión Social (STPS), la dependencia federal que atiende los temas de trabajo.\nSe publicó el 30 de diciembre de 2026 en su sitio oficial, gob.mx. · Tradúcelo · Boletín: comunicado oficial que informa o resume algo. No es una ley ni una regla nueva.",
+        "02 · ¿De dónde viene? · Nace del cierre del año. La STPS junta en un solo texto lo que presenta como resultados en tres temas: justicia laboral, recuperación salarial y ampliación de derechos.\nEs un recuento de lo ya hecho, no una reforma. · Tradúcelo · Justicia laboral: las vías para resolver conflictos entre quien trabaja y quien emplea.",
+        "03 · ¿Qué cambia? · Antes: las reglas laborales vigentes ya estaban en marcha.\nAhora: siguen igual. El boletín no crea ninguna obligación nueva ni trae una fecha de entrada en vigor distinta.\nLo que sí hay es el balance oficial de 2026. · Ojo · Recuperación salarial: que el sueldo recupere poder de compra. Aquí es un resultado que la STPS reporta.",
+        "¿A quién le afecta? · Si vas empezando un negocio: no te pide nada, ni trámite ni plazo nuevo · Estudiantes: sirve como fuente oficial para ver cómo la autoridad reporta resultados · Quien trabaja o emplea: es información; sus derechos y obligaciones no cambian",
+        "04 · ¿Qué conviene vigilar? · Leer el boletín completo en el sitio de la STPS y fijarte a qué periodo corresponde cada resultado que presenta.\nSi después se publica una reforma o un acuerdo en el DOF, ahí sí podrían cambiar reglas. · Tradúcelo · DOF (Diario Oficial de la Federación): el diario donde el gobierno publica leyes, acuerdos y reglas.",
+        "La STPS publicó su balance de cierre de 2026: es un resumen oficial, no una regla nueva. · STPS, 30 dic 2026, Boletín 145/26: «Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos»."
+      ]
+    },
+    "candidato": {
+      "id": "drvce0b8f1e8f7a",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 30 de diciembre de 2026, 12:30",
+      "fecha": "30/12/2026",
+      "url": "https://www.gob.mx/stps/prensa/secretaria-del-trabajo-cierra-2026-con-resultados-en-justicia-laboral-recuperacion-salarial-y-ampliacion-de-derechos?idiom=es",
+      "texto_archivo": "estado/pdfs/drvce0b8f1e8f7a.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-30-1230-revision.md)"
+    }
   }
 }
