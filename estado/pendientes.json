@@ -3825,7 +3825,7 @@
   },
   "20261229-182604": {
     "creado": "2026-12-29T18:27-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2023,
     "publicacion": {
       "titulo_interno": "Resolución Miscelánea Fiscal para 2027 y anexos 3, 4, 5, 6, 7, 8, 15 y 25 — DOF 29/12/2026 (vespertina)",
@@ -4058,6 +4058,7 @@
       "razon": "noticia de tu carpeta (2026-12-29-1730-revision.md)"
     },
     "programado_para": "2026-12-29T19:00-06:00",
-    "aprobado_en": "2026-12-29T18:29-06:00"
+    "aprobado_en": "2026-12-29T18:29-06:00",
+    "publicado_en": "2026-12-29T18:36-06:00"
   }
 }
