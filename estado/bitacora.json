@@ -5,11 +5,6 @@
     "x": "📂 Nueva noticia en tu carpeta (2026-12-18-0630-revision.md):"
   },
   {
-    "t": "2026-12-18T06:33-06:00",
-    "d": "bot",
-    "x": "📂 Nueva noticia en tu carpeta (2026-12-18-0630-revision.md):"
-  },
-  {
     "t": "2026-12-18T06:34-06:00",
     "d": "bot",
     "x": "📝 Va: preparo el borrador y te lo mando para aprobar en 1 a 3 minutos."
@@ -1998,5 +1993,10 @@
     "t": "2026-12-29T17:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «Resico 2027: sube el tope de ingresos, IVA simplificado y pago trimestral de ISR (SAT, 29/12/2026)»"
+  },
+  {
+    "t": "2026-12-29T18:11-06:00",
+    "d": "bot",
+    "x": "📂 Nueva noticia en tu carpeta (2026-12-29-1730-revision.md):"
   }
 ]
