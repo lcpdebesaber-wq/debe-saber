@@ -1707,6 +1707,31 @@
       "permalink": "https://www.instagram.com/p/DhlWqxfmzBy/",
       "fuente_comentada": true,
       "ig_reel_id": "18188544772429833"
+    },
+    {
+      "id": "20261230-072121",
+      "fecha": "2026-12-30T15:01-06:00",
+      "tipo": "cambio",
+      "tema": "servicio nacional de empleo 2027",
+      "titulo": "DOF 30/12/2026 – Servicio Nacional de Empleo 2027: intermediación laboral, ferias de empleo y consejeros laborales",
+      "fuentes": [
+        {
+          "nombre": "DOF, 30/12/2026 — publicación sobre el Servicio Nacional de Empleo, ejercicio 2027 (título oficial por confirmar)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809936&fecha=30/12/2026"
+        },
+        {
+          "nombre": "Cámara de Diputados — Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 (DOF 27/11/2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf"
+        },
+        {
+          "nombre": "DOF, 05/08/2026 — Convenio de coordinación del Servicio Nacional de Empleo (antecedente sobre atribuciones de la STPS y del SNE)",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5795524&fecha=05%2F08%2F2026"
+        }
+      ],
+      "ig_media_id": "18169896694500644",
+      "permalink": "https://www.instagram.com/p/DhlkgL3jQ4Z/",
+      "fuente_comentada": true,
+      "ig_reel_id": "17957177367359410"
     }
   ],
   "fuentes_vistas": [
@@ -1924,7 +1949,8 @@
     "resico 2027",
     "miscelánea fiscal 2027",
     "anexo rmf 2027",
-    "reportes de operación inusual fintech"
+    "reportes de operación inusual fintech",
+    "servicio nacional de empleo 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
