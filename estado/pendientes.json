@@ -4554,7 +4554,7 @@
   },
   "20261230-125252": {
     "creado": "2026-12-30T12:53-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2099,
     "publicacion": {
       "titulo_interno": "STPS Boletín 145/26 — Balance laboral de cierre 2026 (sin obligación nueva)",
@@ -4751,6 +4751,8 @@
       "texto_archivo": "estado/pdfs/drvce0b8f1e8f7a.txt",
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-30-1230-revision.md)"
-    }
+    },
+    "programado_para": "2026-12-30T19:00-06:00",
+    "aprobado_en": "2026-12-30T12:54-06:00"
   }
 }
