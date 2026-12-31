@@ -1,178 +1,4 @@
 {
-  "20261224-120954": {
-    "creado": "2026-12-24T12:11-06:00",
-    "estado": "publicado",
-    "mensaje_id": 1794,
-    "publicacion": {
-      "titulo_interno": "Error común: «Vendo poco, así que no tengo que declarar» (CFF arts. 1, 21, 31, 73, 81 y 82)",
-      "tema": "pensar que si vendes poco no tienes que declarar",
-      "slides": [
-        {
-          "layout": "portada",
-          "titulo": "«Vendo poco, así que no declaro»",
-          "subtitulo": "Pagar poco y presentar tu declaración son dos cosas distintas. Va la diferencia."
-        },
-        {
-          "layout": "punto",
-          "numero": "01",
-          "pregunta": "¿Por qué pasa?",
-          "texto": "Se mezclan dos ideas: **pagar** y declarar. Si vendes poco, parece que no hay impuesto y, entonces, nada que presentar.\nPero la ley no las trata igual: no pagar no borra otras obligaciones que ella fije de forma expresa.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "Declaración: el reporte que se envía al SAT por medios electrónicos, con la información que él indica."
-        },
-        {
-          "layout": "punto",
-          "numero": "02",
-          "pregunta": "¿Qué consecuencia tiene?",
-          "texto": "No presentar las declaraciones que exigen las leyes fiscales es una **infracción** (CFF, art. 81, fr. I). La multa se cuenta por cada obligación no declarada (art. 82, fr. I, inciso a).\nSi hay impuesto pagado tarde, se suman recargos (art. 21).",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "Recargos: monto que se suma al impuesto como indemnización al fisco por no pagar a tiempo."
-        },
-        {
-          "layout": "punto",
-          "numero": "03",
-          "pregunta": "¿Cómo se corrige?",
-          "texto": "El Código dice que no hay multa si cumples por tu cuenta, aunque sea fuera de plazo (art. 73). Ya no es por tu cuenta si la autoridad descubrió la omisión o te notificó un requerimiento.\nLa declaración se envía por los medios electrónicos del SAT.",
-          "recuadro_titulo": "Tradúcelo",
-          "recuadro": "Cumplimiento espontáneo: hacerlo antes de que la autoridad lo detecte o te lo pida."
-        },
-        {
-          "layout": "cierre",
-          "en_corto": "Vender poco puede significar pagar poco, pero por sí solo no quita la obligación de presentar lo que la ley fiscal exija.",
-          "fuente": "Código Fiscal de la Federación, arts. 1, 21, 31, 73, 81 y 82. Texto vigente, Cámara de Diputados (última reforma DOF 09-04-2026)."
-        }
-      ],
-      "caption": "Error común: creer que si vendes poco no tienes que declarar.\n\nPagar y declarar no son lo mismo.\nEl Código Fiscal dice que no presentar las declaraciones que exigen las leyes fiscales es una infracción (art. 81, fr. I).\nLa multa se cuenta por cada obligación no declarada (art. 82, fr. I, inciso a).\nSi hay impuesto pagado tarde, se suman recargos (art. 21).\nSi se cumple por cuenta propia, sin que la autoridad lo haya descubierto, el art. 73 dice que no se imponen multas.\n\n📌 Fuente: Código Fiscal de la Federación, texto vigente, Cámara de Diputados. https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n💬 ¿Ya sabes qué declaraciones tiene registradas tu negocio en el SAT? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
-      "hashtags": [
-        "#DebeSaberErrorComun",
-        "#Contabilidad",
-        "#ErrorComun",
-        "#DeclaracionesFiscales",
-        "#CodigoFiscal",
-        "#Emprendedores",
-        "#Impuestos",
-        "#SAT",
-        "#DebeSaber"
-      ],
-      "fuentes": [
-        {
-          "nombre": "Código Fiscal de la Federación, arts. 1, 21, 31, 73, 81 y 82 (texto vigente, Cámara de Diputados)",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
-        }
-      ],
-      "verificacion": [
-        {
-          "afirmacion": "No pagar contribuciones no borra otras obligaciones fijadas expresamente por la ley",
-          "respaldo": "CFF art. 1: quienes no estén obligados a pagar contribuciones «únicamente tendrán las otras obligaciones que establezcan en forma expresa las propias leyes»."
-        },
-        {
-          "afirmacion": "Las declaraciones se envían por medios electrónicos con la información que indica el SAT",
-          "respaldo": "CFF art. 31, primer párrafo: declaraciones en documentos digitales con firma electrónica avanzada, a través de los medios y con la información que señale el SAT."
-        },
-        {
-          "afirmacion": "No presentar las declaraciones que exigen las disposiciones fiscales es infracción",
-          "respaldo": "CFF art. 81, fr. I: «No presentar las declaraciones, las solicitudes, los avisos o las constancias que exijan las disposiciones fiscales»."
-        },
-        {
-          "afirmacion": "La multa se cuenta por cada obligación no declarada",
-          "respaldo": "CFF art. 82, fr. I, inciso a): multa «tratándose de declaraciones, por cada una de las obligaciones no declaradas»."
-        },
-        {
-          "afirmacion": "Recargos por pago tardío",
-          "respaldo": "CFF art. 21: si no se cubren las contribuciones en el plazo fijado, se actualizan y se pagan recargos como indemnización al fisco por la falta de pago oportuno."
-        },
-        {
-          "afirmacion": "No hay multa si se cumple en forma espontánea fuera de plazo; deja de serlo si la autoridad descubre la omisión o notifica requerimiento",
-          "respaldo": "CFF art. 73, primer párrafo y fracciones I y II."
-        }
-      ],
-      "confianza": "media",
-      "notas_para_revisor": "1) Los montos de la multa del art. 82, fr. I, inc. a) NO se publican en los slides: el texto vigente los trae como actualizados en el DOF 28-12-2025 ($2,050 a $25,360 por obligación no declarada) y suelen actualizarse a fin de año; confirmar si ya hay actualización 2027 antes de agregarlos. 2) No se pudo verificar en LISR/LIVA qué declaraciones concretas corresponden a cada régimen, ni plazos (p. ej. día 17), por eso el contenido no los menciona. 3) El texto del CFF se leyó de la versión .doc de diputados.gob.mx (encabezado: última reforma DOF 09-04-2026); conviene cotejarlo con el PDF. 4) El art. 73 elimina multas, pero no el impuesto, la actualización ni los recargos (art. 21); el slide 03 no lo amplía por espacio. 5) No se incluyó la página del SAT sobre declaración anual en ceros por no poder confirmar su vigencia. 6) La portada no lleva cifra por no haber un dato fuerte verificado. 7) Fecha de portada sugerida: 24 dic 2026; etiqueta: «Error común».",
-      "pregunta_cierre": "¿Ya sabes qué declaraciones tiene registradas tu negocio en el SAT?",
-      "sello_fuente": "CFF arts. 31, 73, 81 y 82",
-      "tipo": "error",
-      "fecha_plan": "2026-12-24",
-      "caption_final": "Error común: creer que si vendes poco no tienes que declarar.\n\nPagar y declarar no son lo mismo.\nEl Código Fiscal dice que no presentar las declaraciones que exigen las leyes fiscales es una infracción (art. 81, fr. I).\nLa multa se cuenta por cada obligación no declarada (art. 82, fr. I, inciso a).\nSi hay impuesto pagado tarde, se suman recargos (art. 21).\nSi se cumple por cuenta propia, sin que la autoridad lo haya descubierto, el art. 73 dice que no se imponen multas.\n\n📌 Fuente: Código Fiscal de la Federación, texto vigente, Cámara de Diputados. https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n💬 ¿Ya sabes qué declaraciones tiene registradas tu negocio en el SAT? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Contabilidad #ErrorComun #DeclaracionesFiscales #CodigoFiscal #Emprendedores #Impuestos #SAT #DebeSaber",
-      "id": "20261224-120954",
-      "portada": {
-        "clase": "error",
-        "tag": "Error común",
-        "num": "#05",
-        "hashtag": "#DebeSaberErrorComun"
-      },
-      "imagenes": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg",
-        "04.jpg",
-        "05.jpg"
-      ],
-      "diseno_video": {
-        "apertura": "oscuro",
-        "entrada": "pop",
-        "ciclo": 3
-      },
-      "guion_video": [
-        {
-          "texto": "¿Vendes *poco*? ¿Entonces *no declaras*?",
-          "etiqueta": "",
-          "voz": ""
-        },
-        {
-          "texto": "*Pagar* poco y *declarar* son cosas distintas.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "Aunque no pagues, la ley fija *otras obligaciones* de forma expresa.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "Declaración: el reporte que envías al SAT por medios electrónicos.",
-          "etiqueta": "CLAVE",
-          "voz": ""
-        },
-        {
-          "texto": "No presentar es *infracción* según el Código Fiscal.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "La multa se cuenta *por cada* obligación que no declaras.",
-          "etiqueta": "DATO",
-          "voz": ""
-        },
-        {
-          "texto": "*Cumplir por tu cuenta*, aunque sea tarde, no genera multa.",
-          "etiqueta": "LISTO",
-          "voz": ""
-        },
-        {
-          "texto": "Ya no es por tu cuenta si *la autoridad* lo detectó.",
-          "etiqueta": "OJO",
-          "voz": ""
-        },
-        {
-          "texto": "*Guárdalo* y síguenos.",
-          "etiqueta": "",
-          "voz": ""
-        }
-      ],
-      "reel": "reel.mp4",
-      "textos_alt": [
-        "«Vendo poco, así que no declaro» · Pagar poco y presentar tu declaración son dos cosas distintas. Va la diferencia.",
-        "01 · ¿Por qué pasa? · Se mezclan dos ideas: pagar y declarar. Si vendes poco, parece que no hay impuesto y, entonces, nada que presentar.\nPero la ley no las trata igual: no pagar no borra otras obligaciones que ella fije de forma expresa. · Tradúcelo · Declaración: el reporte que se envía al SAT por medios electrónicos, con la información que él indica.",
-        "02 · ¿Qué consecuencia tiene? · No presentar las declaraciones que exigen las leyes fiscales es una infracción (CFF, art. 81, fr. I). La multa se cuenta por cada obligación no declarada (art. 82, fr. I, inciso a).\nSi hay impuesto pagado tarde, se suman recargos (art. 21). · Tradúcelo · Recargos: monto que se suma al impuesto como indemnización al fisco por no pagar a tiempo.",
-        "03 · ¿Cómo se corrige? · El Código dice que no hay multa si cumples por tu cuenta, aunque sea fuera de plazo (art. 73). Ya no es por tu cuenta si la autoridad descubrió la omisión o te notificó un requerimiento.\nLa declaración se envía por los medios electrónicos del SAT. · Tradúcelo · Cumplimiento espontáneo: hacerlo antes de que la autoridad lo detecte o te lo pida.",
-        "Vender poco puede significar pagar poco, pero por sí solo no quita la obligación de presentar lo que la ley fiscal exija. · Código Fiscal de la Federación, arts. 1, 21, 31, 73, 81 y 82. Texto vigente, Cámara de Diputados (última reforma DOF 09-04-2026)."
-      ]
-    },
-    "candidato": null,
-    "programado_para": "2026-12-24T13:00-06:00",
-    "aprobado_en": "2026-12-24T12:11-06:00",
-    "publicado_en": "2026-12-24T13:01-06:00"
-  },
   "20261225-120948": {
     "creado": "2026-12-25T12:11-06:00",
     "estado": "descartado",
@@ -4760,5 +4586,213 @@
     "programado_para": "2026-12-31T11:00-06:00",
     "aprobado_en": "2026-12-31T06:45-06:00",
     "publicado_en": "2026-12-31T11:02-06:00"
+  },
+  "20261231-121542": {
+    "creado": "2026-12-31T12:17-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2152,
+    "publicacion": {
+      "titulo_interno": "Error común: dejar vencer tu e.firma (vigencia, renovación en línea y en oficina)",
+      "tema": "dejar vencer tu e.firma",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "«Mi **e.firma** vence… luego la renuevo»",
+          "subtitulo": "Error común: dejar pasar la fecha de tu e.firma y qué cambia cuando ya pasó.",
+          "cifra": "4",
+          "unidad": "años de vigencia"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Por qué pasa?",
+          "texto": "Tu e.firma dura **cuatro años**. Es mucho tiempo para algo que quizá usas poco, y la fecha se pierde de vista.\nAdemás, es fácil confundirla con el certificado con el que se firman las facturas, que es otro archivo.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "CSD: certificado de sello digital, el que se usa solo para emitir facturas (CFDI). No es tu e.firma."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué consecuencia tiene?",
+          "texto": "El Código Fiscal (art. 17-D) pide que los documentos que la ley obliga a presentar sean digitales y lleven la **e.firma** de quien los firma.\nCuando tu certificado ya perdió vigencia, hay que generar uno nuevo.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "E.firma: archivos .cer y .key más una contraseña que te identifican ante el SAT."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Si ya venció",
+          "cifra": "1 año",
+          "unidad": "de margen en línea",
+          "texto": "Hasta un año después del vencimiento, una persona física mayor de edad puede renovar en línea con SAT ID. Después, en oficina."
+        },
+        {
+          "layout": "lista",
+          "titulo": "Cómo evitarlo o corregirlo hoy",
+          "items": [
+            "Antes de vencer: renovación gratuita y en línea, hasta 24 horas antes de la fecha.",
+            "Venció hace menos de un año: SAT ID, con tus archivos .cer y .key y tu contraseña.",
+            "Más de un año vencida, o sin tus archivos: oficina del SAT, con cita previa.",
+            "Al renovar, el certificado anterior deja de ser válido: se usan los archivos nuevos."
+          ]
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "La e.firma dura **cuatro años**. Renovarla antes de que venza es gratis y en línea; ya vencida, el camino cambia.",
+          "fuente": "SAT, trámites de renovación de e.firma (ficha 106/CFF, Anexo 1-A RMF) y CFF art. 17-D"
+        }
+      ],
+      "caption": "Tu e.firma tiene fecha de vencimiento, y es fácil que se te pase.\n\nDura cuatro años.\nRenovarla es gratis y en línea si la renuevas hasta 24 horas antes de que venza.\nSi ya venció hace menos de un año, una persona física mayor de edad puede renovarla en línea con SAT ID.\nPasado ese plazo, el trámite es en una oficina del SAT, con cita.\nNo es lo mismo que el certificado con el que se firman las facturas (CSD).\nPara tu caso concreto, consulta a un contador.\n\n📌 Fuente: SAT, «Renueva el Certificado de tu e.firma» y Código Fiscal de la Federación, art. 17-D. https://www.sat.gob.mx/tramites/63992/renueva-el-certificado-de-tu-e.firma-(antes-firma-electronica) | https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué fecha vence tu e.firma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberErrorComun",
+        "#Efirma",
+        "#Contabilidad",
+        "#Fiscal",
+        "#CodigoFiscal",
+        "#Emprender",
+        "#EducacionFiscal",
+        "#ObligacionesFiscales",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 17-D (Cámara de Diputados, texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Renueva el Certificado de tu e.firma (ficha 106/CFF, Anexo 1-A de la RMF)",
+          "url": "https://www.sat.gob.mx/tramites/63992/renueva-el-certificado-de-tu-e.firma-(antes-firma-electronica)"
+        },
+        {
+          "nombre": "SAT — Solicitud de autorización para renovar el certificado de e.firma a través de SAT ID",
+          "url": "https://www.sat.gob.mx/tramites/90298/solicitud-de-autorizacion-para-renovar-el-certificado-de-e.firma-a-traves-de-la-aplicacion-sat-id"
+        },
+        {
+          "nombre": "SAT — Revoca tu certificado de e.firma (preguntas frecuentes: vigencia de cuatro años)",
+          "url": "https://www.sat.gob.mx/tramites/16659/revoca-tu-certificado-de-e.firma"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "La e.firma tiene una vigencia de cuatro años",
+          "respaldo": "SAT, preguntas frecuentes: «La e.firma tiene una vigencia de cuatro años»."
+        },
+        {
+          "afirmacion": "Los documentos que la ley obliga a presentar deben ser digitales y llevar e.firma del autor",
+          "respaldo": "CFF art. 17-D, primer párrafo: los documentos deberán ser digitales y contener una firma electrónica avanzada del autor, salvo regla diferente."
+        },
+        {
+          "afirmacion": "El certificado de sello digital se usa para emitir comprobantes fiscales (facturas) y es distinto de la e.firma",
+          "respaldo": "CFF art. 17-D menciona los certificados de sellos digitales del art. 29, fracc. II; el texto del Código indica que se usan exclusivamente para expedir comprobantes fiscales digitales."
+        },
+        {
+          "afirmacion": "Renovación en línea y gratuita, hasta 24 horas antes del vencimiento, con e.firma vigente",
+          "respaldo": "SAT, ficha de renovación: trámite gratuito; se presenta «hasta 24 horas previo al vencimiento»; se ingresa con e.firma vigente."
+        },
+        {
+          "afirmacion": "Hasta un año después del vencimiento, persona física mayor de edad puede renovar en línea con SAT ID",
+          "respaldo": "SAT: si eres persona física mayor de edad y tu certificado tiene un vencimiento no mayor a un año, puedes renovar mediante SAT ID."
+        },
+        {
+          "afirmacion": "SAT ID requiere los archivos .cer y .key y la contraseña del certificado vencido",
+          "respaldo": "SAT ID: debes contar con los archivos .key y .cer y la contraseña de la firma que perdió su vigencia; si no, acudir a módulo previa cita."
+        },
+        {
+          "afirmacion": "Con más de un año de vencida, o sin archivos, se acude a oficina del SAT con cita",
+          "respaldo": "SAT: si caducó hace más de un año, deberás acudir a cualquier oficina del SAT previa cita."
+        },
+        {
+          "afirmacion": "Al renovar, el certificado anterior carece de validez y se usan los archivos nuevos",
+          "respaldo": "SAT: el certificado anterior y su clave privada carecen de validez; se deberán utilizar los nuevos archivos."
+        },
+        {
+          "afirmacion": "Cuando el certificado ya perdió vigencia, hay que generar uno nuevo",
+          "respaldo": "SAT: el trámite aplica cuando requieras generar un nuevo certificado porque el que tienes está próximo a perder su vigencia o caduco."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) El formato pide consecuencia con multa/recargos/rechazo «con artículo», pero no pude verificar en el CFF ninguna multa ni recargo específico por vencimiento de la e.firma, así que no se incluyó. El slide 02 solo se apoya en el art. 17-D y en lo que dice la ficha del SAT. Conviene confirmar en el texto completo del CFF si hay algún precepto aplicable. 2) No pude abrir el PDF completo del CFF en diputados.gob.mx; los artículos se verificaron con fragmentos del texto. Confirma la redacción de 17-D y la referencia al art. 29, fracc. II (CSD) en el texto vigente. 3) Las condiciones de renovación (un año, SAT ID, 24 horas, cita) provienen de fichas del SAT (regla 2.2.14 RMF y ficha 106/CFF), no de un artículo de ley. Por eso el sello usa el CFF y el pie cita al SAT. 4) Los slides hablan de persona física. Para persona moral, las fichas del SAT indican un plazo similar de un año, pero exigen el mismo representante legal con e.firma activa. No se incluyó. 5) Las URLs de SAT 90298 y 16659 se verificaron en hosts espejo (wwwmat/wwwmatnp). Confirma que abran en www.sat.gob.mx. 6) La frase «es fácil confundirla con el certificado de facturas» es de contexto didáctico, no un dato de la fuente. La fecha exacta de actualización de las fichas del SAT no aparece en lo consultado.",
+      "pregunta_cierre": "¿Ya sabes en qué fecha vence tu e.firma?",
+      "sello_fuente": "CFF art. 17-D · SAT",
+      "tipo": "error",
+      "fecha_plan": "2026-12-31",
+      "caption_final": "Tu e.firma tiene fecha de vencimiento, y es fácil que se te pase.\n\nDura cuatro años.\nRenovarla es gratis y en línea si la renuevas hasta 24 horas antes de que venza.\nSi ya venció hace menos de un año, una persona física mayor de edad puede renovarla en línea con SAT ID.\nPasado ese plazo, el trámite es en una oficina del SAT, con cita.\nNo es lo mismo que el certificado con el que se firman las facturas (CSD).\nPara tu caso concreto, consulta a un contador.\n\n📌 Fuente: SAT, «Renueva el Certificado de tu e.firma» y Código Fiscal de la Federación, art. 17-D. https://www.sat.gob.mx/tramites/63992/renueva-el-certificado-de-tu-e.firma-(antes-firma-electronica) | https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n\n📗 Si apenas empiezas con el SAT, el manual «Tu alta en el SAT» te lo explica desde cero. Está en debesaber.com.mx.\n\n💬 ¿Ya sabes en qué fecha vence tu e.firma? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberErrorComun #Efirma #Contabilidad #Fiscal #CodigoFiscal #Emprender #EducacionFiscal #ObligacionesFiscales #DebeSaber",
+      "id": "20261231-121542",
+      "portada": {
+        "clase": "error",
+        "tag": "Error común",
+        "num": "#06",
+        "hashtag": "#DebeSaberErrorComun"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "oscuro",
+        "entrada": "deslizar",
+        "ciclo": 0
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tu *e.firma* ya venció?",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Dura *cuatro años*, y la fecha se pierde de vista.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Ojo: el CSD (sello de facturas) es *otro archivo*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "El artículo 17-D del Código Fiscal pide *e.firma* en documentos digitales.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Puedes renovarla *gratis* en línea hasta 24 horas antes.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Persona física mayor de edad: hasta un año vencida, en línea.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "Con SAT ID necesitas .cer, .key y tu contraseña.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "Más de un año vencida: oficina del SAT, con *cita previa*.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Guárdalo y síguenos.",
+          "etiqueta": "",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "«Mi e.firma vence… luego la renuevo» · Error común: dejar pasar la fecha de tu e.firma y qué cambia cuando ya pasó. · 4 · años de vigencia",
+        "01 · ¿Por qué pasa? · Tu e.firma dura cuatro años. Es mucho tiempo para algo que quizá usas poco, y la fecha se pierde de vista.\nAdemás, es fácil confundirla con el certificado con el que se firman las facturas, que es otro archivo. · Tradúcelo · CSD: certificado de sello digital, el que se usa solo para emitir facturas (CFDI). No es tu e.firma.",
+        "02 · ¿Qué consecuencia tiene? · El Código Fiscal (art. 17-D) pide que los documentos que la ley obliga a presentar sean digitales y lleven la e.firma de quien los firma.\nCuando tu certificado ya perdió vigencia, hay que generar uno nuevo. · Tradúcelo · E.firma: archivos .cer y .key más una contraseña que te identifican ante el SAT.",
+        "Si ya venció · 1 año · de margen en línea · Hasta un año después del vencimiento, una persona física mayor de edad puede renovar en línea con SAT ID. Después, en oficina.",
+        "Cómo evitarlo o corregirlo hoy · Antes de vencer: renovación gratuita y en línea, hasta 24 horas antes de la fecha. · Venció hace menos de un año: SAT ID, con tus archivos .cer y .key y tu contraseña. · Más de un año vencida, o sin tus archivos: oficina del SAT, con cita previa. · Al renovar, el certificado anterior deja de ser válido: se usan los archivos nuevos.",
+        "La e.firma dura cuatro años. Renovarla antes de que venza es gratis y en línea; ya vencida, el camino cambia. · SAT, trámites de renovación de e.firma (ficha 106/CFF, Anexo 1-A RMF) y CFF art. 17-D"
+      ]
+    },
+    "candidato": null
   }
 }
