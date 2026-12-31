@@ -1794,6 +1794,33 @@
       "permalink": "https://www.instagram.com/p/Dhnt3x8DPy5/",
       "fuente_comentada": true,
       "ig_reel_id": "18108278102388868"
+    },
+    {
+      "id": "20261231-121542",
+      "fecha": "2026-12-31T12:23-06:00",
+      "tipo": "error",
+      "tema": "dejar vencer tu e.firma",
+      "titulo": "Error común: dejar vencer tu e.firma (vigencia, renovación en línea y en oficina)",
+      "fuentes": [
+        {
+          "nombre": "Código Fiscal de la Federación, art. 17-D (Cámara de Diputados, texto vigente)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+        },
+        {
+          "nombre": "SAT — Renueva el Certificado de tu e.firma (ficha 106/CFF, Anexo 1-A de la RMF)",
+          "url": "https://www.sat.gob.mx/tramites/63992/renueva-el-certificado-de-tu-e.firma-(antes-firma-electronica)"
+        },
+        {
+          "nombre": "SAT — Solicitud de autorización para renovar el certificado de e.firma a través de SAT ID",
+          "url": "https://www.sat.gob.mx/tramites/90298/solicitud-de-autorizacion-para-renovar-el-certificado-de-e.firma-a-traves-de-la-aplicacion-sat-id"
+        },
+        {
+          "nombre": "SAT — Revoca tu certificado de e.firma (preguntas frecuentes: vigencia de cuatro años)",
+          "url": "https://www.sat.gob.mx/tramites/16659/revoca-tu-certificado-de-e.firma"
+        }
+      ],
+      "ig_media_id": "18145716163644295",
+      "permalink": "https://www.instagram.com/p/Dhn3Kv1jH5H/"
     }
   ],
   "fuentes_vistas": [
@@ -2017,7 +2044,8 @@
     "servicio nacional de empleo 2027",
     "cómo generar o renovar tu contraseña del SAT",
     "balance laboral 2026",
-    "jóvenes construyendo el futuro 2027"
+    "jóvenes construyendo el futuro 2027",
+    "dejar vencer tu e.firma"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
