@@ -4550,7 +4550,7 @@
   },
   "20261231-064430": {
     "creado": "2026-12-31T06:45-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2138,
     "publicacion": {
       "titulo_interno": "Jóvenes Construyendo el Futuro: nuevas Reglas de Operación 2027 (DOF 31/12/2026)",
@@ -4758,6 +4758,7 @@
       "razon": "noticia de tu carpeta (2026-12-31-0630-revision.md)"
     },
     "programado_para": "2026-12-31T11:00-06:00",
-    "aprobado_en": "2026-12-31T06:45-06:00"
+    "aprobado_en": "2026-12-31T06:45-06:00",
+    "publicado_en": "2026-12-31T11:02-06:00"
   }
 }

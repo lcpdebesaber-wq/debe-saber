@@ -1773,6 +1773,27 @@
       "permalink": "https://www.instagram.com/p/Dhl_8rsDXY5/",
       "fuente_comentada": true,
       "ig_reel_id": "18191488735419775"
+    },
+    {
+      "id": "20261231-064430",
+      "fecha": "2026-12-31T11:02-06:00",
+      "tipo": "cambio",
+      "tema": "jóvenes construyendo el futuro 2027",
+      "titulo": "Jóvenes Construyendo el Futuro: nuevas Reglas de Operación 2027 (DOF 31/12/2026)",
+      "fuentes": [
+        {
+          "nombre": "DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810005&fecha=31/12/2026"
+        },
+        {
+          "nombre": "DOF (vía SIDOF) — Reglas de Operación anteriores del Programa Jóvenes Construyendo el Futuro, consultadas solo como contexto",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5777674"
+        }
+      ],
+      "ig_media_id": "18133474486849257",
+      "permalink": "https://www.instagram.com/p/Dhnt3x8DPy5/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18108278102388868"
     }
   ],
   "fuentes_vistas": [
@@ -1995,7 +2016,8 @@
     "reportes de operación inusual fintech",
     "servicio nacional de empleo 2027",
     "cómo generar o renovar tu contraseña del SAT",
-    "balance laboral 2026"
+    "balance laboral 2026",
+    "jóvenes construyendo el futuro 2027"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
