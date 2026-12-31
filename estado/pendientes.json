@@ -4768,5 +4768,215 @@
       "relevancia": "—",
       "razon": "noticia de tu carpeta (2026-12-30-1730-revision.md)"
     }
+  },
+  "20261231-064430": {
+    "creado": "2026-12-31T06:45-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2138,
+    "publicacion": {
+      "titulo_interno": "Jóvenes Construyendo el Futuro: nuevas Reglas de Operación 2027 (DOF 31/12/2026)",
+      "tema": "jóvenes construyendo el futuro 2027",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Nuevas reglas para **Jóvenes Construyendo el Futuro**",
+          "subtitulo": "Apoyo de $10,588.65 al mes para jóvenes de 18 a 29 años en capacitación",
+          "cifra": "1°",
+          "unidad": "de enero de 2027"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué es y quién lo emite?",
+          "texto": "Son las **Reglas de Operación** del programa: el manual que dice quién puede entrar, qué recibe y qué le toca a cada parte.\nSe publicaron en el Diario Oficial de la Federación el 31 de diciembre de 2026. El programa lo opera la Secretaría del Trabajo y Previsión Social.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "DOF: el diario donde el gobierno federal publica sus normas para que tengan efecto."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿De dónde viene?",
+          "texto": "El programa ya funcionaba con reglas publicadas en el DOF en años anteriores. Su idea: que jóvenes de 18 a 29 años que no estudian ni trabajan **aprendan trabajando** en un centro de trabajo.\nEstas reglas son las que se aplican desde 2027.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "Centro de trabajo: la empresa, negocio o institución donde el joven se capacita."
+        },
+        {
+          "layout": "dato",
+          "etiqueta": "Entran en vigor",
+          "cifra": "1°",
+          "unidad": "de enero de 2027",
+          "texto": "El apoyo para el joven es de **$10,588.65** al mes, hasta por 12 emisiones (es decir, hasta 12 pagos)."
+        },
+        {
+          "layout": "lista",
+          "titulo": "¿A quién le afecta?",
+          "items": [
+            "Jóvenes de 18 a 29 años: se capacitan en un centro de trabajo y reciben el apoyo",
+            "Empresas y negocios que sean centro de trabajo, o sea, donde el joven se capacita",
+            "Si vas empezando: no te pide nada; participar es una opción, no una obligación"
+          ]
+        },
+        {
+          "layout": "punto",
+          "numero": "03",
+          "pregunta": "¿Qué conviene vigilar?",
+          "texto": "Las reglas completas ya están en el DOF del 31 de diciembre de 2026. Ahí se detallan los requisitos para jóvenes y para centros de trabajo.\nLo que sigue es su **vigencia**: se aplican desde el 1 de enero de 2027.",
+          "recuadro_titulo": "Ojo",
+          "recuadro": "Para aplicarlas a un caso concreto, consulta el documento original y a un contador o abogado laboral."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Desde el 1 de enero de 2027 rigen nuevas reglas del programa: apoyo de $10,588.65 al mes, hasta por 12 pagos.",
+          "fuente": "DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro"
+        }
+      ],
+      "caption": "Nuevas reglas para Jóvenes Construyendo el Futuro desde el 1 de enero de 2027.\n\nSe publicaron en el DOF el 31 de diciembre de 2026.\nEl apoyo es de $10,588.65 mensuales, hasta por 12 emisiones (pagos).\nEs para jóvenes de 18 a 29 años que se capacitan en centros de trabajo.\nLas empresas y negocios que participen como centro de trabajo también están en el radar.\nSi vas empezando un negocio, el programa no te exige nada: participar es opcional.\n\n📌 Fuente: DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro. https://dof.gob.mx/nota_detalle.php?codigo=5810005&fecha=31/12/2026\n\n💬 ¿Sabías que un negocio puede ser centro de capacitación para jóvenes? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberOficial",
+        "#Empleo",
+        "#Juventudes",
+        "#CapacitaciónLaboral",
+        "#DOF",
+        "#Contabilidad",
+        "#DerechoLaboral",
+        "#Administración",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro",
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810005&fecha=31/12/2026"
+        },
+        {
+          "nombre": "DOF (vía SIDOF) — Reglas de Operación anteriores del Programa Jóvenes Construyendo el Futuro, consultadas solo como contexto",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5777674"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Publicadas en el DOF el 31 de diciembre de 2026; entran en vigor el 1 de enero de 2027",
+          "respaldo": "Nota de Beto: «Publicadas el 31 de diciembre de 2026; entran en vigor el 1 de enero de 2027» (DOF 5810005)."
+        },
+        {
+          "afirmacion": "Apoyo de $10,588.65 mensuales, hasta por 12 emisiones",
+          "respaldo": "Nota de Beto: «Apoyo económico de $10,588.65 mensuales, hasta por 12 emisiones». Las reglas anteriores también hablan de apoyo económico hasta por 12 emisiones (SIDOF 5777674)."
+        },
+        {
+          "afirmacion": "Jóvenes de 18 a 29 años en capacitación en centros de trabajo; empresas y negocios como centros de trabajo",
+          "respaldo": "Nota de Beto. Reglas anteriores: contribuir a la incorporación de jóvenes de 18 a 29 años que no estudian y no trabajan mediante capacitación en Centros de Trabajo (SIDOF 5777674)."
+        },
+        {
+          "afirmacion": "El programa lo opera la Secretaría del Trabajo y Previsión Social",
+          "respaldo": "Las reglas anteriores del programa en el DOF/SIDOF llevan el encabezado de la Secretaría del Trabajo y Previsión Social. No se pudo leer el encabezado de la nota 5810005."
+        },
+        {
+          "afirmacion": "Participar como centro de trabajo es opcional (se manifiesta la intención de participar)",
+          "respaldo": "Reglas anteriores (DOF 5639633): requisito de los centros de trabajo, manifestar su intención de participar en el Programa a través de la Plataforma Digital."
+        },
+        {
+          "afirmacion": "El programa ya operaba con reglas publicadas en el DOF en años anteriores",
+          "respaldo": "Existen versiones anteriores de las Reglas de Operación del mismo programa en DOF/SIDOF (notas 5639633, 5746424, 5777674)."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "No se pudo abrir la nota oficial 5810005 con web_fetch (url_not_allowed), así que no se leyó el texto de las Reglas 2027. Las fechas, el monto de $10,588.65, las 12 emisiones, el rango de 18 a 29 años y que importa a los centros de trabajo salen solo de la nota de Beto. Que la emisora es la STPS, el objetivo del programa y que la participación de los centros de trabajo es voluntaria salen de versiones anteriores de las reglas (SIDOF/DOF), de las que no se confirmó el año; conviene verificarlos en la versión 2027. No se comparó con las reglas de 2026, así que el carrusel no dice si cambió el monto ni qué requisitos son nuevos. Conviene revisar eso antes de aprobar y, si se puede leer el DOF, añadir un «antes/ahora».",
+      "pregunta_cierre": "¿Sabías que un negocio puede ser centro de capacitación para jóvenes?",
+      "sello_fuente": "DOF · 31 dic 2026",
+      "tipo": "cambio",
+      "origen": "Oficial",
+      "fecha_fuente": "31/12/2026",
+      "de_drive": true,
+      "alertas": [],
+      "caption_final": "Nuevas reglas para Jóvenes Construyendo el Futuro desde el 1 de enero de 2027.\n\nSe publicaron en el DOF el 31 de diciembre de 2026.\nEl apoyo es de $10,588.65 mensuales, hasta por 12 emisiones (pagos).\nEs para jóvenes de 18 a 29 años que se capacitan en centros de trabajo.\nLas empresas y negocios que participen como centro de trabajo también están en el radar.\nSi vas empezando un negocio, el programa no te exige nada: participar es opcional.\n\n📌 Fuente: DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro. https://dof.gob.mx/nota_detalle.php?codigo=5810005&fecha=31/12/2026\n\n💬 ¿Sabías que un negocio puede ser centro de capacitación para jóvenes? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberOficial #Empleo #Juventudes #CapacitaciónLaboral #DOF #Contabilidad #DerechoLaboral #Administración #DebeSaber",
+      "id": "20261231-064430",
+      "portada": {
+        "clase": "novedad",
+        "tag": "Oficial",
+        "num": "31 dic",
+        "hashtag": "#DebeSaberOficial"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "lima",
+        "entrada": "pop",
+        "ciclo": 1
+      },
+      "guion_video": [
+        {
+          "texto": "¿Tienes un *negocio*? Esto te puede tocar.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Jóvenes Construyendo el Futuro: *reglas nuevas* desde 2027.",
+          "etiqueta": "PROGRAMA",
+          "voz": ""
+        },
+        {
+          "texto": "Son las *Reglas de Operación*: el manual que dice quién entra.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Publicadas el *31 de diciembre de 2026* en el DOF.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "DOF: el diario oficial donde el gobierno publica sus normas.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Jóvenes de *18 a 29 años* que se capacitan y reciben apoyo.",
+          "etiqueta": "A QUIÉN",
+          "voz": ""
+        },
+        {
+          "texto": "Negocios que sean *centro de trabajo*: donde el joven se capacita.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "Apoyo de *$10,588.65* al mes para el joven, hasta 12 pagos.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Nuevas reglas para Jóvenes Construyendo el Futuro · Apoyo de $10,588.65 al mes para jóvenes de 18 a 29 años en capacitación · 1° · de enero de 2027",
+        "01 · ¿Qué es y quién lo emite? · Son las Reglas de Operación del programa: el manual que dice quién puede entrar, qué recibe y qué le toca a cada parte.\nSe publicaron en el Diario Oficial de la Federación el 31 de diciembre de 2026. El programa lo opera la Secretaría del Trabajo y Previsión Social. · Tradúcelo · DOF: el diario donde el gobierno federal publica sus normas para que tengan efecto.",
+        "02 · ¿De dónde viene? · El programa ya funcionaba con reglas publicadas en el DOF en años anteriores. Su idea: que jóvenes de 18 a 29 años que no estudian ni trabajan aprendan trabajando en un centro de trabajo.\nEstas reglas son las que se aplican desde 2027. · Tradúcelo · Centro de trabajo: la empresa, negocio o institución donde el joven se capacita.",
+        "Entran en vigor · 1° · de enero de 2027 · El apoyo para el joven es de $10,588.65 al mes, hasta por 12 emisiones (es decir, hasta 12 pagos).",
+        "¿A quién le afecta? · Jóvenes de 18 a 29 años: se capacitan en un centro de trabajo y reciben el apoyo · Empresas y negocios que sean centro de trabajo, o sea, donde el joven se capacita · Si vas empezando: no te pide nada; participar es una opción, no una obligación",
+        "03 · ¿Qué conviene vigilar? · Las reglas completas ya están en el DOF del 31 de diciembre de 2026. Ahí se detallan los requisitos para jóvenes y para centros de trabajo.\nLo que sigue es su vigencia: se aplican desde el 1 de enero de 2027. · Ojo · Para aplicarlas a un caso concreto, consulta el documento original y a un contador o abogado laboral.",
+        "Desde el 1 de enero de 2027 rigen nuevas reglas del programa: apoyo de $10,588.65 al mes, hasta por 12 pagos. · DOF, 31/12/2026 — Reglas de Operación del Programa Jóvenes Construyendo el Futuro"
+      ]
+    },
+    "candidato": {
+      "id": "drvbfb9a4fab6f7",
+      "origen": "Oficial",
+      "organismo": "",
+      "titulo": "Revisión fiscal — 31 de diciembre de 2026, 06:30",
+      "fecha": "31/12/2026",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810005&fecha=31/12/2026",
+      "texto_archivo": "estado/pdfs/drvbfb9a4fab6f7.txt",
+      "relevancia": "—",
+      "razon": "noticia de tu carpeta (2026-12-31-0630-revision.md)"
+    }
   }
 }
