@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2026-12-30",
-    "id": "msgbatch_01RhR7H1U8iJPH6SjhxDiYmn",
-    "estado": "recogido",
+    "fecha": "2026-12-31",
+    "id": "msgbatch_01AMK4uVwkadod9LGQTNyM9x",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "paso",
-        "tema": "cómo generar o renovar tu contraseña del SAT",
-        "fecha": "2026-12-30"
+        "tipo": "error",
+        "tema": "dejar vencer tu e.firma",
+        "fecha": "2026-12-31"
       }
     }
   },
