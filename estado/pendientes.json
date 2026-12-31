@@ -4589,7 +4589,7 @@
   },
   "20261231-121542": {
     "creado": "2026-12-31T12:17-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2152,
     "publicacion": {
       "titulo_interno": "Error común: dejar vencer tu e.firma (vigencia, renovación en línea y en oficina)",
@@ -4793,6 +4793,8 @@
         "La e.firma dura cuatro años. Renovarla antes de que venza es gratis y en línea; ya vencida, el camino cambia. · SAT, trámites de renovación de e.firma (ficha 106/CFF, Anexo 1-A RMF) y CFF art. 17-D"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2026-12-31T13:00-06:00",
+    "aprobado_en": "2026-12-31T12:22-06:00"
   }
 }
