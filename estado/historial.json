@@ -1756,6 +1756,23 @@
       "ig_media_id": "18354628561252347",
       "permalink": "https://www.instagram.com/p/DhlyMszI1Tg/",
       "ig_reel_id": "18054892172826529"
+    },
+    {
+      "id": "20261230-125252",
+      "fecha": "2026-12-30T19:01-06:00",
+      "tipo": "cambio",
+      "tema": "balance laboral 2026",
+      "titulo": "STPS Boletín 145/26 — Balance laboral de cierre 2026 (sin obligación nueva)",
+      "fuentes": [
+        {
+          "nombre": "STPS, 30/12/2026 — Boletín 145/26: Secretaría del Trabajo cierra 2026 con resultados en justicia laboral, recuperación salarial y ampliación de derechos",
+          "url": "https://www.gob.mx/stps/prensa/secretaria-del-trabajo-cierra-2026-con-resultados-en-justicia-laboral-recuperacion-salarial-y-ampliacion-de-derechos?idiom=es"
+        }
+      ],
+      "ig_media_id": "18125230039980058",
+      "permalink": "https://www.instagram.com/p/Dhl_8rsDXY5/",
+      "fuente_comentada": true,
+      "ig_reel_id": "18191488735419775"
     }
   ],
   "fuentes_vistas": [
@@ -1976,7 +1993,8 @@
     "anexo rmf 2027",
     "reportes de operación inusual fintech",
     "servicio nacional de empleo 2027",
-    "cómo generar o renovar tu contraseña del SAT"
+    "cómo generar o renovar tu contraseña del SAT",
+    "balance laboral 2026"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",
