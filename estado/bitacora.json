@@ -1,20 +1,5 @@
 [
   {
-    "t": "2026-12-19T11:01-06:00",
-    "d": "bot",
-    "x": "🚀 ¡Publicado! «Checklist mensual para quien empieza en RESICO (personas físicas)»"
-  },
-  {
-    "t": "2026-12-19T11:14-06:00",
-    "d": "bot",
-    "x": "✅ Anotado: ya está en TikTok."
-  },
-  {
-    "t": "2026-12-19T11:14-06:00",
-    "d": "tú",
-    "x": "tts 20261219-083745"
-  },
-  {
     "t": "2026-12-19T13:01-06:00",
     "d": "bot",
     "x": "📲 Para TikTok: mantén presionado el video → Guardar"
@@ -1998,5 +1983,20 @@
     "t": "2026-12-30T19:02-06:00",
     "d": "bot",
     "x": "🚀 ¡Publicado! «STPS Boletín 145/26 — Balance laboral de cierre 2026 (sin obligación nueva)»"
+  },
+  {
+    "t": "2026-12-30T19:03-06:00",
+    "d": "bot",
+    "x": "🗑 Descartando…"
+  },
+  {
+    "t": "2026-12-30T19:03-06:00",
+    "d": "tú",
+    "x": "des 20261230-180513"
+  },
+  {
+    "t": "2026-12-30T19:03-06:00",
+    "d": "bot",
+    "x": "🗑 Descartado. No se publicará."
   }
 ]
