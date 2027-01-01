@@ -1821,6 +1821,37 @@
       ],
       "ig_media_id": "18145716163644295",
       "permalink": "https://www.instagram.com/p/Dhn3Kv1jH5H/"
+    },
+    {
+      "id": "20270101-120615",
+      "fecha": "2027-01-01T12:08-06:00",
+      "tipo": "caso",
+      "tema": "trabajo en apps de reparto o de viajes: ¿cómo pago impuestos?",
+      "titulo": "En 30 segundos: apps de reparto o de viajes, ¿cómo pago impuestos? (educativo, 1 ene 2027)",
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, Título IV, Capítulo II, Sección III, art. 113-A (ingresos por servicios mediante plataformas tecnológicas)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT / DOF, 9/01/2026 — Anexo 7 de la Resolución Miscelánea Fiscal 2026, Criterio 59/ISR/IVA/N «Plataformas digitales»",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo_7_RMF2026-09012026.pdf"
+        },
+        {
+          "nombre": "SAT — Disposiciones fiscales aplicables a personas físicas que prestan servicios mediante plataformas tecnológicas (texto del art. 113-A LISR)",
+          "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/DisposicionesFiscales_aplicables_a_PF.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes para personas físicas con actividad empresarial en plataformas tecnológicas (retención de IVA con y sin RFC)",
+          "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/PreguntasFrecuentes_pf_con_act_emp.pdf"
+        },
+        {
+          "nombre": "IMSS, octubre 2026 — Puestos de trabajo afiliados al IMSS (apartado Plataformas digitales)",
+          "url": "https://www.imss.gob.mx/prensa/archivo/202610/539"
+        }
+      ],
+      "ig_media_id": "18142878001676772",
+      "permalink": "https://www.instagram.com/p/DhqaRRIF1t-/"
     }
   ],
   "fuentes_vistas": [
@@ -2045,7 +2076,8 @@
     "cómo generar o renovar tu contraseña del SAT",
     "balance laboral 2026",
     "jóvenes construyendo el futuro 2027",
-    "dejar vencer tu e.firma"
+    "dejar vencer tu e.firma",
+    "trabajo en apps de reparto o de viajes: ¿cómo pago impuestos?"
   ],
   "urls_vistas": [
     "acervomarcas.impi.gob.mx:8181",

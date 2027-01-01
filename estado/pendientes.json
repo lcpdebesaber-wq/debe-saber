@@ -4800,7 +4800,7 @@
   },
   "20270101-120615": {
     "creado": "2027-01-01T12:07-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2167,
     "publicacion": {
       "titulo_interno": "En 30 segundos: apps de reparto o de viajes, ¿cómo pago impuestos? (educativo, 1 ene 2027)",
@@ -4990,6 +4990,7 @@
     },
     "candidato": null,
     "programado_para": "2027-01-01T13:00-06:00",
-    "aprobado_en": "2027-01-01T12:07-06:00"
+    "aprobado_en": "2027-01-01T12:07-06:00",
+    "publicado_en": "2027-01-01T12:08-06:00"
   }
 }
