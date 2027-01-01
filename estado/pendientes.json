@@ -4800,7 +4800,7 @@
   },
   "20270101-120615": {
     "creado": "2027-01-01T12:07-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2167,
     "publicacion": {
       "titulo_interno": "En 30 segundos: apps de reparto o de viajes, ¿cómo pago impuestos? (educativo, 1 ene 2027)",
@@ -4988,6 +4988,8 @@
         "Con apps, fiscalmente eres actividad empresarial: la app retiene ISR e IVA, pero esa retención es un adelanto. Tu caso lo revisa un contador. · LISR art. 113-A; Criterio 59/ISR/IVA/N, Anexo 7 de la RMF 2026 (DOF, 9 ene 2026)"
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2027-01-01T13:00-06:00",
+    "aprobado_en": "2027-01-01T12:07-06:00"
   }
 }
