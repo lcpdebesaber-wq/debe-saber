@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2026-12-31",
-    "id": "msgbatch_01AMK4uVwkadod9LGQTNyM9x",
-    "estado": "recogido",
+    "fecha": "2027-01-01",
+    "id": "msgbatch_01L9KAQe8SMKUMdvTamYYVeA",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "error",
-        "tema": "dejar vencer tu e.firma",
-        "fecha": "2026-12-31"
+        "tipo": "caso",
+        "tema": "trabajo en apps de reparto o de viajes: ¿cómo pago impuestos?",
+        "fecha": "2027-01-01"
       }
     }
   },
