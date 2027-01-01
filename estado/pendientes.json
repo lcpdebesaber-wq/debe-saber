@@ -4797,5 +4797,197 @@
     "programado_para": "2026-12-31T13:00-06:00",
     "aprobado_en": "2026-12-31T12:22-06:00",
     "publicado_en": "2026-12-31T12:23-06:00"
+  },
+  "20270101-120615": {
+    "creado": "2027-01-01T12:07-06:00",
+    "estado": "esperando",
+    "mensaje_id": 2167,
+    "publicacion": {
+      "titulo_interno": "En 30 segundos: apps de reparto o de viajes, ¿cómo pago impuestos? (educativo, 1 ene 2027)",
+      "tema": "trabajo en apps de reparto o de viajes: ¿cómo pago impuestos?",
+      "slides": [
+        {
+          "layout": "portada",
+          "titulo": "Manejo o reparto con apps: ¿cómo pago mis impuestos?",
+          "subtitulo": "En 30 segundos: lo básico si empiezas a trabajar por tu cuenta con una app"
+        },
+        {
+          "layout": "punto",
+          "numero": "01",
+          "pregunta": "¿Qué te toca, en general?",
+          "texto": "Para el SAT, trabajar con una app es **actividad empresarial**: das un servicio por tu cuenta y fiscalmente no se trata como sueldo. Pagas ISR e IVA con reglas propias de plataformas, y la app retiene una parte y la entrega al SAT.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "ISR: impuesto sobre lo que ganas. Retención: la app te descuenta una parte y la paga al SAT."
+        },
+        {
+          "layout": "punto",
+          "numero": "02",
+          "pregunta": "¿Qué conviene saber para empezar?",
+          "texto": "Cuenta todo lo que cobras por la app, incluidos pagos adicionales que ella te haga. La app te identifica con tu **RFC**, tu clave ante el SAT: con él te retienen menos IVA que sin él.",
+          "recuadro_titulo": "Tradúcelo",
+          "recuadro": "IVA: impuesto que va incluido en el precio de un servicio. Retener: descontarlo para pagarlo al SAT."
+        },
+        {
+          "layout": "mito",
+          "afirmacion": "Si la app ya me retiene impuestos, ya no tengo nada más que ver con el SAT",
+          "veredicto": "DEPENDE",
+          "texto": "La retención es, en general, un pago **provisional**: un adelanto del impuesto del año. Según cada caso puede haber más por hacer, como la declaración anual, donde se acredita lo retenido."
+        },
+        {
+          "layout": "cierre",
+          "en_corto": "Con apps, fiscalmente eres actividad empresarial: la app retiene ISR e IVA, pero esa retención es un adelanto. Tu caso lo revisa un contador.",
+          "fuente": "LISR art. 113-A; Criterio 59/ISR/IVA/N, Anexo 7 de la RMF 2026 (DOF, 9 ene 2026)"
+        }
+      ],
+      "caption": "¿Trabajas con una app de reparto o de viajes y no sabes cómo van tus impuestos?\n\nLo básico, en corto:\n• Para el SAT, dar un servicio por una plataforma es actividad empresarial, no un sueldo.\n• La app retiene una parte del ISR y del IVA y la entrega al SAT.\n• En general, esa retención es un pago provisional: un adelanto del impuesto.\n• Tu RFC es la clave con la que la app te identifica.\n• La reforma laboral de plataformas abrió la puerta a la seguridad social en el IMSS; en lo fiscal siguen las reglas de plataformas.\n\nCada caso cambia según cómo trabajas y cuánto generas. Para el tuyo, lo ve un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-A — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Criterio 59/ISR/IVA/N, Anexo 7 de la RMF 2026 (DOF, 9 ene 2026) — https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo_7_RMF2026-09012026.pdf\n\n💬 ¿Sabes si la app que usas ya te retiene impuestos? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+      "hashtags": [
+        "#DebeSaberCaso",
+        "#Contabilidad",
+        "#Impuestos",
+        "#SAT",
+        "#PlataformasDigitales",
+        "#TrabajoIndependiente",
+        "#EducacionFiscal",
+        "#DebeSaber"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Ley del Impuesto sobre la Renta, Título IV, Capítulo II, Sección III, art. 113-A (ingresos por servicios mediante plataformas tecnológicas)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+        },
+        {
+          "nombre": "SAT / DOF, 9/01/2026 — Anexo 7 de la Resolución Miscelánea Fiscal 2026, Criterio 59/ISR/IVA/N «Plataformas digitales»",
+          "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo_7_RMF2026-09012026.pdf"
+        },
+        {
+          "nombre": "SAT — Disposiciones fiscales aplicables a personas físicas que prestan servicios mediante plataformas tecnológicas (texto del art. 113-A LISR)",
+          "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/DisposicionesFiscales_aplicables_a_PF.pdf"
+        },
+        {
+          "nombre": "SAT — Preguntas frecuentes para personas físicas con actividad empresarial en plataformas tecnológicas (retención de IVA con y sin RFC)",
+          "url": "http://omawww.sat.gob.mx/plataformastecnologicas/Paginas/PersonasFisicas/documentos/PreguntasFrecuentes_pf_con_act_emp.pdf"
+        },
+        {
+          "nombre": "IMSS, octubre 2026 — Puestos de trabajo afiliados al IMSS (apartado Plataformas digitales)",
+          "url": "https://www.imss.gob.mx/prensa/archivo/202610/539"
+        }
+      ],
+      "verificacion": [
+        {
+          "afirmacion": "Quien presta servicios por plataformas realiza actividad empresarial y no se trata como ingreso por sueldo",
+          "respaldo": "Criterio 59/ISR/IVA/N: realizan una actividad empresarial… no tendrían el tratamiento de servicio personal subordinado (Título IV, Cap. I)."
+        },
+        {
+          "afirmacion": "Aunque la persona sea considerada trabajadora conforme a la reforma laboral, sigue cumpliendo con las reglas fiscales de plataformas",
+          "respaldo": "Criterio 59/ISR/IVA/N: las personas trabajadoras de plataformas «continuarán cumpliendo» con el Título IV, Cap. II, Sección III de la LISR y los Caps. I y III Bis de la LIVA."
+        },
+        {
+          "afirmacion": "Pagan ISR mediante retención que hace la plataforma y la entrega al SAT",
+          "respaldo": "Art. 113-A LISR: el impuesto se pagará mediante retención que efectuarán las personas que proporcionen el uso de las plataformas."
+        },
+        {
+          "afirmacion": "Cuentan los ingresos cobrados por la app, incluidos pagos adicionales",
+          "respaldo": "Art. 113-A LISR: por los ingresos que generen a través de los citados medios, incluidos aquellos pagos que reciban por cualquier concepto adicional."
+        },
+        {
+          "afirmacion": "La retención es, en general, un pago provisional",
+          "respaldo": "Art. 113-A LISR (texto SAT): «Esta retención tendrá el carácter de pago provisional.»"
+        },
+        {
+          "afirmacion": "Con RFC la retención de IVA es menor que sin RFC",
+          "respaldo": "SAT, preguntas frecuentes: con RFC se retiene 50% del IVA cobrado; en caso contrario, 100%."
+        },
+        {
+          "afirmacion": "En la declaración anual se acredita el impuesto retenido",
+          "respaldo": "SAT, regla 3.11.11: para el cálculo del impuesto del ejercicio (art. 152 LISR) se acumulan los ingresos y se acredita el impuesto retenido."
+        },
+        {
+          "afirmacion": "La reforma laboral de plataformas abrió la puerta a la seguridad social en el IMSS (mención del caption)",
+          "respaldo": "IMSS, oct. 2026: quienes superaron el umbral de ingreso neto mensual fueron registrados por las plataformas y acceden a todos los seguros del IMSS."
+        }
+      ],
+      "confianza": "media",
+      "notas_para_revisor": "1) No pude abrir el texto vigente del art. 113-A LISR en diputados.gob.mx (límite de consultas); el texto del artículo y su carácter de «pago provisional» salen de un documento del SAT que puede ser anterior a reformas recientes. Confirmar redacción y numeración vigentes antes de publicar. 2) Por eso NO se incluyen tasas de retención de ISR ni el monto del IVA retenido; solo se dice que con RFC la retención de IVA es menor (de unas preguntas frecuentes del SAT, posiblemente anteriores; confirmar vigencia). 3) La ley prevé una opción en la que la retención puede ser pago definitivo, con requisitos; no se desarrolla y por eso el veredicto es DEPENDE. Confirmar requisitos vigentes si se quiere ampliar. 4) La regla 3.11.11 (acreditar la retención en el cálculo anual) viene de una versión que menciona el RIF, ya eliminado; confirmar la regla actual equivalente en la RMF 2026. 5) No se incluyó el umbral de ingreso para acceder al IMSS ni porcentajes de cuotas; el caption solo menciona el tema de forma general. Si quieres más detalle laboral, conviene un post aparte con fuente IMSS/DOF.",
+      "pregunta_cierre": "¿Sabes si la app que usas ya te retiene impuestos?",
+      "sello_fuente": "LISR art. 113-A",
+      "tipo": "caso",
+      "fecha_plan": "2027-01-01",
+      "caption_final": "¿Trabajas con una app de reparto o de viajes y no sabes cómo van tus impuestos?\n\nLo básico, en corto:\n• Para el SAT, dar un servicio por una plataforma es actividad empresarial, no un sueldo.\n• La app retiene una parte del ISR y del IVA y la entrega al SAT.\n• En general, esa retención es un pago provisional: un adelanto del impuesto.\n• Tu RFC es la clave con la que la app te identifica.\n• La reforma laboral de plataformas abrió la puerta a la seguridad social en el IMSS; en lo fiscal siguen las reglas de plataformas.\n\nCada caso cambia según cómo trabajas y cuánto generas. Para el tuyo, lo ve un contador.\n\n📌 Fuente: Ley del Impuesto sobre la Renta, art. 113-A — https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf | Criterio 59/ISR/IVA/N, Anexo 7 de la RMF 2026 (DOF, 9 ene 2026) — https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo_7_RMF2026-09012026.pdf\n\n💬 ¿Sabes si la app que usas ya te retiene impuestos? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberCaso #Contabilidad #Impuestos #SAT #PlataformasDigitales #TrabajoIndependiente #EducacionFiscal #DebeSaber",
+      "id": "20270101-120615",
+      "portada": {
+        "clase": "caso",
+        "tag": "Caso",
+        "num": "#08",
+        "hashtag": "#DebeSaberCaso"
+      },
+      "imagenes": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "diseno_video": {
+        "apertura": "salviac",
+        "entrada": "subir",
+        "ciclo": 2
+      },
+      "guion_video": [
+        {
+          "texto": "¿Trabajas con una *app*? Lo básico aquí.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "Con apps, fiscalmente eres *actividad empresarial*.",
+          "etiqueta": "DATO",
+          "voz": ""
+        },
+        {
+          "texto": "*ISR*: impuesto sobre lo que ganas. El IVA va en el precio.",
+          "etiqueta": "TRADÚCELO",
+          "voz": ""
+        },
+        {
+          "texto": "Cuenta *todo* lo que cobras por la app, incluidos pagos adicionales.",
+          "etiqueta": "PASO 1",
+          "voz": ""
+        },
+        {
+          "texto": "Tu *RFC* es tu clave ante el SAT.",
+          "etiqueta": "PASO 2",
+          "voz": ""
+        },
+        {
+          "texto": "Con tu RFC te retienen *menos* IVA que sin él.",
+          "etiqueta": "CLAVE",
+          "voz": ""
+        },
+        {
+          "texto": "La retención es un *pago provisional*: un adelanto.",
+          "etiqueta": "OJO",
+          "voz": ""
+        },
+        {
+          "texto": "Según el caso, puede faltar la *declaración anual*.",
+          "etiqueta": "",
+          "voz": ""
+        },
+        {
+          "texto": "*Guárdalo* y síguenos.",
+          "etiqueta": "LISTO",
+          "voz": ""
+        }
+      ],
+      "reel": "reel.mp4",
+      "textos_alt": [
+        "Manejo o reparto con apps: ¿cómo pago mis impuestos? · En 30 segundos: lo básico si empiezas a trabajar por tu cuenta con una app",
+        "01 · ¿Qué te toca, en general? · Para el SAT, trabajar con una app es actividad empresarial: das un servicio por tu cuenta y fiscalmente no se trata como sueldo. Pagas ISR e IVA con reglas propias de plataformas, y la app retiene una parte y la entrega al SAT. · Tradúcelo · ISR: impuesto sobre lo que ganas. Retención: la app te descuenta una parte y la paga al SAT.",
+        "02 · ¿Qué conviene saber para empezar? · Cuenta todo lo que cobras por la app, incluidos pagos adicionales que ella te haga. La app te identifica con tu RFC, tu clave ante el SAT: con él te retienen menos IVA que sin él. · Tradúcelo · IVA: impuesto que va incluido en el precio de un servicio. Retener: descontarlo para pagarlo al SAT.",
+        "Si la app ya me retiene impuestos, ya no tengo nada más que ver con el SAT · DEPENDE · La retención es, en general, un pago provisional: un adelanto del impuesto del año. Según cada caso puede haber más por hacer, como la declaración anual, donde se acredita lo retenido.",
+        "Con apps, fiscalmente eres actividad empresarial: la app retiene ISR e IVA, pero esa retención es un adelanto. Tu caso lo revisa un contador. · LISR art. 113-A; Criterio 59/ISR/IVA/N, Anexo 7 de la RMF 2026 (DOF, 9 ene 2026)"
+      ]
+    },
+    "candidato": null
   }
 }
