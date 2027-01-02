@@ -4813,7 +4813,7 @@
   },
   "20270102-084041": {
     "creado": "2027-01-02T08:41-06:00",
-    "estado": "esperando",
+    "estado": "programado",
     "mensaje_id": 2181,
     "publicacion": {
       "titulo_interno": "Checklist educativo: antes de abrir tu negocio en un local (RFC, e.firma, Buzón, CFDI, IMSS)",
@@ -4984,6 +4984,8 @@
         "Antes de abrir, ordena RFC, e.firma, Buzón, facturas e IMSS. Guarda este checklist para tenerlo a la mano. · Código Fiscal de la Federación, arts. 17-K, 27 y 29, y Ley del Seguro Social, art. 15. Texto vigente, Cámara de Diputados."
       ]
     },
-    "candidato": null
+    "candidato": null,
+    "programado_para": "2027-01-02T11:00-06:00",
+    "aprobado_en": "2027-01-02T08:42-06:00"
   }
 }

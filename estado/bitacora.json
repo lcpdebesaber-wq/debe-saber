@@ -2,26 +2,6 @@
   {
     "t": "2026-12-21T07:17-06:00",
     "d": "tú",
-    "x": "pub 20261221-070928"
-  },
-  {
-    "t": "2026-12-21T07:17-06:00",
-    "d": "bot",
-    "x": "📅 Aprobado. Se publica hoy a las 13:00, repartido en el día con las demás publicaciones."
-  },
-  {
-    "t": "2026-12-21T07:17-06:00",
-    "d": "bot",
-    "x": "¿Lo quieres antes? «CONDUSEF: días inhábiles 2027 (DOF 21/12/2026, código 5808307)»"
-  },
-  {
-    "t": "2026-12-21T07:17-06:00",
-    "d": "bot",
-    "x": "🚀 Publicando ahora… te confirmo en un momento."
-  },
-  {
-    "t": "2026-12-21T07:17-06:00",
-    "d": "tú",
     "x": "ya 20261221-070928"
   },
   {
@@ -1998,5 +1978,25 @@
     "t": "2027-01-02T08:41-06:00",
     "d": "bot",
     "x": "📝 BORRADOR · CHECKLIST"
+  },
+  {
+    "t": "2027-01-02T08:42-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado: lo programo en el mejor horario disponible…"
+  },
+  {
+    "t": "2027-01-02T08:42-06:00",
+    "d": "tú",
+    "x": "pub 20270102-084041"
+  },
+  {
+    "t": "2027-01-02T08:42-06:00",
+    "d": "bot",
+    "x": "📅 Aprobado. Se publica hoy a las 11:00, repartido en el día con las demás publicaciones."
+  },
+  {
+    "t": "2027-01-02T08:42-06:00",
+    "d": "bot",
+    "x": "¿Lo quieres antes? «Checklist educativo: antes de abrir tu negocio en un local (RFC, e.firma, Buzón, CFDI, IMSS)»"
   }
 ]
