@@ -1,13 +1,6 @@
 {
   "entregados": [
     {
-      "id": "20261216-121131",
-      "fecha": "2026-12-16 12:11",
-      "apertura": "salvia",
-      "entrada": "pop",
-      "ciclo": 1
-    },
-    {
       "id": "20261217-065534",
       "fecha": "2026-12-17 06:55",
       "apertura": "blanco",
@@ -419,6 +412,13 @@
       "apertura": "salviac",
       "entrada": "subir",
       "ciclo": 2
+    },
+    {
+      "id": "20270102-084041",
+      "fecha": "2027-01-02 08:40",
+      "apertura": "salvia",
+      "entrada": "deslizar",
+      "ciclo": 1
     }
   ]
 }

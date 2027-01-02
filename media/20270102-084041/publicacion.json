@@ -1,0 +1,169 @@
+{
+  "titulo_interno": "Checklist educativo: antes de abrir tu negocio en un local (RFC, e.firma, Buzón, CFDI, IMSS)",
+  "tema": "antes de abrir tu negocio en un local",
+  "slides": [
+    {
+      "layout": "portada",
+      "titulo": "Checklist: antes de abrir tu **negocio** en un local",
+      "subtitulo": "Lo básico que debes conocer antes de levantar la cortina"
+    },
+    {
+      "layout": "lista",
+      "titulo": "Tu **checklist** de arranque",
+      "items": [
+        "Inscríbete en el RFC con tu actividad económica",
+        "Tramita tu e.firma (firma electrónica avanzada)",
+        "Activa tu Buzón Tributario y deja medios de contacto",
+        "Tramita tu certificado de sello digital para facturar"
+      ]
+    },
+    {
+      "layout": "punto",
+      "numero": "01",
+      "pregunta": "¿Por qué empezar por el RFC?",
+      "texto": "El **RFC** es tu registro ante el SAT. Quien debe presentar declaraciones periódicas o emitir facturas electrónicas (CFDI) tiene que inscribirse, registrar su domicilio fiscal y tramitar su e.firma.\nPara emitir CFDI, la ley exige contar con e.firma vigente.",
+      "recuadro_titulo": "Tradúcelo",
+      "recuadro": "e.firma: tu firma electrónica avanzada. Con ella firmas trámites digitales ante el SAT."
+    },
+    {
+      "layout": "dato",
+      "etiqueta": "Plazo en el IMSS",
+      "cifra": "5",
+      "unidad": "días hábiles",
+      "texto": "Plazo máximo para que quien emplea se registre, inscriba a su personal y avise altas, bajas y cambios de salario al **IMSS**."
+    },
+    {
+      "layout": "cierre",
+      "en_corto": "Antes de abrir, ordena RFC, e.firma, Buzón, facturas e IMSS. **Guarda** este checklist para tenerlo a la mano.",
+      "fuente": "Código Fiscal de la Federación, arts. 17-K, 27 y 29, y Ley del Seguro Social, art. 15. Texto vigente, Cámara de Diputados."
+    }
+  ],
+  "caption": "Antes de levantar la cortina de tu local, ordena lo básico. 🧾\n\nEste checklist te muestra por dónde empieza quien arranca un negocio:\n• Inscripción en el RFC y e.firma.\n• Buzón Tributario activo, con medios de contacto.\n• Certificado de sello digital para emitir facturas (CFDI).\n• Registro ante el IMSS si habrá personal.\n\nTradúcelo: el RFC es tu registro ante el SAT, y la e.firma es tu firma electrónica para trámites digitales.\n\nGuarda esta publicación para tenerla a la mano cuando la necesites. 🔖\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-K, 27 y 29 → https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n📌 Fuente: Ley del Seguro Social, art. 15 → https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_del_Seguro_Social.pdf\n\n💬 ¿Ya tienes tu e.firma vigente o todavía no la tramitas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.",
+  "hashtags": [
+    "#DebeSaberChecklist",
+    "#Contabilidad",
+    "#Fiscal",
+    "#Emprender",
+    "#RFC",
+    "#NegocioNuevo",
+    "#Facturacion",
+    "#SeguridadSocial",
+    "#Emprendedores"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Código Fiscal de la Federación, art. 27 (RFC, domicilio fiscal y firma electrónica avanzada), texto vigente de la Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "Código Fiscal de la Federación, art. 29 (comprobantes fiscales digitales por Internet, e.firma y certificado de sello digital)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "Código Fiscal de la Federación, art. 17-K (Buzón Tributario)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    {
+      "nombre": "Ley del Seguro Social, art. 15, fracc. I (registro de patrones e inscripción de trabajadores)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_del_Seguro_Social.pdf"
+    }
+  ],
+  "verificacion": [
+    {
+      "afirmacion": "Quien deba presentar declaraciones periódicas o emitir CFDI debe inscribirse en el RFC y cumplir las obligaciones básicas del registro",
+      "respaldo": "CFF art. 27, apdo. A, fracc. I: obligados a las fracciones I a IV del apdo. B si deben presentar declaraciones periódicas o \"Estén obligadas a expedir comprobantes fiscales digitales por Internet\"."
+    },
+    {
+      "afirmacion": "Hay que registrar el domicilio fiscal y tramitar la e.firma",
+      "respaldo": "CFF art. 27, apdo. B, fracc. III y IV: manifestar el domicilio fiscal y \"Solicitar el certificado de firma electrónica avanzada\"."
+    },
+    {
+      "afirmacion": "Para emitir CFDI se exige e.firma vigente y certificado de sello digital",
+      "respaldo": "CFF art. 29, fracc. I: \"Contar con un certificado de firma electrónica avanzada vigente\"; fracc. II: tramitar el certificado para el uso de los sellos digitales."
+    },
+    {
+      "afirmacion": "Activar el Buzón Tributario y mantener medios de contacto",
+      "respaldo": "CFF art. 17-K: las personas inscritas en el RFC tienen buzón tributario y \"deberán habilitar el buzón tributario\" y mantener actualizados sus medios de contacto."
+    },
+    {
+      "afirmacion": "Quien emplea debe registrarse e inscribir a su personal en el IMSS en plazos no mayores de cinco días hábiles",
+      "respaldo": "LSS art. 15, fracc. I: registrarse e inscribir a sus trabajadores, comunicar altas, bajas y modificaciones de salario \"dentro de plazos no mayores de cinco días hábiles\"."
+    }
+  ],
+  "confianza": "media",
+  "notas_para_revisor": "1) El layout «lista» admite normalmente 4 elementos; se usaron 6 porque la instrucción pedía de 5 a 7 puntos (cada uno ≤60 caracteres). 2) El punto «Pregunta a tu municipio qué permisos pide tu local» no está respaldado por un ordenamiento federal verificado (licencias y uso de suelo son de competencia local y varían). Se incluyó solo como acción general, sin afirmar nada legal; valorar quitarlo o sustituirlo por «Registra tu domicilio fiscal» (CFF art. 27, B, III), que sí está verificado. 3) El texto del CFF se consultó en diputados.gob.mx con «Última reforma DOF 09-04-2026»; hoy es 1 ene 2027, así que conviene confirmar que no haya reformas posteriores a los arts. 17-K, 27 y 29 (p. ej. por el paquete fiscal 2027). 4) El art. 15 de la LSS se verificó con fragmentos del PDF de diputados.gob.mx y de otros sitios oficiales; no se pudo abrir el documento completo por límite de herramientas. Confirmar que la redacción vigente sea «personas empleadoras» y que la fracción I siga igual. 5) No se incluyó el plazo para inscribirse en el RFC (está en el Reglamento del CFF, art. 22, que no se verificó a fondo) ni el régimen fiscal aplicable (LISR), por no estar verificados. 6) No se usó cifra en la portada porque ningún dato de la lista es el dato central del tema. 7) El «5 días hábiles» del IMSS aplica a registro, altas, bajas y cambios de salario; la fuente consultada no fija aquí desde qué momento se cuenta, por eso el slide no lo afirma.",
+  "pregunta_cierre": "¿Ya tienes tu e.firma vigente o todavía no la tramitas?",
+  "sello_fuente": "CFF arts. 17-K, 27 y 29",
+  "tipo": "checklist",
+  "fecha_plan": "2027-01-02",
+  "caption_final": "Antes de levantar la cortina de tu local, ordena lo básico. 🧾\n\nEste checklist te muestra por dónde empieza quien arranca un negocio:\n• Inscripción en el RFC y e.firma.\n• Buzón Tributario activo, con medios de contacto.\n• Certificado de sello digital para emitir facturas (CFDI).\n• Registro ante el IMSS si habrá personal.\n\nTradúcelo: el RFC es tu registro ante el SAT, y la e.firma es tu firma electrónica para trámites digitales.\n\nGuarda esta publicación para tenerla a la mano cuando la necesites. 🔖\n\n📌 Fuente: Código Fiscal de la Federación, arts. 17-K, 27 y 29 → https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf\n📌 Fuente: Ley del Seguro Social, art. 15 → https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_del_Seguro_Social.pdf\n\n💬 ¿Ya tienes tu e.firma vigente o todavía no la tramitas? Cuéntanos en los comentarios.\n\nResumen informativo, no es asesoría. Consulta el documento original.\n\n#DebeSaberChecklist #Contabilidad #Fiscal #Emprender #RFC #NegocioNuevo #Facturacion #SeguridadSocial #Emprendedores",
+  "id": "20270102-084041",
+  "portada": {
+    "clase": "checklist",
+    "tag": "Checklist",
+    "num": "#05",
+    "hashtag": "#DebeSaberChecklist"
+  },
+  "imagenes": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "diseno_video": {
+    "apertura": "salvia",
+    "entrada": "deslizar",
+    "ciclo": 1
+  },
+  "guion_video": [
+    {
+      "texto": "¿Vas a abrir tu *negocio* sin *RFC*?",
+      "etiqueta": "",
+      "voz": ""
+    },
+    {
+      "texto": "Antes de abrir en un local, ordena estos cuatro trámites.",
+      "etiqueta": "CHECKLIST",
+      "voz": ""
+    },
+    {
+      "texto": "Inscríbete en el *RFC* con tu actividad económica.",
+      "etiqueta": "PASO 1",
+      "voz": ""
+    },
+    {
+      "texto": "Tramita tu *e.firma*, tu firma electrónica avanzada.",
+      "etiqueta": "PASO 2",
+      "voz": ""
+    },
+    {
+      "texto": "Activa tu *Buzón Tributario* y deja medios de contacto.",
+      "etiqueta": "PASO 3",
+      "voz": ""
+    },
+    {
+      "texto": "Tramita tu *certificado de sello digital* para facturar.",
+      "etiqueta": "PASO 4",
+      "voz": ""
+    },
+    {
+      "texto": "Con empleados: plazo máximo de *5 días hábiles* ante el *IMSS*.",
+      "etiqueta": "DATO",
+      "voz": ""
+    },
+    {
+      "texto": "*Guárdalo* para tenerlo a la mano. Y síguenos.",
+      "etiqueta": "LISTO",
+      "voz": ""
+    }
+  ],
+  "reel": "reel.mp4",
+  "textos_alt": [
+    "Checklist: antes de abrir tu negocio en un local · Lo básico que debes conocer antes de levantar la cortina",
+    "Tu checklist de arranque · Inscríbete en el RFC con tu actividad económica · Tramita tu e.firma (firma electrónica avanzada) · Activa tu Buzón Tributario y deja medios de contacto · Tramita tu certificado de sello digital para facturar",
+    "01 · ¿Por qué empezar por el RFC? · El RFC es tu registro ante el SAT. Quien debe presentar declaraciones periódicas o emitir facturas electrónicas (CFDI) tiene que inscribirse, registrar su domicilio fiscal y tramitar su e.firma.\nPara emitir CFDI, la ley exige contar con e.firma vigente. · Tradúcelo · e.firma: tu firma electrónica avanzada. Con ella firmas trámites digitales ante el SAT.",
+    "Plazo en el IMSS · 5 · días hábiles · Plazo máximo para que quien emplea se registre, inscriba a su personal y avise altas, bajas y cambios de salario al IMSS.",
+    "Antes de abrir, ordena RFC, e.firma, Buzón, facturas e IMSS. Guarda este checklist para tenerlo a la mano. · Código Fiscal de la Federación, arts. 17-K, 27 y 29, y Ley del Seguro Social, art. 15. Texto vigente, Cámara de Diputados."
+  ]
+}

@@ -1034,5 +1034,15 @@
       "busquedas": 2,
       "usd": 0.7604
     }
+  },
+  "2027-01-02": {
+    "guion_video": {
+      "llamadas": 1,
+      "entrada": 2232,
+      "cache": 0,
+      "salida": 2415,
+      "busquedas": 0,
+      "usd": 0.0146
+    }
   }
 }
