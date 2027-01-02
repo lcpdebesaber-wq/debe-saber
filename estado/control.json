@@ -14,14 +14,14 @@
   },
   "reporte_consumo": "2026-52",
   "lote": {
-    "fecha": "2027-01-01",
-    "id": "msgbatch_01L9KAQe8SMKUMdvTamYYVeA",
-    "estado": "recogido",
+    "fecha": "2027-01-02",
+    "id": "msgbatch_01CsnnYtEem2Lj4BaPkSLcpm",
+    "estado": "enviado",
     "meta": {
       "respaldo": {
-        "tipo": "caso",
-        "tema": "trabajo en apps de reparto o de viajes: ¿cómo pago impuestos?",
-        "fecha": "2027-01-01"
+        "tipo": "checklist",
+        "tema": "antes de abrir tu negocio en un local",
+        "fecha": "2027-01-02"
       }
     }
   },
