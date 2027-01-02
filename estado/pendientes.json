@@ -4624,7 +4624,7 @@
   },
   "20270102-084041": {
     "creado": "2027-01-02T08:41-06:00",
-    "estado": "programado",
+    "estado": "publicado",
     "mensaje_id": 2181,
     "publicacion": {
       "titulo_interno": "Checklist educativo: antes de abrir tu negocio en un local (RFC, e.firma, Buzón, CFDI, IMSS)",
@@ -4797,6 +4797,7 @@
     },
     "candidato": null,
     "programado_para": "2027-01-02T11:00-06:00",
-    "aprobado_en": "2027-01-02T08:42-06:00"
+    "aprobado_en": "2027-01-02T08:42-06:00",
+    "publicado_en": "2027-01-02T11:01-06:00"
   }
 }
